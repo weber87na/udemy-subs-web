@@ -1,0 +1,517 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322128",
+  "title": "Quick Start",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3e09475ae5bb3ebf5d2288d234f53e556d2e2ffeea05d2f2f2f301cb489a033c",
+  "cues": [
+    {
+      "start": 1.53,
+      "end": 10.56,
+      "en": "Let's have a Quick Start into the RxJS world. Before we go into the details, I'll tell you a few important things about the Observables.",
+      "zh": "快速進入 RxJS 的世界。深入細節之前，先告訴你幾個關於 Observable 的重要觀念。"
+    },
+    {
+      "start": 11.16,
+      "end": 16.65,
+      "en": "Also, in a second, we'll jump into the coding part where I'll show you how the basics work.",
+      "zh": "接著很快就會進入程式實作，示範基礎如何運作。"
+    },
+    {
+      "start": 17.74,
+      "end": 24.07,
+      "en": "The Observables are like data or event generators with some logic stored inside.",
+      "zh": "Observable 就像內含某種邏輯的資料或事件產生器。"
+    },
+    {
+      "start": 24.96,
+      "end": 32.91,
+      "en": "The data that they generate can have various sources, like an array of values, DOM events, HTTP requests,",
+      "zh": "資料可以來自各種來源，例如數值陣列、DOM 事件、HTTP 請求、"
+    },
+    {
+      "start": 32.91,
+      "end": 38.49,
+      "en": "timers, actually anything you want can be converted into an Observable.",
+      "zh": "計時器，實際上任何你想要的來源都能轉成 Observable。"
+    },
+    {
+      "start": 39.57,
+      "end": 47.7,
+      "en": "OK, let's say we have an Observable. Now, we need to execute it somehow, so it starts generating the data.",
+      "zh": "假設有個 Observable，我們需要以某種方式執行它，才會開始產生資料。"
+    },
+    {
+      "start": 48.71,
+      "end": 60.38,
+      "en": "To run the code placed inside of an Observable, we need to subscribe to it. But before we go further into the Subscription topic, let's see what we can do with the data emitted by the Observables.",
+      "zh": "要執行 Observable 內的程式碼，就必須訂閱它。不過在繼續談訂閱之前，先看看能如何處理 Observable 發出的資料。"
+    },
+    {
+      "start": 61.51,
+      "end": 70.48,
+      "en": "In most cases, you'll want to consume the data emitted by an Observable and provide some logic that you'd like to run for each emitted value.",
+      "zh": "大多數情況下，你會想使用 Observable 發出的資料，並提供邏輯，讓每個發出的值都執行它。"
+    },
+    {
+      "start": 71.46000000000001,
+      "end": 77.97,
+      "en": "And of course, if something goes wrong, you can provide some error handling logic.",
+      "zh": "當然，如果出問題，也能提供錯誤處理邏輯。"
+    },
+    {
+      "start": 78,
+      "end": 82.26,
+      "en": "Now, let's jump into the coding part to see how can we achieve these objectives.",
+      "zh": "進入實作，看看如何達成這些目標。"
+    },
+    {
+      "start": 85.37,
+      "end": 87.81,
+      "en": "Welcome to the first coding section!",
+      "zh": "歡迎來到第一個程式實作單元！"
+    },
+    {
+      "start": 88.07,
+      "end": 95.12,
+      "en": "We'll be doing our coding parts in an editor like this, where we have the code on the left and our",
+      "zh": "我們會在這樣的編輯器裡撰寫程式，左邊是程式碼，右邊是"
+    },
+    {
+      "start": 95.12,
+      "end": 106.67,
+      "en": "app and the console on the right. Mostly, we'll be dealing with the index.ts file where we'll implement the logic of our apps and try various features of RxJS.",
+      "zh": "應用程式與主控台。主要會在 index.ts 實作應用程式邏輯，嘗試 RxJS 的各種功能。"
+    },
+    {
+      "start": 107.50999999999999,
+      "end": 116.87,
+      "en": "This project has also some other files like the index.html file, where sometimes additional elements will be added.",
+      "zh": "專案還有其他檔案，例如 index.html，有時會在其中加入額外元素。"
+    },
+    {
+      "start": 118.36,
+      "end": 127.15,
+      "en": "As you can see here, we are using the RxJS version 7.0.0-rc.2, which at the time of recording is the latest version.",
+      "zh": "如你所見，這裡使用 RxJS 7.0.0-rc.2，是錄製時的最新版本。"
+    },
+    {
+      "start": 128.27,
+      "end": 131.45,
+      "en": "OK, let's start our coding part.",
+      "zh": "開始實作。"
+    },
+    {
+      "start": 132.96,
+      "end": 139.59,
+      "en": "In this part, I'll present a simplified and condensed idea of what the Observables are, just to get",
+      "zh": "這部分會用簡化、濃縮的方式介紹 Observable，讓你先快速"
+    },
+    {
+      "start": 139.59,
+      "end": 148.02,
+      "en": "started quickly. In the course, we'll start from the beginning and slowly, step by step, go into much more detail.",
+      "zh": "入門。課程後面會從頭開始，慢慢逐步深入更多細節。"
+    },
+    {
+      "start": 149.07,
+      "end": 155.49,
+      "en": "If you're just starting with RxJS, it's very likely that you have just joined some project which",
+      "zh": "如果你剛接觸 RxJS，很可能是加入了一個"
+    },
+    {
+      "start": 155.49,
+      "end": 162.93,
+      "en": "already uses RxJS. So you might have some Observable available in your code, which you would like to use.",
+      "zh": "已經使用 RxJS 的專案。因此，程式裡可能已經有你想使用的 Observable。"
+    },
+    {
+      "start": 163.98,
+      "end": 170.34,
+      "en": "I've prepared one Observable and two functions, returning Observables, which you can see imported",
+      "zh": "我準備了一個 Observable，以及兩個會傳回 Observable 的函式，可以看到它們匯入在"
+    },
+    {
+      "start": 170.34,
+      "end": 177.96,
+      "en": "at the top of the screen. In this Quick Start section we'll use these to see how to get started.",
+      "zh": "畫面最上方。這個快速入門單元會用它們示範如何開始。"
+    },
+    {
+      "start": 179.23,
+      "end": 186.37,
+      "en": "In simple words, Observables are like functions, which generate some values once we subscribe to them.",
+      "zh": "簡單說，Observable 就像函式，訂閱後就會產生一些值。"
+    },
+    {
+      "start": 187.91,
+      "end": 198.44,
+      "en": "So let's start with our first Observable, which is the name$ Observable. As you have probably noticed, it has this strange dollar sign at the end of its name.",
+      "zh": "先使用第一個 Observable，也就是 name$。你可能注意到，名稱末尾有個奇怪的錢字號。"
+    },
+    {
+      "start": 198.92000000000002,
+      "end": 206.18,
+      "en": "It's based on so-called Finnish notation where you put a dollar sign at the end of an Observable, which",
+      "zh": "這是依所謂的芬蘭命名法，在 Observable 名稱尾端加上錢字號，"
+    },
+    {
+      "start": 206.18,
+      "end": 214.37,
+      "en": "I personally like, as you can instantly spot an Observable in your code. If you don't like it, it's also OK not to use it.",
+      "zh": "我個人喜歡這種做法，因為能一眼認出 Observable。不喜歡也可以不用。"
+    },
+    {
+      "start": 215.34,
+      "end": 219.63,
+      "en": "OK, so let's try to make our name$ Observable emit some data.",
+      "zh": "接著試著讓 name$ Observable 發出資料。"
+    },
+    {
+      "start": 220.44,
+      "end": 231.35,
+      "en": "An Observable is like a function which we can execute and which then runs its logic and can return multiple values at various points of time.",
+      "zh": "Observable 就像能執行的函式，執行自身邏輯後，可以在不同時間點傳出多個值。"
+    },
+    {
+      "start": 232.07999999999998,
+      "end": 235.04,
+      "en": "So let's execute this name$ Observable.",
+      "zh": "來執行 name$ Observable。"
+    },
+    {
+      "start": 235.89,
+      "end": 244.17,
+      "en": "We can do it by calling the subscribe method on it, like this. I'll save to run the code and...",
+      "zh": "可以對它呼叫 subscribe 方法，像這樣。儲存並執行程式後……"
+    },
+    {
+      "start": 246.5,
+      "end": 255.29,
+      "en": "We don't see anything in the console. So what happened? By calling subscribe, we made this name$ Observable",
+      "zh": "主控台沒有任何內容。怎麼回事？呼叫 subscribe，讓 name$ Observable"
+    },
+    {
+      "start": 255.5,
+      "end": 259.6,
+      "en": "run its code and possibly emit some values.",
+      "zh": "執行程式碼，並可能發出值。"
+    },
+    {
+      "start": 260.39,
+      "end": 266.72,
+      "en": "However, we didn't provide the handler for those values, so we couldn't see any effect, any reaction.",
+      "zh": "不過，我們沒有提供這些值的處理函式，所以看不到效果或反應。"
+    },
+    {
+      "start": 267.65,
+      "end": 271.67,
+      "en": "We can provide a handler for the values to the subscribe method.",
+      "zh": "可以把處理值的函式傳給 subscribe。"
+    },
+    {
+      "start": 272.54,
+      "end": 275.35,
+      "en": "Let's simply use an arrow function for that.",
+      "zh": "直接使用箭頭函式。"
+    },
+    {
+      "start": 275.4,
+      "end": 282.71,
+      "en": "So for each value, we'll console log this value, like so.",
+      "zh": "對每個值，都將它輸出到主控台，像這樣。"
+    },
+    {
+      "start": 283.87,
+      "end": 285.49,
+      "en": "Let's now run the code.",
+      "zh": "現在執行程式碼。"
+    },
+    {
+      "start": 286.94,
+      "end": 298.58,
+      "en": "And now we can see the emitted values in the console. When we subscribed to this Observable, it instantly generated and emitted three values Alice, Ben and Charlie.",
+      "zh": "主控台就能看到發出的值。訂閱這個 Observable 時，它立即產生並發出 Alice、Ben、Charlie 三個值。"
+    },
+    {
+      "start": 299.3,
+      "end": 303.43,
+      "en": "So we can see that the name$ Observable's logic is very simple.",
+      "zh": "所以，name$ Observable 的邏輯非常簡單。"
+    },
+    {
+      "start": 303.74,
+      "end": 310.13,
+      "en": "Each time we call subscribe on it, it generates and emits those three values instantly.",
+      "zh": "每次對它呼叫 subscribe，就立即產生並發出這三個值。"
+    },
+    {
+      "start": 311.66,
+      "end": 320.57,
+      "en": "Sometimes we need to make an HTTP request to a server to store some data and we need to provide the data we want to store.",
+      "zh": "有時需要向伺服器發出 HTTP 請求儲存資料，並提供想儲存的內容。"
+    },
+    {
+      "start": 321.45,
+      "end": 324.33,
+      "en": "We can also do this using the Observables.",
+      "zh": "這也能用 Observable 做到。"
+    },
+    {
+      "start": 325.2,
+      "end": 333.39,
+      "en": "Let's comment out our name$ Subscription and use the 'storeDataOnServer' function.",
+      "zh": "將 name$ 的訂閱註解掉，改用 storeDataOnServer 函式。"
+    },
+    {
+      "start": 335.24,
+      "end": 340.88,
+      "en": "The Observable returned by this function will simulate storing some data on this server.",
+      "zh": "這個函式傳回的 Observable，會模擬在伺服器儲存資料。"
+    },
+    {
+      "start": 341.81,
+      "end": 351.92,
+      "en": "As you can see over here, this function accepts a string with the data we want to store and returns an Observable.",
+      "zh": "如你所見，函式接受包含待存資料的字串，並傳回 Observable。"
+    },
+    {
+      "start": 352.96,
+      "end": 360.16,
+      "en": "So what would happen if we would call 'storeDataOnServer('Some value')', written like this?",
+      "zh": "如果像這樣呼叫 storeDataOnServer('Some value')，會發生什麼事？"
+    },
+    {
+      "start": 361.47,
+      "end": 372.88,
+      "en": "Actually, not that much. Calling this function will just create and return a new Observable, which's logic will be able to store our value on the server.",
+      "zh": "其實沒什麼。呼叫函式只會建立並傳回新的 Observable，其中的邏輯具備把值存到伺服器的能力。"
+    },
+    {
+      "start": 373.21,
+      "end": 378.51,
+      "en": "However, we still need to execute this returned Observable to make this happen.",
+      "zh": "不過，仍然需要執行這個傳回的 Observable，才會真的儲存。"
+    },
+    {
+      "start": 379.26,
+      "end": 384.02,
+      "en": "So as previously, let's call the subscribe method on it.",
+      "zh": "所以和先前一樣，對它呼叫 subscribe。"
+    },
+    {
+      "start": 384.75,
+      "end": 389.73,
+      "en": "And this will execute the logic stored inside of this returned Observable.",
+      "zh": "這會執行傳回的 Observable 內部邏輯。"
+    },
+    {
+      "start": 390.48,
+      "end": 399.36,
+      "en": "Also, let's provide a handler for the values, so we can see the response and whether it works.",
+      "zh": "另外提供值的處理函式，才能看見回應並確認是否運作。"
+    },
+    {
+      "start": 399.84000000000003,
+      "end": 406.85,
+      "en": "And once again, for each value we'll console log this value.",
+      "zh": "同樣地，對每個值都記錄到主控台。"
+    },
+    {
+      "start": 407.15999999999997,
+      "end": 410.76,
+      "en": "Let's spread it into multiple lines so it's easier to read.",
+      "zh": "把程式碼拆成多行，方便閱讀。"
+    },
+    {
+      "start": 411.72,
+      "end": 415.28,
+      "en": "OK, let's now save this and see the outcome.",
+      "zh": "儲存後看看結果。"
+    },
+    {
+      "start": 417.48,
+      "end": 427.46,
+      "en": "We need to wait some time for the simulated response and then the response gets emitted and printed to the console by our handler.",
+      "zh": "需要等一段時間才會有模擬回應，接著回應被發出，再由處理函式印到主控台。"
+    },
+    {
+      "start": 428.34,
+      "end": 433.59,
+      "en": "So as you can see, the Observables can also be used for asynchronous sources.",
+      "zh": "所以，Observable 也能用於非同步來源。"
+    },
+    {
+      "start": 434.59,
+      "end": 442.42,
+      "en": "What about error handling? To show you how to handle the errors, I've prepared another function called",
+      "zh": "那錯誤處理呢？為了示範，我準備了另一個函式，稱為"
+    },
+    {
+      "start": 442.72,
+      "end": 449.87,
+      "en": "'storeDataOnServerError' returning an Observable simulating a failing HTTP request.",
+      "zh": "storeDataOnServerError，會傳回模擬失敗 HTTP 請求的 Observable。"
+    },
+    {
+      "start": 450.43,
+      "end": 458.71,
+      "en": "So let's use it by adding 'Error' to our call over here and let's run the code.",
+      "zh": "在這裡的呼叫後加上 Error，使用這個函式，然後執行程式。"
+    },
+    {
+      "start": 460.04,
+      "end": 461.65999999999997,
+      "en": "Let's wait for the response.",
+      "zh": "等候回應。"
+    },
+    {
+      "start": 464.64,
+      "end": 472.11,
+      "en": "And we can see that our app failed. That's because we didn't handle this error in any way. How to do",
+      "zh": "可以看到應用程式失敗，因為我們完全沒有處理錯誤。要怎麼"
+    },
+    {
+      "start": 472.11,
+      "end": 480.84,
+      "en": "this? The old way used for that, prior to RxJS 7, was to simply provide another callback to the subscribe",
+      "zh": "處理？RxJS 7 之前的舊方式，是替 subscribe 再傳入一個回呼，"
+    },
+    {
+      "start": 480.84,
+      "end": 488.07,
+      "en": "method, like this: err => console.log('Error when saving:',",
+      "zh": "像這樣：err => console.log('Error when saving:',"
+    },
+    {
+      "start": 489.7,
+      "end": 495.49,
+      "en": "err.message), like this. And, as you can see,",
+      "zh": "err.message)。如你所見，"
+    },
+    {
+      "start": 497.47,
+      "end": 504.15,
+      "en": "this way of providing error handler is deprecated in RxJS 7 and will be removed in the future.",
+      "zh": "這種提供錯誤處理函式的方式，在 RxJS 7 已標示為棄用，未來將移除。"
+    },
+    {
+      "start": 504.58,
+      "end": 511.61,
+      "en": "So even though you might find this way in some projects, the current way of providing the error handler is different.",
+      "zh": "因此，雖然某些專案還有這種寫法，目前提供錯誤處理函式的方式已不同。"
+    },
+    {
+      "start": 512.26,
+      "end": 521.77,
+      "en": "To do so, we need to provide an Observer object to the subscribe method instead of providing callbacks as separate arguments.",
+      "zh": "需要向 subscribe 傳入 Observer 物件，而不是把回呼當成各自獨立的引數。"
+    },
+    {
+      "start": 522.52,
+      "end": 525.49,
+      "en": "So let's use curly braces over here.",
+      "zh": "因此，在這裡使用大括號。"
+    },
+    {
+      "start": 525.76,
+      "end": 531.7,
+      "en": "And in this Observer object, we can provide the handlers for each notification type.",
+      "zh": "在 Observer 物件裡，可以提供每種通知類型的處理函式。"
+    },
+    {
+      "start": 532.61,
+      "end": 540.35,
+      "en": "The most important are the next notifications, which are used to emit the values. So, let's put our",
+      "zh": "最重要的是 next 通知，用來發出值。因此，把"
+    },
+    {
+      "start": 541.22,
+      "end": 549.92,
+      "en": "handler for emitted values over here and below we'll provide the handler for error notifications,",
+      "zh": "處理發出值的函式放在這裡，下面再提供 error 通知的處理函式，"
+    },
+    {
+      "start": 552.64,
+      "end": 553.66,
+      "en": "like so.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 555.4,
+      "end": 565.9,
+      "en": "We also have the complete notifications, which we will cover later in this course. So, let's run the code and wait for the response or error.",
+      "zh": "另外還有 complete 通知，課程後面會介紹。執行程式，等候回應或錯誤。"
+    },
+    {
+      "start": 569.13,
+      "end": 577.98,
+      "en": "And right now, we have successfully handled the error and can see a regular console log printed by our error handler.",
+      "zh": "現在已成功處理錯誤，能看到錯誤處理函式印出的一般主控台記錄。"
+    },
+    {
+      "start": 579.2,
+      "end": 586,
+      "en": "So in this coding section, you could see that the Observables are like functions with some logic stored inside.",
+      "zh": "因此，這個實作單元讓你看到，Observable 就像內含某種邏輯的函式。"
+    },
+    {
+      "start": 586.28,
+      "end": 592.21,
+      "en": "The difference is that they can emit any number of the values at various points of time.",
+      "zh": "差別是，它們能在不同時間點發出任意數量的值。"
+    },
+    {
+      "start": 593.03,
+      "end": 596.18,
+      "en": "The Observables on their own don't do anything.",
+      "zh": "Observable 本身不會自行做任何事。"
+    },
+    {
+      "start": 596.18,
+      "end": 600.51,
+      "en": "We need to call the subscribe method on them to execute them.",
+      "zh": "必須對它呼叫 subscribe，才會執行。"
+    },
+    {
+      "start": 601.25,
+      "end": 604.97,
+      "en": "We can react to the values they emit by providing a handler.",
+      "zh": "可以提供處理函式，回應它發出的值。"
+    },
+    {
+      "start": 605.48,
+      "end": 610.85,
+      "en": "And we also saw that we can handle the error notification by using an Observer object.",
+      "zh": "也看到能透過 Observer 物件，處理 error 通知。"
+    },
+    {
+      "start": 611.97,
+      "end": 616.74,
+      "en": "I know it's a lot for a start, especially if you're just starting with RxJS.",
+      "zh": "我知道一開始內容很多，尤其如果你才剛接觸 RxJS。"
+    },
+    {
+      "start": 617.34,
+      "end": 620.31,
+      "en": "On the other hand, this is what this course is for.",
+      "zh": "但這也正是這門課的目的。"
+    },
+    {
+      "start": 620.49,
+      "end": 627.54,
+      "en": "We'll discuss every element at a much slower pace and in more detail. After you finish this course,",
+      "zh": "我們會放慢速度，更詳細地討論每個元素。完成課程後，"
+    },
+    {
+      "start": 627.72,
+      "end": 632.73,
+      "en": "the things that we've covered in this Quick Start section will be a piece of cake for you.",
+      "zh": "快速入門涵蓋的內容對你來說就會很輕鬆。"
+    }
+  ]
+}

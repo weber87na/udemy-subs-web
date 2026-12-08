@@ -1,0 +1,487 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29074572",
+  "title": "Angular Material Data Table Paginator",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b2a3651c4581d6103146479d20b0c46a4a7d6f7017a7e1bbcab6821b7d2b8f8d",
+  "cues": [
+    {
+      "start": 3.51,
+      "end": 11.82,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to be adding resignation to our example, angular material data table.",
+      "zh": "各位好，歡迎回來；這一堂替 Angular Material 資料表格加入分頁功能。"
+    },
+    {
+      "start": 11.91,
+      "end": 16.83,
+      "en": "So here in our component, we already have here at that table displayed to the user.",
+      "zh": "目前元件已經有顯示給使用者的資料表格。"
+    },
+    {
+      "start": 17.01,
+      "end": 21.78,
+      "en": "So now all we have to do is to add here a paginated to the bottom of it.",
+      "zh": "現在只要在底下加入分頁器。"
+    },
+    {
+      "start": 21.99,
+      "end": 33.54,
+      "en": "Then we are going to integrate the component, paginated with our backend data loathing logic in order to fetch from the backend exactly the page of data that we need.",
+      "zh": "再把分頁器和後端載入邏輯整合，取得正確的那一頁資料。"
+    },
+    {
+      "start": 33.75,
+      "end": 38.55,
+      "en": "Before doing that, we're going to need here the paginated in our template.",
+      "zh": "不過首先要在範本加入分頁器。"
+    },
+    {
+      "start": 38.79,
+      "end": 40.92,
+      "en": "So let's go ahead and let's add it in.",
+      "zh": "現在就來新增。"
+    },
+    {
+      "start": 40.92,
+      "end": 45.63,
+      "en": "The component that we are going to be using is the material paginated component.",
+      "zh": "我們使用 mat-paginator 元件。"
+    },
+    {
+      "start": 45.84,
+      "end": 48.13,
+      "en": "Let's added some base styling.",
+      "zh": "替它加上一些基本樣式。"
+    },
+    {
+      "start": 48.15,
+      "end": 50.82,
+      "en": "Let's just add a drop shadow to it.",
+      "zh": "只要加上陰影即可。"
+    },
+    {
+      "start": 50.83,
+      "end": 54.5,
+      "en": "I'm going to use here the matte elevation Z8 class.",
+      "zh": "這裡使用 mat-elevation-z8 類別。"
+    },
+    {
+      "start": 54.51,
+      "end": 56.85,
+      "en": "This will give it a nice drop shadow.",
+      "zh": "它會產生漂亮的陰影。"
+    },
+    {
+      "start": 57.06,
+      "end": 66.84,
+      "en": "Let's specify here the page size of our paginated so we want to live with here pages of size free so",
+      "zh": "接著設定每頁大小；這裡希望每頁載入三筆，"
+    },
+    {
+      "start": 66.84,
+      "end": 70.87,
+      "en": "that we have small pages that we can use in our simple example.",
+      "zh": "讓這個簡單範例使用較小的頁面。"
+    },
+    {
+      "start": 70.89,
+      "end": 74.61,
+      "en": "And let's also define here the page size options.",
+      "zh": "再定義每頁大小的選項。"
+    },
+    {
+      "start": 74.88,
+      "end": 82.23,
+      "en": "So this is going to be a small drop down in the paginated that is going to allow the user to choose which page size he wants.",
+      "zh": "分頁器會有一個小下拉選單，讓使用者選擇每頁筆數。"
+    },
+    {
+      "start": 82.41,
+      "end": 85.98,
+      "en": "So let's give here a couple of different options.",
+      "zh": "提供幾個不同選項。"
+    },
+    {
+      "start": 86.19,
+      "end": 94.97999999999999,
+      "en": "Let's say, for example, that the user can choose between pages of free elements, five elements and then elements.",
+      "zh": "例如每頁可以顯示 3、5 或 10 筆。"
+    },
+    {
+      "start": 95.25,
+      "end": 105.27000000000001,
+      "en": "And finally, in order for the parsing data to be able to work, we need to pass in here as input the total number of items that we are parsing.",
+      "zh": "最後，為了讓分頁器正常運作，必須傳入要分頁的總筆數。"
+    },
+    {
+      "start": 105.27000000000001,
+      "end": 111.87,
+      "en": "They think we can grab this value here, which is the length property from our course object.",
+      "zh": "這個值可以從 course 物件取得，並傳給 length 屬性。"
+    },
+    {
+      "start": 112.11,
+      "end": 119.03999999999999,
+      "en": "So our course object contains here a property called Lesson's count that is going to tell us how many",
+      "zh": "course 物件中有 lessonsCount 屬性，會告訴我們這門課"
+    },
+    {
+      "start": 119.03999999999999,
+      "end": 129.61,
+      "en": "lessons the course has using that information that basically there is going to be able to parse in need for the lessons correctly before throwing out the paginated to see what it looks like.",
+      "zh": "有多少單元；利用這項資訊，分頁器就能正確分頁。看看外觀之前，"
+    },
+    {
+      "start": 129.63,
+      "end": 136.32,
+      "en": "Let's first remove it here from inside the table element where I've added it accidentally and instead,",
+      "zh": "先把剛才誤放在 table 元素裡的分頁器移出來，"
+    },
+    {
+      "start": 136.32,
+      "end": 142.07999999999998,
+      "en": "let's put it outside the table element and to further make sure that everything is correct.",
+      "zh": "改放在 table 外面；為了確保一切正確，"
+    },
+    {
+      "start": 142.11,
+      "end": 146.27,
+      "en": "Let's think here both the table and designator.",
+      "zh": "我們把表格與分頁器一起"
+    },
+    {
+      "start": 146.28,
+      "end": 151.07,
+      "en": "Let's remove them and let's place them here inside our course div.",
+      "zh": "移到 course 這個 div 裡。"
+    },
+    {
+      "start": 151.07999999999998,
+      "end": 154.07999999999998,
+      "en": "So this is the container div of our component.",
+      "zh": "它是元件的容器 div。"
+    },
+    {
+      "start": 154.26,
+      "end": 157.53,
+      "en": "Let's now have a quick look at what the paginated looks like.",
+      "zh": "現在快速看看分頁器的外觀。"
+    },
+    {
+      "start": 157.53,
+      "end": 159.75,
+      "en": "I'm going to switch here to a lecture window.",
+      "zh": "切換到較大的視窗。"
+    },
+    {
+      "start": 159.96,
+      "end": 166.35,
+      "en": "Let's go to the core screen, and as we can see, the paginated gets displayed here at the bottom of our table.",
+      "zh": "進入課程畫面，就會看到表格底下的分頁器。"
+    },
+    {
+      "start": 166.62,
+      "end": 178.29,
+      "en": "The user has multiple options available, so here on the items per page, we can see here the page sizes that we have configured and we can also see here the navigation buttons for our paginated.",
+      "zh": "使用者有幾個選項：Items per page 顯示設定好的每頁大小，另外還有頁面切換按鈕。"
+    },
+    {
+      "start": 178.47,
+      "end": 187.41,
+      "en": "When these navigation buttons get clicked or whenever the user changes here, the page size and new event is going to get emitted by the paginated.",
+      "zh": "點擊切換按鈕，或變更每頁大小時，分頁器都會發出新事件。"
+    },
+    {
+      "start": 187.56,
+      "end": 197.14,
+      "en": "So what we want to do is we're going to capture that event, which is going to be the page event and using the information about the page that the user has just selected.",
+      "zh": "我們要攔截這個 page 事件，根據使用者剛選取的頁面資訊，"
+    },
+    {
+      "start": 197.16,
+      "end": 200.85,
+      "en": "We're going to then load the correct page from our back.",
+      "zh": "從後端載入正確的一頁。"
+    },
+    {
+      "start": 201.24,
+      "end": 205.82999999999998,
+      "en": "Let's then go back here to our component and see how we're going to do this.",
+      "zh": "回到元件，看看怎麼做。"
+    },
+    {
+      "start": 206.01,
+      "end": 211.02,
+      "en": "So the first thing that we're going to need is to grab a reference to the paginated.",
+      "zh": "首先取得分頁器的參考。"
+    },
+    {
+      "start": 211.2,
+      "end": 216.06,
+      "en": "The paginated is an angular component that is part of our component template.",
+      "zh": "分頁器是元件範本中的 Angular 元件。"
+    },
+    {
+      "start": 216.07999999999998,
+      "end": 221.73,
+      "en": "So the simplest way to grab a reference to the paginated is to use the view shell decorated.",
+      "zh": "最簡單的取得方式是使用 ViewChild 裝飾器。"
+    },
+    {
+      "start": 222,
+      "end": 229.07999999999998,
+      "en": "Let's first start by defining here a paginated member variable, which is going to be of type matt paginated.",
+      "zh": "先定義 paginator 成員變數，型別是 MatPaginator。"
+    },
+    {
+      "start": 229.26,
+      "end": 231.48,
+      "en": "So this is our part in the third component.",
+      "zh": "它就是我們的分頁器元件。"
+    },
+    {
+      "start": 231.69,
+      "end": 237.57,
+      "en": "Now, in order to grab it from the template, we are simply going to be using here the view child decorator.",
+      "zh": "使用 ViewChild 裝飾器從範本取得它。"
+    },
+    {
+      "start": 237.72,
+      "end": 243.9,
+      "en": "And now we need to tell Angular how to grab a reference to this particular component.",
+      "zh": "接著告訴 Angular 如何找到這個元件的參考。"
+    },
+    {
+      "start": 244.08,
+      "end": 252.3,
+      "en": "In this case, we are going to simply tell Angular to grab the first reference of a material paginated present in our template.",
+      "zh": "這裡直接要求 Angular 取得範本中第一個 MatPaginator 的參考。"
+    },
+    {
+      "start": 252.57,
+      "end": 256.83,
+      "en": "Now, using the paginated, we're going to be able to build our logic.",
+      "zh": "有了分頁器，就能建立所需邏輯。"
+    },
+    {
+      "start": 257.04,
+      "end": 266.43,
+      "en": "So what we want to do is to detect the page events emitted by the paginated if we will try to detect the page events here on nji only.",
+      "zh": "我們要偵測分頁器發出的 page 事件；如果在 ngOnInit 裡這麼做，"
+    },
+    {
+      "start": 266.7,
+      "end": 276.06,
+      "en": "This would not work because any member variables field invite the view shell decorate that are not yet present, necessarily whenever we call nji on init.",
+      "zh": "可能無法運作，因為 ViewChild 填入的成員變數在 ngOnInit 執行時，不一定已經存在。"
+    },
+    {
+      "start": 276.33,
+      "end": 284.82,
+      "en": "But we can be sure that this type of remember variables are always present at the after view init lifecycle phase.",
+      "zh": "但可以確定，這些成員變數在 AfterViewInit 生命週期階段一定可用。"
+    },
+    {
+      "start": 285.03,
+      "end": 291.93,
+      "en": "So by implementing here this lifecycle hook, after viewing it, we have here available a new method.",
+      "zh": "實作 AfterViewInit 生命週期介面後，就能加入一個方法。"
+    },
+    {
+      "start": 292.02,
+      "end": 299.89,
+      "en": "This is a lifecycle hook NGF to the view init and inside these lifecycle, who we can be sure that our paginated may.",
+      "zh": "也就是 ngAfterViewInit；在這個生命週期掛鉤裡，能確定 paginator 成員"
+    },
+    {
+      "start": 300.11,
+      "end": 309.86,
+      "en": "Variable is populated, so we are going to be accessing here at our paginated and from here we're going to be accessing here the page observable.",
+      "zh": "變數已經填好，因此可以存取它的 page Observable。"
+    },
+    {
+      "start": 309.86,
+      "end": 312.44,
+      "en": "So this emits page events.",
+      "zh": "它會發出頁面事件。"
+    },
+    {
+      "start": 312.71,
+      "end": 317.9,
+      "en": "These are values that contain all the information necessary for loading the correct page.",
+      "zh": "這些事件包含載入正確頁面所需的全部資訊。"
+    },
+    {
+      "start": 318.02,
+      "end": 324.2,
+      "en": "We are going to have here the current page selected by the user, the page, size, etc. So let's grab",
+      "zh": "例如使用者選取的目前頁面、每頁大小等等；取得"
+    },
+    {
+      "start": 324.2,
+      "end": 330.05,
+      "en": "here the page observable and let simply subscribe to these observable.",
+      "zh": "page Observable，並訂閱它。"
+    },
+    {
+      "start": 330.38,
+      "end": 336.2,
+      "en": "So here is a side effect of the values emitted here by these observable.",
+      "zh": "這個 Observable 發出值時，會產生一個副作用，"
+    },
+    {
+      "start": 336.40999999999997,
+      "end": 339.02,
+      "en": "We are going to be lowering a new page.",
+      "zh": "也就是載入新的一頁。"
+    },
+    {
+      "start": 339.26,
+      "end": 345.71,
+      "en": "So let's add here the Tap Save Effect operator and lets low with a new page.",
+      "zh": "因此加入 tap 副作用運算子，載入新頁面。"
+    },
+    {
+      "start": 345.92,
+      "end": 350.09000000000003,
+      "en": "To do so, we're going to be calling here to the lower lessons page Mefford.",
+      "zh": "呼叫 loadLessonsPage 方法即可。"
+    },
+    {
+      "start": 350.33,
+      "end": 360.98,
+      "en": "And for this particular implementation, we don't even have to pass anything that we have received here as a page event because these Mefford here lower the lessons.",
+      "zh": "在這個實作中，甚至不需要傳入收到的 page 事件，因為 loadLessonsPage"
+    },
+    {
+      "start": 360.98,
+      "end": 369.08,
+      "en": "Page also has access to the paginated so it can grab everything that it needs from the paginated directly.",
+      "zh": "本身也能存取分頁器，直接從裡面取得所需資訊。"
+    },
+    {
+      "start": 369.2,
+      "end": 377.15,
+      "en": "So let's access here, for example, the paginated and let's grab here the current page index that we",
+      "zh": "例如可以取得分頁器目前的 pageIndex，"
+    },
+    {
+      "start": 377.15,
+      "end": 382.67,
+      "en": "have available here, and we can also grab the page size selected by we use it.",
+      "zh": "也能取得使用者選擇的 pageSize。"
+    },
+    {
+      "start": 383.09,
+      "end": 393.89,
+      "en": "Now we need to be a little bit careful here because maybe we are calling this Mefford from somewhere in the component, like on NGO online it where the page industries is not yet available.",
+      "zh": "不過要小心，這個方法可能也會從 ngOnInit 等位置呼叫，當時分頁器還無法使用。"
+    },
+    {
+      "start": 394.1,
+      "end": 397.07,
+      "en": "So let's have here the Elvis operator.",
+      "zh": "所以使用 Elvis 運算子，"
+    },
+    {
+      "start": 397.07,
+      "end": 402.39,
+      "en": "Just make sure that we are not throwing here an error and let's provide here default values.",
+      "zh": "確保不會拋出錯誤，並提供預設值。"
+    },
+    {
+      "start": 402.40999999999997,
+      "end": 406.79,
+      "en": "So if the paginated is not available, let's load the first lesson of the course.",
+      "zh": "如果分頁器還不存在，就先載入課程的第一頁單元。"
+    },
+    {
+      "start": 407,
+      "end": 415.55,
+      "en": "And if the paginated is not available here, let's say that the page size is free, which is the initial page size of our component.",
+      "zh": "每頁大小則使用 3，也就是這個元件的初始設定。"
+    },
+    {
+      "start": 415.64,
+      "end": 419.69,
+      "en": "And with these, we have finished the presentation logic of our data table.",
+      "zh": "這樣就完成資料表格的分頁邏輯。"
+    },
+    {
+      "start": 419.72,
+      "end": 421.55,
+      "en": "Let's have a look at it in action.",
+      "zh": "來看看實際效果。"
+    },
+    {
+      "start": 421.55,
+      "end": 423.56,
+      "en": "So we have here our data table.",
+      "zh": "這裡是資料表格。"
+    },
+    {
+      "start": 423.74,
+      "end": 427.82,
+      "en": "We can see that the first page is getting correctly loaded as expected.",
+      "zh": "第一頁已經如預期正確載入。"
+    },
+    {
+      "start": 427.97,
+      "end": 433.58,
+      "en": "And if we now try to navigate here to the second page, we should see lessons for five and six.",
+      "zh": "如果切換到第二頁，應該看到第 4、5、6 個單元。"
+    },
+    {
+      "start": 433.59,
+      "end": 434.96,
+      "en": "Let's see if that's the case.",
+      "zh": "來確認一下。"
+    },
+    {
+      "start": 435.17,
+      "end": 438.61,
+      "en": "So we have here the correct lessons for five and six feet.",
+      "zh": "可以看到正確的第 4、5、6 個單元。"
+    },
+    {
+      "start": 438.85,
+      "end": 441.92,
+      "en": "Again, we have seven and eight and nine as expected.",
+      "zh": "再往後就是第 7、8、9 個單元，符合預期。"
+    },
+    {
+      "start": 442.28,
+      "end": 446.96,
+      "en": "If we click back, we have again the previous pages that we have already loaded.",
+      "zh": "按返回，就能看到先前載入過的頁面。"
+    },
+    {
+      "start": 447.23,
+      "end": 453.62,
+      "en": "And if we select here, for example, piece size of five, we get here the five first lessons.",
+      "zh": "如果選擇每頁五筆，就會取得前五個單元。"
+    },
+    {
+      "start": 453.62,
+      "end": 458.57,
+      "en": "As expected as we can see, our pagination logic is working correctly.",
+      "zh": "可以看到，分頁邏輯已經正常運作。"
+    },
+    {
+      "start": 458.57,
+      "end": 462.89,
+      "en": "Let's not continue to improve our example date that they will, we added.",
+      "zh": "接著繼續改進這個資料表格範例。"
+    },
+    {
+      "start": 462.89,
+      "end": 469.37,
+      "en": "Now going to be adding another very common feature of data tables, which is sorting capabilities.",
+      "zh": "現在要加入資料表格另一個非常常見的功能，也就是排序。"
+    }
+  ]
+}

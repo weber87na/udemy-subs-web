@@ -1,0 +1,349 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10811018",
+  "title": "The Retry RxJs Error Handling Strategy.screenflow",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8980b08a72b38078a6291be20e8ad8155e25c207d0436a4a3a048282ba61bdbc",
+  "cues": [
+    {
+      "start": 4.21,
+      "end": 6.52,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.55,
+      "end": 11.23,
+      "en": "In this lesson, we are going to cover a new rxjs error handling strategy.",
+      "zh": "這堂課要介紹新的 RxJS 錯誤處理策略。"
+    },
+    {
+      "start": 11.23,
+      "end": 13.57,
+      "en": "We are going to cover retry.",
+      "zh": "我們要介紹重試。"
+    },
+    {
+      "start": 13.6,
+      "end": 21.8,
+      "en": "So let's remove here the previous error strategy that we have just covered, which was to rethrow the error.",
+      "zh": "先移除剛才介紹的策略，也就是重新拋出錯誤。"
+    },
+    {
+      "start": 21.82,
+      "end": 29.11,
+      "en": "Now what we want to do here is whenever we attempt a backend request, that request might sometimes",
+      "zh": "現在希望在嘗試後端請求時，如果請求有時"
+    },
+    {
+      "start": 29.11,
+      "end": 39.34,
+      "en": "fail due to, let's say, excessive load on the server, but sometimes it might succeed if we retry after, let's say a couple of seconds.",
+      "zh": "因為例如伺服器負載過高而失敗，但過幾秒再試，也許就能成功。"
+    },
+    {
+      "start": 39.34,
+      "end": 48.73,
+      "en": "So let's simulate this situation first by heading over here to the get courses route and we are going to change a little bit here.",
+      "zh": "先模擬這種情況，前往 getCourses 路由，稍微修改"
+    },
+    {
+      "start": 48.73,
+      "end": 55.87,
+      "en": "Our logic, instead of failing the request each time, what we're going to do is we are going to uncomment",
+      "zh": "邏輯。不再讓每個請求都失敗，而是取消註解"
+    },
+    {
+      "start": 55.87,
+      "end": 63.5,
+      "en": "this code that we have here and we are going to modify our logic so that we are going to sometimes throw",
+      "zh": "這段程式碼，修改成有時拋出"
+    },
+    {
+      "start": 63.5,
+      "end": 71.45,
+      "en": "an error, which is true if the error flag is set to true, or sometimes we are going to return the correct result.",
+      "zh": "錯誤，也就是 error 旗標為 true 時；有時則傳回正確結果。"
+    },
+    {
+      "start": 71.45,
+      "end": 77,
+      "en": "As you can see, there will be a 50% chance that this flag is either true or false.",
+      "zh": "可以看到，這個旗標為 true 或 false 的機率各為 50%。"
+    },
+    {
+      "start": 77,
+      "end": 82.13,
+      "en": "So sometimes the request is going to go through and sometimes it's going to fail.",
+      "zh": "因此，請求有時成功，有時失敗。"
+    },
+    {
+      "start": 82.13,
+      "end": 85.49,
+      "en": "Let's apply here this new logic in our terminal.",
+      "zh": "現在到終端機套用新邏輯。"
+    },
+    {
+      "start": 85.49,
+      "end": 90.11,
+      "en": "We are going to stop here, our API server, and we are going to restart it.",
+      "zh": "停止 API 伺服器，再重新啟動。"
+    },
+    {
+      "start": 90.11,
+      "end": 98.84,
+      "en": "Once we have the server up and running again, we can switch over here to the home component and start implementing the retry strategy.",
+      "zh": "伺服器恢復執行後，就可以回到 Home 元件，開始實作重試策略。"
+    },
+    {
+      "start": 98.84,
+      "end": 104.63,
+      "en": "What we are going to do here is we are going to retry the request two seconds after the failure.",
+      "zh": "我們要在失敗兩秒後重試請求。"
+    },
+    {
+      "start": 104.63,
+      "end": 110.09,
+      "en": "So if the request fails once we are going to wait for two seconds, try again.",
+      "zh": "因此，若請求失敗一次，就等兩秒，再試一次。"
+    },
+    {
+      "start": 110.09,
+      "end": 115.94,
+      "en": "If it fails again, we are going to then wait two more seconds and try again.",
+      "zh": "如果又失敗，就再等兩秒，接著重試，"
+    },
+    {
+      "start": 115.94,
+      "end": 116.84,
+      "en": "ET cetera.",
+      "zh": "依此類推。"
+    },
+    {
+      "start": 116.84,
+      "end": 123.11,
+      "en": "We can implement this retry logic by using the rxjs retry when operator.",
+      "zh": "可以使用 RxJS 的 retryWhen 運算子實作。"
+    },
+    {
+      "start": 123.14,
+      "end": 128.9,
+      "en": "This operator receives here as the first argument an errors observable.",
+      "zh": "這個運算子所使用的函式，第一個引數是 errors Observable。"
+    },
+    {
+      "start": 128.9,
+      "end": 137.18,
+      "en": "So this is an observable that is going to emit an error each time that the stream that we are retrying throws an error.",
+      "zh": "每當正在重試的串流拋出錯誤，這個 Observable 就會發出該錯誤。"
+    },
+    {
+      "start": 137.18,
+      "end": 145.16,
+      "en": "Whenever the http stream throws an error, the stream will finish so it will not complete successfully.",
+      "zh": "HTTP 串流拋出錯誤時，串流就會結束，不是成功完成，"
+    },
+    {
+      "start": 145.16,
+      "end": 146.39,
+      "en": "It will error out.",
+      "zh": "而是以錯誤結束。"
+    },
+    {
+      "start": 146.42000000000002,
+      "end": 153.92000000000002,
+      "en": "What retry when it's going to do is to create a brand new stream, a brand new Http stream, and it's",
+      "zh": "retryWhen 會建立全新的串流，也就是新的 HTTP 串流，並且"
+    },
+    {
+      "start": 153.92000000000002,
+      "end": 162.82999999999998,
+      "en": "going to subscribe to that new stream and it will do that successfully until the stream does not error out.",
+      "zh": "訂閱新串流，反覆如此，直到串流不再出錯。"
+    },
+    {
+      "start": 162.82999999999998,
+      "end": 172.49,
+      "en": "So this is the errors observable that emits values each time that one of these streams that are getting retried errors out.",
+      "zh": "因此，每當其中一個重試串流出錯，errors Observable 就會發出值。"
+    },
+    {
+      "start": 172.49,
+      "end": 177.62,
+      "en": "And this function here needs to return an observable.",
+      "zh": "這個函式需要傳回 Observable。"
+    },
+    {
+      "start": 177.62,
+      "end": 187.07,
+      "en": "So retry when expects this to be here an observable this observable is going to tell to retry when when",
+      "zh": "retryWhen 預期這裡是 Observable，它會告訴 retryWhen"
+    },
+    {
+      "start": 187.07,
+      "end": 192.14,
+      "en": "to retry so we can do an immediate retry whenever we get a failure.",
+      "zh": "何時重試。因此，每當失敗時，我們也可以立即重試。"
+    },
+    {
+      "start": 192.14,
+      "end": 199.91,
+      "en": "So if that's the case, we can simply return here to retry when the errors observable itself.",
+      "zh": "若要這樣做，只要直接把 errors Observable 本身傳回 retryWhen。"
+    },
+    {
+      "start": 199.91,
+      "end": 205.28,
+      "en": "So the result here would be whenever there is an error, immediately try again.",
+      "zh": "結果就是每次發生錯誤，立刻再試一次。"
+    },
+    {
+      "start": 205.28,
+      "end": 215.63,
+      "en": "However, in practice we usually don't want to retry immediately after a failure because many of these Http requests failures are due to intermittent problems.",
+      "zh": "不過，實務上通常不希望失敗後立即重試，因為許多 HTTP 請求失敗是由間歇性問題造成。"
+    },
+    {
+      "start": 215.63,
+      "end": 222.47,
+      "en": "So we want to wait, let's say, for example, two seconds before trying to perform the Http request again.",
+      "zh": "因此，希望先等例如兩秒，再嘗試發出 HTTP 請求。"
+    },
+    {
+      "start": 222.47,
+      "end": 229.85,
+      "en": "So in order to implement that, we just need to modify here the observable that we are returning to retry when.",
+      "zh": "為此，只需要修改傳回 retryWhen 的 Observable。"
+    },
+    {
+      "start": 229.85,
+      "end": 238.49,
+      "en": "So we are going to apply here pipe and we are going to use the delay when operator to say that we want",
+      "zh": "套用 pipe，並使用 delayWhen 運算子，指定"
+    },
+    {
+      "start": 238.49,
+      "end": 247.31,
+      "en": "to delay the values emitted by this observable, by, let's say two seconds and we can do that using the timer function.",
+      "zh": "讓這個 Observable 發出的值延遲例如兩秒，可以用 timer 函式做到。"
+    },
+    {
+      "start": 247.31,
+      "end": 254.81,
+      "en": "So we are going to say that whenever the errors observable emits a value, we are going to return here",
+      "zh": "也就是每當 errors Observable 發出值，就傳回"
+    },
+    {
+      "start": 254.81,
+      "end": 263.09,
+      "en": "an observable that we are going to build using the timer operator that is going to emit a value after two seconds.",
+      "zh": "使用 timer 建立的 Observable，讓它在兩秒後發出值。"
+    },
+    {
+      "start": 263.09,
+      "end": 270.26,
+      "en": "So this way each time that there is an error, we are going to wait for two seconds before emitting",
+      "zh": "如此一來，每次發生錯誤，就先等兩秒，再發出"
+    },
+    {
+      "start": 270.29,
+      "end": 278.3,
+      "en": "a value back to retry when this logic is what we are looking for two seconds after the occurrence of each error.",
+      "zh": "值給 retryWhen。這就是我們想要的邏輯：每次錯誤發生後等兩秒。"
+    },
+    {
+      "start": 278.3,
+      "end": 285.92,
+      "en": "If we would simply apply here the delay operator instead that it's an operator that also exists.",
+      "zh": "如果改用另一個確實存在的 delay 運算子，"
+    },
+    {
+      "start": 285.95,
+      "end": 293.78,
+      "en": "What we would do in this case would be to delay the whole error stream by a total of two seconds.",
+      "zh": "講師表示，這樣會把整個錯誤串流總共延後兩秒。"
+    },
+    {
+      "start": 293.78,
+      "end": 296.15,
+      "en": "And this is not what we are looking for.",
+      "zh": "這不是這裡想要的。"
+    },
+    {
+      "start": 296.15,
+      "end": 300.5,
+      "en": "We want after each error to wait for two seconds.",
+      "zh": "我們希望每次錯誤後，都等待兩秒。"
+    },
+    {
+      "start": 300.76,
+      "end": 307.84,
+      "en": "So the correct way to do that is to use delay when and return after the error gets emitted.",
+      "zh": "所以這裡採用 delayWhen，在錯誤發出後傳回"
+    },
+    {
+      "start": 307.84,
+      "end": 314.59,
+      "en": "An observable that is going to emit a value after two seconds and only after that time has elapsed.",
+      "zh": "一個兩秒後才發出值的 Observable，而且必須確實等時間經過，"
+    },
+    {
+      "start": 314.62,
+      "end": 322.77,
+      "en": "Then retry when is going to subscribe again to this observable and it's going to trigger a new Http request.",
+      "zh": "retryWhen 才會重新訂閱這個 Observable，觸發新的 HTTP 請求。"
+    },
+    {
+      "start": 322.78,
+      "end": 329.32,
+      "en": "Let's now try this retry logic so you will have to try this out multiple times until you get an execution",
+      "zh": "現在測試重試邏輯。因為錯誤是隨機發生的，所以需要嘗試多次，直到遇到"
+    },
+    {
+      "start": 329.32,
+      "end": 334.96,
+      "en": "with multiple failures because the failures happen randomly as we have seen.",
+      "zh": "連續失敗的執行情況。"
+    },
+    {
+      "start": 334.96,
+      "end": 341.14,
+      "en": "So here is an example of an execution where we first attempted to contact the server.",
+      "zh": "這裡是一個例子，我們先嘗試連線到伺服器，"
+    },
+    {
+      "start": 341.14,
+      "end": 343.84000000000003,
+      "en": "We got a 500 internal error.",
+      "zh": "收到 500 內部錯誤。"
+    },
+    {
+      "start": 343.84000000000003,
+      "end": 347.08,
+      "en": "After two seconds we tried again.",
+      "zh": "兩秒後再試，"
+    },
+    {
+      "start": 347.11,
+      "end": 354.52,
+      "en": "We got yet another error and two seconds after that we tried one third time which succeeded.",
+      "zh": "又收到錯誤。再過兩秒後第三次嘗試，這次成功。"
+    },
+    {
+      "start": 354.52,
+      "end": 358.65999999999997,
+      "en": "And with this we have covered the retry error handling strategy.",
+      "zh": "至此，我們介紹了重試這個錯誤處理策略。"
+    },
+    {
+      "start": 358.65999999999997,
+      "end": 368.15,
+      "en": "Let's now take this playground that we have here with several examples and use it to quickly cover a series of commonly used operators.",
+      "zh": "接著利用這個包含多個範例的練習環境，快速介紹一系列常用運算子。"
+    }
+  ]
+}

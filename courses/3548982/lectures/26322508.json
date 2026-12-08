@@ -1,0 +1,373 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322508",
+  "title": "timer",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fcd206a53f6e7fc7500a22c1ee37f435e382ef4bd7f8458648b717765df235c4",
+  "cues": [
+    {
+      "start": 1.48,
+      "end": 13.42,
+      "en": "The 'timer' creation function allows us to create an Observable which will wait some time, emit a value and complete. We can compare it to the well known 'setTimeout' function. This Observable produces",
+      "zh": "timer 建立函式讓我們建立等待一段時間、發出值後完成的 Observable，可以和熟悉的 setTimeout 比較。這個 Observable 會"
+    },
+    {
+      "start": 13.42,
+      "end": 17.53,
+      "en": "a new timer for each new Subscription, so let's subscribe to it.",
+      "zh": "為每個新訂閱建立新的計時器，現在訂閱。"
+    },
+    {
+      "start": 18.78,
+      "end": 29.1,
+      "en": "Our new timer starts counting and after the provided time, in our case, two thousand milliseconds, which is two seconds, a next notification will be emitted with the value '0'.",
+      "zh": "新計時器開始計時，經過提供的時間，這裡是 2000 毫秒，也就是兩秒，發出值為 0 的 next 通知。"
+    },
+    {
+      "start": 29.52,
+      "end": 31.39,
+      "en": "I'll explain what the '0' is about soon.",
+      "zh": "稍後解釋 0 的意義。"
+    },
+    {
+      "start": 32.22,
+      "end": 39.21,
+      "en": "Also, a complete notification is emitted which ends the Subscription as the timer has completed its objective.",
+      "zh": "同時也發出 complete，結束訂閱，因為計時器已完成目標。"
+    },
+    {
+      "start": 39.9,
+      "end": 42.63,
+      "en": "Let's see how this works in the coding section.",
+      "zh": "在實作中看看。"
+    },
+    {
+      "start": 45.87,
+      "end": 52.71,
+      "en": "First, let's create our Observable by using the 'timer' creation function. We need to import it from",
+      "zh": "先使用 timer 建立 Observable，需要從"
+    },
+    {
+      "start": 52.71,
+      "end": 61.68,
+      "en": "RxJS. And let's specify two thousand milliseconds as the time after which our Observable will emit the value and complete.",
+      "zh": "RxJS 匯入。指定 2000 毫秒，時間到後 Observable 發出值並完成。"
+    },
+    {
+      "start": 63.03,
+      "end": 72.3,
+      "en": "Now, let's call the subscribe method to run the timer, and we know that this Observable can emit the next and complete notifications",
+      "zh": "呼叫 subscribe 執行計時器。我們知道它會發出 next 與 complete，"
+    },
+    {
+      "start": 72.53999999999999,
+      "end": 77.09,
+      "en": "so let's provide handlers for those notification types so we can see what's happening.",
+      "zh": "因此提供這兩種通知的處理函式，觀察發生什麼事。"
+    },
+    {
+      "start": 78.39,
+      "end": 80.76,
+      "en": "Let's console log the emitted value",
+      "zh": "記錄發出的值，"
+    },
+    {
+      "start": 85.88,
+      "end": 91.85,
+      "en": "and the information that the Observable has completed.",
+      "zh": "以及 Observable 已完成的資訊。"
+    },
+    {
+      "start": 94.65,
+      "end": 97.32,
+      "en": "I will add another console log over here",
+      "zh": "這裡再加一個 console.log，"
+    },
+    {
+      "start": 101.00999999999999,
+      "end": 107.25,
+      "en": "so we will see when the app starts and that the delay introduced by the timer actually works.",
+      "zh": "觀察應用程式啟動時間，確認計時器延遲確實生效。"
+    },
+    {
+      "start": 108.15,
+      "end": 111.18,
+      "en": "OK, now I will save so the code will run.",
+      "zh": "儲存並執行。"
+    },
+    {
+      "start": 112.33,
+      "end": 113.11,
+      "en": "Oh, sorry.",
+      "zh": "喔，抱歉。"
+    },
+    {
+      "start": 116.05,
+      "end": 126.11,
+      "en": "We can see that the app has started and after two seconds, we see that our Observable emitted a value of '0' and then immediately completed, exactly as expected.",
+      "zh": "可以看到應用程式啟動，兩秒後 Observable 發出 0，然後立即完成，完全符合預期。"
+    },
+    {
+      "start": 126.7,
+      "end": 130.54,
+      "en": "You might wonder what happens inside of such 'timer' creation function.",
+      "zh": "你可能想知道，timer 函式內部發生什麼事。"
+    },
+    {
+      "start": 131.11,
+      "end": 138.71,
+      "en": "Well, let's try to find out and create an Observable which would mimic this behavior by using the 'new Observable' constructor.",
+      "zh": "試著找答案，用 new Observable 模擬這個行為。"
+    },
+    {
+      "start": 139.48,
+      "end": 147.27,
+      "en": "Let's start with adding a 'timer$' const here and let's define the new Observable.",
+      "zh": "先加入 const timer$，定義新的 Observable。"
+    },
+    {
+      "start": 147.28,
+      "end": 155.98,
+      "en": "Of course, we need to import it from RxJS. And it will emit numeric values so let's add the type here.",
+      "zh": "當然要從 RxJS 匯入，會發出數字，所以加入型別。"
+    },
+    {
+      "start": 158.06,
+      "end": 159.59,
+      "en": "And let's provide the logic.",
+      "zh": "再提供邏輯。"
+    },
+    {
+      "start": 163.77,
+      "end": 167.73,
+      "en": "Let's add a simple 'setTimeout' here to begin with.",
+      "zh": "先加入簡單的 setTimeout。"
+    },
+    {
+      "start": 170.41,
+      "end": 172.6,
+      "en": "And we will emit",
+      "zh": "發出"
+    },
+    {
+      "start": 174.54,
+      "end": 183.81,
+      "en": "a next notification will value '0' and then complete. And that would be... that would happen after",
+      "zh": "值為 0 的 next 通知，再完成。發生時間是在"
+    },
+    {
+      "start": 184.41,
+      "end": 185.64,
+      "en": "two seconds.",
+      "zh": "兩秒之後。"
+    },
+    {
+      "start": 187.82,
+      "end": 193.61,
+      "en": "OK, so let's now change this to our 'timer$'.",
+      "zh": "接著改用 timer$。"
+    },
+    {
+      "start": 197.55,
+      "end": 200.97,
+      "en": "And let's save and compare the results with what we had previously.",
+      "zh": "儲存並比較先前結果。"
+    },
+    {
+      "start": 203.82,
+      "end": 208.96,
+      "en": "As you can see, the result matches with what we had previously when using the 'timer' creation function.",
+      "zh": "如你所見，結果與使用 timer 建立函式相同。"
+    },
+    {
+      "start": 209.64,
+      "end": 210.87,
+      "en": "Is it behaving the same?",
+      "zh": "行為完全一樣嗎？"
+    },
+    {
+      "start": 211.23,
+      "end": 212.52,
+      "en": "Well, not quite.",
+      "zh": "其實還不是。"
+    },
+    {
+      "start": 213.27,
+      "end": 223.32,
+      "en": "Let's bring back our 'timer' creation function into effect, as it was previously, and let's unsubscribe from it after one second.",
+      "zh": "重新啟用原本的 timer 建立函式，在一秒後取消訂閱。"
+    },
+    {
+      "start": 223.74,
+      "end": 226.41,
+      "en": "For that, we need a reference to the Subscription.",
+      "zh": "為此需要 Subscription 參考。"
+    },
+    {
+      "start": 230.45,
+      "end": 239.03,
+      "en": "And let's add a 'setTimeout' over here, which will unsubscribe",
+      "zh": "加入 setTimeout，讓它取消訂閱，"
+    },
+    {
+      "start": 243.04,
+      "end": 245.89,
+      "en": "after one second.",
+      "zh": "時間是一秒後。"
+    },
+    {
+      "start": 247.28,
+      "end": 250.76,
+      "en": "OK, I'll clear the console and save so the code runs.",
+      "zh": "清除主控台並儲存，執行程式。"
+    },
+    {
+      "start": 252.01,
+      "end": 260.92,
+      "en": "The app has started and nothing happens, and that's OK, that's because we've unsubscribed and unsubscribing",
+      "zh": "應用程式啟動，什麼也沒發生，這是正常的，因為已取消訂閱，而且取消訂閱"
+    },
+    {
+      "start": 260.92,
+      "end": 269.9,
+      "en": "actually cancelled the timer. That's the desired behavior as Observables should clean up after themselves when the Subscription ends.",
+      "zh": "確實取消了計時器。這是預期行為，Observable 應在訂閱結束時清理自己。"
+    },
+    {
+      "start": 270.7,
+      "end": 274.33,
+      "en": "Now, let's try our own implementation of the 'timer$' Observable.",
+      "zh": "現在試試自行實作的 timer$。"
+    },
+    {
+      "start": 279.35,
+      "end": 287.3,
+      "en": "I'll change the timer over here and let's clear the console and save so the code runs.",
+      "zh": "更改這裡的 timer，清除主控台並儲存執行。"
+    },
+    {
+      "start": 288.62,
+      "end": 298.46,
+      "en": "And the result is surprisingly the same... But we didn't cancel the timeout in our Observable and despite this, our Observer didn't get the emitted value.",
+      "zh": "結果竟然相同，但我們沒有取消 timeout，Observer 仍然沒收到發出的值。"
+    },
+    {
+      "start": 299.5,
+      "end": 311.17,
+      "en": "That's because the Observable makes sure that if the Subscription is not active anymore, the notifications won't be passed to the Observer. To show you what I exactly mean,",
+      "zh": "因為 Observable 會確保訂閱無效時，不把通知傳給 Observer。為了說明，"
+    },
+    {
+      "start": 311.2,
+      "end": 316.84,
+      "en": "let me add one more console log inside of our 'timer$' Observable.",
+      "zh": "在 timer$ 內再加一個 console.log。"
+    },
+    {
+      "start": 320.95,
+      "end": 327.91,
+      "en": "And maybe one more over here, so we can see the unsubscribing.",
+      "zh": "這裡也加一個，觀察取消訂閱。"
+    },
+    {
+      "start": 331.06,
+      "end": 331.63,
+      "en": "OK.",
+      "zh": "好了。"
+    },
+    {
+      "start": 332.32,
+      "end": 334.96,
+      "en": "OK, now if I run the code...",
+      "zh": "現在執行，"
+    },
+    {
+      "start": 337.95,
+      "end": 345.96,
+      "en": "We can see that our Observable still has some leftovers running after we've unsubscribed.",
+      "zh": "就會看到取消訂閱後，Observable 仍有殘留工作在執行。"
+    },
+    {
+      "start": 346.8,
+      "end": 351.26,
+      "en": "We saw our new console log, but we didn't see the emitted value.",
+      "zh": "看到新增的記錄，卻看不到發出的值。"
+    },
+    {
+      "start": 351.96,
+      "end": 359.11,
+      "en": "So we shouldn't leave any leftovers like this and should perform a clean up after the Subscription ends.",
+      "zh": "不應留下這種工作，而應在訂閱結束時清理。"
+    },
+    {
+      "start": 359.52,
+      "end": 367.65,
+      "en": "So we need to improve our Observable so we wouldn't have any memory leaks or unexpected side effects when using our Observables.",
+      "zh": "需要改善 Observable，避免記憶體洩漏或非預期副作用。"
+    },
+    {
+      "start": 368.96,
+      "end": 377.03,
+      "en": "To achieve this, we need to provide some teardown logic. We can do it by returning a function over here",
+      "zh": "為此，提供 Teardown。在這裡傳回函式，"
+    },
+    {
+      "start": 377.03,
+      "end": 381.19,
+      "en": "and this function would be run whenever the Subscription ends.",
+      "zh": "每當訂閱結束就會執行。"
+    },
+    {
+      "start": 381.2,
+      "end": 388.06,
+      "en": "And as we know, the Subscription ends when we unsubscribe or when the Observable emits an error or completes.",
+      "zh": "我們知道，取消訂閱，或 Observable 發出 error、complete，都會結束訂閱。"
+    },
+    {
+      "start": 388.43,
+      "end": 392.84000000000003,
+      "en": "So let's implement the timeout cancellation over here. We need the 'timeoutId'",
+      "zh": "因此，在這裡實作取消 timeout，需要 timeoutId，"
+    },
+    {
+      "start": 392.84000000000003,
+      "end": 400.76,
+      "en": "and we need to clear timeout.",
+      "zh": "然後呼叫 clearTimeout。"
+    },
+    {
+      "start": 404.5,
+      "end": 407.7,
+      "en": "OK, and let's run the code once more.",
+      "zh": "重新執行。"
+    },
+    {
+      "start": 411.1,
+      "end": 417.04,
+      "en": "Now we can see that our Observable properly cleaned up after itself and didn't leave any code running",
+      "zh": "現在能看到 Observable 妥善清理，沒有在"
+    },
+    {
+      "start": 417.04,
+      "end": 424.12,
+      "en": "after we've unsubscribed. And that's the way the Observable created using the 'timer' function works.",
+      "zh": "取消訂閱後留下程式碼繼續執行。這就是 timer 建立的 Observable 的運作方式。"
+    },
+    {
+      "start": 424.96,
+      "end": 429.25,
+      "en": "As you could see, using the 'timer' creation function was much more convenient.",
+      "zh": "如你所見，直接使用 timer 建立函式方便多了。"
+    },
+    {
+      "start": 430.12,
+      "end": 433.33,
+      "en": "Let's now have a look at the 'interval' creation function.",
+      "zh": "接著看看 interval。"
+    }
+  ]
+}

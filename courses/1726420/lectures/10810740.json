@@ -1,0 +1,469 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10810740",
+  "title": "RxJs Error Handling - The Catch and Replace Error Handling Strategy",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4282a0dde7ada1d13d573ba8907f2fef39f6ed508611a75725398227b0f56c01",
+  "cues": [
+    {
+      "start": 3.76,
+      "end": 5.74,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.74,
+      "end": 10.51,
+      "en": "In this new part of the course, we are going to be talking about Rxjs error handling.",
+      "zh": "課程接下來這個部分，要談 RxJS 的錯誤處理。"
+    },
+    {
+      "start": 10.51,
+      "end": 14.23,
+      "en": "We are going to learn how errors behave in Rxjs.",
+      "zh": "我們會學習錯誤在 RxJS 中如何運作。"
+    },
+    {
+      "start": 14.26,
+      "end": 25.12,
+      "en": "We are going to talk about how to catch errors, how to handle them, how to attempt to recover from errors and how to retry an observable if something goes wrong.",
+      "zh": "會討論如何攔截、處理錯誤，如何嘗試復原，以及出問題時如何重試 Observable。"
+    },
+    {
+      "start": 25.12,
+      "end": 30.16,
+      "en": "In order to understand how rxjs errors work, let's simply trigger an error.",
+      "zh": "為了理解 RxJS 錯誤，先直接觸發一個錯誤。"
+    },
+    {
+      "start": 30.16,
+      "end": 38.95,
+      "en": "We are going to go here to the home component which corresponds to this list of courses and we are going to make this Http observable fail.",
+      "zh": "我們前往對應這份課程清單的 Home 元件，讓 HTTP Observable 失敗。"
+    },
+    {
+      "start": 38.95,
+      "end": 49,
+      "en": "So in order to do that, we are going to open here the backend endpoint that is handling slash API slash courses and we are going to make it error out.",
+      "zh": "為此，開啟處理 /api/courses 的後端端點，讓它以錯誤結束。"
+    },
+    {
+      "start": 49,
+      "end": 58.57,
+      "en": "So slash API slash courses, if we open here, our server, we are going to see that this is being served by this root, get all courses.",
+      "zh": "開啟伺服器，就能看到 /api/courses 是由 getAllCourses 這個路由處理。"
+    },
+    {
+      "start": 58.57,
+      "end": 64.88,
+      "en": "So if you open this file, we are going to see that we have here some code already present that is going",
+      "zh": "開啟檔案後，會看到裡面已經有一些程式碼，"
+    },
+    {
+      "start": 64.88,
+      "end": 73.43,
+      "en": "to help us to error out this API call so that we can simulate an Http error for the moment in order",
+      "zh": "能讓 API 呼叫以錯誤結束，模擬 HTTP 錯誤。目前，為了"
+    },
+    {
+      "start": 73.43,
+      "end": 80.48,
+      "en": "to better understand our rxjs error handling, we want this Http request to error out each time.",
+      "zh": "更理解 RxJS 錯誤處理，我們希望每次 HTTP 請求都出錯。"
+    },
+    {
+      "start": 80.48,
+      "end": 86.75,
+      "en": "So instead of sending back here to the client a valid Json payload and the status of 200.",
+      "zh": "所以，不再傳回有效的 JSON 資料與 200"
+    },
+    {
+      "start": 86.75,
+      "end": 87.47,
+      "en": "Okay.",
+      "zh": "OK 狀態給用戶端。"
+    },
+    {
+      "start": 87.5,
+      "end": 91.19,
+      "en": "We are going to instead send back here an error response.",
+      "zh": "而是改傳回錯誤回應。"
+    },
+    {
+      "start": 91.19,
+      "end": 98.50999999999999,
+      "en": "We are going to send the status code 500 and we are going to send here as a Json payload, an error message.",
+      "zh": "傳送狀態碼 500，並以 JSON 資料傳送錯誤訊息。"
+    },
+    {
+      "start": 98.50999999999999,
+      "end": 105.32,
+      "en": "As we can see with this code, the error is going to occur each time that we open here, the home component.",
+      "zh": "這段程式碼會讓每次開啟 Home 元件時都發生錯誤。"
+    },
+    {
+      "start": 105.35,
+      "end": 110.72,
+      "en": "Later we are going to be using this code that we have here in order to simulate random errors.",
+      "zh": "之後會用這裡的程式碼來模擬隨機錯誤。"
+    },
+    {
+      "start": 110.72,
+      "end": 115.61,
+      "en": "So this is going to help us to test some retry logic that we will implement.",
+      "zh": "這會幫助測試之後實作的重試邏輯。"
+    },
+    {
+      "start": 115.61,
+      "end": 119.27000000000001,
+      "en": "But right now we want the error to occur each time.",
+      "zh": "但目前希望每次都發生錯誤。"
+    },
+    {
+      "start": 119.27000000000001,
+      "end": 127.01,
+      "en": "Let's now switch here to the terminal and restart our rest API server by running NPM run server.",
+      "zh": "現在切到終端機，執行 npm run server，重新啟動 REST API 伺服器。"
+    },
+    {
+      "start": 127.01,
+      "end": 132.44,
+      "en": "So after a moment we should have here the new version of the server up and running.",
+      "zh": "稍等一下，新版伺服器應該就會啟動。"
+    },
+    {
+      "start": 132.44,
+      "end": 138.5,
+      "en": "Let's now try the home component and see what happens when these request errors out.",
+      "zh": "現在測試 Home 元件，看看請求出錯時會發生什麼事。"
+    },
+    {
+      "start": 138.53,
+      "end": 145.79,
+      "en": "We are going to switch here to a larger window and we are going to hit with the network tab, open the home component.",
+      "zh": "切到較大的視窗，開著 Network 分頁，進入 Home 元件。"
+    },
+    {
+      "start": 145.79,
+      "end": 151.57999999999998,
+      "en": "So as you can see, we get here a failed request to the backend 500 internal server error.",
+      "zh": "如你所見，後端請求失敗，得到 500 Internal Server Error。"
+    },
+    {
+      "start": 151.57999999999998,
+      "end": 161.63,
+      "en": "And if we see the response, indeed it's the Json payload with the error as we would expect and we see that we have here no data displayed on the screen.",
+      "zh": "查看回應，確實是預期含有錯誤的 JSON 資料，而且畫面沒有顯示任何資料。"
+    },
+    {
+      "start": 161.63,
+      "end": 165.8,
+      "en": "Let's now try to catch this error and see how can we handle it.",
+      "zh": "接著試著攔截錯誤，看看如何處理。"
+    },
+    {
+      "start": 165.82999999999998,
+      "end": 168.35,
+      "en": "Multiple strategies are available here.",
+      "zh": "這裡有多種策略。"
+    },
+    {
+      "start": 168.35,
+      "end": 178.4,
+      "en": "We can either catch this error and try to recover from it by, for example, providing an alternative value to the value that we were getting here from the backend.",
+      "zh": "可以攔截錯誤並嘗試復原，例如提供替代值，取代原本從後端取得的值。"
+    },
+    {
+      "start": 178.4,
+      "end": 189.35,
+      "en": "So instead of providing here the list of courses that we received from the backend, we can provide maybe an alternative value that would still make sense in this concrete use case.",
+      "zh": "也就是不提供後端傳回的課程清單，而改提供符合這個情境的替代值。"
+    },
+    {
+      "start": 189.38,
+      "end": 198.56,
+      "en": "We can also catch the error, log it to the console and re throw it to an outer observable that is consuming",
+      "zh": "也可以攔截錯誤、記錄到主控台，再重新拋給使用"
+    },
+    {
+      "start": 198.56,
+      "end": 199.67000000000002,
+      "en": "this observable.",
+      "zh": "這個 Observable 的外層 Observable。"
+    },
+    {
+      "start": 199.67000000000002,
+      "end": 203.96,
+      "en": "And we can also try to retry the operation that just failed.",
+      "zh": "另外，也可以重試剛才失敗的操作。"
+    },
+    {
+      "start": 203.96,
+      "end": 208.01,
+      "en": "So there we have three strategies that we are going to cover now.",
+      "zh": "我們接著會介紹這三種策略。"
+    },
+    {
+      "start": 208.01,
+      "end": 211.16,
+      "en": "First, let's see how can we catch the error?",
+      "zh": "先看看如何攔截錯誤。"
+    },
+    {
+      "start": 211.16,
+      "end": 215.87,
+      "en": "We can catch the Http error by using here the catch error.",
+      "zh": "可以使用 catchError"
+    },
+    {
+      "start": 215.9,
+      "end": 216.86,
+      "en": "Operator.",
+      "zh": "運算子攔截 HTTP 錯誤。"
+    },
+    {
+      "start": 216.86,
+      "end": 222.5,
+      "en": "So this operator is going to take here as the first argument an error.",
+      "zh": "這個運算子所使用的函式，第一個引數是錯誤。"
+    },
+    {
+      "start": 222.5,
+      "end": 233.03,
+      "en": "And this function here is supposed to return an observable that is going to be used to continue the observable that has errored out.",
+      "zh": "這個函式應該傳回 Observable，用來接續已經出錯的 Observable。"
+    },
+    {
+      "start": 233.03,
+      "end": 239.63,
+      "en": "So as we know, according to the observable contract, this observable here, it's going to emit values",
+      "zh": "根據 Observable 契約，這個 Observable 會發出值，"
+    },
+    {
+      "start": 239.63,
+      "end": 249.71,
+      "en": "and then it's either going to complete or error out because this observable which is highlighted here, has errored out with the error on the backend.",
+      "zh": "之後不是完成就是以錯誤結束。因為反白的 Observable 已經因後端錯誤而結束，"
+    },
+    {
+      "start": 249.74,
+      "end": 254,
+      "en": "This observable will no longer emit any further values.",
+      "zh": "所以它不會再發出任何值。"
+    },
+    {
+      "start": 254,
+      "end": 260.48,
+      "en": "What will happen then is that catch error is going to catch the error and it's going to trigger this function.",
+      "zh": "接著，catchError 會攔截錯誤並觸發這個函式。"
+    },
+    {
+      "start": 260.48,
+      "end": 267.89,
+      "en": "And the goal of this function is to provide an alternative observable that the user of courses, in",
+      "zh": "這個函式的目標，是提供替代 Observable，讓 courses 的使用者，"
+    },
+    {
+      "start": 267.89,
+      "end": 274.67,
+      "en": "this case this component can use in replacement of the observable that has just failed.",
+      "zh": "也就是這個元件，能用它取代剛才失敗的 Observable。"
+    },
+    {
+      "start": 274.67,
+      "end": 282.2,
+      "en": "So the output of this function here is an alternative error observable that is only going to be consumed",
+      "zh": "因此，函式的輸出是替代的錯誤復原 Observable，只有在"
+    },
+    {
+      "start": 282.2,
+      "end": 286.85,
+      "en": "by the component if the Http observable errors out.",
+      "zh": "HTTP Observable 出錯時，元件才會使用它。"
+    },
+    {
+      "start": 286.88,
+      "end": 298.73,
+      "en": "Another alternative is that this function throws an error again and then the courses observable is then going to be errored out just like happened to the Http observable.",
+      "zh": "另一種選擇，是讓函式再次拋出錯誤，這樣 courses Observable 就會像 HTTP Observable 一樣，以錯誤結束。"
+    },
+    {
+      "start": 298.73,
+      "end": 300.59,
+      "en": "Let's first implement the first.",
+      "zh": "我們先實作第一種"
+    },
+    {
+      "start": 300.69,
+      "end": 308.34,
+      "en": "Strategy, which is going to be we are going to try to recover from the error by providing some alternative value to the component.",
+      "zh": "策略，也就是提供替代值給元件，嘗試從錯誤中復原。"
+    },
+    {
+      "start": 308.34,
+      "end": 311.01,
+      "en": "For that, we need to return an observable here.",
+      "zh": "為此，需要在這裡傳回 Observable。"
+    },
+    {
+      "start": 311.01,
+      "end": 318.15,
+      "en": "So let's use here the of operator to return an observable that emits a single value.",
+      "zh": "使用 of 運算子，傳回只發出一個值的 Observable。"
+    },
+    {
+      "start": 318.15,
+      "end": 321.87,
+      "en": "And this value needs to be an array of courses.",
+      "zh": "而這個值必須是課程陣列。"
+    },
+    {
+      "start": 321.87,
+      "end": 328.38,
+      "en": "So let's make this here an array and we could already return here the empty array to the component.",
+      "zh": "因此把它設為陣列，也可以直接傳回空陣列給元件。"
+    },
+    {
+      "start": 328.38,
+      "end": 334.77,
+      "en": "This way we would get an empty list displayed in order to show that this is working as expected.",
+      "zh": "這樣畫面就會顯示空清單。為了示範它符合預期，"
+    },
+    {
+      "start": 334.77,
+      "end": 337.2,
+      "en": "Let's provide here some data.",
+      "zh": "我們提供一些資料。"
+    },
+    {
+      "start": 337.23,
+      "end": 347.58,
+      "en": "Let's open our server folder and inside it we are going to find a data file containing all the data that is displayed here in this application.",
+      "zh": "開啟 server 資料夾，裡面有一個資料檔，包含應用程式顯示的所有資料。"
+    },
+    {
+      "start": 347.58,
+      "end": 353.55,
+      "en": "So if we scroll up, we are going to see that we have here a list of courses we are going to take here.",
+      "zh": "往上捲，就會看到課程清單，我們從這裡取出"
+    },
+    {
+      "start": 353.55,
+      "end": 355.38,
+      "en": "One valid value.",
+      "zh": "一個有效值。"
+    },
+    {
+      "start": 355.38,
+      "end": 361.08,
+      "en": "Let's take this value and we are going to use it here in the catch error clause.",
+      "zh": "把這個值用在 catchError 區塊中。"
+    },
+    {
+      "start": 361.08,
+      "end": 366.99,
+      "en": "So this observable is going to contain an array containing only one course.",
+      "zh": "因此，這個 Observable 會包含一個只有一門課程的陣列。"
+    },
+    {
+      "start": 366.99,
+      "end": 369.78,
+      "en": "Let's now see this new logic in action.",
+      "zh": "現在看看新邏輯的實際運作。"
+    },
+    {
+      "start": 369.78,
+      "end": 375.18,
+      "en": "If we reload here our application, we are going to see that we have here a failed request.",
+      "zh": "重新載入應用程式，會看到請求失敗。"
+    },
+    {
+      "start": 375.18,
+      "end": 382.05,
+      "en": "But instead of having here an empty screen, we can see that the alternative error observable has kicked",
+      "zh": "不過畫面並沒有空白，因為替代的錯誤復原 Observable 已經"
+    },
+    {
+      "start": 382.05,
+      "end": 388.35,
+      "en": "in and then the catch error operator subscribed to the alternative error observable.",
+      "zh": "生效，catchError 運算子訂閱了這個替代 Observable。"
+    },
+    {
+      "start": 388.35,
+      "end": 395.34000000000003,
+      "en": "The error observable was subscribed to and its value started showing up in the courses stream.",
+      "zh": "錯誤復原 Observable 被訂閱後，它的值就開始出現在 courses 串流中。"
+    },
+    {
+      "start": 395.34000000000003,
+      "end": 397.65,
+      "en": "Going back here to our home component.",
+      "zh": "回到 Home 元件。"
+    },
+    {
+      "start": 397.68,
+      "end": 403.95,
+      "en": "Notice that this observable returned here does not have to be built using the of operator.",
+      "zh": "注意，這裡傳回的 Observable 不一定要用 of 運算子建立。"
+    },
+    {
+      "start": 403.95,
+      "end": 411.51,
+      "en": "This can be potentially any observable that for example, fetches data from an offline database when",
+      "zh": "它可以是任何 Observable，例如在網路中斷時從離線資料庫"
+    },
+    {
+      "start": 411.51,
+      "end": 418.53,
+      "en": "the network is down, when this recovery observable that gets created by this catch error function.",
+      "zh": "取得資料。這個由 catchError 函式建立的復原 Observable，"
+    },
+    {
+      "start": 418.53,
+      "end": 425.61,
+      "en": "When this errors out the outer observable courses will also error out.",
+      "zh": "如果出錯，外層的 courses Observable 也會以錯誤結束。"
+    },
+    {
+      "start": 425.61,
+      "end": 434.61,
+      "en": "And the same way when this observable emits its first value and then completes the course is observable will then also complete.",
+      "zh": "同樣地，當它發出第一個值並完成時，courses Observable 也會完成。"
+    },
+    {
+      "start": 434.61,
+      "end": 441.18,
+      "en": "So this is a replacement observable that replaces the errored out observable.",
+      "zh": "所以，這是用來取代出錯 Observable 的替代 Observable。"
+    },
+    {
+      "start": 441.18,
+      "end": 447.96,
+      "en": "This error handling strategy that we just covered is the recovery observable error handling strategy.",
+      "zh": "剛剛介紹的錯誤處理策略，就是使用復原 Observable 的策略。"
+    },
+    {
+      "start": 447.96,
+      "end": 451.5,
+      "en": "Let's now have a look at a couple other error handling strategies.",
+      "zh": "接著看看其他幾種錯誤處理策略。"
+    },
+    {
+      "start": 451.5,
+      "end": 455.19,
+      "en": "We will now cover how to handle the error and then rethrow it.",
+      "zh": "我們會介紹如何處理錯誤後重新拋出。"
+    },
+    {
+      "start": 455.19,
+      "end": 459.3,
+      "en": "And we will also see how to retry the failed observable.",
+      "zh": "也會看看如何重試失敗的 Observable。"
+    }
+  ]
+}

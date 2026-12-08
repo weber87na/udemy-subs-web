@@ -1,0 +1,475 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28863870",
+  "title": "Angular Material Text Area",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b21d7ca87abc033adb9d299319689ac0025c873fa9cf1a2b4cb5172b68043580",
+  "cues": [
+    {
+      "start": 3.66,
+      "end": 5.64,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 5.79,
+      "end": 10.5,
+      "en": "In these new lessons, we're going to cover the angle and material text area component.",
+      "zh": "這一堂介紹 Angular Material 文字區域元件。"
+    },
+    {
+      "start": 10.65,
+      "end": 19.11,
+      "en": "So in English material, text area works very much like an angular blade input that we have implemented earlier on in the course.",
+      "zh": "Angular Material 的文字區域，運作方式和先前實作的一般輸入欄位非常相似。"
+    },
+    {
+      "start": 19.23,
+      "end": 26.1,
+      "en": "So the text area, the big difference is that it's meant to edit much bigger texts, such as, for example,",
+      "zh": "主要差別是文字區域用來編輯大量文字，例如"
+    },
+    {
+      "start": 26.58,
+      "end": 34.83,
+      "en": "long description, while the material input component is meant to edit, for example, something like coarse title.",
+      "zh": "完整描述；Material 輸入欄位則比較適合編輯課程標題，"
+    },
+    {
+      "start": 34.83,
+      "end": 44.49,
+      "en": "So a much smaller amount of text, the way that the text area component works is very similar to the material input.",
+      "zh": "也就是短得多的文字。兩者的運作方式很相近。"
+    },
+    {
+      "start": 44.7,
+      "end": 53.36,
+      "en": "So in the case of this component, to add it here to our form, we also need to add here material form fill the directive.",
+      "zh": "要將這個元件加到表單，同樣需要 mat-form-field 指令。"
+    },
+    {
+      "start": 53.37,
+      "end": 57.78,
+      "en": "Otherwise your text area will not work inside the material.",
+      "zh": "否則文字區域不會正常運作；在 mat-form-field"
+    },
+    {
+      "start": 57.78,
+      "end": 63.9,
+      "en": "For Field Directive, we need to have a plain a element which will be a text area.",
+      "zh": "指令裡，加入一般的 textarea 元素。"
+    },
+    {
+      "start": 64.11,
+      "end": 68.25,
+      "en": "So this is not an angular component, it's just plain HTML.",
+      "zh": "它不是 Angular 元件，只是一般 HTML。"
+    },
+    {
+      "start": 68.37,
+      "end": 74.82,
+      "en": "But to this particular text area element, we need to add the Material Input Directive.",
+      "zh": "不過，必須替這個 textarea 加上 matInput 指令。"
+    },
+    {
+      "start": 74.94,
+      "end": 76.8,
+      "en": "Otherwise, this will not work.",
+      "zh": "否則不會生效。"
+    },
+    {
+      "start": 76.8,
+      "end": 80.06,
+      "en": "This will not become an angular material text area.",
+      "zh": "它不會變成 Angular Material 文字區域，"
+    },
+    {
+      "start": 80.07,
+      "end": 83.7,
+      "en": "It will simply remain a plain HTML text area.",
+      "zh": "而只會維持一般的 HTML 文字區域。"
+    },
+    {
+      "start": 83.97,
+      "end": 87.93,
+      "en": "Let's add here also a placeholder to our text area.",
+      "zh": "接著加入提示文字。"
+    },
+    {
+      "start": 88.17,
+      "end": 92.97,
+      "en": "Let's say that this is the long form description of our course creation form.",
+      "zh": "這裡是建立課程表單中的完整描述。"
+    },
+    {
+      "start": 93.21000000000001,
+      "end": 97.83,
+      "en": "And let's also link this form filled to the form property.",
+      "zh": "再將這個表單欄位連到表單屬性。"
+    },
+    {
+      "start": 97.86,
+      "end": 106.44,
+      "en": "So if we check here our component that is linked here to the template that we were editing, we can see that we have here the definition of a reactive form.",
+      "zh": "看看與這個範本連結的元件，可以看到回應式表單的定義。"
+    },
+    {
+      "start": 106.62,
+      "end": 110.31,
+      "en": "And here at the bottom, we have a long description field.",
+      "zh": "最下面有一個 longDescription 欄位。"
+    },
+    {
+      "start": 110.43,
+      "end": 114.36,
+      "en": "So this is the fill that we want to edit using the text area.",
+      "zh": "我們就是要使用文字區域編輯這個欄位。"
+    },
+    {
+      "start": 114.53999999999999,
+      "end": 125.25,
+      "en": "So in order to link these two things together, we need to apply here as usual to forum control name directive and we need to link these to the long description property.",
+      "zh": "要連結兩者，一樣使用 formControlName，並指定 longDescription 屬性。"
+    },
+    {
+      "start": 125.37,
+      "end": 129.96,
+      "en": "This way, this text area is going to be everything to this foreign property.",
+      "zh": "這樣文字區域就會編輯那個表單屬性。"
+    },
+    {
+      "start": 130.2,
+      "end": 133.11,
+      "en": "And with this, our text area is ready to be used.",
+      "zh": "到這裡，文字區域已經可以使用。"
+    },
+    {
+      "start": 133.14,
+      "end": 137.97,
+      "en": "We're going to talk about some useful properties of the text area component right now.",
+      "zh": "稍後會介紹它的實用屬性。"
+    },
+    {
+      "start": 137.98,
+      "end": 141.12,
+      "en": "Let's just see what it looks like here on the screen.",
+      "zh": "先看看畫面上的樣子。"
+    },
+    {
+      "start": 141.36,
+      "end": 144.36,
+      "en": "So as we can see, we have here the description form.",
+      "zh": "可以看到描述欄位。"
+    },
+    {
+      "start": 144.51,
+      "end": 151.43,
+      "en": "We can see that whenever we click on it, we can resize it via a plain HTML resize button.",
+      "zh": "點擊後，能透過一般 HTML 的調整大小控制柄改變尺寸。"
+    },
+    {
+      "start": 151.44,
+      "end": 160.82999999999998,
+      "en": "And we can also see that the look and feel of the description box is a little bit different to what the user might be used to in other HTML forms.",
+      "zh": "描述欄位的外觀，也和使用者在其他 HTML 表單中習慣的樣子有些不同。"
+    },
+    {
+      "start": 161.1,
+      "end": 168.03,
+      "en": "So if you want to make these look a bit more like a text area, you can go back here to our template",
+      "zh": "如果希望它更像一般文字區域，可以回到範本，"
+    },
+    {
+      "start": 168.3,
+      "end": 176.82,
+      "en": "and we are going to be adding here on the material form field, the property appearance, and we're going to set these to outline.",
+      "zh": "在 mat-form-field 加上 appearance 屬性，並設成 outline。"
+    },
+    {
+      "start": 176.94,
+      "end": 185.76,
+      "en": "So if we try this out, we're going to see that now the text area looks much more like we're used to seeing in other HTML forms.",
+      "zh": "測試後就會看到，文字區域更接近其他 HTML 表單常見的外觀。"
+    },
+    {
+      "start": 186.03,
+      "end": 187.65,
+      "en": "We can steal or resize it.",
+      "zh": "仍然可以調整大小。"
+    },
+    {
+      "start": 187.65,
+      "end": 189.21,
+      "en": "So this is very convenient.",
+      "zh": "所以很方便。"
+    },
+    {
+      "start": 189.51,
+      "end": 195.06,
+      "en": "However, there are certain situations where we want to control the height of the text area.",
+      "zh": "不過，有時候我們希望控制文字區域的高度。"
+    },
+    {
+      "start": 195.07,
+      "end": 198.45,
+      "en": "Controlling the height of the text area can be then with planes.",
+      "zh": "當然可以使用一般"
+    },
+    {
+      "start": 198.55,
+      "end": 201.17000000000002,
+      "en": "Yes, of course, but there is a better way.",
+      "zh": "CSS，但還有更好的方法。"
+    },
+    {
+      "start": 201.18,
+      "end": 208.14,
+      "en": "You can specify here the number of text rows that you want to display to use it, and you might also",
+      "zh": "可以指定要顯示多少列文字，也可能"
+    },
+    {
+      "start": 208.14,
+      "end": 214.8,
+      "en": "want to resize the text area automatically, depending on the size of the text that it contains.",
+      "zh": "希望根據內容長度自動調整文字區域大小。"
+    },
+    {
+      "start": 215.1,
+      "end": 220.9,
+      "en": "Let's start by adding a lot of text here to this text area just to see how it displays now.",
+      "zh": "先在文字區域放入大量文字，看看目前會如何顯示。"
+    },
+    {
+      "start": 221.25,
+      "end": 228.69,
+      "en": "So let's go back here to our component, and let's create here a constant at the level of our component class.",
+      "zh": "回到元件，在元件類別層級建立一個常數。"
+    },
+    {
+      "start": 228.93,
+      "end": 238.62,
+      "en": "Let's call this, for example, simple text, and I'm going to based in here along the string that I have grabbed here from the internet.",
+      "zh": "例如叫 sampleText，我貼上一段從網路取得的長字串。"
+    },
+    {
+      "start": 238.77,
+      "end": 241.65,
+      "en": "So this is the typical lorem ipsum string.",
+      "zh": "這就是常見的 Lorem ipsum 範例文字。"
+    },
+    {
+      "start": 241.74,
+      "end": 246.25,
+      "en": "And let's now apply this here to our form, just as an example.",
+      "zh": "接著把它用在表單上，作為示範。"
+    },
+    {
+      "start": 246.27,
+      "end": 249.45,
+      "en": "We are going to set these to the initial value of the field.",
+      "zh": "將它設為欄位的初始值。"
+    },
+    {
+      "start": 249.66,
+      "end": 256.56,
+      "en": "If we now try to see what this text looks like here on the screen, we're going to be surprised to see that no text is showing.",
+      "zh": "現在看畫面，你可能會意外發現沒有顯示任何文字。"
+    },
+    {
+      "start": 256.74,
+      "end": 262.68,
+      "en": "And if we expect here at the council, we are going to find out that there is an error that has occurred here.",
+      "zh": "檢查主控台，會發現這裡發生了錯誤。"
+    },
+    {
+      "start": 262.68,
+      "end": 266.52,
+      "en": "No value access, therefore foreign control with the long description.",
+      "zh": "錯誤是 longDescription 表單控制項沒有值存取器，也就是 No value accessor。"
+    },
+    {
+      "start": 266.55,
+      "end": 274.8,
+      "en": "Now I wanted to show you this because this is a very common error that you are going to find with the material input end with other form fields.",
+      "zh": "我特別示範這點，是因為使用 Material 輸入欄位和其他表單欄位時，很常遇到這個錯誤。"
+    },
+    {
+      "start": 274.95,
+      "end": 281.64,
+      "en": "So this has to do going back here to our code with the placement of the Form Control Name Directive.",
+      "zh": "回到程式碼，這和 formControlName 指令放置的位置有關。"
+    },
+    {
+      "start": 281.94,
+      "end": 287.43,
+      "en": "So by mistake, I have applied here form control name to the material form field.",
+      "zh": "我誤把 formControlName 套在 mat-form-field 上。"
+    },
+    {
+      "start": 287.73,
+      "end": 298.8,
+      "en": "But in the particular case of text areas, as well as form inputs, you need to apply form control name to the level of the A.T.M. element.",
+      "zh": "但對文字區域和輸入欄位而言，formControlName 必須加在 HTML 元素本身。"
+    },
+    {
+      "start": 299.01,
+      "end": 299.64,
+      "en": "So as you?",
+      "zh": "因此可以"
+    },
+    {
+      "start": 299.67,
+      "end": 310.26,
+      "en": "Can see firm controlled name or any other reactive form directive needs to always be applied to the component itself and never to the Material Form Field Directive.",
+      "zh": "看到，formControlName 或其他回應式表單指令，都應套在控制項本身，不能加在 mat-form-field 上。"
+    },
+    {
+      "start": 310.35,
+      "end": 318.06,
+      "en": "So if we now try these out, we're going to see that we get here a lot of text that is getting displayed here in our text area.",
+      "zh": "現在再試，就會看到文字區域顯示了大量文字。"
+    },
+    {
+      "start": 318.24,
+      "end": 322.38,
+      "en": "And if we resize it, we are going to be able to see it all.",
+      "zh": "調整大小後，就可以看到全部內容。"
+    },
+    {
+      "start": 322.47,
+      "end": 325.29,
+      "en": "But this is not very convenient to the user.",
+      "zh": "但這對使用者並不方便。"
+    },
+    {
+      "start": 325.56,
+      "end": 334.65,
+      "en": "So in the case, when we have a lot of text, we might want to automatically resize here the text area in order to display all the text.",
+      "zh": "文字很多時，可能希望文字區域自動調整大小，顯示全部文字。"
+    },
+    {
+      "start": 334.89,
+      "end": 341.05,
+      "en": "You might also want to control the number of text lines that are being displayed here on the form.",
+      "zh": "也可能想控制表單中顯示的文字列數。"
+    },
+    {
+      "start": 341.28,
+      "end": 347.55,
+      "en": "So you might want to make sure that at least two or three lines are getting displayed, but not more.",
+      "zh": "例如至少顯示兩三列，但不要超過。"
+    },
+    {
+      "start": 347.64,
+      "end": 355.68,
+      "en": "And you might want to also control the maximum number amount of text lines that you want to display here on the form as well.",
+      "zh": "也可能希望控制這個表單最多顯示幾列文字。"
+    },
+    {
+      "start": 355.86,
+      "end": 358.32,
+      "en": "And then after that, the user will have to scroll.",
+      "zh": "超過之後，使用者就需要捲動。"
+    },
+    {
+      "start": 358.56,
+      "end": 364.23,
+      "en": "So let's see, how can we control the content of the text area without using plain CIUSSS?",
+      "zh": "來看看如何不用一般 CSS，也能控制文字區域內容。"
+    },
+    {
+      "start": 364.5,
+      "end": 375.84,
+      "en": "So if we want to make sure that the text area will auto resize depending on the content of the text, we can apply the CDK text area auto size directive.",
+      "zh": "要根據文字內容自動調整大小，可以使用 cdkTextareaAutosize 指令。"
+    },
+    {
+      "start": 375.93,
+      "end": 378.54,
+      "en": "Let's have a look at this directive in action.",
+      "zh": "看看這個指令的效果。"
+    },
+    {
+      "start": 378.69,
+      "end": 390.03,
+      "en": "So as we can see when we open here, the form we no longer have here the resize icon, but instead the height has been automatically adjusted to the content of the text area.",
+      "zh": "開啟表單後，調整大小的圖示不見了，取而代之的是根據內容自動調整的高度。"
+    },
+    {
+      "start": 390.12,
+      "end": 399.79,
+      "en": "So this is very convenient, but sometimes you might have here a lot of text and you only want to show to the user maybe three or four lines, for example.",
+      "zh": "這很方便，但有時文字很多，你可能只想讓使用者看到三四列。"
+    },
+    {
+      "start": 400.02,
+      "end": 406.5,
+      "en": "You can also control this in the following way switching back here to our template next to this directive.",
+      "zh": "可以回到範本，在這個指令旁邊設定。"
+    },
+    {
+      "start": 406.71,
+      "end": 415.08,
+      "en": "You have a couple of other companion directives, and in this case, we have the CDK Auto Sales Minerals Directive.",
+      "zh": "它還有幾個搭配使用的指令，這裡使用 cdkAutosizeMinRows。"
+    },
+    {
+      "start": 415.35,
+      "end": 423.15,
+      "en": "So we are going to see that we want a minimum of two rows associated to this text area and in a very similar way.",
+      "zh": "指定文字區域至少顯示兩列；同樣地，"
+    },
+    {
+      "start": 423.36,
+      "end": 433.31,
+      "en": "We also have the CDK Max Rose Directive, so we are going to pass in here the maximum number of rows that we want to show to the user.",
+      "zh": "還有 cdkAutosizeMaxRows，可以傳入要顯示的最大列數。"
+    },
+    {
+      "start": 433.32,
+      "end": 443.43,
+      "en": "In this case, let's say, for example, five rows, if we now try these out, we are going to notice that our forum here has a maximum of five rows.",
+      "zh": "例如最多五列，測試後就會看到這個欄位最多顯示五列。"
+    },
+    {
+      "start": 443.64,
+      "end": 447.57,
+      "en": "And if the user wants to see the rest, the user will have to scroll down.",
+      "zh": "如果使用者想看其他內容，就必須往下捲動。"
+    },
+    {
+      "start": 447.69,
+      "end": 458.82,
+      "en": "So as we can see, this is a very convenient way of limiting the height of the text area without having to use planes Here says, even though that is always an option if necessary.",
+      "zh": "所以這是不寫一般 CSS 也能限制文字區域高度的便利方式，當然必要時仍然可以使用 CSS。"
+    },
+    {
+      "start": 459,
+      "end": 464.46,
+      "en": "So with this, we have covered the most useful features of the angular material text area.",
+      "zh": "到這裡，我們介紹完 Angular Material 文字區域最實用的功能。"
+    },
+    {
+      "start": 464.76,
+      "end": 471.3,
+      "en": "Let's not talk about some other very commonly used components, such as, for example, angular material",
+      "zh": "接下來談談其他常用元件，例如 Angular Material"
+    },
+    {
+      "start": 471.3,
+      "end": 478.44,
+      "en": "tooltips uses useful for or highlight certain information in our form controls or in other parts of our form.",
+      "zh": "工具提示，可以醒目說明表單控制項或表單其他部分的資訊。"
+    },
+    {
+      "start": 478.86,
+      "end": 483.18,
+      "en": "After that, we are going to move onto angular material data tables.",
+      "zh": "之後就會進入 Angular Material 資料表格。"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30044212",
+  "title": "Writing Responsive CSS for Angular Material Components",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "de38a70456c48624a720f3aae0c4193560ca83acabfe15fd64412b5800dde258",
+  "cues": [
+    {
+      "start": 3.45,
+      "end": 15.39,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to learn another simple technique for doing a responsive design with angular material without having to write our own CIUSSS media queries.",
+      "zh": "各位好，歡迎回來；這一堂學習另一個簡單技巧，不必自行撰寫 CSS 媒體查詢，也能用 Angular Material 製作響應式設計。"
+    },
+    {
+      "start": 15.57,
+      "end": 25.44,
+      "en": "So in our latest lesson, we have learned how to use the Breakpoint Observer service in order to determine if we're in the presence of a screen of a given size.",
+      "zh": "上一堂學會了使用 BreakpointObserver，判斷畫面是否為某種尺寸。"
+    },
+    {
+      "start": 25.59,
+      "end": 34.62,
+      "en": "And based on that, we are changing here some member variables of our component that will then affect the look and feel of the screen.",
+      "zh": "再據此修改元件成員變數，影響畫面的外觀。"
+    },
+    {
+      "start": 34.68,
+      "end": 37.05,
+      "en": "But we would like to take this a step further.",
+      "zh": "不過我們希望更進一步。"
+    },
+    {
+      "start": 37.23,
+      "end": 43.68,
+      "en": "We would like, for example, to add or remove here to this material, agree the least container as",
+      "zh": "例如替 mat-grid-list 容器加入或移除"
+    },
+    {
+      "start": 43.68,
+      "end": 50.31,
+      "en": "CIUSSS glass that is only present if we are on the phone in portrait mode.",
+      "zh": "某個 CSS 類別，而且只有手機直向時才出現。"
+    },
+    {
+      "start": 50.31,
+      "end": 60.48,
+      "en": "So that is our most restrictive format, that particular format, we would like to add some styles that make our screen look a little bit better.",
+      "zh": "這是限制最多的格式，因此希望用一些樣式改善畫面。"
+    },
+    {
+      "start": 60.69,
+      "end": 68.94,
+      "en": "We would like to remove margins and by adding and use the most out of our screen in portrait mode on the mobile device.",
+      "zh": "移除邊距和內距，盡量利用手機直向的畫面空間。"
+    },
+    {
+      "start": 69.06,
+      "end": 77.22,
+      "en": "So in order to do this, we are going to need to have here to this matte green list element S6's glass",
+      "zh": "要做到這點，就必須根據目前畫面格式，"
+    },
+    {
+      "start": 77.4,
+      "end": 82.01,
+      "en": "conditionally, depending if we add on the presence of a given screen.",
+      "zh": "有條件地替 mat-grid-list 加上 CSS 類別。"
+    },
+    {
+      "start": 82.02,
+      "end": 83.91,
+      "en": "So how are we going to do this?",
+      "zh": "要如何實作？"
+    },
+    {
+      "start": 84.03,
+      "end": 92.27000000000001,
+      "en": "We are going to start by adding here to our component, a new member variable that we are going to call hence portrait.",
+      "zh": "先在元件新增成員變數，叫 handsetPortrait。"
+    },
+    {
+      "start": 92.58,
+      "end": 97.59,
+      "en": "So this is going to be a boolean that we are going to initialize with the value falls.",
+      "zh": "這是一個布林值，初始化為 false。"
+    },
+    {
+      "start": 97.83,
+      "end": 103.32,
+      "en": "So by default, we are going to consider that we are not on the handset in portrait mode.",
+      "zh": "預設先當作目前不是手機直向模式。"
+    },
+    {
+      "start": 103.44,
+      "end": 111.45,
+      "en": "Let's no feeling this value here correctly, depending on the value returned here by our breakpoint observable.",
+      "zh": "接著根據中斷點 Observable 回傳的值，正確填入它。"
+    },
+    {
+      "start": 111.57,
+      "end": 120.06,
+      "en": "Let's define here the default value of the handset portrait in case that no match occurs here for our screen size.",
+      "zh": "先設定沒有任何中斷點符合時，handsetPortrait 的預設值。"
+    },
+    {
+      "start": 120.09,
+      "end": 122.97,
+      "en": "So by default, this is going to be set to false.",
+      "zh": "預設設成 false。"
+    },
+    {
+      "start": 123.24,
+      "end": 131.73,
+      "en": "But if by some reason we do detect the presence of the handset portrait screen format, then and only",
+      "zh": "只有偵測到手機直向格式時，"
+    },
+    {
+      "start": 131.73,
+      "end": 135.39,
+      "en": "then we want to set this member variable to true.",
+      "zh": "才將這個成員變數設成 true。"
+    },
+    {
+      "start": 135.57,
+      "end": 145.29,
+      "en": "So now we have here a Boolean that is going to indicate if we are on the given screen size, we can use this in order to style our component.",
+      "zh": "現在就有一個布林值表示是否為該尺寸，可以用來設定元件樣式。"
+    },
+    {
+      "start": 145.47,
+      "end": 154.14,
+      "en": "So we want to be adding here to our container energy class directive and we are going to use energy",
+      "zh": "在容器加入 ngClass 指令，使用它"
+    },
+    {
+      "start": 154.15,
+      "end": 160.8,
+      "en": "glass in order to add or remove as CIUSSS class here to our container element.",
+      "zh": "替容器元素加入或移除 CSS 類別。"
+    },
+    {
+      "start": 161.22,
+      "end": 168.93,
+      "en": "The CIUSSS class that we want to add or remove is going to be called hence, said Dash Portrait.",
+      "zh": "要控制的類別叫 handset-portrait。"
+    },
+    {
+      "start": 169.26,
+      "end": 176.73,
+      "en": "So this is the closest class that we want to be able to add or remove, depending on the value of the headset port.",
+      "zh": "這就是要依據 handsetPortrait"
+    },
+    {
+      "start": 176.73,
+      "end": 178.95,
+      "en": "Create Boolean member variable.",
+      "zh": "布林成員變數，加入或移除的 CSS 類別。"
+    },
+    {
+      "start": 179.31,
+      "end": 188.46,
+      "en": "So now if this member variable is true this year, this class is going to get added here to maturity, at least if it's false, it's going to be removed.",
+      "zh": "當變數為 true，類別就會加到 mat-grid-list；為 false，就會移除。"
+    },
+    {
+      "start": 188.55,
+      "end": 198.45,
+      "en": "We can use the presence of the CIUSSS class to adhere some styles to our component that modify its look and feel depending on the type of screen.",
+      "zh": "透過這個 CSS 類別，就能依畫面格式套用樣式，改變元件外觀。"
+    },
+    {
+      "start": 198.72,
+      "end": 206.73,
+      "en": "So let me give you a quick example of some of the styles that we can write using this headset port create CSIS class.",
+      "zh": "快速舉例，看看能透過 handset-portrait 類別撰寫哪些樣式。"
+    },
+    {
+      "start": 207.03,
+      "end": 211.38,
+      "en": "I'm going to paste the styles in and we're going to review them together.",
+      "zh": "我先貼上，再一起檢查。"
+    },
+    {
+      "start": 211.59,
+      "end": 215.4,
+      "en": "So we have here a couple of styles that we are applying to our component.",
+      "zh": "這裡有幾個要套用到元件的樣式。"
+    },
+    {
+      "start": 215.64,
+      "end": 219.9,
+      "en": "For example, we are applying here some styles to our course card.",
+      "zh": "例如替課程卡片設定樣式。"
+    },
+    {
+      "start": 220.02,
+      "end": 229.07999999999998,
+      "en": "We are making the width of the card to 100 percent so that it fully occupies the width of the mobile phone in portrait mode.",
+      "zh": "將寬度設成 100%，占滿手機直向畫面的寬度。"
+    },
+    {
+      "start": 229.29,
+      "end": 239.02,
+      "en": "We are removing here the margins, and we are also removing the piling of our card, not the vertical padding, but horizontal padding.",
+      "zh": "移除外距，也移除卡片的水平內距，而不是垂直內距。"
+    },
+    {
+      "start": 239.04,
+      "end": 240.54,
+      "en": "We are setting it to zero.",
+      "zh": "將水平內距設為 0。"
+    },
+    {
+      "start": 240.69,
+      "end": 250.89,
+      "en": "We are also making sure that the phone Neal here of our card occupies the full width of the screen and we are removing the margins.",
+      "zh": "也確保卡片縮圖占滿螢幕寬度，並移除外距。"
+    },
+    {
+      "start": 251.37,
+      "end": 258.03,
+      "en": "Finally, we are also adapting here the padding of the long description here of our course.",
+      "zh": "最後也調整課程完整描述的內距。"
+    },
+    {
+      "start": 258.24,
+      "end": 264.08,
+      "en": "According to the screen size, let's then have a look at what the stylus looks like in practice.",
+      "zh": "這些都會根據螢幕尺寸套用；看看實際效果。"
+    },
+    {
+      "start": 264.09,
+      "end": 270.96,
+      "en": "So if I switch here to the larger window, I have here the application running on a phone in portrait mode.",
+      "zh": "切換到較大視窗，應用程式目前是手機直向模式。"
+    },
+    {
+      "start": 271.23,
+      "end": 276.72,
+      "en": "So as we can see, the candidates occupy here the full width of the screen as expected.",
+      "zh": "可以看到，卡片如預期占滿畫面寬度。"
+    },
+    {
+      "start": 276.93,
+      "end": 284.6,
+      "en": "Also, the image occupies the full width, so our styles are getting applied here to our screen.",
+      "zh": "圖片也占滿寬度，所以樣式已經套用到畫面。"
+    },
+    {
+      "start": 284.61,
+      "end": 291.96,
+      "en": "As expected, if we shake here, the thesis here of the mat read the least contain that element we can",
+      "zh": "檢查 mat-grid-list 容器的 CSS，"
+    },
+    {
+      "start": 291.96,
+      "end": 299.07,
+      "en": "see here the handset portrait CIUSSS class that is modifying the behavior of our component.",
+      "zh": "就會看到 handset-portrait 類別，它會改變元件行為，"
+    },
+    {
+      "start": 299.38,
+      "end": 299.58,
+      "en": "The.",
+      "zh": "也就是"
+    },
+    {
+      "start": 299.83,
+      "end": 301.63,
+      "en": "Ending on the screen size.",
+      "zh": "根據螢幕尺寸調整。"
+    },
+    {
+      "start": 301.78,
+      "end": 310.36,
+      "en": "So as we can see, our component now looks great in all four formats and everything is working correctly as expected.",
+      "zh": "現在元件在四種格式下都很好看，一切正常運作。"
+    },
+    {
+      "start": 310.6,
+      "end": 315.33,
+      "en": "This now concludes our section unresponsive design with angular material.",
+      "zh": "這樣就完成 Angular Material 響應式設計這一部分的說明。"
+    },
+    {
+      "start": 315.34,
+      "end": 324.94,
+      "en": "As we can see, it's extremely simple to make our components responsive without having to maintain our own CIUSSS media queries.",
+      "zh": "可以看到，不必維護自己的 CSS 媒體查詢，也能很容易讓元件具有響應式行為。"
+    },
+    {
+      "start": 325.12,
+      "end": 336.85,
+      "en": "In our next listen where we talk about one final technique for making angular material applications responsive, we're going to talk about how to make angular material dialogs responsive.",
+      "zh": "下一堂還會介紹最後一個技巧，也就是讓 Angular Material 對話框支援響應式設計。"
+    },
+    {
+      "start": 336.94,
+      "end": 340.65999999999997,
+      "en": "How to make this work in screens of all sizes.",
+      "zh": "讓它能在各種畫面尺寸正常運作。"
+    },
+    {
+      "start": 340.87,
+      "end": 343.57,
+      "en": "This is coming right up in our next listen.",
+      "zh": "下一堂就會介紹。"
+    }
+  ]
+}

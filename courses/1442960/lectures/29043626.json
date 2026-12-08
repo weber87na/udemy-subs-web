@@ -1,0 +1,481 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29043626",
+  "title": "Angular Material Data Table - Loading Data From the Backend",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b72bb5caeb3d0ffe968090f97e33a6a9894776a0e295753ffceab7d7a2a371c8",
+  "cues": [
+    {
+      "start": 3.96,
+      "end": 6.03,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.39,
+      "end": 12.63,
+      "en": "This new lesson, we're going to continue the implementation of our complete exemple for an angular material data table.",
+      "zh": "這一堂繼續實作完整的 Angular Material 資料表格範例。"
+    },
+    {
+      "start": 12.87,
+      "end": 20.46,
+      "en": "So if you remember in our latest lesson we have implemented here our initial data table with three columns displayed.",
+      "zh": "上一堂已經實作了顯示三個欄位的初版表格。"
+    },
+    {
+      "start": 20.73,
+      "end": 27.16,
+      "en": "But if you remember, these data was coming here from these hard coded lessons member variable.",
+      "zh": "不過，資料來自寫死內容的 lessons 成員變數。"
+    },
+    {
+      "start": 27.18,
+      "end": 35.01,
+      "en": "So what we want to do in this lesson is to bring this data from our back end and pass it on to the data table.",
+      "zh": "這一堂要從後端取得資料，再交給資料表格。"
+    },
+    {
+      "start": 35.13,
+      "end": 40.59,
+      "en": "So let's refactor here our course component to use our courses back in service.",
+      "zh": "先重構 Course 元件，使用課程的後端服務。"
+    },
+    {
+      "start": 40.8,
+      "end": 43.02,
+      "en": "Let's have a quick look at this service first.",
+      "zh": "先快速看看這個服務。"
+    },
+    {
+      "start": 43.23,
+      "end": 53.79,
+      "en": "So this is a very simple, angular, tip based service that we can use to query our small rest backend that we usually have running here on the second terminal.",
+      "zh": "這是簡單的 Angular HTTP 服務，用來查詢小型 REST 後端，後端通常執行在第二個終端機。"
+    },
+    {
+      "start": 53.97,
+      "end": 60.84,
+      "en": "And using this service, we can call methods such as file course by the etc. And for the particular",
+      "zh": "可以透過它呼叫 findCourseById 等方法；至於"
+    },
+    {
+      "start": 60.84,
+      "end": 66.15,
+      "en": "case of the course screen, we are going to be using here the Find Lessons method.",
+      "zh": "課程畫面，會使用 findLessons 方法。"
+    },
+    {
+      "start": 66.39,
+      "end": 75.09,
+      "en": "So this allows us to find a page of lessons of a given size for a given course, which is exactly what we want.",
+      "zh": "它能取得某門課程指定大小的一頁單元，正好符合需求。"
+    },
+    {
+      "start": 75.09,
+      "end": 80.82,
+      "en": "We want to be able to display the multiple lessons of a course and we want to do so in a designated way.",
+      "zh": "我們希望顯示課程中的多個單元，並以分頁方式呈現。"
+    },
+    {
+      "start": 81,
+      "end": 87.03,
+      "en": "Let's then go back here to our course component and see how we're going to use this service.",
+      "zh": "回到 Course 元件，看看如何使用這個服務。"
+    },
+    {
+      "start": 87.33,
+      "end": 98.25999999999999,
+      "en": "The first thing that we want to do when our component starts up is too low with the first page of data because we are going to be lowering data from multiple parts of our component.",
+      "zh": "元件啟動時，首先要載入第一頁資料；由於元件中多個地方都會載入資料，"
+    },
+    {
+      "start": 98.28,
+      "end": 102.99000000000001,
+      "en": "Let's put the logic to lowered the first data page in a separate effort.",
+      "zh": "就把載入第一頁資料的邏輯放到獨立方法。"
+    },
+    {
+      "start": 103.22999999999999,
+      "end": 106.81,
+      "en": "So we're going to call this method lower with lessons page.",
+      "zh": "這個方法叫 loadLessonsPage。"
+    },
+    {
+      "start": 106.83,
+      "end": 115.05,
+      "en": "This is going to load with the current page selected by the paginated, and we're going to initialize these to zero in our first implementation.",
+      "zh": "它會載入分頁器目前選取的頁面，初版先使用頁面索引 0。"
+    },
+    {
+      "start": 115.2,
+      "end": 124.38,
+      "en": "So let's create here our new method lower the lessons page, and this method is going to be using the courses service.",
+      "zh": "建立 loadLessonsPage 方法，並在裡面使用 Courses 服務。"
+    },
+    {
+      "start": 124.74,
+      "end": 127.92,
+      "en": "Let's then go here our courses service.",
+      "zh": "接著呼叫 coursesService 的"
+    },
+    {
+      "start": 128.19,
+      "end": 130.14,
+      "en": "Find lessons Mefford.",
+      "zh": "findLessons 方法。"
+    },
+    {
+      "start": 130.41,
+      "end": 133.39,
+      "en": "To this method, we need to provide several parameters.",
+      "zh": "這個方法需要幾個參數。"
+    },
+    {
+      "start": 133.39,
+      "end": 137.97,
+      "en": "So the first parameter is the course for which we want to find lessons.",
+      "zh": "第一個是要查詢單元的課程。"
+    },
+    {
+      "start": 138.21,
+      "end": 146.7,
+      "en": "So we're going to grab this here from the course member variable and then we need to provide a couple of other important parameters.",
+      "zh": "從 course 成員變數取得，接著提供其他重要參數。"
+    },
+    {
+      "start": 146.85,
+      "end": 150.36,
+      "en": "Later on, we're going to see how to change the sort order dynamically.",
+      "zh": "稍後會介紹如何動態變更排序順序。"
+    },
+    {
+      "start": 150.36,
+      "end": 160.62,
+      "en": "But right now, to start and low with just the first page, I'm going to hurt code here, the ascending sort or that let's lower a page of data.",
+      "zh": "目前只載入第一頁，所以先將遞增排序寫死。"
+    },
+    {
+      "start": 160.92000000000002,
+      "end": 167.22,
+      "en": "Let's say that we want to lower just the first page for now, and let's pass on the page size.",
+      "zh": "先載入第一頁，再傳入每頁大小。"
+    },
+    {
+      "start": 167.37,
+      "end": 173.25,
+      "en": "Let's load small pages, for this example, so that we don't have a lot of data on the screen.",
+      "zh": "這個範例使用小一點的頁面，避免畫面上資料太多。"
+    },
+    {
+      "start": 173.43,
+      "end": 182.22,
+      "en": "In the prediction application, you would want to use typically 10 to 15 rows in your data table as usual with and then you a step based service.",
+      "zh": "正式應用程式通常會在表格中顯示 10 到 15 列；和一般 Angular HTTP 服務一樣，"
+    },
+    {
+      "start": 182.22,
+      "end": 187.02,
+      "en": "When we call here, find lessons, we don't trigger the HDP request itself.",
+      "zh": "呼叫 findLessons 時，並不會直接觸發 HTTP 請求。"
+    },
+    {
+      "start": 187.29,
+      "end": 190.65,
+      "en": "Instead, we are going to get back in the observable.",
+      "zh": "它會先回傳 Observable。"
+    },
+    {
+      "start": 190.8,
+      "end": 195.68,
+      "en": "We need to subscribe to this observable here that we get back from find lessons.",
+      "zh": "必須訂閱 findLessons 回傳的 Observable。"
+    },
+    {
+      "start": 195.69,
+      "end": 200.43,
+      "en": "Otherwise nothing will happen and the HDP request will not get triggered.",
+      "zh": "否則什麼事都不會發生，也不會觸發 HTTP 請求。"
+    },
+    {
+      "start": 200.67000000000002,
+      "end": 208.53,
+      "en": "So let's go ahead and let's subscribe to these observable and let's see what else do we need here in our observable, Shane?",
+      "zh": "先訂閱這個 Observable，再看看這條 Observable 鏈還需要什麼。"
+    },
+    {
+      "start": 208.95,
+      "end": 217.41,
+      "en": "So the first thing that we need is to somehow grab the lessons that we get from the mark and assign them here to our lessons member variable.",
+      "zh": "首先要取得後端回傳的單元，並指定給 lessons 成員變數。"
+    },
+    {
+      "start": 217.56,
+      "end": 223.76,
+      "en": "So I'm going to go here and I'm going to remove the value that we have used to initialize this member variable.",
+      "zh": "我先刪除之前用來初始化這個成員變數的值。"
+    },
+    {
+      "start": 223.95,
+      "end": 229.14,
+      "en": "And I'm just going to declare this as being of type less array.",
+      "zh": "只宣告它是 Lesson 陣列型別。"
+    },
+    {
+      "start": 229.47,
+      "end": 235.65,
+      "en": "And the lesson is just the model class that we can find here in our model folded.",
+      "zh": "Lesson 是 model 資料夾中的模型類別。"
+    },
+    {
+      "start": 235.86,
+      "end": 242.97,
+      "en": "As we can see, this has a unique identifier as usual and a couple of fields that we're going to be displaying in our table.",
+      "zh": "和往常一樣，它有唯一識別碼，以及表格要顯示的幾個欄位。"
+    },
+    {
+      "start": 243.12,
+      "end": 248.97,
+      "en": "Let's then take the value emitted here by find lessons and assign it to this member variable.",
+      "zh": "接著將 findLessons 發出的值指定給這個成員變數。"
+    },
+    {
+      "start": 249.18,
+      "end": 253.59,
+      "en": "And this is clearly a side effect of the observable Shane.",
+      "zh": "這顯然是 Observable 鏈中的副作用。"
+    },
+    {
+      "start": 253.8,
+      "end": 258.18,
+      "en": "So we are going to be using here the DApp side effect operator.",
+      "zh": "因此使用處理副作用的 tap 運算子。"
+    },
+    {
+      "start": 258.33,
+      "end": 261.08,
+      "en": "So we get back here, a list of lessons.",
+      "zh": "這裡會取得單元清單。"
+    },
+    {
+      "start": 261.09,
+      "end": 266.22,
+      "en": "So let's go ahead and let's assign this here to the lessons member variable.",
+      "zh": "將它指定給 lessons 成員變數。"
+    },
+    {
+      "start": 266.37,
+      "end": 272.31,
+      "en": "Let's also initialize here the lessons member variable to the empty array just in case.",
+      "zh": "為了保險，也把 lessons 的初始值設成空陣列。"
+    },
+    {
+      "start": 272.52,
+      "end": 274.59000000000003,
+      "en": "Now let's take care of the case.",
+      "zh": "接著處理"
+    },
+    {
+      "start": 274.59000000000003,
+      "end": 280.5,
+      "en": "When something goes wrong with this HDP request, let's have here some error handling logic.",
+      "zh": "HTTP 請求失敗的情況，加入錯誤處理邏輯。"
+    },
+    {
+      "start": 280.65,
+      "end": 286.11,
+      "en": "So we are going to be catching the error using the Erick's GC catch error operator.",
+      "zh": "使用 RxJS 的 catchError 運算子攔截錯誤。"
+    },
+    {
+      "start": 286.38,
+      "end": 292.62,
+      "en": "We are going to receive here the error that was frozen, and now we need here some error handling logic.",
+      "zh": "這裡會收到拋出的錯誤，接著需要處理它。"
+    },
+    {
+      "start": 292.89,
+      "end": 297.65999999999997,
+      "en": "So the first thing that we are going to be doing is to look out the error to the console.",
+      "zh": "首先把錯誤記錄到主控台。"
+    },
+    {
+      "start": 297.92,
+      "end": 299.90999999999997,
+      "en": "Let's hear a descriptive message.",
+      "zh": "加上一段描述訊息。"
+    },
+    {
+      "start": 299.98,
+      "end": 302.71,
+      "en": "This error, although lessons, for example.",
+      "zh": "例如 Error loading lessons。"
+    },
+    {
+      "start": 302.83,
+      "end": 306.37,
+      "en": "And let's pass on here the error object itself.",
+      "zh": "再把錯誤物件本身傳進去。"
+    },
+    {
+      "start": 306.7,
+      "end": 309.52,
+      "en": "We need to somehow display a message to the user.",
+      "zh": "也需要向使用者顯示訊息。"
+    },
+    {
+      "start": 309.7,
+      "end": 315.19,
+      "en": "So in this simplified example, let's use a plain JavaScript alert box.",
+      "zh": "在這個簡化範例中，使用一般 JavaScript alert 視窗。"
+    },
+    {
+      "start": 315.52,
+      "end": 322.39,
+      "en": "Normally, we would want to display here some sort of plausible error messages panel here in our application.",
+      "zh": "通常會在應用程式裡顯示某種可以關閉的錯誤訊息面板。"
+    },
+    {
+      "start": 322.51,
+      "end": 327.73,
+      "en": "But for the purposes of this example, the alert box will be OK.",
+      "zh": "但為了示範，alert 視窗已經足夠。"
+    },
+    {
+      "start": 327.97,
+      "end": 335.98,
+      "en": "So let's pass in here the same message that we have added here to the console so that the user knows what is going on.",
+      "zh": "傳入與主控台相同的訊息，讓使用者知道發生什麼事。"
+    },
+    {
+      "start": 336.22,
+      "end": 343,
+      "en": "And now we need to provide here as the output of the catch error operated a replacement observable that",
+      "zh": "接著必須替 catchError 提供一個替代 Observable 作為輸出，"
+    },
+    {
+      "start": 343,
+      "end": 348.87,
+      "en": "is going to replace the observable that just failed here in the external area.",
+      "zh": "用來取代這條 Observable 鏈中剛剛失敗的"
+    },
+    {
+      "start": 349.14,
+      "end": 357.48,
+      "en": "Yes, Shane, we could create here a replacement observable that would emit the empty value, for example,",
+      "zh": "Observable；例如可以建立會發出空值的替代 Observable，"
+    },
+    {
+      "start": 357.49,
+      "end": 361.39,
+      "en": "that would work, but we can also choose to refer all the error.",
+      "zh": "這也可行，但也可以選擇重新拋出錯誤。"
+    },
+    {
+      "start": 361.48,
+      "end": 362.95,
+      "en": "Let's do that instead.",
+      "zh": "這裡採用後者。"
+    },
+    {
+      "start": 362.98,
+      "end": 369.76,
+      "en": "So I'm going to return here and observable that is going to throw the exact same error.",
+      "zh": "回傳一個會拋出完全相同錯誤的 Observable。"
+    },
+    {
+      "start": 370,
+      "end": 373.15,
+      "en": "And then it's going to end its lifecycle.",
+      "zh": "接著它就會結束生命週期。"
+    },
+    {
+      "start": 373.36,
+      "end": 379.65,
+      "en": "So essentially, we are referring the error error up the observable chain.",
+      "zh": "也就是把錯誤沿著 Observable 鏈重新往上拋。"
+    },
+    {
+      "start": 379.66,
+      "end": 383.86,
+      "en": "And with this, we have low with our initial data here from the backend.",
+      "zh": "到這裡，就完成從後端載入初始資料的邏輯。"
+    },
+    {
+      "start": 384.1,
+      "end": 387.61,
+      "en": "So let's now try this out to see these in action.",
+      "zh": "現在來實際測試。"
+    },
+    {
+      "start": 387.61,
+      "end": 390.22,
+      "en": "Make sure that you are running your tool terminal.",
+      "zh": "記得啟動兩個終端機。"
+    },
+    {
+      "start": 390.22,
+      "end": 397.76,
+      "en": "So in one of them, you should have the angular clia and on the second terminal, you should have your back in server running as usual.",
+      "zh": "其中一個執行 Angular CLI，另一個照常執行後端伺服器。"
+    },
+    {
+      "start": 397.78,
+      "end": 399.87,
+      "en": "Let's then switch here to a larger window.",
+      "zh": "切換到較大的視窗。"
+    },
+    {
+      "start": 399.88,
+      "end": 401.94,
+      "en": "We have here our running application.",
+      "zh": "這裡是執行中的應用程式。"
+    },
+    {
+      "start": 401.95,
+      "end": 404.38,
+      "en": "Let's click on the first course.",
+      "zh": "點擊第一門課程。"
+    },
+    {
+      "start": 404.62,
+      "end": 413.05,
+      "en": "So notice that initially we have here an empty table, and now we can see here that we have loaded the first page of data from our backend.",
+      "zh": "注意一開始表格是空的，接著就能看到後端載入的第一頁資料。"
+    },
+    {
+      "start": 413.35,
+      "end": 416.11,
+      "en": "So so far, everything is working as expected.",
+      "zh": "目前一切符合預期。"
+    },
+    {
+      "start": 416.32,
+      "end": 420.07,
+      "en": "Now we are going to take this example and we are going to further develop it.",
+      "zh": "接下來會繼續擴充這個範例。"
+    },
+    {
+      "start": 420.25,
+      "end": 426.7,
+      "en": "We're going to start by showing here a lower the indicator to the user while the data is still loading from the back end.",
+      "zh": "先在後端資料仍在載入時，向使用者顯示載入指示器。"
+    },
+    {
+      "start": 427,
+      "end": 437.35,
+      "en": "And after that, we are going to be adding here sorting and pagination logic to our data table, which are very commonly used features from this initial set of features.",
+      "zh": "然後加入資料表格常見的排序與分頁邏輯；完成這些初始功能後，"
+    },
+    {
+      "start": 437.35,
+      "end": 441.61,
+      "en": "We are going to then explore some more advanced use cases of our data table.",
+      "zh": "再探索更進階的資料表格使用情境。"
+    }
+  ]
+}

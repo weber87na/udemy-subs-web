@@ -1,0 +1,523 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19239992",
+  "title": "coffee mug",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3c73f01da9ad5994ba6cf94a3b950256a1948a17f4daaed830137f377b28e619",
+  "cues": [
+    {
+      "start": 0.36,
+      "end": 1.32,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.32,
+      "end": 3.57,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.63,
+      "end": 15.52,
+      "en": "In this lesson we are going to create this nice coffee mug illustration using of course only HMO and CSX and we will learn how to use the box shadow property in creating this illustration.",
+      "zh": "這一堂當然只用 HTML 和 CSS，製作漂亮的咖啡杯插畫，並學習使用 box-shadow。"
+    },
+    {
+      "start": 15.54,
+      "end": 23.26,
+      "en": "So if you take a look at it you can see it's just a brown circle here surrounded by another lighter",
+      "zh": "仔細看，這裡是一個棕色圓形，周圍有另一個較淺的"
+    },
+    {
+      "start": 23.26,
+      "end": 31.29,
+      "en": "brown circle then surrounded by a darker one and that makes up the coffee part inside the mug.",
+      "zh": "棕色圓形，外面再包著深色圓形，構成杯中的咖啡。"
+    },
+    {
+      "start": 31.46,
+      "end": 38.24,
+      "en": "Then this coffee inside the mug is surrounded by two yellow circles that create the mug shape a dark",
+      "zh": "咖啡周圍有兩個黃色圓形，形成杯身，先是深"
+    },
+    {
+      "start": 38.24,
+      "end": 48.15,
+      "en": "yellow circle then a lighter yellow one we will learn how to create all of these circles using the box shadow property.",
+      "zh": "黃色，再是淺黃色；我們會用 box-shadow 製作所有這些圓形。"
+    },
+    {
+      "start": 48.3,
+      "end": 53.85,
+      "en": "Then we have the hand of the mug which will be created using the before pseudo element.",
+      "zh": "另外還有杯把，使用 ::before 偽元素製作。"
+    },
+    {
+      "start": 53.85,
+      "end": 54.99,
+      "en": "This will be a fun lesson.",
+      "zh": "這會是有趣的一堂。"
+    },
+    {
+      "start": 54.99,
+      "end": 58.22,
+      "en": "So let's go to our H team now to start creating it.",
+      "zh": "到 HTML 開始製作。"
+    },
+    {
+      "start": 58.29,
+      "end": 68.36,
+      "en": "I will add it div and give it a glass of coffee mug then I will go to my C Ss to start styling this",
+      "zh": "加入 div，類別設為 coffee-mug，再到 CSS 替這個"
+    },
+    {
+      "start": 68.38,
+      "end": 82.99,
+      "en": "Div I will target it here and add position relative width one hundred and fifty pixels height one hundred",
+      "zh": "div 設定樣式；選取它，加入 position: relative，width: 150px，height: 150"
+    },
+    {
+      "start": 83,
+      "end": 93.53,
+      "en": "and fifty pixels background color this brown color and border radius 50 percent",
+      "zh": "px，背景使用這個棕色，border-radius: 50%。"
+    },
+    {
+      "start": 96.34,
+      "end": 107.97999999999999,
+      "en": "so here you can see this is the core inner circle that will be surrounded by the other circles Oh right we said that all other surrounding circles will be created using the box shadow property.",
+      "zh": "這就是最內層的圓形，其他圓形會包在外面；剛才提過，周圍所有圓形都會使用 box-shadow。"
+    },
+    {
+      "start": 108.22,
+      "end": 110.44,
+      "en": "So how are we going to do that.",
+      "zh": "要怎麼做？"
+    },
+    {
+      "start": 110.44,
+      "end": 115.55,
+      "en": "Well let's just add the code of the first circle then explain how it works.",
+      "zh": "先加入第一個圓形的程式碼，再解釋原理。"
+    },
+    {
+      "start": 115.66,
+      "end": 131.32,
+      "en": "I will go here and add box shadow 0 0 0 10 pixels and read so here we can see we have a red circle surrounding",
+      "zh": "加入 box-shadow: 0 0 0 10px red，可以看到棕色圓形外面，多了一圈紅"
+    },
+    {
+      "start": 131.32,
+      "end": 132.35,
+      "en": "the brown one.",
+      "zh": "色。"
+    },
+    {
+      "start": 132.7,
+      "end": 139.88,
+      "en": "So let's go to our code and see why that was the result the box shadow property accepts five values",
+      "zh": "回到程式碼，看看為什麼會得到這個結果；這裡的 box-shadow 接受五個值。"
+    },
+    {
+      "start": 140.24,
+      "end": 149.57,
+      "en": "the first value is the horizontal distance between the element and its shadow we set it to zero because we don't want any horizontal distance between them.",
+      "zh": "第一個是元素與陰影的水平距離；設成 0，是因為不希望有水平位移。"
+    },
+    {
+      "start": 149.6,
+      "end": 158.69,
+      "en": "So for example if I go here and add 10 pixels instead of zero you can see the red circle is now shifted",
+      "zh": "例如改成 10px，就會看到紅色圓形"
+    },
+    {
+      "start": 158.69,
+      "end": 161.86,
+      "en": "to the right by 10 pixels cool.",
+      "zh": "向右移動 10px。"
+    },
+    {
+      "start": 161.94,
+      "end": 165.81,
+      "en": "The second value is the vertical distance between the element and the shadow.",
+      "zh": "第二個是元素與陰影的垂直距離。"
+    },
+    {
+      "start": 166.11,
+      "end": 168.42000000000002,
+      "en": "So I will change it here to ten pixels",
+      "zh": "改成 10px，"
+    },
+    {
+      "start": 171.63,
+      "end": 174.62,
+      "en": "and you can see it move 10 pixels towards the bottom.",
+      "zh": "就會看到它往下移動 10px。"
+    },
+    {
+      "start": 175.2,
+      "end": 179.15,
+      "en": "Then the third value is how blurry the shadow should be.",
+      "zh": "第三個是陰影的模糊程度。"
+    },
+    {
+      "start": 179.16,
+      "end": 184.33,
+      "en": "So because I said it to zero here it's very sharp and not blurry at all.",
+      "zh": "這裡設為 0，所以邊緣非常清晰，完全不模糊。"
+    },
+    {
+      "start": 184.5,
+      "end": 186.38,
+      "en": "But let's say I want it to be blurry.",
+      "zh": "但如果希望模糊，"
+    },
+    {
+      "start": 186.48,
+      "end": 193.63,
+      "en": "I can change it to 10 pixels and now you can see the circle is blurry.",
+      "zh": "可以改成 10px，就會看到圓形變模糊。"
+    },
+    {
+      "start": 193.67,
+      "end": 201.12,
+      "en": "Finally the fourth value is the density of the shadow or over what distance the shadow will be distributed.",
+      "zh": "第四個是陰影的擴張範圍，講師也稱為陰影密度。"
+    },
+    {
+      "start": 201.17000000000002,
+      "end": 203.93,
+      "en": "So its density now is 10 pixels.",
+      "zh": "目前這個範圍是 10px。"
+    },
+    {
+      "start": 203.93,
+      "end": 210.57,
+      "en": "Let's say I want it to be distributed over a larger distance let's say 40 pixels.",
+      "zh": "假設希望擴張到更大距離，例如 40px，"
+    },
+    {
+      "start": 210.8,
+      "end": 215.57999999999998,
+      "en": "You can see it's now more dense and is distributed over a larger distance.",
+      "zh": "可以看到陰影更厚，分布範圍也更大。"
+    },
+    {
+      "start": 215.57999999999998,
+      "end": 219.05,
+      "en": "Now right now let's go back and reset all of this.",
+      "zh": "好，現在恢復原本設定。"
+    },
+    {
+      "start": 219.07,
+      "end": 224.62,
+      "en": "I will make the horizontal distance zero and the vertical zero as well.",
+      "zh": "水平距離設成 0，垂直距離也設成 0。"
+    },
+    {
+      "start": 225.39,
+      "end": 229.86,
+      "en": "I don't want it to be blurry so I will set this to zero as well.",
+      "zh": "不希望模糊，所以模糊值也設成 0。"
+    },
+    {
+      "start": 229.86,
+      "end": 241.83,
+      "en": "And I want the surrounding circle to be just 10 pixels and I will change this red color to the lighter brown one and here you can see the surrounding circle looks the way we want.",
+      "zh": "外圍這圈只要 10px，再將紅色換成較淺的棕色，就得到想要的樣子。"
+    },
+    {
+      "start": 242.47,
+      "end": 250.6,
+      "en": "Now after understanding the box shadow property I will pause the video and the other values that make the other surrounding circles.",
+      "zh": "理解 box-shadow 後，我暫停影片，加入形成其他圓形的陰影值。"
+    },
+    {
+      "start": 250.6,
+      "end": 252.73,
+      "en": "And then we will explain each one of them.",
+      "zh": "接著逐一解釋。"
+    },
+    {
+      "start": 253.69,
+      "end": 261.28,
+      "en": "So you can see that when you want to add another value for the box shadow to your element you just add commas between each one.",
+      "zh": "如果要替元素加上多組 box-shadow，只要用逗號分隔各組值。"
+    },
+    {
+      "start": 261.28,
+      "end": 268.57,
+      "en": "So here you can see I've added several box shadows and they gave us this shape which is exactly what we're going for.",
+      "zh": "這裡加了好幾組陰影，正好形成我們要的形狀。"
+    },
+    {
+      "start": 268.57,
+      "end": 274.31,
+      "en": "So the second box shadow here is this surrounding darker brown circle.",
+      "zh": "第二組陰影，就是外圍的深棕色圓形。"
+    },
+    {
+      "start": 274.36,
+      "end": 281.96,
+      "en": "You can see I just changed the density of the shadow to 25 pixels and also change the color to darker brown.",
+      "zh": "只要將擴張值改成 25px，顏色改成深棕色。"
+    },
+    {
+      "start": 282.32,
+      "end": 285.69,
+      "en": "The next shadow is the inner yellow circle.",
+      "zh": "下一組陰影是裡面的黃色圓形。"
+    },
+    {
+      "start": 285.79,
+      "end": 296.77,
+      "en": "Again I just change the density to 42 pixels and the color to this dark yellow and also did the same for the next shadow which represents the outer yellow circle.",
+      "zh": "同樣把擴張值改成 42px，顏色用深黃色；外面的黃色圓形也類似。"
+    },
+    {
+      "start": 296.77,
+      "end": 300.94,
+      "en": "I said it's density to sixty five pixels and it's color to this lighter color.",
+      "zh": "將擴張值設為 65px，顏色用較淺的黃色。"
+    },
+    {
+      "start": 301.75,
+      "end": 308.07,
+      "en": "And those are the shadows that represent these other circles outside the mug that look like someone spilled some coffee.",
+      "zh": "接下來這幾組陰影，代表杯子外面的其他圓形，看起來像灑出的咖啡。"
+    },
+    {
+      "start": 308.11,
+      "end": 311.2,
+      "en": "So let's take a look at them one by one and explain them.",
+      "zh": "逐一看看並解釋。"
+    },
+    {
+      "start": 311.2,
+      "end": 318.15,
+      "en": "I will go here in this box shadow property and I will change the color to red just so we can see where this circle is located.",
+      "zh": "先把這組 box-shadow 的顏色改成紅色，方便看出圓形在哪裡。"
+    },
+    {
+      "start": 319.23,
+      "end": 323.31,
+      "en": "And you can see it's this circle that sits underneath the mug.",
+      "zh": "可以看到，就是杯子下方這個圓形。"
+    },
+    {
+      "start": 323.31,
+      "end": 327.33,
+      "en": "So how is it located in this position and why does it look like this.",
+      "zh": "它為什麼會在這個位置，又為什麼是這個樣子？"
+    },
+    {
+      "start": 327.33,
+      "end": 330.57,
+      "en": "Well let's go back and see the values that it has.",
+      "zh": "回去看看它的值。"
+    },
+    {
+      "start": 330.57,
+      "end": 334.97,
+      "en": "You can see the first value which is the horizontal distance is zero.",
+      "zh": "第一個是水平距離，設為 0。"
+    },
+    {
+      "start": 334.98,
+      "end": 338,
+      "en": "So it won't move to the right or to the left.",
+      "zh": "所以不會往左或往右移。"
+    },
+    {
+      "start": 338.1,
+      "end": 341.25,
+      "en": "And this is true because it moved downward.",
+      "zh": "確實如此，因為它是往下移。"
+    },
+    {
+      "start": 341.46,
+      "end": 346.17,
+      "en": "Then the second value which is the vertical distance is one hundred and twenty pixels.",
+      "zh": "第二個是垂直距離，值為 120px。"
+    },
+    {
+      "start": 346.17,
+      "end": 351.88,
+      "en": "So you can see the circle is moved by 120 pixels vertically downward.",
+      "zh": "所以圓形垂直向下移動了 120px。"
+    },
+    {
+      "start": 351.9,
+      "end": 354.72,
+      "en": "Then the third value is how blurry it will be.",
+      "zh": "第三個是模糊程度。"
+    },
+    {
+      "start": 354.78,
+      "end": 358.62,
+      "en": "And because we don't want it to be blurry it's set to zero.",
+      "zh": "因為不希望模糊，設為 0。"
+    },
+    {
+      "start": 358.62,
+      "end": 365.33,
+      "en": "And finally the fourth value is over what distance should it be distributed or the density of the shadow.",
+      "zh": "最後第四個是擴張距離，也就是講師稱為陰影密度的值。"
+    },
+    {
+      "start": 365.4,
+      "end": 372.66,
+      "en": "And because it's smaller than the original circle we set this value to minus 25 pixels understand if",
+      "zh": "因為這個圓形比原本小，所以設成 -25px；如果"
+    },
+    {
+      "start": 372.66,
+      "end": 378.27,
+      "en": "we set this value to zero the size of this shadow circle will be identical to the original circle which",
+      "zh": "設為 0，陰影圓形就會和原本的元素"
+    },
+    {
+      "start": 378.27,
+      "end": 385.5,
+      "en": "is our element but this minus 25 pixel value will make the shadows smaller and in the previous shadows",
+      "zh": "一樣大，但 -25px 會讓陰影縮小；前面幾組陰影"
+    },
+    {
+      "start": 385.53,
+      "end": 392.64,
+      "en": "this value was always positive because the shadows were always bigger than our original element actually they were surrounding it.",
+      "zh": "這個值都是正數，因為它們比原本的元素更大，實際上包在元素周圍。"
+    },
+    {
+      "start": 393.54,
+      "end": 400.7,
+      "en": "And finally the last value is the color and we will change it back to our brown color cool.",
+      "zh": "最後一個值是顏色，將它改回棕色，很好。"
+    },
+    {
+      "start": 400.76,
+      "end": 409.61,
+      "en": "Now after understanding the box shadow property I want you to do the same for other box shadow values that created those coffee drops.",
+      "zh": "理解 box-shadow 後，希望你也用相同方式，研究製作其他咖啡滴的陰影值。"
+    },
+    {
+      "start": 409.61,
+      "end": 413.24,
+      "en": "I want you to change the color to see which one is which.",
+      "zh": "先修改顏色，辨認各組陰影對應哪一個圓形。"
+    },
+    {
+      "start": 413.24,
+      "end": 420.16,
+      "en": "Then look at the values to try to figure out why they look like this and why they are located in their position.",
+      "zh": "再查看數值，試著理解為什麼是這個樣子，以及為什麼位於那個位置。"
+    },
+    {
+      "start": 420.3,
+      "end": 423.13,
+      "en": "All right now let's move to the hand of the mug.",
+      "zh": "好，接著製作杯把。"
+    },
+    {
+      "start": 423.17,
+      "end": 425.84,
+      "en": "We will create it using the before pseudo element.",
+      "zh": "使用 ::before 偽元素。"
+    },
+    {
+      "start": 425.9,
+      "end": 438.09,
+      "en": "So I will go right here and say coffee mug colon before and inside that I will add content empty strings",
+      "zh": "加入 .coffee-mug::before，content 設為空字串，"
+    },
+    {
+      "start": 439.16,
+      "end": 441.6,
+      "en": "position absolute",
+      "zh": "position: absolute，"
+    },
+    {
+      "start": 444.79,
+      "end": 446.08,
+      "en": "75 pixels",
+      "zh": "這裡的尺寸設為 75px，"
+    },
+    {
+      "start": 449.68,
+      "end": 456.22,
+      "en": "60 pixels background color this yellow color",
+      "zh": "另一個尺寸為 60px，background-color 使用這種黃色。"
+    },
+    {
+      "start": 459.22,
+      "end": 468.3,
+      "en": "and here you can see we have this yellow background sitting on the top left corner of our div remember our div is the inner Brown circle.",
+      "zh": "現在有一塊黃色背景，位於 div 左上角；記得原本的 div 是裡面的棕色圓形。"
+    },
+    {
+      "start": 468.3,
+      "end": 468.9,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 469.06,
+      "end": 471.44,
+      "en": "Let's now position it in the right position.",
+      "zh": "接著移到正確位置。"
+    },
+    {
+      "start": 471.49,
+      "end": 484.2,
+      "en": "I will go back and add top eighty five pixels and right seventy five pixels then we want to have some",
+      "zh": "回去加入 top: 85px、right: 75px，再讓它周圍有一些"
+    },
+    {
+      "start": 484.2,
+      "end": 485.34,
+      "en": "borders around it.",
+      "zh": "圓角。"
+    },
+    {
+      "start": 485.43,
+      "end": 491.55,
+      "en": "So I will add border radius five pixels.",
+      "zh": "加入 border-radius: 5px。"
+    },
+    {
+      "start": 491.62,
+      "end": 499.15,
+      "en": "Now you can see it sitting in this new position but it just needs to be rotated so that it will be attached to the mug body.",
+      "zh": "現在它已經在新位置，只差旋轉，讓它連接杯身。"
+    },
+    {
+      "start": 499.18,
+      "end": 501.58,
+      "en": "Let's go back really quick and do that.",
+      "zh": "快速回去處理。"
+    },
+    {
+      "start": 501.58,
+      "end": 511.29,
+      "en": "I will go right here and add transform rotate forty five degrees and just like that you can see it's",
+      "zh": "加入 transform: rotate(45deg)，就會看到它"
+    },
+    {
+      "start": 511.29,
+      "end": 517.05,
+      "en": "now attached to the mug body and looking exactly the way we want and here it is everybody we have just",
+      "zh": "接到杯身，外觀符合預期；各位，我們已經"
+    },
+    {
+      "start": 517.05,
+      "end": 523.32,
+      "en": "finished this coffee mug illustration it looks nice and we made it using only HDMI L and C.",
+      "zh": "完成咖啡杯插畫，看起來很好，而且只用了 HTML 和 CSS。"
+    }
+  ]
+}

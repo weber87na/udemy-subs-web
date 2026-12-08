@@ -1,0 +1,469 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28863636",
+  "title": "Angular Material Date Picker - Highlighting a Calendar Date",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "271663571bda66a84eb82a43e8be6185a8add56e2d518e9189884e2b1735bb5e",
+  "cues": [
+    {
+      "start": 4.17,
+      "end": 6.27,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.51,
+      "end": 12.31,
+      "en": "In these new lesson, we're going to learn a more advanced use case of the angular material date back here.",
+      "zh": "這一堂學習 Angular Material 日期選擇器更進階的用法。"
+    },
+    {
+      "start": 12.81,
+      "end": 20.49,
+      "en": "So going here to an example in the life page, what we want to do is to take an existing picture and",
+      "zh": "看看示範頁面，我們想使用現有的日期選擇器，"
+    },
+    {
+      "start": 20.49,
+      "end": 24.93,
+      "en": "we want to be able to highlight certain dates here on the calendar.",
+      "zh": "並在日曆中醒目標示某些日期。"
+    },
+    {
+      "start": 25.2,
+      "end": 26.82,
+      "en": "So how do we do that?",
+      "zh": "該怎麼做？"
+    },
+    {
+      "start": 27.21,
+      "end": 34.32,
+      "en": "To implement these, we need to somehow find a way to add a specific CIUSSS class to a given date in the calendar.",
+      "zh": "需要找到一個方法，將特定 CSS 類別加到日曆中的某個日期上。"
+    },
+    {
+      "start": 34.56,
+      "end": 44.37,
+      "en": "For example, let's say that we would like to implement the rule that says that each first day of the month should be marked as a background read Mark.",
+      "zh": "例如我們希望每個月的第一天都以紅色背景標示。"
+    },
+    {
+      "start": 44.61,
+      "end": 48.75,
+      "en": "So this number here should have red background.",
+      "zh": "也就是這個數字要有紅色背景。"
+    },
+    {
+      "start": 48.84,
+      "end": 49.83,
+      "en": "How do we do that?",
+      "zh": "要如何實作？"
+    },
+    {
+      "start": 50.1,
+      "end": 59.55,
+      "en": "We need to somehow revive a function to the calendar that is going to be used to calculate which CIUSSS glasses are applied to each calendar.",
+      "zh": "需要替日曆提供一個函式，用來計算每個日期應套用哪些 CSS 類別。"
+    },
+    {
+      "start": 59.55,
+      "end": 66.12,
+      "en": "So let's then implement this function and pass it to the date picker switching here to our workspace.",
+      "zh": "回到工作區，實作這個函式，再把它傳給日期選擇器。"
+    },
+    {
+      "start": 66.27,
+      "end": 71.94,
+      "en": "The first thing that we're going to do is here in our form, where the date picker is being used.",
+      "zh": "首先在使用日期選擇器的表單這裡，"
+    },
+    {
+      "start": 71.94,
+      "end": 75.63,
+      "en": "We are going to be adding here SPSS class this year.",
+      "zh": "加入一個 CSS 類別。"
+    },
+    {
+      "start": 75.69,
+      "end": 80.67,
+      "en": "This class is going to be the one that is going to be used to highlight even calendars still.",
+      "zh": "這個類別會用來醒目標示日曆中的儲存格。"
+    },
+    {
+      "start": 80.78999999999999,
+      "end": 83.92,
+      "en": "So I'm going to paste in here a little bit of success.",
+      "zh": "我貼上一小段 CSS。"
+    },
+    {
+      "start": 83.94,
+      "end": 91.92,
+      "en": "It's the highlight date CAC class that simply adds a background with color red to the calendar date.",
+      "zh": "highlight-date 類別只是替日曆日期加上紅色背景。"
+    },
+    {
+      "start": 92.18,
+      "end": 99.66,
+      "en": "Now, going back here to our component, let's see how can we pass here to our date picker a function?",
+      "zh": "回到元件，看看如何把函式傳給日期選擇器。"
+    },
+    {
+      "start": 99.84,
+      "end": 103.11,
+      "en": "So this is the component where the speaker is being used.",
+      "zh": "這就是使用日期選擇器的元件。"
+    },
+    {
+      "start": 103.32,
+      "end": 110.67,
+      "en": "The speaker is being used also for controlling the value of these released at the property of a reactive",
+      "zh": "日期選擇器也會控制回應式表單中 releasedAt 屬性的值。"
+    },
+    {
+      "start": 110.67,
+      "end": 115.37,
+      "en": "forum to control which the asset classes are applied to which date sells.",
+      "zh": "要控制哪些日期儲存格套用哪些 CSS 類別，"
+    },
+    {
+      "start": 115.38,
+      "end": 117.75,
+      "en": "We are going to be defining here a new function.",
+      "zh": "我們會定義一個新函式。"
+    },
+    {
+      "start": 117.96000000000001,
+      "end": 126.18,
+      "en": "Let's simply call to this function date class and this function is going to be of type matched calendar selfless function.",
+      "zh": "就叫 dateClass，型別是 MatCalendarCellClassFunction。"
+    },
+    {
+      "start": 126.24,
+      "end": 131.67,
+      "en": "This type here takes one parameter, which is the value contained by the calendar.",
+      "zh": "這個型別接受一個型別參數，也就是日曆中包含的值的型別。"
+    },
+    {
+      "start": 131.91,
+      "end": 135.07,
+      "en": "In this case, it's a plain JavaScript date.",
+      "zh": "這裡使用一般的 JavaScript Date。"
+    },
+    {
+      "start": 135.09,
+      "end": 138.87,
+      "en": "So we are not using any four party library like moments.",
+      "zh": "所以沒有使用 Moment 這類第三方函式庫。"
+    },
+    {
+      "start": 138.87,
+      "end": 141.48,
+      "en": "We are using native JavaScript dates.",
+      "zh": "而是使用 JavaScript 原生日期。"
+    },
+    {
+      "start": 141.69,
+      "end": 144.15,
+      "en": "Let's then go ahead and define our function.",
+      "zh": "接著定義這個函式。"
+    },
+    {
+      "start": 144.27,
+      "end": 150.93,
+      "en": "We're going to start by defining here the function body, and we are going to specify here the arguments.",
+      "zh": "先定義函式本體，並指定引數。"
+    },
+    {
+      "start": 151.17000000000002,
+      "end": 157.82999999999998,
+      "en": "The first argument is going to be the date of the cell to which we are calculating a list of the asset classes.",
+      "zh": "第一個引數是目前要計算 CSS 類別的儲存格日期。"
+    },
+    {
+      "start": 158.07,
+      "end": 160.82999999999998,
+      "en": "And here we are going to be passing on the view.",
+      "zh": "另一個引數是 view。"
+    },
+    {
+      "start": 160.92000000000002,
+      "end": 164.25,
+      "en": "So the view could be the month view of the calendar.",
+      "zh": "view 可以是日曆的月份檢視，"
+    },
+    {
+      "start": 164.25,
+      "end": 172.89,
+      "en": "It could be the year view of the calendar, etc. As you know, the angular material date picker has several different views available.",
+      "zh": "也可能是年份檢視等等；Angular Material 日期選擇器提供多種檢視。"
+    },
+    {
+      "start": 173.04,
+      "end": 178.77,
+      "en": "This function is expected to return a list of the asset classes under the form of a string.",
+      "zh": "這個函式應以字串形式回傳 CSS 類別清單。"
+    },
+    {
+      "start": 178.92000000000002,
+      "end": 187.2,
+      "en": "So let's go ahead and let's define that list by starting by grabbing here the date that we are calculating these two.",
+      "zh": "先取得目前正在計算的日期，準備建立這份清單。"
+    },
+    {
+      "start": 187.41,
+      "end": 192.57,
+      "en": "So this function is going to be called for every single cell of a given view.",
+      "zh": "這個函式會對目前檢視中的每一個儲存格呼叫。"
+    },
+    {
+      "start": 192.63,
+      "end": 198.63,
+      "en": "So if you are in a monthly view, this is going to get called for every single day of the month.",
+      "zh": "如果目前是月份檢視，就會對該月的每一天呼叫。"
+    },
+    {
+      "start": 198.84,
+      "end": 204.74,
+      "en": "Let's then grab here the cell data by using here the get date method.",
+      "zh": "使用 getDate 方法取得儲存格對應的日期數字。"
+    },
+    {
+      "start": 205.14,
+      "end": 209.13,
+      "en": "Now, all we have to do is to verify in which view we are.",
+      "zh": "接著只需要確認目前是哪一種檢視。"
+    },
+    {
+      "start": 209.37,
+      "end": 216.09,
+      "en": "So only if we are on the monthly view, then we are going to be adding here some custom cases.",
+      "zh": "只有在月份檢視中，才會加入自訂 CSS。"
+    },
+    {
+      "start": 216.21,
+      "end": 226.29,
+      "en": "Let's implement that simple example rule where we said that if we are on the first day of the month, so this date value here needs to be equal to one.",
+      "zh": "來實作剛才的簡單規則：如果是當月第一天，也就是 date 等於 1。"
+    },
+    {
+      "start": 226.5,
+      "end": 230.76,
+      "en": "So if this is the case, then we are going to be returning here.",
+      "zh": "符合時就回傳"
+    },
+    {
+      "start": 231.05,
+      "end": 234.87,
+      "en": "These asset class that we have created highlight date.",
+      "zh": "剛建立的 highlight-date CSS 類別。"
+    },
+    {
+      "start": 234.99,
+      "end": 238.07999999999998,
+      "en": "So let's apply this here to this string.",
+      "zh": "把這個類別名稱放進字串。"
+    },
+    {
+      "start": 238.17000000000002,
+      "end": 245.22,
+      "en": "On the other hand, if we are not on the first day of the month, then we are going to leave these as the empty string.",
+      "zh": "如果不是當月第一天，就使用空字串。"
+    },
+    {
+      "start": 245.31,
+      "end": 252.66,
+      "en": "So we are returning here, a string that could contain one or more asset classes separated by a space.",
+      "zh": "所以回傳的是字串，可以包含一個或多個以空白分隔的 CSS 類別。"
+    },
+    {
+      "start": 252.9,
+      "end": 256.65,
+      "en": "We could add here a second CSC class if we need to.",
+      "zh": "需要時也可以加上第二個 CSS 類別。"
+    },
+    {
+      "start": 256.92,
+      "end": 261.39,
+      "en": "But in our case, we really only want to pass in the highlight date.",
+      "zh": "不過這裡只要傳回 highlight-date。"
+    },
+    {
+      "start": 261.75,
+      "end": 267.99,
+      "en": "So the last thing that we need to do is to return here, the value when we are not on the monthly view.",
+      "zh": "最後還要處理目前不是月份檢視的情況。"
+    },
+    {
+      "start": 268.02,
+      "end": 275.01,
+      "en": "Let's simply return here the empty string, meaning that no custom asset glass is going to be applied to that cell.",
+      "zh": "直接回傳空字串，代表不替該儲存格套用任何自訂 CSS 類別。"
+    },
+    {
+      "start": 275.22,
+      "end": 278.42,
+      "en": "And with this, our cell class function is implemented.",
+      "zh": "這樣儲存格類別函式就完成了。"
+    },
+    {
+      "start": 278.43,
+      "end": 282.42,
+      "en": "So now all we have to do is to link it here to our date picker.",
+      "zh": "接著只要把它連到日期選擇器。"
+    },
+    {
+      "start": 282.6,
+      "end": 286.46,
+      "en": "We can do so here on the material date picker directive.",
+      "zh": "可以在 Material 日期選擇器指令上設定。"
+    },
+    {
+      "start": 286.47,
+      "end": 292.53,
+      "en": "We have here several properties available and one of them has the name date glass.",
+      "zh": "它有好幾個屬性，其中一個叫 dateClass。"
+    },
+    {
+      "start": 292.74,
+      "end": 297.42,
+      "en": "And to it, we are going to pass on our data class property of the same name.",
+      "zh": "把同名的 dateClass 屬性傳給它。"
+    },
+    {
+      "start": 297.57,
+      "end": 299.07,
+      "en": "We don't call the function.",
+      "zh": "我們不是呼叫這個函式。"
+    },
+    {
+      "start": 299.07,
+      "end": 299.76,
+      "en": "We simply.",
+      "zh": "而只是"
+    },
+    {
+      "start": 300.02,
+      "end": 308.02,
+      "en": "Seen here the functional reference, and with this, everything should be working correctly, but actually there is a small cats.",
+      "zh": "傳入函式參考；照理說這樣就能正常運作，但其實有個小地方要注意。"
+    },
+    {
+      "start": 308.04,
+      "end": 313.95,
+      "en": "And to understand that, let's switch here to the running application with our changes already applied.",
+      "zh": "為了理解這點，切換到已套用變更的應用程式。"
+    },
+    {
+      "start": 314.19,
+      "end": 321.75,
+      "en": "So if we open here the calendar, you might be a bit surprised to see that the first day of the month is not highlighted in red.",
+      "zh": "開啟日曆，你可能會意外發現，當月第一天沒有紅色背景。"
+    },
+    {
+      "start": 321.96,
+      "end": 331.91,
+      "en": "However, if we suspected we are going to notice that indeed applied here to this t the tag we have here the highlight date see assess glass.",
+      "zh": "不過使用檢查工具就會看到，這個 td 標籤的確加上了 highlight-date CSS 類別。"
+    },
+    {
+      "start": 331.92,
+      "end": 335.46,
+      "en": "You can see it here as I'm highlighting it with the mouse.",
+      "zh": "可以看到我用滑鼠標示的地方。"
+    },
+    {
+      "start": 335.73,
+      "end": 341.44,
+      "en": "So this class is being correctly applied to the cell, but the style is not getting displayed.",
+      "zh": "所以類別已經正確套到儲存格，只是樣式沒有顯示。"
+    },
+    {
+      "start": 341.64,
+      "end": 350.46,
+      "en": "And this is because this style that we have added here in our code has been added to the success of the step one component.",
+      "zh": "這是因為剛才的樣式是加在第一步元件的 CSS 裡。"
+    },
+    {
+      "start": 350.67,
+      "end": 361.74,
+      "en": "So any excess that we have here, as usual, is going to be applied only to the elements of this template and nothing more and excess that we add on.",
+      "zh": "和往常一樣，這裡的 CSS 只會套用到這個範本中的元素；寫在"
+    },
+    {
+      "start": 361.74,
+      "end": 365.82,
+      "en": "This file will not get applied to the elements of the date picker.",
+      "zh": "這個檔案中的 CSS 不會套用到日期選擇器的元素。"
+    },
+    {
+      "start": 366.03,
+      "end": 372.69,
+      "en": "So if we want to apply some cases that gets applied globally to the piece and is not specific to a given",
+      "zh": "如果希望 CSS 全域套用到頁面，而不是只屬於某個"
+    },
+    {
+      "start": 372.69,
+      "end": 378.63,
+      "en": "component template, then we cannot have it here in this step one component file.",
+      "zh": "元件範本，就不能把它放在第一步元件的樣式檔。"
+    },
+    {
+      "start": 378.87,
+      "end": 386.52,
+      "en": "Instead, we can add it globally here at the level of the application using, for example, the sterols gutsiest class.",
+      "zh": "可以改加在應用程式全域層級，例如 styles.css。"
+    },
+    {
+      "start": 386.67,
+      "end": 394.95,
+      "en": "Now, for simplicity, I'm just going to add here the highlight date glass, but you would typically add these on the separate file.",
+      "zh": "為了簡單起見，我直接加入 highlight-date 類別，但通常應該放在獨立檔案。"
+    },
+    {
+      "start": 395.22,
+      "end": 403.14,
+      "en": "So now this year is going to behave like Stendel normalcy assessed that you could add in an external style sheet, for example.",
+      "zh": "現在它的行為就像一般 CSS，例如放在外部樣式表裡的樣式。"
+    },
+    {
+      "start": 403.26,
+      "end": 409.35,
+      "en": "And this is going to get applied to every element of the page that has the highlighted glass associated.",
+      "zh": "會套用到頁面上所有具有 highlight-date 類別的元素。"
+    },
+    {
+      "start": 409.5,
+      "end": 420.78,
+      "en": "So if we now try these out, we are going to see that when we open here, the calendar, we're going to see that our style is getting applied only to the first day of the month as expected.",
+      "zh": "再測試一次，打開日曆，就會看到樣式如預期只套用在每個月的第一天。"
+    },
+    {
+      "start": 420.99,
+      "end": 431.64,
+      "en": "As you can see, this is a very nice feature of the calendar that can allow you to highlight certain dates of the calendar, such as, for example, to see that the meeting has been booked in a certain",
+      "zh": "這是很實用的日曆功能，可以醒目標示特定日期，例如顯示某"
+    },
+    {
+      "start": 431.64,
+      "end": 436.69,
+      "en": "day to highlight bank holidays, etc. This has many use cases.",
+      "zh": "天已安排會議，或標示國定假日等等，用途很多。"
+    },
+    {
+      "start": 436.83,
+      "end": 440.8,
+      "en": "Let's now continue to explore the angular material component suite.",
+      "zh": "接著繼續探索 Angular Material 元件。"
+    },
+    {
+      "start": 440.82,
+      "end": 449.46,
+      "en": "We are next going to be talking about things such as, for example, checkboxes, text areas, tooltips, data tables and much more.",
+      "zh": "後面還會介紹核取方塊、文字區域、工具提示、資料表格，以及更多內容。"
+    }
+  ]
+}

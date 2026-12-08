@@ -1,0 +1,73 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322312",
+  "title": "Module Summary",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7e1d809e31fc5e2db197744fe87df17eacf02dd4decaab6ca12eda13482a4343",
+  "cues": [
+    {
+      "start": 1.43,
+      "end": 12.62,
+      "en": "In this part, we've learned a lot about that theory behind the Observables. We've familiarized ourselves with the concept of a stream where the data can come at various points of time and we react to the",
+      "zh": "這部分學了許多 Observable 背後的理論，也熟悉串流概念：資料可能在不同時間點抵達，我們逐一回應"
+    },
+    {
+      "start": 12.62,
+      "end": 14.37,
+      "en": "items one at a time.",
+      "zh": "每個項目。"
+    },
+    {
+      "start": 15.11,
+      "end": 24.52,
+      "en": "We've learned how to create a new Observable, how to make it work by subscribing to it and how to cancel the Subscription if we are no longer interested in the receiving of the data.",
+      "zh": "學會如何建立 Observable、透過訂閱讓它運作，以及不再想接收資料時如何取消訂閱。"
+    },
+    {
+      "start": 25.34,
+      "end": 29.79,
+      "en": "We saw how to react to the notifications by providing an Observer object.",
+      "zh": "也看到如何提供 Observer 物件，回應通知。"
+    },
+    {
+      "start": 30.35,
+      "end": 37.29,
+      "en": "We've learned that each Subscription is a separate execution of the code inside of the Observable. Then,",
+      "zh": "學到每個訂閱都會獨立執行 Observable 裡的程式碼。接著，"
+    },
+    {
+      "start": 37.52,
+      "end": 45.11,
+      "en": "we've used the marbled diagrams to present the notifications during the Subscription's lifetime. And finally,",
+      "zh": "使用彈珠圖呈現訂閱生命週期中的通知。最後，"
+    },
+    {
+      "start": 45.26,
+      "end": 52.04,
+      "en": "we saw what kinds of notifications can be emitted by the Observable and what is the purpose of each one of them.",
+      "zh": "認識 Observable 能發出的通知類型，以及各自的用途。"
+    },
+    {
+      "start": 53.26,
+      "end": 55.63,
+      "en": "Now we have the tools to start going.",
+      "zh": "現在已經有了開始實作的工具。"
+    },
+    {
+      "start": 55.83,
+      "end": 61.13,
+      "en": "So this is a perfect time to practice all this knowledge and do a lot of life coding.",
+      "zh": "因此，正是練習這些知識、進行大量即時程式實作的好時機。"
+    },
+    {
+      "start": 61.63,
+      "end": 63.37,
+      "en": "See you in the next section.",
+      "zh": "下一章見。"
+    }
+  ]
+}

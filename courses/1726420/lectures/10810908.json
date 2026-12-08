@@ -1,0 +1,529 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10810908",
+  "title": "The Catch and Rethrow RxJs Error Handling Strategy and the finalize Operator",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ecc0255772389e443c71377ec4e0638e3dc2306bf19bdcadd752f0309dc7e7a6",
+  "cues": [
+    {
+      "start": 4.18,
+      "end": 6.07,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.07,
+      "end": 12.37,
+      "en": "In this lesson, we are going to cover a couple of commonly used error handling strategies for Rxjs.",
+      "zh": "這堂課要介紹幾種 RxJS 常用的錯誤處理策略。"
+    },
+    {
+      "start": 12.4,
+      "end": 21.01,
+      "en": "We're going to cover the catch and rethrow error handling strategy, and we're going to see how to perform cleanup operations that are done.",
+      "zh": "我們會介紹攔截後重新拋出的策略，以及如何執行清理操作，"
+    },
+    {
+      "start": 21.01,
+      "end": 26.59,
+      "en": "Whether the observable fails or completes first, we are going to improve here a bit.",
+      "zh": "不論 Observable 失敗還是完成都會執行。首先，稍微改善"
+    },
+    {
+      "start": 26.59,
+      "end": 29.41,
+      "en": "The definition of our Http observable.",
+      "zh": "HTTP Observable 的定義。"
+    },
+    {
+      "start": 29.41,
+      "end": 35.26,
+      "en": "Right now, if we jump into create Http observable, you can see that although we are supporting here",
+      "zh": "進入 createHttpObservable，可以看到，雖然已經支援"
+    },
+    {
+      "start": 35.26,
+      "end": 45.13,
+      "en": "cancellation, our error handling logic is not as good as it could be and this is due to the behavior of the fetch API.",
+      "zh": "取消，但錯誤處理邏輯還不夠完善，這與 fetch API 的行為有關。"
+    },
+    {
+      "start": 45.22,
+      "end": 48.31,
+      "en": "So the fetch API is going to call here.",
+      "zh": "fetch API 會呼叫"
+    },
+    {
+      "start": 48.31,
+      "end": 55.57,
+      "en": "The backend is going to return us here a response and we have here a catch error block in case something fails.",
+      "zh": "後端，取得回應；這裡也有 catch 錯誤處理區塊，在失敗時執行。"
+    },
+    {
+      "start": 55.57,
+      "end": 63.05,
+      "en": "But the problem here is that this catch error block is only going to be triggered in case of a fatal error.",
+      "zh": "但問題是，這個 catch 區塊只會在發生致命錯誤時觸發。"
+    },
+    {
+      "start": 63.05,
+      "end": 72.02,
+      "en": "This means in case of a network failure or in case of a DNS error, something that the browser cannot recover from.",
+      "zh": "也就是網路失敗或 DNS 錯誤等瀏覽器無法自行復原的情況。"
+    },
+    {
+      "start": 72.02,
+      "end": 78.14,
+      "en": "However, there are other situations, such as, for example, this case here, when we are returning",
+      "zh": "不過還有其他情況，例如這裡傳回"
+    },
+    {
+      "start": 78.17,
+      "end": 85.46000000000001,
+      "en": "500 internal server error from the client that we would also like to use to error out our observable.",
+      "zh": "500 Internal Server Error，我們也希望讓 Observable 以錯誤結束。"
+    },
+    {
+      "start": 85.47,
+      "end": 92.33,
+      "en": "So we are going to error out our observable, not only in the case of fatal errors, but we are also",
+      "zh": "因此，不只發生致命錯誤時要讓 Observable 出錯，"
+    },
+    {
+      "start": 92.33,
+      "end": 100.22,
+      "en": "going to error out the observable if the Http response was correctly returned from the server, but it's an error response.",
+      "zh": "即使伺服器正常傳回 HTTP 回應，只要是錯誤回應，也要讓它出錯。"
+    },
+    {
+      "start": 100.22,
+      "end": 107.87,
+      "en": "So in order to check, in which case we are, we are going to be using here the okay flag from the response object.",
+      "zh": "要判斷是哪一種情況，會用到 response 物件的 ok 旗標。"
+    },
+    {
+      "start": 107.87,
+      "end": 114.14,
+      "en": "So we are going to consider that the response is successful if this flag is set to true.",
+      "zh": "如果旗標是 true，就將回應視為成功。"
+    },
+    {
+      "start": 114.14,
+      "end": 117.41,
+      "en": "And in that case we are going to return the Json payload.",
+      "zh": "這時傳回 JSON 資料。"
+    },
+    {
+      "start": 117.41,
+      "end": 124.97,
+      "en": "Otherwise, if the response is not correct, then we are going to error out here our observable, we",
+      "zh": "否則，如果回應不正確，就讓 Observable 以錯誤結束。我們"
+    },
+    {
+      "start": 124.97,
+      "end": 132.92,
+      "en": "are going to use the observer and we are going to call the error method on it and we are going to pass in here an error message.",
+      "zh": "透過 Observer 呼叫 error 方法，傳入錯誤訊息。"
+    },
+    {
+      "start": 132.92,
+      "end": 138.14,
+      "en": "So we are going to say that the request has failed with this particular status code.",
+      "zh": "訊息表示請求失敗，並包含這個特定狀態碼。"
+    },
+    {
+      "start": 138.14,
+      "end": 142.94,
+      "en": "So now we have improved here, the error handling of our Http observable.",
+      "zh": "現在已改善 HTTP Observable 的錯誤處理。"
+    },
+    {
+      "start": 142.94,
+      "end": 149.42000000000002,
+      "en": "Let's now try out a new error handling strategy, which is going to be the catch and throw strategy.",
+      "zh": "接著試另一種錯誤處理策略：攔截後拋出。"
+    },
+    {
+      "start": 149.42000000000002,
+      "end": 157.52,
+      "en": "So instead of returning here a recovery observable, we are going to instead handle the error here locally.",
+      "zh": "這次不傳回復原 Observable，而是在本地處理錯誤。"
+    },
+    {
+      "start": 157.52,
+      "end": 161.36,
+      "en": "In this case, we are going to log the error here to the console.",
+      "zh": "這裡會把錯誤記錄到主控台。"
+    },
+    {
+      "start": 161.36,
+      "end": 167,
+      "en": "We are going to say error occurred and we are going to log the error message that we received.",
+      "zh": "輸出「error occurred」，並記錄收到的錯誤訊息。"
+    },
+    {
+      "start": 167.03,
+      "end": 174.98,
+      "en": "This could have also been a call to a message service that displays here an error message to the user on top of the screen.",
+      "zh": "這裡也可以改成呼叫訊息服務，在畫面上方對使用者顯示錯誤訊息。"
+    },
+    {
+      "start": 174.98,
+      "end": 180.68,
+      "en": "Either way, the error is going to be handled here locally at the level of the catch error.",
+      "zh": "無論如何，都會在 catchError"
+    },
+    {
+      "start": 180.68,
+      "end": 187.28,
+      "en": "Block And now notice that we have here a compilation error, and this is because the catch error operator",
+      "zh": "區塊內的本地處理錯誤。現在注意，這裡有編譯錯誤，因為 catchError 運算子"
+    },
+    {
+      "start": 187.31,
+      "end": 193.76,
+      "en": "needs to have returned here inside this function and observable the recovery observable.",
+      "zh": "要求這個函式傳回 Observable，也就是復原 Observable。"
+    },
+    {
+      "start": 193.76,
+      "end": 201.07999999999998,
+      "en": "In this case, we don't want to write an observable that tries to recover from this error situation.",
+      "zh": "不過這次不想寫一個嘗試從錯誤情況復原的 Observable。"
+    },
+    {
+      "start": 201.07999999999998,
+      "end": 209.66,
+      "en": "Instead of that, we want to create one observable that does not emit any value and instead it immediately",
+      "zh": "我們想改成建立一個不發出任何值，而是立即"
+    },
+    {
+      "start": 209.69,
+      "end": 213.77,
+      "en": "errors out with the exact same error that we caught here.",
+      "zh": "以剛才攔截到的同一個錯誤結束的 Observable。"
+    },
+    {
+      "start": 213.77,
+      "end": 220.76,
+      "en": "So in order to produce such an observable, we have here a utility method called throw error.",
+      "zh": "要產生這種 Observable，可以使用 throwError 這個工具方法。"
+    },
+    {
+      "start": 220.79,
+      "end": 230.15,
+      "en": "This method will create one observable that errors out immediately with this error without ever emitting any value.",
+      "zh": "它會建立立即以該錯誤結束的 Observable，完全不發出任何值。"
+    },
+    {
+      "start": 230.15,
+      "end": 231.68,
+      "en": "Let's see this in action.",
+      "zh": "來看看實際運作。"
+    },
+    {
+      "start": 231.68,
+      "end": 236.84,
+      "en": "We are going to switch here to a different screen and we are going to head over here to the courses screen.",
+      "zh": "切換到另一個畫面，前往課程畫面。"
+    },
+    {
+      "start": 236.84,
+      "end": 241.19,
+      "en": "We can see that immediately we get here a failed request in the network tab.",
+      "zh": "可以看到 Network 分頁裡立即出現失敗的請求。"
+    },
+    {
+      "start": 241.19,
+      "end": 247.43,
+      "en": "And if we have a look at the console, we're going to see that we have here the error that got logged twice to the console.",
+      "zh": "查看主控台，會看到錯誤被記錄了兩次。"
+    },
+    {
+      "start": 247.43,
+      "end": 253.73,
+      "en": "If we click here on this link, we are going to see that this was indeed logged here inside the catch error block.",
+      "zh": "點這個連結，可以確認確實是在 catchError 區塊內記錄的。"
+    },
+    {
+      "start": 253.76,
+      "end": 260.27,
+      "en": "As expected, we can also see that this error was indeed rethrown because if we switch back here to",
+      "zh": "如同預期，也能確認這個錯誤確實被重新拋出，因為回到"
+    },
+    {
+      "start": 260.27,
+      "end": 268.79,
+      "en": "the console, we are going to see that the angular default error handler did indeed catch the exact same message that we logged here.",
+      "zh": "主控台，就會看到 Angular 預設的錯誤處理器，也攔截到了我們剛才記錄的相同訊息。"
+    },
+    {
+      "start": 268.79,
+      "end": 278.51,
+      "en": "We can see that the message is being logged twice here in our catch error and it's also being logged here twice by the angular error handler.",
+      "zh": "可以看到，catchError 記錄兩次，Angular 錯誤處理器也記錄兩次。"
+    },
+    {
+      "start": 278.51,
+      "end": 283.76,
+      "en": "So this shows that the catch and throw strategy is indeed working as expected.",
+      "zh": "這表示攔截後拋出的策略確實如預期運作。"
+    },
+    {
+      "start": 283.76,
+      "end": 286.28,
+      "en": "Let's now talk about cleanup logic.",
+      "zh": "接著談清理邏輯。"
+    },
+    {
+      "start": 286.28,
+      "end": 293.6,
+      "en": "Let's say that, for example, we have here these observable courses that might either fail or it might complete.",
+      "zh": "例如，這裡的 courses Observable 可能失敗，也可能完成。"
+    },
+    {
+      "start": 293.6,
+      "end": 298.61,
+      "en": "And we would like in both cases to do some sort of cleanup operation.",
+      "zh": "我們希望兩種情況下，都執行某種清理操作。"
+    },
+    {
+      "start": 298.61,
+      "end": 300.56,
+      "en": "This could be to close a network connection.",
+      "zh": "例如關閉網路連線、"
+    },
+    {
+      "start": 300.96,
+      "end": 307.8,
+      "en": "Release and memory resource or some other common cleanup operation in Rxjs.",
+      "zh": "釋放記憶體資源，或其他常見清理操作。在 RxJS 裡，"
+    },
+    {
+      "start": 307.83,
+      "end": 313.11,
+      "en": "We can implement that type of cleanup logic by using the finalize operator.",
+      "zh": "可以使用 finalize 運算子實作這類清理邏輯。"
+    },
+    {
+      "start": 313.14,
+      "end": 319.32,
+      "en": "This operator is going to take a function that is going to get invoked in one of two cases.",
+      "zh": "它接受一個函式，會在兩種情況之一被呼叫。"
+    },
+    {
+      "start": 319.35,
+      "end": 327.21,
+      "en": "This function is going to get executed when this observable here completes or when it errors out.",
+      "zh": "這個 Observable 完成，或以錯誤結束時，就會執行該函式。"
+    },
+    {
+      "start": 327.24,
+      "end": 328.41,
+      "en": "Let's try this out.",
+      "zh": "來試試看。"
+    },
+    {
+      "start": 328.41,
+      "end": 334.64,
+      "en": "We are going to add here a logging statement so that we can see that finalize was indeed executed.",
+      "zh": "加入記錄敘述，確認 finalize 確實執行。"
+    },
+    {
+      "start": 334.65,
+      "end": 336.15,
+      "en": "Let's try this out.",
+      "zh": "來測試。"
+    },
+    {
+      "start": 336.18,
+      "end": 341.22,
+      "en": "We are going to switch here to the courses screen and keep an eye here on the console.",
+      "zh": "前往課程畫面，留意主控台。"
+    },
+    {
+      "start": 341.22,
+      "end": 347.07,
+      "en": "So as you can see, we got here a first error that was thrown, finalize was executed.",
+      "zh": "如你所見，先拋出了第一個錯誤，finalize 也執行了。"
+    },
+    {
+      "start": 347.07,
+      "end": 354.84000000000003,
+      "en": "And we can see that because this observable is getting subscribed twice, one in the beginners tab and the other on the advanced tab.",
+      "zh": "因為這個 Observable 被訂閱兩次，一次在初階分頁，另一次在進階分頁，"
+    },
+    {
+      "start": 354.84000000000003,
+      "end": 359.46,
+      "en": "We are going to get here two errors getting executed and we are going to get here.",
+      "zh": "所以會發生兩次錯誤，並且會看到"
+    },
+    {
+      "start": 359.46,
+      "end": 364.11,
+      "en": "The finalize method getting twice executed as expected.",
+      "zh": "finalize 方法如預期執行兩次。"
+    },
+    {
+      "start": 364.12,
+      "end": 369.76,
+      "en": "If this is not the behavior that you are looking for, if you want the error handler to get executed",
+      "zh": "如果這不是你想要的行為，希望錯誤處理器"
+    },
+    {
+      "start": 369.76,
+      "end": 378.52,
+      "en": "only once instead, then what we need to do is to move the catch error, block up the observable chain.",
+      "zh": "只執行一次，就需要將 catchError 區塊往 Observable 鏈的前面移動。"
+    },
+    {
+      "start": 378.52,
+      "end": 386.08,
+      "en": "So instead of doing the catch error here in the output of share replay that we are going to have this",
+      "zh": "不要在 shareReplay 的輸出端處理錯誤，因為這裡會"
+    },
+    {
+      "start": 386.08,
+      "end": 397.84000000000003,
+      "en": "shared between the two subscriptions, we can instead take here the catch error block and move this here immediately after invoking the Http observable.",
+      "zh": "分別供兩個訂閱使用。我們可以把 catchError 移到緊接 HTTP Observable 的位置。"
+    },
+    {
+      "start": 397.84000000000003,
+      "end": 407.08,
+      "en": "So this way the whole observable chain is going to be bypassed and we will not get here to this mapping",
+      "zh": "這樣就會略過後面整條 Observable 鏈，不會進入這個映射"
+    },
+    {
+      "start": 407.08,
+      "end": 411.25,
+      "en": "operation and we will not get here to the share replay.",
+      "zh": "操作，也不會到 shareReplay"
+    },
+    {
+      "start": 411.25,
+      "end": 414.01,
+      "en": "Operator Let's try this new logic.",
+      "zh": "運算子。來測試新邏輯。"
+    },
+    {
+      "start": 414.01,
+      "end": 419.53,
+      "en": "We are going to head over here to the home component and we are going to see that indeed here this time",
+      "zh": "前往 Home 元件，就會看到這次"
+    },
+    {
+      "start": 419.53,
+      "end": 428.7,
+      "en": "around, the error handling block of catch error was only executed once, but we still have here finalize being executed twice.",
+      "zh": "catchError 的錯誤處理區塊只執行一次，但 finalize 仍然執行兩次。"
+    },
+    {
+      "start": 428.71,
+      "end": 435.64,
+      "en": "This is as expected because we got here two subscriptions to this observable here.",
+      "zh": "這符合預期，因為這個 Observable 有兩個訂閱。"
+    },
+    {
+      "start": 435.64,
+      "end": 442.83,
+      "en": "So two times the observable was finished because both subscriptions were terminated.",
+      "zh": "兩個訂閱都結束，因此 Observable 在各自訂閱中都結束一次。"
+    },
+    {
+      "start": 442.84,
+      "end": 454.63,
+      "en": "If we want finals to be handled only once per http request, then we would move the finalize block here and place it before the share replay.",
+      "zh": "如果希望每個 HTTP 請求只處理一次 finalize，就把 finalize 區塊移到這裡，放在 shareReplay"
+    },
+    {
+      "start": 454.63,
+      "end": 461.74,
+      "en": "Operator And this is one thing that is general to the catch error and to the finalize operators.",
+      "zh": "運算子之前。catchError 與 finalize 都有一個共同特性。"
+    },
+    {
+      "start": 461.74,
+      "end": 469.21,
+      "en": "We don't have to apply them only once per observable chain If we have multiple steps in the observable",
+      "zh": "我們不必在整條 Observable 鏈中只使用它們一次。如果鏈中"
+    },
+    {
+      "start": 469.21,
+      "end": 478.42,
+      "en": "chain that might error out, then we might want to apply different error handling strategies at different points in the observable chain.",
+      "zh": "有多個可能出錯的步驟，就可以在不同位置套用不同的錯誤處理策略。"
+    },
+    {
+      "start": 478.42,
+      "end": 487.15,
+      "en": "Maybe some errors can be recovered and we can use the recovery observable or other errors might be unrecoverable.",
+      "zh": "有些錯誤也許能復原，就使用復原 Observable；另一些可能無法復原，"
+    },
+    {
+      "start": 487.15,
+      "end": 491.47,
+      "en": "And then in that case we want to handle them locally and rethrow them.",
+      "zh": "這時就在本地處理後重新拋出。"
+    },
+    {
+      "start": 491.47,
+      "end": 498.25,
+      "en": "So we should apply here the catch error block as close to the source of the error as possible.",
+      "zh": "因此，應該盡可能在接近錯誤來源的位置套用 catchError 區塊。"
+    },
+    {
+      "start": 498.25,
+      "end": 500.5,
+      "en": "Let's now try this new logic.",
+      "zh": "現在測試新邏輯。"
+    },
+    {
+      "start": 500.5,
+      "end": 505,
+      "en": "We are going to head over to the home component and we're going to see that this time around.",
+      "zh": "前往 Home 元件，這次就會看到，"
+    },
+    {
+      "start": 505,
+      "end": 512.95,
+      "en": "Catch error was only invoked once and finalize was only executed once as expected.",
+      "zh": "catchError 只呼叫一次，finalize 也如預期只執行一次。"
+    },
+    {
+      "start": 512.95,
+      "end": 524.02,
+      "en": "This means that even though this observable has two separate subscriptions, one made here by the beginners tab and the other made here by the advanced tab.",
+      "zh": "這表示，即使 Observable 有兩個獨立訂閱，一個來自初階分頁，另一個來自進階分頁，"
+    },
+    {
+      "start": 524.02,
+      "end": 535.03,
+      "en": "Even though there are two subscriptions we are sharing here, the execution of the Http observable between those two subscriptions using share replay.",
+      "zh": "雖然有兩個訂閱，我們仍透過 shareReplay，讓它們共享 HTTP Observable 的執行。"
+    },
+    {
+      "start": 535.06,
+      "end": 542.89,
+      "en": "So that is why we will only have one Http request that is either going to error out or complete.",
+      "zh": "因此，只會有一個 HTTP 請求，它不是以錯誤結束，就是完成。"
+    },
+    {
+      "start": 542.89,
+      "end": 547.84,
+      "en": "And with this we have covered the catch and Refroze strategy and the finalize operator.",
+      "zh": "至此，我們介紹了攔截後重新拋出的策略，以及 finalize 運算子。"
+    },
+    {
+      "start": 547.84,
+      "end": 558.07,
+      "en": "Let's now cover a new error handling strategy, which is going to be we are going to try to retry the Http request if it somehow fails.",
+      "zh": "接著介紹新的錯誤處理策略，也就是 HTTP 請求失敗時，嘗試重試。"
+    }
+  ]
+}

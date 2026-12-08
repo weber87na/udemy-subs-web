@@ -1,0 +1,463 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10886858",
+  "title": "RxJs Throttling vs Debouncing - Understand the Differences",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9518e60e0f835fbd9bcc65750445e44aa89201ab69212878d1137b167734a5d9",
+  "cues": [
+    {
+      "start": 3.82,
+      "end": 6.13,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.16,
+      "end": 10.81,
+      "en": "In this lesson, we are going to talk about throttling in Rxjs.",
+      "zh": "這堂課要談 RxJS 的節流。"
+    },
+    {
+      "start": 10.84,
+      "end": 16.99,
+      "en": "We are going to introduce the throttle function and we are going to introduce the throttle time operator.",
+      "zh": "會介紹 throttle 函式，以及 throttleTime 運算子。"
+    },
+    {
+      "start": 17.02,
+      "end": 26.77,
+      "en": "Let's first talk about the notion of throttling in general and discuss how it compares to Debouncing that we have used here in our typeahead.",
+      "zh": "先談一般的節流概念，再比較它和即時搜尋中使用的防抖有何不同。"
+    },
+    {
+      "start": 26.8,
+      "end": 31.54,
+      "en": "These are two closely related notions that are often mixed up.",
+      "zh": "這兩個概念密切相關，經常被混淆。"
+    },
+    {
+      "start": 31.54,
+      "end": 34.6,
+      "en": "Let's review first the Debounce operation.",
+      "zh": "先複習防抖操作。"
+    },
+    {
+      "start": 34.6,
+      "end": 40.45,
+      "en": "We are going to create here a simple example that instead of doing a request to the backend, we will",
+      "zh": "我們建立一個簡單例子，不向後端發出請求，而是"
+    },
+    {
+      "start": 40.45,
+      "end": 49.45,
+      "en": "simply debounce here the input in this search box and we are going to print that out to the screen by using the subscribe method.",
+      "zh": "只對搜尋框輸入進行防抖，再用 subscribe 方法將結果輸出到畫面。"
+    },
+    {
+      "start": 49.45,
+      "end": 53.74,
+      "en": "We are going to log out the input text here to the console.",
+      "zh": "這裡會把輸入文字記錄到主控台。"
+    },
+    {
+      "start": 53.74,
+      "end": 60.46,
+      "en": "If we now try this out and we start typing, we are going to see that we only get a value in the console.",
+      "zh": "測試時開始輸入，就會看到只有在"
+    },
+    {
+      "start": 60.56,
+      "end": 61.43,
+      "en": "One once.",
+      "zh": "特定時機，"
+    },
+    {
+      "start": 61.43,
+      "end": 65.51,
+      "en": "The input that the user is typing is stable.",
+      "zh": "也就是使用者輸入穩定後，主控台才收到值。"
+    },
+    {
+      "start": 65.51,
+      "end": 74.78,
+      "en": "So we are only going to get something once we have here a value that has been stable for at least 400 milliseconds.",
+      "zh": "必須有值穩定至少 400 毫秒，才會出現輸出。"
+    },
+    {
+      "start": 74.78,
+      "end": 86.36,
+      "en": "So this means that if the user keeps typing relatively quickly, there will never be an output here in the console because the value that we are debouncing is not yet stable.",
+      "zh": "因此，如果使用者持續快速輸入，主控台就一直不會有輸出，因為正在防抖的值還沒穩定。"
+    },
+    {
+      "start": 86.36,
+      "end": 90.62,
+      "en": "So Debouncing is about waiting for a value to become stable.",
+      "zh": "所以，防抖是在等待值穩定。"
+    },
+    {
+      "start": 90.62,
+      "end": 94.14,
+      "en": "This is very different than the notion of throttling.",
+      "zh": "這與節流概念非常不同。"
+    },
+    {
+      "start": 94.16,
+      "end": 101.75,
+      "en": "Throttling is somewhat similar to Debouncing in the sense that we are also trying to reduce here the number of values in our stream.",
+      "zh": "節流和防抖有些類似，因為同樣想減少串流中的值數量。"
+    },
+    {
+      "start": 101.75,
+      "end": 104.45,
+      "en": "But the way that we are doing it is very different.",
+      "zh": "但做法非常不同。"
+    },
+    {
+      "start": 104.45,
+      "end": 108.53,
+      "en": "Let's have a look here at the throttle marble diagram.",
+      "zh": "看看 throttle 的彈珠圖。"
+    },
+    {
+      "start": 108.53,
+      "end": 112.85,
+      "en": "We can see here that we have an input stream that is emitting a lot of values.",
+      "zh": "可以看到，輸入串流會發出大量值。"
+    },
+    {
+      "start": 112.85,
+      "end": 119.36,
+      "en": "Sometimes there is here a period of silence, but in certain occasions the stream is really emitting",
+      "zh": "有時有一段安靜期間，但某些時候，串流會"
+    },
+    {
+      "start": 119.36,
+      "end": 126.5,
+      "en": "values in fast succession when the values are very close to each other here and also here.",
+      "zh": "快速連續發出值，這裡和這裡的值都非常接近。"
+    },
+    {
+      "start": 126.5,
+      "end": 137.17000000000002,
+      "en": "This could be, for example, a WebSocket connection that is continuously sending values to the front end, for example, containing the exchange rate of a given currency.",
+      "zh": "例如，WebSocket 連線持續送值到前端，內容可能是某種貨幣的匯率。"
+    },
+    {
+      "start": 137.18,
+      "end": 142.67000000000002,
+      "en": "This is an example of a stream for which we would like to limit the output rate.",
+      "zh": "這就是我們會想限制輸出速率的串流。"
+    },
+    {
+      "start": 142.67000000000002,
+      "end": 149.69,
+      "en": "So it's not really useful for a front end to receive this information updated more than, let's say,",
+      "zh": "前端接收這類資訊時，更新頻率高於例如"
+    },
+    {
+      "start": 149.69,
+      "end": 159.77,
+      "en": "once a minute throttle is used for limiting the output by limiting the number of values that can be emitted in a certain interval.",
+      "zh": "每分鐘一次，可能沒有實際用途。throttle 透過限制某段時間內可發出的值數量，來限制輸出。"
+    },
+    {
+      "start": 159.77,
+      "end": 167.36,
+      "en": "The throttle operator allows us to implement that, and for that it uses an auxiliary timer observable",
+      "zh": "throttle 運算子讓我們能實作這點，並使用輔助的計時器 Observable，"
+    },
+    {
+      "start": 167.36,
+      "end": 172.55,
+      "en": "that is going to be used to determine when should we emit a value from the input stream.",
+      "zh": "決定何時應該發出輸入串流的值。"
+    },
+    {
+      "start": 172.55,
+      "end": 178.4,
+      "en": "So we have here an input stream which contains the values that we want to rate limit.",
+      "zh": "因此，這裡有輸入串流，包含要限制速率的值。"
+    },
+    {
+      "start": 178.4,
+      "end": 185.84,
+      "en": "And we have here a second auxiliary timer observable that is going to emit values at certain points in time.",
+      "zh": "還有第二個輔助計時器 Observable，在特定時間點發出值。"
+    },
+    {
+      "start": 185.84,
+      "end": 193.93,
+      "en": "Whenever the auxiliary timer observable emits a value, then we should also emit a value in the output.",
+      "zh": "講師以輔助計時器發出值，說明輸出何時可以再次發出值。"
+    },
+    {
+      "start": 193.94,
+      "end": 195.95,
+      "en": "Let's have a look at this example.",
+      "zh": "看看這個例子。"
+    },
+    {
+      "start": 195.95,
+      "end": 202.82,
+      "en": "So here our input stream emitted the first value and we have outputted here also the same value.",
+      "zh": "輸入串流發出第一個值，我們也輸出相同的值，"
+    },
+    {
+      "start": 202.82,
+      "end": 206.75,
+      "en": "A Then we are throttling here this input stream.",
+      "zh": "也就是 A。接著對輸入串流進行節流。"
+    },
+    {
+      "start": 206.75,
+      "end": 213.56,
+      "en": "So we are going to wait, let's say for example, for one second to elapse before emitting a second value.",
+      "zh": "例如先等一秒，再允許發出第二個值。"
+    },
+    {
+      "start": 213.56,
+      "end": 215.3,
+      "en": "So one second will end.",
+      "zh": "一秒會在"
+    },
+    {
+      "start": 215.3,
+      "end": 218.45,
+      "en": "For example, here, let's say at this point.",
+      "zh": "例如這個時間點結束。"
+    },
+    {
+      "start": 218.45,
+      "end": 226.97,
+      "en": "So what will happen now is that we are waiting for the next value to show up before putting it in the output.",
+      "zh": "接著，我們等待下一個值出現，再把它放進輸出。"
+    },
+    {
+      "start": 227,
+      "end": 232.31,
+      "en": "Then once we output here, the value B, we are going to start counting again.",
+      "zh": "輸出 B 後，重新開始計算"
+    },
+    {
+      "start": 232.31,
+      "end": 236.36,
+      "en": "One second, one second is going to end about here.",
+      "zh": "一秒。一秒大約在這裡結束。"
+    },
+    {
+      "start": 236.36,
+      "end": 243.8,
+      "en": "So we have filtered out here the x value and once the second interval of one second finishes, then",
+      "zh": "因此，這裡的 X 被濾除了。第二個一秒區間結束後，"
+    },
+    {
+      "start": 243.8,
+      "end": 248.96,
+      "en": "we are going to emit the next value C and we are going to start counting again.",
+      "zh": "我們才發出下一個值 C，然後重新計算"
+    },
+    {
+      "start": 248.96,
+      "end": 255.29,
+      "en": "One second these three occurrences of the value X all occurred inside the one second throttling interval.",
+      "zh": "一秒。這三次 X 都發生在一秒的節流區間內。"
+    },
+    {
+      "start": 255.29,
+      "end": 258.86,
+      "en": "So all these values have been emitted from the output.",
+      "zh": "因此，這些值全部被排除在輸出之外。"
+    },
+    {
+      "start": 258.89,
+      "end": 264.59,
+      "en": "Notice that the use of these auxiliary observable makes the throttle mechanism very flexible.",
+      "zh": "注意，使用這個輔助 Observable，讓節流機制非常有彈性。"
+    },
+    {
+      "start": 264.59,
+      "end": 272.39,
+      "en": "We can have this observable increase the throttling rate or decrease it according to some external condition.",
+      "zh": "可以依照外部條件，讓這個 Observable 提高或降低節流速率。"
+    },
+    {
+      "start": 272.39,
+      "end": 277.82,
+      "en": "What determines the throttling rate is the values that are emitted by this observable.",
+      "zh": "決定節流速率的，是這個 Observable 發出的值。"
+    },
+    {
+      "start": 277.82,
+      "end": 281.24,
+      "en": "But these observable could have any logic that we want.",
+      "zh": "而這個 Observable 可以包含任意邏輯。"
+    },
+    {
+      "start": 281.27,
+      "end": 284.72,
+      "en": "It does not have to be a periodic interval.",
+      "zh": "不一定要是固定的週期間隔。"
+    },
+    {
+      "start": 284.72,
+      "end": 290.15,
+      "en": "Let's see what happens if we now use throttling instead of debouncing in our example.",
+      "zh": "看看在範例中，將防抖改成節流會如何。"
+    },
+    {
+      "start": 290.15,
+      "end": 296.78,
+      "en": "So we are going to remove here debounce time and we are going to add here the throttle operator.",
+      "zh": "移除 debounceTime，加入 throttle 運算子。"
+    },
+    {
+      "start": 296.78,
+      "end": 300.44,
+      "en": "So this operator receives here a function and.",
+      "zh": "這個運算子接受一個函式，"
+    },
+    {
+      "start": 300.47,
+      "end": 303.77,
+      "en": "This function needs to return an observable.",
+      "zh": "而這個函式必須傳回 Observable。"
+    },
+    {
+      "start": 303.77,
+      "end": 313.51,
+      "en": "Let's do the simple case where we are throttling and limiting the rate of this observable to a maximum of one value per half second.",
+      "zh": "先用簡單情況：透過節流，將 Observable 的速率限制為每半秒最多一個值。"
+    },
+    {
+      "start": 313.52,
+      "end": 318.32,
+      "en": "So for that we are going to periodically emit here a new value.",
+      "zh": "為此，我們會在這裡定期發出新值。"
+    },
+    {
+      "start": 318.35,
+      "end": 323.45,
+      "en": "We are going to say that this value is emitted once each half second.",
+      "zh": "指定每半秒發出一次。"
+    },
+    {
+      "start": 323.45,
+      "end": 325.85,
+      "en": "Let's have a look here at the output.",
+      "zh": "來看看輸出。"
+    },
+    {
+      "start": 325.85,
+      "end": 330.17,
+      "en": "If we now start typing, we are going to see that in the console.",
+      "zh": "如果開始輸入，就會看到主控台"
+    },
+    {
+      "start": 330.17,
+      "end": 338.21,
+      "en": "We end up having here one value each half second maximum with throttling, we have the guarantee that",
+      "zh": "每半秒最多出現一個值。節流保證"
+    },
+    {
+      "start": 338.21,
+      "end": 347.87,
+      "en": "we have our output rate limited in time, but we don't have the guarantee that our output is the latest value of the stream.",
+      "zh": "輸出速率在時間上受到限制，但不保證輸出是串流最新的值。"
+    },
+    {
+      "start": 347.87,
+      "end": 349.96,
+      "en": "So if we start typing here.",
+      "zh": "例如，現在開始輸入"
+    },
+    {
+      "start": 349.97,
+      "end": 351.62,
+      "en": "Hello, have a look.",
+      "zh": "Hello，注意看。"
+    },
+    {
+      "start": 351.65,
+      "end": 353.12,
+      "en": "I started typing.",
+      "zh": "我開始輸入後，"
+    },
+    {
+      "start": 353.12,
+      "end": 355.79,
+      "en": "The first value was emitted immediately.",
+      "zh": "第一個值立即發出。"
+    },
+    {
+      "start": 355.79,
+      "end": 366.93,
+      "en": "We have here the output age containing only the first letter, but then I stopped typing here while the throttling interval was still ongoing.",
+      "zh": "這裡的輸出只有第一個字母 H，但我在節流區間還沒結束時停止輸入。"
+    },
+    {
+      "start": 366.93,
+      "end": 375.06,
+      "en": "So this value here hell was throttled out and after that I did not continue typing.",
+      "zh": "因此，這個 hell 值被節流濾除，之後我也沒有繼續輸入。"
+    },
+    {
+      "start": 375.06,
+      "end": 382.35,
+      "en": "So the value that I have here, which is the last value of the type, I had never made it here to the output.",
+      "zh": "所以，這裡最後的輸入值，始終沒有傳到輸出。"
+    },
+    {
+      "start": 382.35,
+      "end": 388.59,
+      "en": "If I now type the letter O, we are going to see that the output is now emitted.",
+      "zh": "如果現在再輸入字母 o，就會看到這個輸出值發出了。"
+    },
+    {
+      "start": 388.59,
+      "end": 399.03,
+      "en": "So as you can see in the case of a type ahead, we really want to use debouncing instead of throttling so that we are sure that we are using the latest search that was typed.",
+      "zh": "因此，對即時搜尋而言，應使用防抖而不是節流，確保使用的是最後輸入的搜尋字串。"
+    },
+    {
+      "start": 399.06,
+      "end": 406.08,
+      "en": "Now let's have a look here at an easier way to implement this logic we have used here the generic throttle",
+      "zh": "接著看看更簡單的實作方式。這裡使用通用的 throttle"
+    },
+    {
+      "start": 406.11,
+      "end": 412.86,
+      "en": "operator and we have created here the observable that is triggering the throttling manually by using",
+      "zh": "運算子，並手動建立觸發節流的 Observable，使用的是"
+    },
+    {
+      "start": 412.86,
+      "end": 422.52,
+      "en": "here the interval function, an alternative way that achieves the same result and it's a bit easier to read is to use the throttle time operator.",
+      "zh": "interval 函式。另一個能達成相同結果、也更容易閱讀的方式，是用 throttleTime 運算子。"
+    },
+    {
+      "start": 422.52,
+      "end": 425.82,
+      "en": "So this will create internally our interval.",
+      "zh": "講師說明，它會在內部建立所需的時間間隔。"
+    },
+    {
+      "start": 425.82,
+      "end": 428.43,
+      "en": "Let's have a look at throttle time in action.",
+      "zh": "看看 throttleTime 的實際運作。"
+    },
+    {
+      "start": 428.43,
+      "end": 435.48,
+      "en": "So if we start typing here, we are going to see that we have the same rate limiting behavior as before.",
+      "zh": "開始輸入後，就會看到和先前相同的速率限制行為。"
+    }
+  ]
+}

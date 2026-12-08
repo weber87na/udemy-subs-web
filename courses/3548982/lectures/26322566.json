@@ -1,0 +1,325 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322566",
+  "title": "debounceTime",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6f2ba7c4488aecbea6333503b908109b247a96b5fdac6706f3b5f444d2e70375",
+  "cues": [
+    {
+      "start": 1.51,
+      "end": 7.4,
+      "en": "So far, the operators which we saw had a very simple way of interacting with the notifications.",
+      "zh": "目前看到的運算子，與通知互動的方式都很簡單。"
+    },
+    {
+      "start": 7.9,
+      "end": 19.66,
+      "en": "The 'filter' operator passed the value or not. The 'map' operator modified the value. The 'debounceTime' operator introduces the time dimension.",
+      "zh": "filter 決定是否放行，map 修改值，debounceTime 則加入時間維度。"
+    },
+    {
+      "start": 20.08,
+      "end": 23.7,
+      "en": "It is about debouncing the incoming values.",
+      "zh": "它會對輸入值進行防抖。"
+    },
+    {
+      "start": 24.28,
+      "end": 32.8,
+      "en": "So if we would provide two seconds as the debounce time and our source Observable would emit quickly three values.",
+      "zh": "如果指定兩秒，而來源快速發出三個值，"
+    },
+    {
+      "start": 34.8,
+      "end": 46.41,
+      "en": "The 'debounceTime' operator would wait for the emissions to settle down, and after two seconds of no new emissions, it would reemit just the latest value.",
+      "zh": "debounceTime 會等待穩定，兩秒沒有新值後，只重新發出最新值。"
+    },
+    {
+      "start": 47.15,
+      "end": 53.15,
+      "en": "This is useful to avoid putting excessive pressure on some recalculation logic to avoid performance",
+      "zh": "這有助於避免對重新計算邏輯造成過大壓力，避免效能"
+    },
+    {
+      "start": 53.15,
+      "end": 59.33,
+      "en": "issues or, for example, to reduce the frequency of HTTP requests sent to the server.",
+      "zh": "問題，也能降低送往伺服器的 HTTP 請求頻率。"
+    },
+    {
+      "start": 60.54,
+      "end": 71.49,
+      "en": "The error and complete notifications are not delayed and are passed through immediately in an unchanged form. Let's now see this in a diagram.",
+      "zh": "error 與 complete 不延遲，會立即原封不動傳出。用圖看看。"
+    },
+    {
+      "start": 74.72,
+      "end": 81.62,
+      "en": "As previously, we have some source Observable to which we've applied an operator. This time it is",
+      "zh": "和先前一樣，有來源並套用運算子，這次是"
+    },
+    {
+      "start": 81.62,
+      "end": 89.12,
+      "en": "that the 'debounceTime' operator set to two thousand milliseconds as the debounce time. Again, we subscribe to",
+      "zh": "設定為 2000 毫秒的 debounceTime。同樣訂閱"
+    },
+    {
+      "start": 89.12,
+      "end": 99.8,
+      "en": "it and it creates a Subscription underneath to the source Observable above. And below, we can see the timeline presenting the output of the operator.",
+      "zh": "它，底層再訂閱上方來源，下方時間軸顯示輸出。"
+    },
+    {
+      "start": 100.71000000000001,
+      "end": 111.09,
+      "en": "As this operator is all about time, let's add a time scale to this timeline so we'll be able to see the exact points of time of the notifications.",
+      "zh": "因為與時間有關，在時間軸加入刻度，才能看到通知的精確時間點。"
+    },
+    {
+      "start": 112.24000000000001,
+      "end": 121,
+      "en": "OK, let's have some notifications coming. Let's say the source Observable emits a value 'A' after one second.",
+      "zh": "假設來源在一秒後發出 A。"
+    },
+    {
+      "start": 121.93,
+      "end": 130.36,
+      "en": "It will first reach the logic of the 'debounceTime' operator, which will wait for two seconds in case a new value comes.",
+      "zh": "先抵達 debounceTime，等待兩秒，看看是否有新值。"
+    },
+    {
+      "start": 131.43,
+      "end": 140.31,
+      "en": "As no values were emitted during this time by the source Observable, the 'debounceTime' operator will reemit this value of further.",
+      "zh": "這段期間來源沒有新值，所以 debounceTime 將 A 傳出。"
+    },
+    {
+      "start": 141.5,
+      "end": 149.48,
+      "en": "Moving on, let's say a value 'B' was emitted at the four second mark, so it will reach the debounceTime",
+      "zh": "接著，假設四秒時發出 B，會到 debounceTime，"
+    },
+    {
+      "start": 149.48,
+      "end": 154.07999999999998,
+      "en": "logic, which will wait for two seconds before reemitting it.",
+      "zh": "等待兩秒再傳出。"
+    },
+    {
+      "start": 154.25,
+      "end": 160.96,
+      "en": "However, as a new value came a second later, the value 'B' gets forgotten.",
+      "zh": "但一秒後有新值抵達，所以忘掉 B。"
+    },
+    {
+      "start": 162.05,
+      "end": 173.4,
+      "en": "And the counting starts over for the new value 'C'. And if nothing would be emitted for the following two seconds, the value 'C' would be reemited to the output.",
+      "zh": "改為對 C 重新計時。接下來兩秒沒有其他值，就把 C 傳到輸出。"
+    },
+    {
+      "start": 174.05,
+      "end": 176.32999999999998,
+      "en": "Let's not try this in the coding section.",
+      "zh": "現在在實作試試。"
+    },
+    {
+      "start": 179.72,
+      "end": 187.91,
+      "en": "As you can see on the right side of the screen, I have prepared a slider which can move between the values 0 and 100.",
+      "zh": "畫面右邊已準備可在 0 到 100 之間移動的滑桿。"
+    },
+    {
+      "start": 188.83,
+      "end": 194.74,
+      "en": "We have this slider input element available as the 'sliderInput' const over here.",
+      "zh": "這個輸入元素可透過 sliderInput 常數取得。"
+    },
+    {
+      "start": 196.07,
+      "end": 203.54,
+      "en": "We'll make an Observable which will emit the value of this slider each time the user moves it. We'll",
+      "zh": "我們建立 Observable，每次移動都發出滑桿值，也會"
+    },
+    {
+      "start": 203.54,
+      "end": 211.76,
+      "en": "also use the 'debounceTime' operator to emit the value after the users stop sliding and the value settles for a short time.",
+      "zh": "用 debounceTime，在使用者停止移動、值穩定一小段時間後才發出。"
+    },
+    {
+      "start": 212.68,
+      "end": 221.74,
+      "en": "This is useful if the logic which we would like to run for the updated value would require a lot of calculations and might cause slowdowns.",
+      "zh": "如果要對新值執行的邏輯需要大量計算、可能拖慢速度，就很實用。"
+    },
+    {
+      "start": 222.19,
+      "end": 230.23,
+      "en": "So for better user interface responsiveness, we might want to debounce the emitted values by using the 'debounceTime' operator.",
+      "zh": "為了讓介面回應更好，可以用 debounceTime 對值防抖。"
+    },
+    {
+      "start": 231.09,
+      "end": 238.37,
+      "en": "Another case is when we would like to store the setting of this slider on the server. Without debouncing",
+      "zh": "另一個情況是想把滑桿設定儲存到伺服器。不做防抖，"
+    },
+    {
+      "start": 238.41,
+      "end": 249.24,
+      "en": "every minor movement of the slider would trigger a new HTTP request, so in the short while, dozens of new HTTP requests might be generated.",
+      "zh": "每個微小移動都會觸發 HTTP 請求，短時間可能產生數十個。"
+    },
+    {
+      "start": 250.01,
+      "end": 252.65,
+      "en": "That's what the 'debounceTime' operator is for.",
+      "zh": "這就是 debounceTime 的用途。"
+    },
+    {
+      "start": 253.85,
+      "end": 258.47,
+      "en": "Let's start with using the 'fromEvent' function.",
+      "zh": "先使用 fromEvent，"
+    },
+    {
+      "start": 259.69,
+      "end": 267.25,
+      "en": "And use the slider input element and its input event.",
+      "zh": "傳入滑桿元素與 input 事件。"
+    },
+    {
+      "start": 268.28,
+      "end": 279.77,
+      "en": "And before we go further, let's check whether this works and subscribe to it. So, for each value we'll console log it, like this.",
+      "zh": "繼續之前，先訂閱確認運作，每個值都記錄，像這樣。"
+    },
+    {
+      "start": 280.31,
+      "end": 281.77,
+      "en": "Let's see how this works.",
+      "zh": "看看效果。"
+    },
+    {
+      "start": 284.22,
+      "end": 294.39,
+      "en": "As we grab the slider and start moving, every time the value changes a tiny bit an event is dispatched.",
+      "zh": "拖動滑桿時，每次值稍微變動，都會派送事件。"
+    },
+    {
+      "start": 295.36,
+      "end": 301.16,
+      "en": "OK, so let's now map this event into a value. For that, we'll use the 'map' operator.",
+      "zh": "接著把事件映射成值，使用 map。"
+    },
+    {
+      "start": 302.02,
+      "end": 313.84,
+      "en": "So first, we'll use the 'pipe' method on our 'fromEvent' Observable and use the 'map' operator, which we need to import from 'rxjs/operators'.",
+      "zh": "先對 fromEvent Observable 用 pipe，再加 map，從 rxjs/operators 匯入。"
+    },
+    {
+      "start": 315.13,
+      "end": 326.89,
+      "en": "We'll map each event into event target's value to extract the current value of the slider. So, I'll run",
+      "zh": "把每個事件映射成 target.value，取得目前滑桿值。現在執行"
+    },
+    {
+      "start": 326.89,
+      "end": 328.09,
+      "en": "the code now.",
+      "zh": "程式碼。"
+    },
+    {
+      "start": 329.52,
+      "end": 336.96,
+      "en": "And if we move the slider now, we can see the value of the slider being logged to the screen.",
+      "zh": "移動滑桿時，可以看到畫面記錄滑桿值。"
+    },
+    {
+      "start": 339.04,
+      "end": 348.15999999999997,
+      "en": "As you can see, we can get a lot of these values. If each value would cause some complex recalculations",
+      "zh": "值可能非常多。如果每個值都引發複雜計算，"
+    },
+    {
+      "start": 348.15999999999997,
+      "end": 353.89,
+      "en": "or make an HTTP request to the server, that might cause some issues or slowdowns.",
+      "zh": "或向伺服器發出 HTTP 請求，可能造成問題或拖慢速度。"
+    },
+    {
+      "start": 354.46,
+      "end": 357.90999999999997,
+      "en": "In such case, debouncing the emissions is useful.",
+      "zh": "這時防抖就很有用。"
+    },
+    {
+      "start": 358.72,
+      "end": 362.92,
+      "en": "So let's add one more operator to our pipeline.",
+      "zh": "再加入一個運算子。"
+    },
+    {
+      "start": 363.28,
+      "end": 369.39,
+      "en": "We'll use the 'debounceTime' operator, which we need to import from 'rxjs/operators'.",
+      "zh": "使用 debounceTime，從 rxjs/operators 匯入。"
+    },
+    {
+      "start": 369.85,
+      "end": 376.12,
+      "en": "And as an argument, we provide the time of the debouncing in milliseconds.",
+      "zh": "引數提供防抖時間，單位是毫秒。"
+    },
+    {
+      "start": 376.54,
+      "end": 381.94,
+      "en": "So let's set it to two thousand milliseconds so the effect is clearly visible.",
+      "zh": "設成 2000 毫秒，效果會很明顯。"
+    },
+    {
+      "start": 384.19,
+      "end": 386.95,
+      "en": "OK, I'll save now to run the code.",
+      "zh": "儲存並執行。"
+    },
+    {
+      "start": 388.54,
+      "end": 398.88,
+      "en": "And as I start moving this slider and keep it moving, no value is emitted as I keep changing my mind.",
+      "zh": "開始持續移動滑桿時，因為一直改變，所以沒有值發出。"
+    },
+    {
+      "start": 399.1,
+      "end": 406.69,
+      "en": "And if I stop and wait for two seconds, which is the debounce time we've provided, only the latest value will be emitted.",
+      "zh": "停止並等待設定的兩秒後，才發出最新值。"
+    },
+    {
+      "start": 411.58,
+      "end": 421.33,
+      "en": "So if you would like to call an HTTP endpoint using that value or trigger some CPU-heavy recalculations, it is worth using the 'debounceTime' operator.",
+      "zh": "如果要用這個值呼叫 HTTP 端點，或觸發耗用大量 CPU 的重新計算，debounceTime 很值得使用。"
+    },
+    {
+      "start": 422.32,
+      "end": 431.44,
+      "en": "Summarizing, we've learned here, how can we use the 'debounceTime' operator to wait for the emissions to settle down before emitting the final value.",
+      "zh": "總結來說，這裡學會用 debounceTime，等待值穩定，再發出最後的值。"
+    },
+    {
+      "start": 432.41,
+      "end": 436.04,
+      "en": "Let's now have a look at the 'catchError' pipeable operator.",
+      "zh": "接著看看 catchError 可串接運算子。"
+    }
+  ]
+}

@@ -1,0 +1,1591 @@
+{
+  "courseId": "3034356",
+  "lectureId": "44154896",
+  "title": "snowman drawing",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0c372d30b1d99535d332030fb37442dd4aaa69bdd7dad11c2008d7b5ca6b1db9",
+  "cues": [
+    {
+      "start": 0.69,
+      "end": 5.82,
+      "en": "Hi there everybody, and welcome to yet another new lesson in our course.",
+      "zh": "嗨，各位，歡迎來到課程又一堂新課。"
+    },
+    {
+      "start": 5.82,
+      "end": 10.56,
+      "en": "In this particular lesson we are going to create this cool snowman drawing.",
+      "zh": "這一堂製作很棒的雪人圖案。"
+    },
+    {
+      "start": 10.56,
+      "end": 19.02,
+      "en": "As you can see it consists of several parts the head with this hat, the body, the hands and this cool little scarf here.",
+      "zh": "它有幾個部分：戴帽子的頭、身體、雙手，以及這條漂亮小圍巾。"
+    },
+    {
+      "start": 19.53,
+      "end": 23.25,
+      "en": "This is going to be a really fun lesson, so let's see how we can create it.",
+      "zh": "這一堂會很有趣，看看如何製作。"
+    },
+    {
+      "start": 23.25,
+      "end": 28.5,
+      "en": "I will start here in my HTML inside the body by adding a div.",
+      "zh": "先在 HTML 的 body 裡加入 div，"
+    },
+    {
+      "start": 29.17,
+      "end": 31.3,
+      "en": "With a class of snowmen.",
+      "zh": "類別設為 snowman。"
+    },
+    {
+      "start": 33.46,
+      "end": 36.16,
+      "en": "Then inside it I will add another div.",
+      "zh": "裡面再加入 div，"
+    },
+    {
+      "start": 36.83,
+      "end": 38.96,
+      "en": "With a class of face.",
+      "zh": "類別設為 face。"
+    },
+    {
+      "start": 40.6,
+      "end": 44.83,
+      "en": "Then I'll go to my CSS and start by targeting the snowman div.",
+      "zh": "到 CSS，先選取 snowman。"
+    },
+    {
+      "start": 48.46,
+      "end": 53.83,
+      "en": "We're going to use this div as a background canvas, inside which we will position our elements.",
+      "zh": "我們會將它作為背景畫布，在裡面定位元素。"
+    },
+    {
+      "start": 53.83,
+      "end": 56.05,
+      "en": "So I will add width.",
+      "zh": "所以加入 width，"
+    },
+    {
+      "start": 56.74,
+      "end": 58.87,
+      "en": "340 pixels.",
+      "zh": "設為 340px。"
+    },
+    {
+      "start": 59.4,
+      "end": 60.03,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 60.94,
+      "end": 62.44,
+      "en": "500 pixels.",
+      "zh": "設為 500px。"
+    },
+    {
+      "start": 64.06,
+      "end": 65.05,
+      "en": "Position.",
+      "zh": "position"
+    },
+    {
+      "start": 66.81,
+      "end": 70.98,
+      "en": "Relative so that we can position its children relative to it.",
+      "zh": "設為 relative，讓子元素相對於它定位。"
+    },
+    {
+      "start": 71.46000000000001,
+      "end": 73.5,
+      "en": "Then I will add background.",
+      "zh": "再設定 background，"
+    },
+    {
+      "start": 74.14,
+      "end": 74.77,
+      "en": "Green.",
+      "zh": "這裡先提到 green，"
+    },
+    {
+      "start": 74.77,
+      "end": 75.88,
+      "en": "Yellow for now.",
+      "zh": "接著使用暫時的黃色背景。"
+    },
+    {
+      "start": 76.68,
+      "end": 80.01,
+      "en": "Then below that I will target the head div.",
+      "zh": "下面選取頭部 div，"
+    },
+    {
+      "start": 81.9,
+      "end": 83.34,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 84.03,
+      "end": 84.99,
+      "en": "Relative.",
+      "zh": "設為 relative。"
+    },
+    {
+      "start": 85.84,
+      "end": 86.5,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 87.48,
+      "end": 89.58,
+      "en": "120 pixels.",
+      "zh": "設為 120px。"
+    },
+    {
+      "start": 90.03,
+      "end": 90.87,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 91.65,
+      "end": 93.6,
+      "en": "120 pixels.",
+      "zh": "也是 120px。"
+    },
+    {
+      "start": 94.05,
+      "end": 95.19,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 95.82,
+      "end": 96.75,
+      "en": "White.",
+      "zh": "設為 white。"
+    },
+    {
+      "start": 97.77000000000001,
+      "end": 99.72,
+      "en": "Then border radius.",
+      "zh": "再加入 border-radius，"
+    },
+    {
+      "start": 100.36,
+      "end": 105.28,
+      "en": "50% and to position it right, I will add top.",
+      "zh": "設為 50%；為了定位，加入 top，"
+    },
+    {
+      "start": 106.25,
+      "end": 107.66,
+      "en": "100 pixels.",
+      "zh": "設為 100px，"
+    },
+    {
+      "start": 108.25,
+      "end": 111.43,
+      "en": "And left 110 pixels.",
+      "zh": "left: 110px。"
+    },
+    {
+      "start": 111.88,
+      "end": 114.88,
+      "en": "Okay, let's add the eyes inside the head.",
+      "zh": "接著在頭部加入眼睛。"
+    },
+    {
+      "start": 114.91,
+      "end": 117.07,
+      "en": "It will just be two small circles.",
+      "zh": "只需要兩個小圓形。"
+    },
+    {
+      "start": 117.07,
+      "end": 122.29,
+      "en": "I will go back to my HTML and inside the head div I will add another div.",
+      "zh": "回到 HTML，在頭部裡新增 div，"
+    },
+    {
+      "start": 123.13,
+      "end": 125.53,
+      "en": "With a class of I left.",
+      "zh": "類別設為 eye-left。"
+    },
+    {
+      "start": 126.67,
+      "end": 130.75,
+      "en": "Then I'll duplicate it and change the class to I.",
+      "zh": "複製後將類別改成 eye-"
+    },
+    {
+      "start": 130.78,
+      "end": 131.65,
+      "en": "Right.",
+      "zh": "right。"
+    },
+    {
+      "start": 132.22,
+      "end": 136.54,
+      "en": "I will go back to our CSS and target both of them, so I left.",
+      "zh": "回到 CSS 同時選取 eye-left，"
+    },
+    {
+      "start": 139.07,
+      "end": 140.24,
+      "en": "And I write.",
+      "zh": "以及 eye-right。"
+    },
+    {
+      "start": 145.16,
+      "end": 145.88,
+      "en": "Inside them.",
+      "zh": "在裡面"
+    },
+    {
+      "start": 145.88,
+      "end": 150.17000000000002,
+      "en": "I will add position relative then width.",
+      "zh": "加入 position: relative，再加入 width，"
+    },
+    {
+      "start": 150.89,
+      "end": 152.27,
+      "en": "15 pixels.",
+      "zh": "設為 15px。"
+    },
+    {
+      "start": 153.32999999999998,
+      "end": 154.11,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 154.61,
+      "end": 156.05,
+      "en": "15 pixels.",
+      "zh": "也是 15px。"
+    },
+    {
+      "start": 157.02,
+      "end": 160.23,
+      "en": "Border radius 50%.",
+      "zh": "border-radius: 50%。"
+    },
+    {
+      "start": 160.82,
+      "end": 161.99,
+      "en": "And finally.",
+      "zh": "最後"
+    },
+    {
+      "start": 161.99,
+      "end": 163.1,
+      "en": "Background.",
+      "zh": "設定 background，"
+    },
+    {
+      "start": 163.76,
+      "end": 164.66,
+      "en": "Black.",
+      "zh": "使用 black。"
+    },
+    {
+      "start": 166.06,
+      "end": 167.77,
+      "en": "Let's change their positions.",
+      "zh": "接著改變位置。"
+    },
+    {
+      "start": 167.8,
+      "end": 170.29,
+      "en": "I will target the left eye first.",
+      "zh": "先選取左眼，"
+    },
+    {
+      "start": 171.21,
+      "end": 172.68,
+      "en": "Then add top.",
+      "zh": "加入 top，"
+    },
+    {
+      "start": 173.25,
+      "end": 176.22,
+      "en": "40 pixels and left.",
+      "zh": "設為 40px，left"
+    },
+    {
+      "start": 176.61,
+      "end": 178.29,
+      "en": "35 pixels.",
+      "zh": "設為 35px。"
+    },
+    {
+      "start": 178.65,
+      "end": 181.38,
+      "en": "Then I'll target the right eye below that.",
+      "zh": "下面再選取右眼，"
+    },
+    {
+      "start": 183.53,
+      "end": 184.76,
+      "en": "And add top.",
+      "zh": "加入 top，"
+    },
+    {
+      "start": 185.63,
+      "end": 187.22,
+      "en": "25 pixels.",
+      "zh": "設為 25px，"
+    },
+    {
+      "start": 187.81,
+      "end": 188.98,
+      "en": "And left.",
+      "zh": "left"
+    },
+    {
+      "start": 189.71,
+      "end": 191.45,
+      "en": "75 pixels.",
+      "zh": "設為 75px。"
+    },
+    {
+      "start": 192.55,
+      "end": 195.79,
+      "en": "And as you can see, they are positioned where they should be.",
+      "zh": "現在它們就在應該的位置。"
+    },
+    {
+      "start": 195.82,
+      "end": 198.31,
+      "en": "Next, let's add the nose really quick.",
+      "zh": "接著快速加入鼻子。"
+    },
+    {
+      "start": 198.31,
+      "end": 203.59,
+      "en": "I will go back to my HTML and below the I div I will add another div.",
+      "zh": "回到 HTML，在眼睛下面加入 div，"
+    },
+    {
+      "start": 204.97,
+      "end": 206.82999999999998,
+      "en": "With a class of nos.",
+      "zh": "類別設為 nose。"
+    },
+    {
+      "start": 208.09,
+      "end": 211.18,
+      "en": "Then I'll go back to our CSS and target it.",
+      "zh": "回到 CSS 選取它。"
+    },
+    {
+      "start": 214.57999999999998,
+      "end": 216.92000000000002,
+      "en": "Then inside it I will add position.",
+      "zh": "裡面加入 position，"
+    },
+    {
+      "start": 218.3,
+      "end": 219.29,
+      "en": "Relative.",
+      "zh": "設為 relative。"
+    },
+    {
+      "start": 219.94,
+      "end": 220.84,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 221.96,
+      "end": 223.25,
+      "en": "30 pixels.",
+      "zh": "設為 30px。"
+    },
+    {
+      "start": 224.65,
+      "end": 225.4,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 226.63,
+      "end": 227.82999999999998,
+      "en": "30 pixels.",
+      "zh": "也是 30px。"
+    },
+    {
+      "start": 228.86,
+      "end": 229.94,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 231.2,
+      "end": 232.64,
+      "en": "This orange color.",
+      "zh": "使用橘色。"
+    },
+    {
+      "start": 235.21,
+      "end": 236.2,
+      "en": "Then top.",
+      "zh": "再加入 top，"
+    },
+    {
+      "start": 237.07999999999998,
+      "end": 238.79,
+      "en": "35 pixels.",
+      "zh": "設為 35px，"
+    },
+    {
+      "start": 239.49,
+      "end": 240.72,
+      "en": "And left.",
+      "zh": "left"
+    },
+    {
+      "start": 241.5,
+      "end": 243,
+      "en": "49 pixels.",
+      "zh": "設為 49px。"
+    },
+    {
+      "start": 244.16,
+      "end": 248.21,
+      "en": "As you can see, we have this square sitting here inside the face.",
+      "zh": "現在臉部裡有這個正方形。"
+    },
+    {
+      "start": 248.21,
+      "end": 252.47,
+      "en": "In order to get the triangle shape of the nose, we will use the Clippy website.",
+      "zh": "要得到三角形鼻子，使用 Clippy 網站。"
+    },
+    {
+      "start": 252.47,
+      "end": 255.65,
+      "en": "So I will go here and select the triangle shape.",
+      "zh": "選擇三角形。"
+    },
+    {
+      "start": 255.65,
+      "end": 260.78,
+      "en": "Then I'll quickly change the position of the dots to get the exact shape of the triangle.",
+      "zh": "快速改變控制點位置，得到需要的三角形形狀。"
+    },
+    {
+      "start": 261.43,
+      "end": 263.44,
+      "en": "Then I'll copy the code here.",
+      "zh": "複製這段程式碼，"
+    },
+    {
+      "start": 266.42,
+      "end": 268.64,
+      "en": "Pasted inside the nose div.",
+      "zh": "貼到 nose。"
+    },
+    {
+      "start": 268.64,
+      "end": 272.84000000000003,
+      "en": "And now you can see the nose looks exactly how we want it to.",
+      "zh": "鼻子就會符合預期。"
+    },
+    {
+      "start": 273.05,
+      "end": 275.15,
+      "en": "Next we want to create the hat.",
+      "zh": "接著做帽子。"
+    },
+    {
+      "start": 275.15,
+      "end": 280.37,
+      "en": "As you can see, it consists of two parts a bottom part and a top part.",
+      "zh": "它由底部與頂部兩部分組成。"
+    },
+    {
+      "start": 280.46,
+      "end": 284.93,
+      "en": "Let's go to our HTML and below the nose div I will add another div.",
+      "zh": "到 HTML，在 nose 下面加入 div，"
+    },
+    {
+      "start": 286.95,
+      "end": 288.33,
+      "en": "With a class of hat.",
+      "zh": "類別設為 hat。"
+    },
+    {
+      "start": 289.75,
+      "end": 291.97,
+      "en": "And inside it I will add another one.",
+      "zh": "裡面再加入另一個，"
+    },
+    {
+      "start": 292.82,
+      "end": 295.58,
+      "en": "With the class of hat top for the top part.",
+      "zh": "類別設為 hat-top，代表頂部。"
+    },
+    {
+      "start": 296.46,
+      "end": 299.58,
+      "en": "Then I'll go to my CSS and target the hat div.",
+      "zh": "到 CSS 選取 hat。"
+    },
+    {
+      "start": 303.63,
+      "end": 305.28,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 306.18,
+      "end": 307.08,
+      "en": "Relative.",
+      "zh": "設為 relative。"
+    },
+    {
+      "start": 308.15,
+      "end": 311.33,
+      "en": "Width 120 pixels.",
+      "zh": "width: 120px。"
+    },
+    {
+      "start": 311.72,
+      "end": 312.44,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 313.23,
+      "end": 314.55,
+      "en": "Ten pixels.",
+      "zh": "設為 10px。"
+    },
+    {
+      "start": 314.85,
+      "end": 315.93,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 316.53,
+      "end": 318.21,
+      "en": "This dark gray color.",
+      "zh": "使用深灰色。"
+    },
+    {
+      "start": 320.01,
+      "end": 327.36,
+      "en": "Then border radius four pixels and to position it at the top of the head I will add bottom.",
+      "zh": "再加入 border-radius: 4px；為了移到頭頂，加入 bottom，"
+    },
+    {
+      "start": 327.93,
+      "end": 330.57,
+      "en": "50 pixels, then left.",
+      "zh": "設為 50px，left"
+    },
+    {
+      "start": 331.1,
+      "end": 332.6,
+      "en": "15 pixels.",
+      "zh": "設為 15px。"
+    },
+    {
+      "start": 333.18,
+      "end": 335.97,
+      "en": "To rotate it a little, I will add transform.",
+      "zh": "要稍微旋轉，加入 transform，"
+    },
+    {
+      "start": 336.90999999999997,
+      "end": 337.9,
+      "en": "Rotate.",
+      "zh": "使用 rotate，"
+    },
+    {
+      "start": 338.48,
+      "end": 339.65,
+      "en": "20 degrees.",
+      "zh": "旋轉 20 度。"
+    },
+    {
+      "start": 339.95,
+      "end": 343.22,
+      "en": "And as you can see, we have this bottom part of the hat.",
+      "zh": "現在有了帽子底部。"
+    },
+    {
+      "start": 343.55,
+      "end": 344.72,
+      "en": "Let's target the hat.",
+      "zh": "接著選取 hat-"
+    },
+    {
+      "start": 344.72,
+      "end": 345.8,
+      "en": "Top div.",
+      "zh": "top，"
+    },
+    {
+      "start": 349.19,
+      "end": 350.45,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 351.25,
+      "end": 352.12,
+      "en": "Relative.",
+      "zh": "設為 relative。"
+    },
+    {
+      "start": 352.79,
+      "end": 353.63,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 354.15999999999997,
+      "end": 355.54,
+      "en": "50 pixels.",
+      "zh": "設為 50px。"
+    },
+    {
+      "start": 355.93,
+      "end": 356.74,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 357.6,
+      "end": 358.98,
+      "en": "90 pixels.",
+      "zh": "設為 90px。"
+    },
+    {
+      "start": 359.46,
+      "end": 360.51,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 361.7,
+      "end": 363.32,
+      "en": "Our dark gray color.",
+      "zh": "使用深灰色。"
+    },
+    {
+      "start": 364,
+      "end": 365.14,
+      "en": "Then bottom.",
+      "zh": "再加入 bottom，"
+    },
+    {
+      "start": 365.77,
+      "end": 367.18,
+      "en": "42 pixels.",
+      "zh": "設為 42px，"
+    },
+    {
+      "start": 368.78,
+      "end": 369.98,
+      "en": "And left.",
+      "zh": "left"
+    },
+    {
+      "start": 370.57,
+      "end": 371.98,
+      "en": "15 pixels.",
+      "zh": "設為 15px。"
+    },
+    {
+      "start": 372.65,
+      "end": 375.29,
+      "en": "As you can see, we have the top part created.",
+      "zh": "帽子上半部完成了。"
+    },
+    {
+      "start": 375.29,
+      "end": 378.68,
+      "en": "We want to convert this rectangle shape to a trapezoid.",
+      "zh": "希望將這個長方形變成梯形。"
+    },
+    {
+      "start": 378.68,
+      "end": 381.44,
+      "en": "So let's go back to the Clippy website.",
+      "zh": "回到 Clippy，"
+    },
+    {
+      "start": 381.65,
+      "end": 385.73,
+      "en": "Choose the trapezoid shape, then I'll copy the code.",
+      "zh": "選擇梯形，複製程式碼。"
+    },
+    {
+      "start": 386.4,
+      "end": 388.68,
+      "en": "Go back and paste it here.",
+      "zh": "回來貼在這裡。"
+    },
+    {
+      "start": 389.07,
+      "end": 393.33,
+      "en": "And as you can see, the top part of the hat looks exactly the way we want.",
+      "zh": "帽子上半部就符合預期。"
+    },
+    {
+      "start": 393.72,
+      "end": 395.64,
+      "en": "Now let's create the body.",
+      "zh": "接著製作身體。"
+    },
+    {
+      "start": 395.64,
+      "end": 400.14,
+      "en": "I will go to my HTML and below the head div I will add another div.",
+      "zh": "到 HTML，在頭部下面加入 div，"
+    },
+    {
+      "start": 402.65,
+      "end": 404.57,
+      "en": "With a class of body.",
+      "zh": "類別設為 body。"
+    },
+    {
+      "start": 406.88,
+      "end": 410.63,
+      "en": "Then I'll go back to my CSS and target that div.",
+      "zh": "回到 CSS 選取它。"
+    },
+    {
+      "start": 413.61,
+      "end": 420,
+      "en": "Then add position relative width 200 pixels.",
+      "zh": "加入 position: relative、width: 200px。"
+    },
+    {
+      "start": 420.9,
+      "end": 421.65,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 422.09,
+      "end": 423.47,
+      "en": "200 pixels.",
+      "zh": "也是 200px。"
+    },
+    {
+      "start": 423.89,
+      "end": 425.03,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 425.71,
+      "end": 426.67,
+      "en": "White.",
+      "zh": "設為 white。"
+    },
+    {
+      "start": 427.35,
+      "end": 430.62,
+      "en": "Border radius 50%.",
+      "zh": "border-radius: 50%。"
+    },
+    {
+      "start": 431.66,
+      "end": 434.42,
+      "en": "Then top 90 pixels.",
+      "zh": "再加上 top: 90px，"
+    },
+    {
+      "start": 435.3,
+      "end": 436.14,
+      "en": "And left.",
+      "zh": "left"
+    },
+    {
+      "start": 436.95,
+      "end": 438.48,
+      "en": "70 pixels.",
+      "zh": "設為 70px。"
+    },
+    {
+      "start": 439.25,
+      "end": 441.89,
+      "en": "And now you can see we have created the body.",
+      "zh": "身體就完成了。"
+    },
+    {
+      "start": 442.1,
+      "end": 445.46,
+      "en": "Now let's add the three black buttons inside the body.",
+      "zh": "接著加入身體裡的三個黑色鈕扣。"
+    },
+    {
+      "start": 445.46,
+      "end": 449.96,
+      "en": "I will go back to my HTML and inside the body I will add a new div.",
+      "zh": "回到 HTML，在身體裡新增 div，"
+    },
+    {
+      "start": 450.88,
+      "end": 452.86,
+      "en": "With the class of buttons.",
+      "zh": "類別設為 buttons。"
+    },
+    {
+      "start": 455.62,
+      "end": 459.01,
+      "en": "Then inside that class I will add another div.",
+      "zh": "再在裡面加入 div，"
+    },
+    {
+      "start": 459.79,
+      "end": 462.76,
+      "en": "With a class of B1 for the first button.",
+      "zh": "類別設為 b1，代表第一個鈕扣。"
+    },
+    {
+      "start": 463.3,
+      "end": 471.01,
+      "en": "Then I'll duplicate it two times and target B2 and B3 for the second and third divs.",
+      "zh": "複製兩次，第二與第三個分別改為 b2、b3。"
+    },
+    {
+      "start": 471.55,
+      "end": 477.76,
+      "en": "Then I'll go back to my CSS and target the b1, b2, and b3 divs.",
+      "zh": "回到 CSS 同時選取 b1、b2、b3。"
+    },
+    {
+      "start": 481.82,
+      "end": 482.87,
+      "en": "Add height.",
+      "zh": "加入 height，"
+    },
+    {
+      "start": 483.74,
+      "end": 485.15,
+      "en": "15 pixels.",
+      "zh": "設為 15px。"
+    },
+    {
+      "start": 486.43,
+      "end": 487.33,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 488.1,
+      "end": 489.48,
+      "en": "15 pixels.",
+      "zh": "也是 15px。"
+    },
+    {
+      "start": 491.02,
+      "end": 492.19,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 493.09,
+      "end": 494.77,
+      "en": "This dark gray color.",
+      "zh": "使用深灰色。"
+    },
+    {
+      "start": 496.12,
+      "end": 497.95,
+      "en": "Then border radius.",
+      "zh": "再加入 border-radius，"
+    },
+    {
+      "start": 499.24,
+      "end": 504.34,
+      "en": "50% and to separate them I will add margin bottom.",
+      "zh": "設為 50%；為了分開，加入 margin-bottom，"
+    },
+    {
+      "start": 505.66,
+      "end": 506.95,
+      "en": "20 pixels.",
+      "zh": "設為 20px。"
+    },
+    {
+      "start": 507.44,
+      "end": 509.99,
+      "en": "As you can see, they are separated now.",
+      "zh": "現在它們已經分開。"
+    },
+    {
+      "start": 510.02,
+      "end": 512.06,
+      "en": "Let's just change their position.",
+      "zh": "接著改變位置。"
+    },
+    {
+      "start": 512.3,
+      "end": 514.07,
+      "en": "I will target their container.",
+      "zh": "選取它們的容器，"
+    },
+    {
+      "start": 514.07,
+      "end": 515.3,
+      "en": "The buttons div.",
+      "zh": "也就是 buttons。"
+    },
+    {
+      "start": 518.33,
+      "end": 519.83,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 522.68,
+      "end": 523.79,
+      "en": "Relative.",
+      "zh": "設為 relative。"
+    },
+    {
+      "start": 527.41,
+      "end": 528.79,
+      "en": "60 pixels.",
+      "zh": "這裡的定位值是 60px，"
+    },
+    {
+      "start": 529.92,
+      "end": 531.03,
+      "en": "And left.",
+      "zh": "再加入 left，"
+    },
+    {
+      "start": 532.25,
+      "end": 533.51,
+      "en": "90 pixels.",
+      "zh": "設為 90px。"
+    },
+    {
+      "start": 534.65,
+      "end": 539.42,
+      "en": "And now you can see they are located in the exact place that we want them to be.",
+      "zh": "現在它們就位於需要的位置。"
+    },
+    {
+      "start": 539.45,
+      "end": 541.85,
+      "en": "Next, we want to create the hands.",
+      "zh": "接著做雙手。"
+    },
+    {
+      "start": 541.85,
+      "end": 546.47,
+      "en": "I will go back to my HTML and inside the body I will add a new div.",
+      "zh": "回到 HTML，在身體裡新增 div，"
+    },
+    {
+      "start": 549.01,
+      "end": 551.41,
+      "en": "With the class of hand left.",
+      "zh": "類別設為 hand-left。"
+    },
+    {
+      "start": 553.84,
+      "end": 556.6,
+      "en": "Then inside it I will add another div.",
+      "zh": "裡面再加入 div。"
+    },
+    {
+      "start": 557.38,
+      "end": 559.12,
+      "en": "Then I'll duplicate that.",
+      "zh": "複製這組，"
+    },
+    {
+      "start": 560.67,
+      "end": 563.25,
+      "en": "And change the class to hand write.",
+      "zh": "將類別改成 hand-right。"
+    },
+    {
+      "start": 564.02,
+      "end": 568.28,
+      "en": "Then I'll go back to my HTML and target the hand left div.",
+      "zh": "接著在樣式中選取 hand-left。"
+    },
+    {
+      "start": 572.18,
+      "end": 573.35,
+      "en": "Add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 574.21,
+      "end": 576.43,
+      "en": "Relative width.",
+      "zh": "設為 relative，width"
+    },
+    {
+      "start": 577.39,
+      "end": 578.83,
+      "en": "100 pixels.",
+      "zh": "設為 100px。"
+    },
+    {
+      "start": 579.65,
+      "end": 580.49,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 581.13,
+      "end": 582.93,
+      "en": "Only five pixels.",
+      "zh": "只需 5px。"
+    },
+    {
+      "start": 583.44,
+      "end": 586.5,
+      "en": "Then background this brown color.",
+      "zh": "背景使用棕色。"
+    },
+    {
+      "start": 588.86,
+      "end": 591.59,
+      "en": "Then to position it I will add bottom.",
+      "zh": "為了定位，加入 bottom，"
+    },
+    {
+      "start": 592.29,
+      "end": 593.91,
+      "en": "68 pixels.",
+      "zh": "設為 68px，"
+    },
+    {
+      "start": 594.63,
+      "end": 595.62,
+      "en": "And right.",
+      "zh": "right"
+    },
+    {
+      "start": 596.37,
+      "end": 598.23,
+      "en": "67 pixels.",
+      "zh": "設為 67px。"
+    },
+    {
+      "start": 598.68,
+      "end": 600.9,
+      "en": "I will also add transform.",
+      "zh": "也加入 transform，"
+    },
+    {
+      "start": 601.85,
+      "end": 604.7,
+      "en": "Rotate 25 degrees.",
+      "zh": "使用 rotate(25deg)。"
+    },
+    {
+      "start": 605.46,
+      "end": 608.49,
+      "en": "So now you can see we have this brown part at the left.",
+      "zh": "現在左邊有這塊棕色部分。"
+    },
+    {
+      "start": 608.49,
+      "end": 610.26,
+      "en": "Let's create it smaller part.",
+      "zh": "接著製作較小的部分。"
+    },
+    {
+      "start": 610.26,
+      "end": 612.6,
+      "en": "I will target the div inside it.",
+      "zh": "選取它裡面的 div，"
+    },
+    {
+      "start": 614.89,
+      "end": 616.36,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 617.3,
+      "end": 618.47,
+      "en": "Relative.",
+      "zh": "設為 relative。"
+    },
+    {
+      "start": 618.92,
+      "end": 619.82,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 620.69,
+      "end": 622.13,
+      "en": "30 pixels.",
+      "zh": "設為 30px。"
+    },
+    {
+      "start": 624.87,
+      "end": 626.22,
+      "en": "Five pixels.",
+      "zh": "height 為 5px。"
+    },
+    {
+      "start": 626.58,
+      "end": 627.6,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 628.23,
+      "end": 629.82,
+      "en": "The same brown color.",
+      "zh": "使用相同棕色。"
+    },
+    {
+      "start": 631.05,
+      "end": 632.4,
+      "en": "Then bottom.",
+      "zh": "再加入 bottom，"
+    },
+    {
+      "start": 633.4,
+      "end": 634.69,
+      "en": "Ten pixels.",
+      "zh": "設為 10px，"
+    },
+    {
+      "start": 638.31,
+      "end": 639.57,
+      "en": "Five pixels.",
+      "zh": "另一個定位值是 5px。"
+    },
+    {
+      "start": 639.69,
+      "end": 641.61,
+      "en": "And finally transform.",
+      "zh": "最後加入 transform，"
+    },
+    {
+      "start": 642.81,
+      "end": 645.81,
+      "en": "Rotate 45 degrees.",
+      "zh": "使用 rotate(45deg)。"
+    },
+    {
+      "start": 647.06,
+      "end": 650.36,
+      "en": "And now you can see we have this smaller part here.",
+      "zh": "現在這裡有了較小的部分。"
+    },
+    {
+      "start": 650.72,
+      "end": 653.24,
+      "en": "Let's create the right hand really quick.",
+      "zh": "快速製作右手。"
+    },
+    {
+      "start": 653.24,
+      "end": 655.91,
+      "en": "I will duplicate the left hand code block.",
+      "zh": "複製左手的程式碼區塊，"
+    },
+    {
+      "start": 656.82,
+      "end": 658.92,
+      "en": "Target the right hand instead.",
+      "zh": "改選右手。"
+    },
+    {
+      "start": 659.85,
+      "end": 663,
+      "en": "Then I'll change bottom to 73 pixels.",
+      "zh": "將 bottom 改為 73px。"
+    },
+    {
+      "start": 664.93,
+      "end": 666.7,
+      "en": "Then right to left.",
+      "zh": "right 改為 left，"
+    },
+    {
+      "start": 667.98,
+      "end": 671.37,
+      "en": "And change the value to 168 pixels.",
+      "zh": "值改成 168px。"
+    },
+    {
+      "start": 671.98,
+      "end": 676.21,
+      "en": "I will also change the rotation degree to -25 degrees.",
+      "zh": "旋轉角度也改為 -25 度。"
+    },
+    {
+      "start": 676.78,
+      "end": 679.6,
+      "en": "And now you can see we have our right hand here.",
+      "zh": "現在右手就在這裡。"
+    },
+    {
+      "start": 679.6,
+      "end": 684.88,
+      "en": "Let's go ahead and create the smaller part two I will duplicate this code block.",
+      "zh": "再加入較小的部分，複製這段程式碼，"
+    },
+    {
+      "start": 686.92,
+      "end": 689.95,
+      "en": "And target the right hand instead of the left.",
+      "zh": "改選右手，而不是左手。"
+    },
+    {
+      "start": 690.43,
+      "end": 700.18,
+      "en": "Then I'll change the left property to 65 pixels instead of five, and the rotation degree to -45 degrees instead of 45.",
+      "zh": "將 left 從 5px 改成 65px，旋轉從 45 度改為 -45 度。"
+    },
+    {
+      "start": 700.21,
+      "end": 703.45,
+      "en": "And just like that, we are almost finished.",
+      "zh": "現在幾乎完成了。"
+    },
+    {
+      "start": 703.48,
+      "end": 706.51,
+      "en": "The only thing left is to add the red scarf.",
+      "zh": "只剩加入紅色圍巾。"
+    },
+    {
+      "start": 706.51,
+      "end": 708.28,
+      "en": "It consists of three parts.",
+      "zh": "它由三部分組成。"
+    },
+    {
+      "start": 708.28,
+      "end": 710.17,
+      "en": "So let's see how we can do it.",
+      "zh": "看看怎麼做。"
+    },
+    {
+      "start": 710.68,
+      "end": 715.24,
+      "en": "Going back to our HTML below the body div, I will add another one.",
+      "zh": "回到 HTML，在 body 這個 div 下面，再加入一個，"
+    },
+    {
+      "start": 720.1,
+      "end": 721.99,
+      "en": "With the class of scarf.",
+      "zh": "類別設為 scarf。"
+    },
+    {
+      "start": 723.24,
+      "end": 725.16,
+      "en": "Then I will duplicate it twice.",
+      "zh": "複製兩次，"
+    },
+    {
+      "start": 725.82,
+      "end": 728.58,
+      "en": "And change the class name to scarf two.",
+      "zh": "分別將類別改為 scarf2，"
+    },
+    {
+      "start": 729.56,
+      "end": 731.12,
+      "en": "And scarf three.",
+      "zh": "以及 scarf3。"
+    },
+    {
+      "start": 732.17,
+      "end": 735.62,
+      "en": "Then I will go to my CSS and target the scarf div.",
+      "zh": "到 CSS 選取 scarf。"
+    },
+    {
+      "start": 738.48,
+      "end": 739.92,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 740.83,
+      "end": 741.82,
+      "en": "Relative.",
+      "zh": "設為 relative。"
+    },
+    {
+      "start": 742.4,
+      "end": 743.24,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 743.86,
+      "end": 745.39,
+      "en": "35 pixels.",
+      "zh": "設為 35px。"
+    },
+    {
+      "start": 745.98,
+      "end": 746.64,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 747.51,
+      "end": 748.86,
+      "en": "50 pixels.",
+      "zh": "設為 50px。"
+    },
+    {
+      "start": 749.37,
+      "end": 750.39,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 751.85,
+      "end": 752.96,
+      "en": "This red color.",
+      "zh": "使用紅色。"
+    },
+    {
+      "start": 755.26,
+      "end": 756.25,
+      "en": "Then bottom.",
+      "zh": "再加入 bottom，"
+    },
+    {
+      "start": 757.53,
+      "end": 758.79,
+      "en": "90 pixels.",
+      "zh": "設為 90px，"
+    },
+    {
+      "start": 762.21,
+      "end": 764.28,
+      "en": "195 pixels.",
+      "zh": "另一個定位值是 195px。"
+    },
+    {
+      "start": 765.07,
+      "end": 767.17,
+      "en": "I will also add transform.",
+      "zh": "也加入 transform，"
+    },
+    {
+      "start": 768.05,
+      "end": 768.98,
+      "en": "Rotate.",
+      "zh": "使用 rotate，"
+    },
+    {
+      "start": 769.91,
+      "end": 770.99,
+      "en": "Negative.",
+      "zh": "角度是負"
+    },
+    {
+      "start": 773.26,
+      "end": 774.64,
+      "en": "15 degrees.",
+      "zh": "15 度。"
+    },
+    {
+      "start": 774.94,
+      "end": 781.84,
+      "en": "Then to get a trapezoid shape of this scarf part, I will go to the Clippy website and choose the trapezoid shape.",
+      "zh": "為了讓圍巾這部分形成梯形，到 Clippy 選擇梯形。"
+    },
+    {
+      "start": 782.61,
+      "end": 783.96,
+      "en": "Copy its code.",
+      "zh": "複製程式碼，"
+    },
+    {
+      "start": 785.28,
+      "end": 787.56,
+      "en": "And go back and paste it here.",
+      "zh": "回來貼在這裡。"
+    },
+    {
+      "start": 788.04,
+      "end": 791.94,
+      "en": "As you can see, it's now looking exactly the way we want it to.",
+      "zh": "現在就符合預期。"
+    },
+    {
+      "start": 792.36,
+      "end": 793.89,
+      "en": "Let's create the second part.",
+      "zh": "接著做第二部分。"
+    },
+    {
+      "start": 793.89,
+      "end": 796.65,
+      "en": "I will target the scarf two div.",
+      "zh": "選取 scarf2，"
+    },
+    {
+      "start": 797.71,
+      "end": 799.15,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 800.23,
+      "end": 802.42,
+      "en": "Relative width.",
+      "zh": "設為 relative，width"
+    },
+    {
+      "start": 803.34,
+      "end": 805.32,
+      "en": "120 pixels.",
+      "zh": "設為 120px。"
+    },
+    {
+      "start": 805.62,
+      "end": 808.68,
+      "en": "Height 35 pixels.",
+      "zh": "height: 35px。"
+    },
+    {
+      "start": 809.13,
+      "end": 810.24,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 811.18,
+      "end": 816.01,
+      "en": "Read, then bottom 170 pixels.",
+      "zh": "使用 red，再加入 bottom: 170px。"
+    },
+    {
+      "start": 819.35,
+      "end": 821.51,
+      "en": "107 pixels.",
+      "zh": "另一個定位值是 107px。"
+    },
+    {
+      "start": 821.99,
+      "end": 825.02,
+      "en": "Border radius ten pixels.",
+      "zh": "border-radius: 10px。"
+    },
+    {
+      "start": 825.92,
+      "end": 829.34,
+      "en": "As you can see, we have this part here around the neck.",
+      "zh": "現在脖子周圍有這一塊。"
+    },
+    {
+      "start": 830.22,
+      "end": 832.68,
+      "en": "Now let's create the final part.",
+      "zh": "接著做最後一部分。"
+    },
+    {
+      "start": 832.68,
+      "end": 835.74,
+      "en": "I will target the div with the class of scarf three.",
+      "zh": "選取 scarf3。"
+    },
+    {
+      "start": 836.71,
+      "end": 839.17,
+      "en": "I will copy the code of the first part.",
+      "zh": "複製第一部分的程式碼，"
+    },
+    {
+      "start": 843.6,
+      "end": 847.89,
+      "en": "And paste it here, then change height to 80 pixels.",
+      "zh": "貼到這裡，將 height 改為 80px。"
+    },
+    {
+      "start": 850.27,
+      "end": 854.26,
+      "en": "I will also change left to 182 pixels.",
+      "zh": "也把 left 改為 182px。"
+    },
+    {
+      "start": 855.85,
+      "end": 858.85,
+      "en": "And bottom to 185 pixels.",
+      "zh": "bottom 改為 185px。"
+    },
+    {
+      "start": 860.88,
+      "end": 864.9,
+      "en": "I will also change the rotation degree to negative ten degrees.",
+      "zh": "旋轉角度改為 -10 度。"
+    },
+    {
+      "start": 865.63,
+      "end": 867.58,
+      "en": "And now you can see everyone.",
+      "zh": "各位，現在可以看到，"
+    },
+    {
+      "start": 867.58,
+      "end": 869.53,
+      "en": "The third part is now finished.",
+      "zh": "第三部分已經完成。"
+    },
+    {
+      "start": 869.53,
+      "end": 872.41,
+      "en": "And with that, we have completed this lesson.",
+      "zh": "這樣就完成這一堂。"
+    },
+    {
+      "start": 872.62,
+      "end": 875.32,
+      "en": "Let's just go up here and remove the green background.",
+      "zh": "最後回到上方，移除綠色背景。"
+    },
+    {
+      "start": 878.68,
+      "end": 883.15,
+      "en": "And now if you look, you can see we've finished our cool example drawing.",
+      "zh": "現在看看，漂亮的雪人範例圖案完成了。"
+    },
+    {
+      "start": 883.15,
+      "end": 887.26,
+      "en": "I hope you liked it and I will see you in the next lesson.",
+      "zh": "希望你喜歡，下一堂見。"
+    }
+  ]
+}

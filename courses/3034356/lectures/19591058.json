@@ -1,0 +1,577 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19591058",
+  "title": "homer drawing part 1",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0b5cc96665ba14aa7feca28c76e51a0f11c946adf3dbc8567d4623efc6cd2de8",
+  "cues": [
+    {
+      "start": 0.58,
+      "end": 1.36,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.36,
+      "end": 3.55,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.55,
+      "end": 6.97,
+      "en": "In this lesson we are going to create Homer from The Simpsons series.",
+      "zh": "這一堂製作《辛普森家庭》的荷馬。"
+    },
+    {
+      "start": 6.97,
+      "end": 10.92,
+      "en": "You can see we have his face with his big eyes and big mouth.",
+      "zh": "可以看到他的臉、大眼睛與大嘴巴。"
+    },
+    {
+      "start": 10.93,
+      "end": 14.31,
+      "en": "We will create this drawing over the next few lessons starting with this one.",
+      "zh": "會從這一堂開始，分幾堂完成。"
+    },
+    {
+      "start": 14.32,
+      "end": 17.45,
+      "en": "So in this one we will create the fore head.",
+      "zh": "這一堂先做額頭、"
+    },
+    {
+      "start": 17.47,
+      "end": 20.07,
+      "en": "These two hairs and the two eyes.",
+      "zh": "兩根頭髮，以及兩隻眼睛。"
+    },
+    {
+      "start": 20.08,
+      "end": 22.34,
+      "en": "Then we will continue working in the next lessons.",
+      "zh": "後面幾堂再繼續。"
+    },
+    {
+      "start": 22.45,
+      "end": 33.84,
+      "en": "So I will start here in my team out by adding a div and giving it a class of head then inside that div",
+      "zh": "先在 HTML 加入類別為 head 的 div，裡面"
+    },
+    {
+      "start": 33.87,
+      "end": 36.34,
+      "en": "I will add another one.",
+      "zh": "再加入另一個，"
+    },
+    {
+      "start": 36.51,
+      "end": 38.4,
+      "en": "Give it a class of four head",
+      "zh": "類別設為 forehead。"
+    },
+    {
+      "start": 41.36,
+      "end": 43.77,
+      "en": "and below it we will add two divs for the two hairs.",
+      "zh": "下面加入兩個 div，製作兩根頭髮。"
+    },
+    {
+      "start": 43.91,
+      "end": 47.02,
+      "en": "So I will add the first div.",
+      "zh": "先加入第一個，"
+    },
+    {
+      "start": 47.16,
+      "end": 48.75,
+      "en": "Give it a class of hair one",
+      "zh": "類別設為 hair1。"
+    },
+    {
+      "start": 52.34,
+      "end": 55.58,
+      "en": "then I will add another div.",
+      "zh": "再加入另一個，"
+    },
+    {
+      "start": 55.72,
+      "end": 62.14,
+      "en": "Give it a class of hair to then we need to add the divs for the eyes.",
+      "zh": "類別設為 hair2；接著加入眼睛的 div。"
+    },
+    {
+      "start": 62.14,
+      "end": 63.84,
+      "en": "So I will start with the right eye.",
+      "zh": "先從右眼開始。"
+    },
+    {
+      "start": 63.84,
+      "end": 66.76,
+      "en": "I will add div.",
+      "zh": "加入 div，"
+    },
+    {
+      "start": 66.98,
+      "end": 68.4,
+      "en": "Give it a class of.",
+      "zh": "類別設為"
+    },
+    {
+      "start": 68.51,
+      "end": 68.93,
+      "en": "I",
+      "zh": "右眼的 r-eye。"
+    },
+    {
+      "start": 72.55,
+      "end": 74.68,
+      "en": "and inside it I will add another div",
+      "zh": "裡面再加入 div，"
+    },
+    {
+      "start": 77.9,
+      "end": 79.85,
+      "en": "and give it a class of pupil right.",
+      "zh": "類別設為 pupil-right。"
+    },
+    {
+      "start": 79.85,
+      "end": 82.5,
+      "en": "So this will be the pupil inside the eye",
+      "zh": "它是眼睛裡的瞳孔。"
+    },
+    {
+      "start": 85.77,
+      "end": 87.63,
+      "en": "then I will copy these two divs",
+      "zh": "複製這兩個 div，"
+    },
+    {
+      "start": 90.95,
+      "end": 101.3,
+      "en": "paste them again and change this to l I for the left eye and pupil left for the left pupil and now that",
+      "zh": "再貼上，改成左眼的 l-eye 與 pupil-left；這樣"
+    },
+    {
+      "start": 101.3,
+      "end": 104,
+      "en": "we have finished the HTML markup for this lesson.",
+      "zh": "就完成這一堂需要的 HTML。"
+    },
+    {
+      "start": 104,
+      "end": 107.97999999999999,
+      "en": "Let's go to our C Ss and start creating our drawing.",
+      "zh": "接著到 CSS 開始繪圖。"
+    },
+    {
+      "start": 108.2,
+      "end": 113.64,
+      "en": "I will start by targeting the div with the class of head and inside it.",
+      "zh": "先選取 head，在裡面"
+    },
+    {
+      "start": 113.65,
+      "end": 129.26,
+      "en": "I will add position relative width 215 pixels height four hundred and five pixels and in order to see",
+      "zh": "加入 position: relative、width: 215px、height: 405px；為了看出"
+    },
+    {
+      "start": 129.26,
+      "end": 137.98,
+      "en": "where we will place things in this div we will add a temporary green background so I will add background color green",
+      "zh": "各部分放在哪裡，暫時加入綠色背景，也就是 background-color: green。"
+    },
+    {
+      "start": 141.96,
+      "end": 148.29,
+      "en": "and here you can see we have a green background that will contain our drawing let's keep going I will",
+      "zh": "這個綠色背景會包含圖案，繼續。"
+    },
+    {
+      "start": 148.29,
+      "end": 162.19,
+      "en": "go back and target the div with the class of four head and I will add position absolute width 170 pixels",
+      "zh": "選取 forehead，加入 position: absolute、width: 170px，"
+    },
+    {
+      "start": 166.25,
+      "end": 179.96,
+      "en": "200 pixels background color our yellow color and border one pixel solid",
+      "zh": "height: 200px，背景黃色，border: 1px solid。"
+    },
+    {
+      "start": 185.67,
+      "end": 191.91,
+      "en": "so you can see here we have a yellow rectangle that sits in the top left corner of our green background.",
+      "zh": "現在綠色背景左上角有黃色長方形。"
+    },
+    {
+      "start": 191.91,
+      "end": 194.43,
+      "en": "So let's go back and keep on going.",
+      "zh": "回去繼續。"
+    },
+    {
+      "start": 194.43,
+      "end": 201.12,
+      "en": "I want to move the fore head down a little so I will add top 10 pixels",
+      "zh": "希望額頭稍微往下，所以加入 top: 10px。"
+    },
+    {
+      "start": 204.28,
+      "end": 213.45,
+      "en": "then we want to add some curves around the corners so I will add border radius 60 percent 50 percent",
+      "zh": "再替四角加圓弧，加入 border-radius: 60% 50%。"
+    },
+    {
+      "start": 218.35,
+      "end": 223.48,
+      "en": "so here you can see the fore head is now more of a circle and looking exactly the way we want.",
+      "zh": "額頭現在更接近圓形，符合預期。"
+    },
+    {
+      "start": 223.57,
+      "end": 226.74,
+      "en": "Now we just need to rotate it a little to the left.",
+      "zh": "只要再稍微向左旋轉。"
+    },
+    {
+      "start": 227.05,
+      "end": 236.15,
+      "en": "So I will go back here and add transform rotate minus 18 degrees",
+      "zh": "加入 transform: rotate(-18deg)。"
+    },
+    {
+      "start": 239.72,
+      "end": 243.5,
+      "en": "and just like that you can see the head is looking exactly the way we want.",
+      "zh": "頭部現在正是想要的樣子。"
+    },
+    {
+      "start": 243.65,
+      "end": 244.42,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 244.43,
+      "end": 246.76,
+      "en": "Now let's create Homer's two hairs.",
+      "zh": "接著做荷馬的兩根頭髮。"
+    },
+    {
+      "start": 246.86,
+      "end": 249.59,
+      "en": "I will target the div the class of hair 1",
+      "zh": "選取 hair1，"
+    },
+    {
+      "start": 252.85,
+      "end": 253.76,
+      "en": "and inside it.",
+      "zh": "在裡面"
+    },
+    {
+      "start": 253.78,
+      "end": 259.81,
+      "en": "I will add position absolute width 80 pixels",
+      "zh": "加入 position: absolute、width: 80px，"
+    },
+    {
+      "start": 262.87,
+      "end": 272.28,
+      "en": "70 pixels and I will add a temporary red background so I will add background color red",
+      "zh": "height: 70px，暫時使用紅色背景，加入 background-color: red。"
+    },
+    {
+      "start": 275.36,
+      "end": 282.1,
+      "en": "so here you can see we just have a red background that sits in the top left corner of the green background.",
+      "zh": "現在綠色背景左上角有紅色背景。"
+    },
+    {
+      "start": 282.14,
+      "end": 288.64,
+      "en": "Now in order to create this first hair we will use the border property so it will be a border of this red background.",
+      "zh": "要製作第一根頭髮，使用 border，也就是這塊紅色背景的邊框。"
+    },
+    {
+      "start": 289.1,
+      "end": 296.94,
+      "en": "So I will go back here and add Border top two pixels solid",
+      "zh": "回去加入 border-top: 2px solid。"
+    },
+    {
+      "start": 301.55,
+      "end": 303.7,
+      "en": "then I want to move it down a little.",
+      "zh": "再稍微往下移。"
+    },
+    {
+      "start": 303.71,
+      "end": 307.25,
+      "en": "So I will add top 15 pixels",
+      "zh": "加入 top: 15px。"
+    },
+    {
+      "start": 310.36,
+      "end": 317.87,
+      "en": "and in order to make it curved like a hair I will add border radius 50 percent",
+      "zh": "為了讓它像頭髮一樣彎曲，加入 border-radius: 50%。"
+    },
+    {
+      "start": 321.54,
+      "end": 328.5,
+      "en": "so here you can see the red background is now a circle and the top border which is the hair is curving along with it.",
+      "zh": "紅色背景現在變圓，上邊框也就是頭髮，也會跟著彎曲。"
+    },
+    {
+      "start": 328.56,
+      "end": 333.81,
+      "en": "Now we just need to rotate the hair a little because it's not quite looking the way we want.",
+      "zh": "只要再稍微旋轉，因為目前還不太像需要的樣子。"
+    },
+    {
+      "start": 334.05,
+      "end": 337.86,
+      "en": "So I will go back here and rotate",
+      "zh": "回去加入 rotate，"
+    },
+    {
+      "start": 340.88,
+      "end": 342.35,
+      "en": "minus 40 degrees",
+      "zh": "旋轉 -40 度。"
+    },
+    {
+      "start": 346.15,
+      "end": 351.92,
+      "en": "then I will remove this red background because we don't want it anymore.",
+      "zh": "再移除不需要的紅色背景。"
+    },
+    {
+      "start": 352.11,
+      "end": 357.96,
+      "en": "So now you can see the first hair is rotated and looking just the way we want it to cool.",
+      "zh": "第一根頭髮現在已旋轉，外觀符合預期，很好。"
+    },
+    {
+      "start": 357.96,
+      "end": 361.61,
+      "en": "Now let's quickly go and create the second hair.",
+      "zh": "快速製作第二根頭髮。"
+    },
+    {
+      "start": 361.62,
+      "end": 372.87,
+      "en": "I will copy this code paste it again and change hair one to hair to then inside the code I will change",
+      "zh": "複製這段，貼上後把 hair1 改成 hair2，裡面"
+    },
+    {
+      "start": 372.87,
+      "end": 379.32,
+      "en": "top here to left in order to move it to the right instead of the bottom and I will change the value",
+      "zh": "將 top 改為 left，往右移而不是往下，數值"
+    },
+    {
+      "start": 379.32,
+      "end": 390.8,
+      "en": "to ten pixels instead of 15 then I will change the rotation degree to minus 30 instead of minus 40 and",
+      "zh": "從 15px 改為 10px，再把旋轉從 -40 度改成 -30 度。"
+    },
+    {
+      "start": 390.8,
+      "end": 396.32,
+      "en": "here you can see the second here is now sitting on top of the first one and by creating it we have finished",
+      "zh": "第二根頭髮就會位於第一根上面，頭髮"
+    },
+    {
+      "start": 396.32,
+      "end": 403.67,
+      "en": "the hairs all right now let's create the eyes and I will start with the right eye I will target the",
+      "zh": "完成了；接著做眼睛，先做右眼。"
+    },
+    {
+      "start": 403.67,
+      "end": 417.27,
+      "en": "div with the class of ah I and inside it I will add position absolute width seventy five pixels",
+      "zh": "選取 r-eye，加入 position: absolute、width: 75px，"
+    },
+    {
+      "start": 421.54,
+      "end": 425.74,
+      "en": "seventy five pixels background color",
+      "zh": "height: 75px，再設定背景色，"
+    },
+    {
+      "start": 431.11,
+      "end": 437.08,
+      "en": "then I will add border one pixel solid",
+      "zh": "加入 border: 1px solid，"
+    },
+    {
+      "start": 441.39,
+      "end": 451.68,
+      "en": "and border radius 50 percent because it's a circle of course and you can see we now have this white",
+      "zh": "以及 border-radius: 50%，因為要形成圓形；現在白色"
+    },
+    {
+      "start": 451.68,
+      "end": 454.94,
+      "en": "circle sitting in the top left corner of the head.",
+      "zh": "圓形位於 head 左上角。"
+    },
+    {
+      "start": 455.04,
+      "end": 458.34000000000003,
+      "en": "So let's go back and position it in the right place.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 458.37,
+      "end": 460.53,
+      "en": "I will go here and add left",
+      "zh": "加入 left，"
+    },
+    {
+      "start": 463.35,
+      "end": 469.95,
+      "en": "one hundred and twenty pixels and top one hundred and ten pixels",
+      "zh": "設為 120px，top: 110px。"
+    },
+    {
+      "start": 473.17,
+      "end": 476.96,
+      "en": "and now you can see the right eye is sitting in its new position.",
+      "zh": "右眼現在移到新位置。"
+    },
+    {
+      "start": 477.13,
+      "end": 477.6,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 477.61,
+      "end": 481.72,
+      "en": "Now let's create the pupil which is just a small black circle.",
+      "zh": "接著做瞳孔，只是小黑圓。"
+    },
+    {
+      "start": 482.05,
+      "end": 488.53,
+      "en": "I will go right here in my C Ss and target the div with the class of pupil right",
+      "zh": "到 CSS 選取 pupil-right，"
+    },
+    {
+      "start": 492.71,
+      "end": 495.47,
+      "en": "and add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 498.81,
+      "end": 500.46,
+      "en": "just nine pixels",
+      "zh": "寬度只要 9px，"
+    },
+    {
+      "start": 504.93,
+      "end": 508.79,
+      "en": "nine pixels as well the background color",
+      "zh": "高度也是 9px，再設定背景色，"
+    },
+    {
+      "start": 513.32,
+      "end": 518.01,
+      "en": "and border radius 50 percent",
+      "zh": "以及 border-radius: 50%。"
+    },
+    {
+      "start": 521.46,
+      "end": 526,
+      "en": "so here it is the right pupil now sits in the top left corner of the eye.",
+      "zh": "右瞳孔現在位於眼睛左上角。"
+    },
+    {
+      "start": 526.17,
+      "end": 528.48,
+      "en": "So let's go back and position it properly.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 528.48,
+      "end": 533.45,
+      "en": "I will go here and add left thirty five pixels",
+      "zh": "加入 left: 35px，"
+    },
+    {
+      "start": 537.42,
+      "end": 538.23,
+      "en": "forty pixels",
+      "zh": "另一個定位值為 40px。"
+    },
+    {
+      "start": 541.37,
+      "end": 547.03,
+      "en": "and just like that you can see the pupil is now sitting in its new position and I think it looks really nice.",
+      "zh": "瞳孔現在就在新位置，我覺得很好看。"
+    },
+    {
+      "start": 547.28,
+      "end": 549.88,
+      "en": "Now let's create the left eye really quick.",
+      "zh": "快速做左眼。"
+    },
+    {
+      "start": 549.92,
+      "end": 551.51,
+      "en": "I will copy this code",
+      "zh": "複製這段，"
+    },
+    {
+      "start": 555.37,
+      "end": 565.17,
+      "en": "paste it again and change are I to L and inside it I will change top to one hundred and fifteen pixels",
+      "zh": "貼上後將 r-eye 改成 l-eye，裡面 top 改為 115px，"
+    },
+    {
+      "start": 566.99,
+      "end": 569.69,
+      "en": "and left to sixty pixels",
+      "zh": "left 改為 60px。"
+    },
+    {
+      "start": 572.84,
+      "end": 576.44,
+      "en": "then I will copy the div with the class of pupil write",
+      "zh": "再複製 pupil-right 的樣式，"
+    },
+    {
+      "start": 579.63,
+      "end": 589.54,
+      "en": "paste it and change it to pupil left then inside it I will just change left to twenty five pixels instead",
+      "zh": "貼上後改成 pupil-left，裡面只要把 left 從 35px 改為 25"
+    },
+    {
+      "start": 589.54,
+      "end": 590.29,
+      "en": "of thirty five",
+      "zh": "px。"
+    },
+    {
+      "start": 593.03,
+      "end": 604.12,
+      "en": "and just like that you can see the left eye is now created and sitting next to the right one and by creating the right eye we now have finished this lesson and we will continue working in the next one.",
+      "zh": "左眼現在做好了，位於右眼旁邊；這裡結語口述成右眼，這一堂到此結束，下一堂繼續。"
+    }
+  ]
+}

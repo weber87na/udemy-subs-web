@@ -1,0 +1,835 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28983364",
+  "title": "Angular Material Data Table - Complete Example With Simplified DataSource",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5f6387426586790b571c593f5e48d813c8250073ffa30c99f26b6d9d4fa0ba84",
+  "cues": [
+    {
+      "start": 3.94,
+      "end": 6.22,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.37,
+      "end": 11.71,
+      "en": "In this new lesson, we're going to give you a quick introduction to the angular material data table.",
+      "zh": "這一堂先快速介紹 Angular Material 資料表格。"
+    },
+    {
+      "start": 11.92,
+      "end": 19.18,
+      "en": "The data table is a very powerful, angular material component that these are ideal for displaying to the user tabulated data.",
+      "zh": "資料表格是功能強大的 Angular Material 元件，很適合向使用者顯示表格式資料。"
+    },
+    {
+      "start": 19.39,
+      "end": 27.6,
+      "en": "We are going to be adding all sorts of commonly needed features, such as loading decay, their presentation sorting and the cover many advanced use cases.",
+      "zh": "我們會加入載入指示器、分頁和排序等常見功能，也會介紹許多進階情境。"
+    },
+    {
+      "start": 27.61,
+      "end": 35.32,
+      "en": "But right now we want to start at the beginning and cover the basics of how to display data using the material data table.",
+      "zh": "不過目前先從基本開始，看看如何使用 Material 資料表格顯示資料。"
+    },
+    {
+      "start": 35.44,
+      "end": 40.9,
+      "en": "So for that, we are going to be using in this lesson this component that we see here in our simple application.",
+      "zh": "這一堂會使用範例應用程式中這個元件。"
+    },
+    {
+      "start": 41.11,
+      "end": 44.47,
+      "en": "The course component and the course app folder.",
+      "zh": "也就是 course 資料夾裡的 Course 元件。"
+    },
+    {
+      "start": 44.62,
+      "end": 47.05,
+      "en": "So let's have a quick look at this component.",
+      "zh": "先快速看看這個元件。"
+    },
+    {
+      "start": 47.32,
+      "end": 52.72,
+      "en": "As we can see, we are only displaying here a course description and a course thumbnail.",
+      "zh": "目前只顯示課程描述與縮圖。"
+    },
+    {
+      "start": 52.87,
+      "end": 57.58,
+      "en": "Let's also have a look at the component at runtime by switching here to a larger window.",
+      "zh": "再切換到較大的視窗，看看執行中的元件。"
+    },
+    {
+      "start": 57.7,
+      "end": 66.91,
+      "en": "So starting here with the home screen, you can click in any of the courses in the list here on the View Course button, and you are going to reach the course component.",
+      "zh": "從首頁開始，按下清單中任一課程的 View Course，就能進入 Course 元件。"
+    },
+    {
+      "start": 67.06,
+      "end": 73.71000000000001,
+      "en": "So as you can see, this is a very simple component that displays the thumbnail of the course and the course title.",
+      "zh": "可以看到，這個元件很簡單，只顯示課程縮圖和標題。"
+    },
+    {
+      "start": 73.72,
+      "end": 81,
+      "en": "So below it, we are going to be adding in this lesson and material data table containing the list of lessons of the course.",
+      "zh": "這一堂會在下方加入 Material 資料表格，列出課程的單元。"
+    },
+    {
+      "start": 81.01,
+      "end": 87.97,
+      "en": "Later on, we're going to be adding sorting presentation along with the indicator, etc. and cover other advanced use cases.",
+      "zh": "稍後會加入排序、分頁、載入指示器等功能，也會介紹其他進階情境。"
+    },
+    {
+      "start": 88.15,
+      "end": 91.66,
+      "en": "Right now, let's just display the data to the user on the screen.",
+      "zh": "現在先把資料顯示到畫面上。"
+    },
+    {
+      "start": 91.87,
+      "end": 97.45,
+      "en": "Let's have a look at the component code that goes along here with the course component template.",
+      "zh": "看看與 Course 元件範本搭配的程式碼。"
+    },
+    {
+      "start": 97.66,
+      "end": 101.44,
+      "en": "So if you have a look at it, this is just the skeleton of the component.",
+      "zh": "目前只是元件骨架。"
+    },
+    {
+      "start": 101.65,
+      "end": 104.02000000000001,
+      "en": "The data table is not initialized yet.",
+      "zh": "資料表格還沒有初始化。"
+    },
+    {
+      "start": 104.28999999999999,
+      "end": 112.24000000000001,
+      "en": "We can see that the component is integrated with the router and it grabs the currently active course here from the router snapshot.",
+      "zh": "這個元件已與路由器整合，會從路由快照取得目前啟用的課程。"
+    },
+    {
+      "start": 112.42,
+      "end": 118.27000000000001,
+      "en": "It then sets it to this course member variable that is then going to be used here on the template.",
+      "zh": "接著將它存入 course 成員變數，供範本使用。"
+    },
+    {
+      "start": 118.50999999999999,
+      "end": 122.32,
+      "en": "We also have here collapsed at least of lessons.",
+      "zh": "另外也準備了一份單元清單。"
+    },
+    {
+      "start": 122.5,
+      "end": 132.91,
+      "en": "So this is just some hardcoded data that I'm going to be using in order to quickly display some data to the user later on in the course, you are going to be doing it back in the call and fetching the",
+      "zh": "這只是寫死的資料，用來快速顯示內容；稍後會呼叫後端，透過"
+    },
+    {
+      "start": 132.91,
+      "end": 135.19,
+      "en": "data that way using pagination.",
+      "zh": "分頁取得資料。"
+    },
+    {
+      "start": 135.34,
+      "end": 141.37,
+      "en": "So right now, let's switch back here to our component and start implementing our data table.",
+      "zh": "現在切回元件，開始實作資料表格。"
+    },
+    {
+      "start": 141.49,
+      "end": 149.56,
+      "en": "So here below this section, the core section, let's add here a new stable table, and we are going",
+      "zh": "在課程區塊下方加入一般 HTML table，然後"
+    },
+    {
+      "start": 149.56,
+      "end": 155.47,
+      "en": "to turn this into a Nanggala material data table simply by using the math table directive.",
+      "zh": "只要使用 mat-table 指令，就能把它變成 Angular Material 資料表格。"
+    },
+    {
+      "start": 155.65,
+      "end": 159.4,
+      "en": "Let's add a couple of styles that we have previously prepared.",
+      "zh": "加上事先準備好的幾個樣式。"
+    },
+    {
+      "start": 159.43,
+      "end": 165.99,
+      "en": "We want to add the lessons table and we are going to add to the table a noticeable drop shadow.",
+      "zh": "使用 lessons-table，並替表格加上明顯的陰影。"
+    },
+    {
+      "start": 166.03,
+      "end": 170.26,
+      "en": "So I'm going to use here the Standard C asset class that comes with angular material.",
+      "zh": "這裡使用 Angular Material 內建的標準 CSS 類別。"
+    },
+    {
+      "start": 170.41,
+      "end": 176.62,
+      "en": "And let's give it a shadow of size eight, which is a nice, noticeable backdrop shadow.",
+      "zh": "陰影等級設成 8，能得到明顯的背景陰影。"
+    },
+    {
+      "start": 176.86,
+      "end": 183.73,
+      "en": "Now we need to pass to this data table some data so you can create a custom data source.",
+      "zh": "接著要傳資料給表格，可以建立自訂資料來源。"
+    },
+    {
+      "start": 183.73,
+      "end": 192.97,
+      "en": "But the simplest way of passing data is to simply provide here to data source an array containing your data directly.",
+      "zh": "但最簡單的方式，是直接將包含資料的陣列傳給 dataSource。"
+    },
+    {
+      "start": 193.21,
+      "end": 200.11,
+      "en": "This is a very convenient feature that allows you to pass data to your material data tables without",
+      "zh": "這是很方便的功能，不需要"
+    },
+    {
+      "start": 200.11,
+      "end": 207.4,
+      "en": "having to create a separate data source and create some observable that then get fed here to the data table.",
+      "zh": "另外建立資料來源，也不需要建立 Observable 再傳給表格。"
+    },
+    {
+      "start": 207.43,
+      "end": 213.73,
+      "en": "The simplified way of using the material data table should be the one preferred in most projects.",
+      "zh": "講師建議，多數專案應優先使用這種簡化的 Material 資料表格用法。"
+    },
+    {
+      "start": 213.88,
+      "end": 216.91,
+      "en": "So that's what we're going to be showing here in this lesson.",
+      "zh": "因此這一堂就會示範這種方式。"
+    },
+    {
+      "start": 216.94,
+      "end": 223.15,
+      "en": "So here to the data source, we simply have to pass in an array containing the data to be displayed.",
+      "zh": "只要把要顯示的資料陣列傳給 dataSource。"
+    },
+    {
+      "start": 223.3,
+      "end": 227.38,
+      "en": "In this case, we're going to be using the lessons separate directly.",
+      "zh": "這裡直接使用 lessons 陣列。"
+    },
+    {
+      "start": 227.65,
+      "end": 233.29,
+      "en": "Next, we need to define here the look and feel of each table, Colin end of each table sell.",
+      "zh": "接著定義每個表格欄位和儲存格的外觀。"
+    },
+    {
+      "start": 233.38,
+      "end": 236.74,
+      "en": "So for that, we are going to be living here in our component.",
+      "zh": "先在元件中定義"
+    },
+    {
+      "start": 236.98,
+      "end": 244.9,
+      "en": "The list of columns that we want to display, let's create a new member variable that we are going to be calling display columns.",
+      "zh": "要顯示的欄位清單，新增名為 displayedColumns 的成員變數。"
+    },
+    {
+      "start": 245.23,
+      "end": 254.94,
+      "en": "So this is going to be simply an array of strings, and each of the strings is going to be the name of a column in the order of the array is important.",
+      "zh": "它是字串陣列，每個字串是一個欄位名稱，而且陣列順序很重要。"
+    },
+    {
+      "start": 254.95,
+      "end": 259.15,
+      "en": "This is going to be the order of the colons display in the data table.",
+      "zh": "它會決定資料表格中欄位的顯示順序。"
+    },
+    {
+      "start": 259.24,
+      "end": 270.49,
+      "en": "So let's start here by adding a sequential number field that is going to contain the index of the lesson inside even core, starting at one, two, three, etc..",
+      "zh": "先加入序號欄，顯示課程內單元的索引，例如 1、2、3 等等。"
+    },
+    {
+      "start": 270.7,
+      "end": 275.08,
+      "en": "Next, we're going to give here at title to the course lesson.",
+      "zh": "再加入課程單元的標題。"
+    },
+    {
+      "start": 275.29,
+      "end": 284.44,
+      "en": "And lest we are going to be adding here a duration column with the displayed columns array in place, we can now display each column separately.",
+      "zh": "最後加入長度欄；有了 displayedColumns 陣列，就能分別定義各欄。"
+    },
+    {
+      "start": 284.62,
+      "end": 289.75,
+      "en": "So let's go ahead and let's configure each column inside an energy container.",
+      "zh": "在 ng-container 裡設定每個欄位。"
+    },
+    {
+      "start": 290.02,
+      "end": 296.32,
+      "en": "Inside this new container, we're going to be providing the template for two parts of the table.",
+      "zh": "這個容器會提供表格兩個部分的範本。"
+    },
+    {
+      "start": 296.5,
+      "end": 300.19,
+      "en": "We're going to be defining the template associated to the heather of this.",
+      "zh": "一個是這個欄位"
+    },
+    {
+      "start": 300.99,
+      "end": 306.38,
+      "en": "And we're also going to provide a template associated to that they will sell of this column.",
+      "zh": "表頭的範本，另一個則是資料儲存格的範本。"
+    },
+    {
+      "start": 306.41,
+      "end": 312.05,
+      "en": "So let's mark this container using the Matt Collins definition directive.",
+      "zh": "使用 matColumnDef 指令標記這個容器。"
+    },
+    {
+      "start": 312.23,
+      "end": 321.41,
+      "en": "This directive is going to tell the enclosing angular material table that this container contains the definitions for a particular column.",
+      "zh": "它會告訴外層的 Angular Material 表格，這個容器包含某個欄位的定義。"
+    },
+    {
+      "start": 321.56,
+      "end": 328.49,
+      "en": "So let's adhere the sequential number column and inXile it, we're going to define the two templates.",
+      "zh": "這裡指定序號欄，並在裡面定義兩個範本。"
+    },
+    {
+      "start": 328.67,
+      "end": 331.44,
+      "en": "So one template is going to be for that table.",
+      "zh": "第一個範本是表格"
+    },
+    {
+      "start": 331.46,
+      "end": 342.34000000000003,
+      "en": "Heather, let's identify these as the template linked to the table here that using the Matt Heather SEL directive, and let's add here some text for this heather.",
+      "zh": "表頭；使用 mat-header-cell 指令標記，並加上表頭文字。"
+    },
+    {
+      "start": 342.35,
+      "end": 349.55,
+      "en": "So this could be a title we could add here any angular material widget that we would like to add to the table, Heather.",
+      "zh": "這裡可以放標題，也能放任何想加入表頭的 Angular Material 元件。"
+    },
+    {
+      "start": 349.73,
+      "end": 355.13,
+      "en": "In this case, I'm simply going to add the hash carbon just to say that this is a sequential number.",
+      "zh": "這次只放 # 字元，表示這是序號。"
+    },
+    {
+      "start": 355.43,
+      "end": 361.64,
+      "en": "These Matt Heather sell that active is going to add some important CIUSSS Collins here to the table, Heather.",
+      "zh": "mat-header-cell 會替表頭加上重要的 CSS 類別。"
+    },
+    {
+      "start": 361.79,
+      "end": 371.06,
+      "en": "But now we need to grab the template here of this table, Heather, and we need to make it instantiate the by the material data table.",
+      "zh": "但還需要取得這個表頭範本，讓 Material 資料表格能將它實例化。"
+    },
+    {
+      "start": 371.12,
+      "end": 379.16,
+      "en": "So this template here is going to be instantiate in a particular place in the angular material table in their template.",
+      "zh": "這個範本會在 Angular Material 表格內部範本的特定位置建立。"
+    },
+    {
+      "start": 379.31,
+      "end": 388.85,
+      "en": "So we need to identify the disease, that template of a heather cell by applying here the Matt Heather SEL definition directive.",
+      "zh": "因此要使用 matHeaderCellDef，標示這是一個表頭儲存格範本。"
+    },
+    {
+      "start": 389.03,
+      "end": 392.56,
+      "en": "So this is very important and a little bit confusing.",
+      "zh": "這點非常重要，也稍微容易混淆。"
+    },
+    {
+      "start": 392.57,
+      "end": 398.39,
+      "en": "You'll always need to apply to different directives to each template element.",
+      "zh": "每個範本元素都需要套用兩個不同的指令。"
+    },
+    {
+      "start": 398.63,
+      "end": 408.76,
+      "en": "So Matt Heather Sill is going to apply the correct CSIS styles, and this is going to mark the template as Instantiate Table, the enclosing angular material table.",
+      "zh": "mat-header-cell 會套用正確的 CSS；另一個指令則讓外層表格知道，這是可以實例化的範本。"
+    },
+    {
+      "start": 408.77,
+      "end": 410.9,
+      "en": "Let's give you here a second example.",
+      "zh": "再看第二個例子。"
+    },
+    {
+      "start": 410.9,
+      "end": 415.97,
+      "en": "So here for the sequential number column we have created here the definition of the Heather.",
+      "zh": "剛才已經定義序號欄的表頭。"
+    },
+    {
+      "start": 416.21,
+      "end": 419.93,
+      "en": "Let's not create the definition of the data cell itself.",
+      "zh": "現在定義資料儲存格本身。"
+    },
+    {
+      "start": 420.08,
+      "end": 428.91,
+      "en": "So we need to apply here the material cell directive that is going to have a similar rule here to Matt Heather Cell.",
+      "zh": "套用 mat-cell 指令，它的角色和 mat-header-cell 類似。"
+    },
+    {
+      "start": 428.93,
+      "end": 432.32,
+      "en": "This is going to apply the correct styles here to our table cell.",
+      "zh": "它會替表格儲存格套用正確樣式。"
+    },
+    {
+      "start": 432.47,
+      "end": 441.23,
+      "en": "And now we need to identify this template as Instantiate the World by the data table by applying here the structural directive.",
+      "zh": "接著套用結構型指令，讓資料表格知道這是可實例化的範本。"
+    },
+    {
+      "start": 441.54,
+      "end": 443.69,
+      "en": "Matt Cell Death.",
+      "zh": "也就是 matCellDef。"
+    },
+    {
+      "start": 443.87,
+      "end": 449.42,
+      "en": "And now here we would like to provide the sequential number of our lists.",
+      "zh": "現在想在這裡顯示單元序號。"
+    },
+    {
+      "start": 449.72,
+      "end": 456.11,
+      "en": "So let's imagine that we have here somehow a lessened object corresponding to the lesson of each table row.",
+      "zh": "假設能取得目前資料列對應的 lesson 物件。"
+    },
+    {
+      "start": 456.35,
+      "end": 458.96,
+      "en": "And we want to display here the sequential number.",
+      "zh": "我們就要顯示它的序號。"
+    },
+    {
+      "start": 459.14,
+      "end": 470.93,
+      "en": "Now how do we have access here to these lists, an object of the current role that we are displaying to the user that we can have access to it here via the Matt's cell death structural directive.",
+      "zh": "那麼如何取得目前顯示這一列的 lesson 物件？可以透過 matCellDef 結構型指令。"
+    },
+    {
+      "start": 471.17,
+      "end": 478.79,
+      "en": "So using here the let syntax we are going to access here, the less an object that we can name however we want.",
+      "zh": "使用 let 語法取得 lesson 物件，這個名稱可以自行命名。"
+    },
+    {
+      "start": 479.06,
+      "end": 483.98,
+      "en": "This is going to correspond here to the data row that we are displaying to the user.",
+      "zh": "它會對應到目前要顯示的資料列。"
+    },
+    {
+      "start": 484.01,
+      "end": 494.75,
+      "en": "So in the case of our table, this is going to correspond to one of the lessons here in our lesson array and every lesson will have a sequential number property.",
+      "zh": "在這個表格裡，也就是 lessons 陣列中的某一個單元，而每個單元都有序號屬性。"
+    },
+    {
+      "start": 494.99,
+      "end": 497.03,
+      "en": "So that's what we are displaying here.",
+      "zh": "因此這裡顯示那個屬性。"
+    },
+    {
+      "start": 497.27,
+      "end": 508.43,
+      "en": "Again, if we forget as here, Matt Cell Death and Matt Cell, if we forget one of the two that the template will not work correctly, it won't be displayed correctly.",
+      "zh": "再提醒一次，matCellDef 和 mat-cell 如果少了一個，範本就無法正常運作或正確顯示。"
+    },
+    {
+      "start": 508.58,
+      "end": 510.83,
+      "en": "The same thing here for table headers.",
+      "zh": "表頭也一樣。"
+    },
+    {
+      "start": 511.07,
+      "end": 515.12,
+      "en": "You always need to provide these two directives separately.",
+      "zh": "一定要分別提供這兩個指令。"
+    },
+    {
+      "start": 515.3,
+      "end": 518.45,
+      "en": "OK, so let's continue the implementation of our table.",
+      "zh": "繼續實作表格。"
+    },
+    {
+      "start": 518.6,
+      "end": 520.94,
+      "en": "Let's now add here a second column.",
+      "zh": "現在加入第二個欄位。"
+    },
+    {
+      "start": 521.18,
+      "end": 526.55,
+      "en": "So to make it simpler, I'm going to copy paste here the definition here of the first column.",
+      "zh": "為了簡單起見，我複製第一個欄位的定義。"
+    },
+    {
+      "start": 526.79,
+      "end": 529.97,
+      "en": "Let's have here the name of the second column.",
+      "zh": "再填入第二個欄位名稱。"
+    },
+    {
+      "start": 530.21,
+      "end": 533.54,
+      "en": "So this is the second column here in our array.",
+      "zh": "也就是陣列中的第二個欄位。"
+    },
+    {
+      "start": 533.84,
+      "end": 540.23,
+      "en": "You can see it here and notice that what defines the actual order of the columns is the order of the",
+      "zh": "可以在這裡看到；注意真正決定欄位順序的是"
+    },
+    {
+      "start": 540.23,
+      "end": 546.17,
+      "en": "array and not the order that you see here in the template definition of the course component.",
+      "zh": "陣列順序，而不是 Course 元件範本中定義的先後。"
+    },
+    {
+      "start": 546.35,
+      "end": 555.29,
+      "en": "So I could switch around the order of these column definitions, and that would not change the order of the columns displayed on the running example.",
+      "zh": "即使交換欄位定義的位置，也不會改變執行時顯示的順序。"
+    },
+    {
+      "start": 555.41,
+      "end": 557.78,
+      "en": "So now this is for the description.",
+      "zh": "這個欄位是 description。"
+    },
+    {
+      "start": 557.99,
+      "end": 561.98,
+      "en": "So we are going to add here the correct header for this column.",
+      "zh": "替它設定正確的表頭。"
+    },
+    {
+      "start": 562.01,
+      "end": 567.75,
+      "en": "Let's add here just the text description, and let's display here the correct data to the user.",
+      "zh": "表頭文字填入 Description，並顯示正確資料。"
+    },
+    {
+      "start": 567.8,
+      "end": 572.06,
+      "en": "So this time around, we want to access the description property.",
+      "zh": "這次要存取 description 屬性。"
+    },
+    {
+      "start": 572.27,
+      "end": 576.62,
+      "en": "Notice that here is, say, the table here that are inside the data.",
+      "zh": "注意表頭和資料"
+    },
+    {
+      "start": 576.62,
+      "end": 580.7,
+      "en": "Cell content we can at any angle of that act is that we need.",
+      "zh": "儲存格內容，都能加入需要的 Angular 指令。"
+    },
+    {
+      "start": 580.82,
+      "end": 587.33,
+      "en": "This does not have to be plaintext only we can have any widgets that we need to display to the use of",
+      "zh": "內容不必只有一般文字，也能加入各種元件，"
+    },
+    {
+      "start": 587.33,
+      "end": 593.66,
+      "en": "the information correctly, such as, for example, a country flag to indicate the given country, etc.",
+      "zh": "例如用國旗表示國家等，讓使用者正確理解資訊。"
+    },
+    {
+      "start": 593.81,
+      "end": 598.04,
+      "en": "Let's not create here the definition for our last column of the table.",
+      "zh": "接著定義表格的最後一欄。"
+    },
+    {
+      "start": 598.04,
+      "end": 599.95,
+      "en": "So I'm going to take this one as a.",
+      "zh": "我用這一欄作為"
+    },
+    {
+      "start": 600.03,
+      "end": 600.93,
+      "en": "Starting point.",
+      "zh": "起點。"
+    },
+    {
+      "start": 601.2,
+      "end": 606.21,
+      "en": "Let's switch here the name of the column, this is going to be the duration column.",
+      "zh": "修改欄位名稱，這次是 duration 欄。"
+    },
+    {
+      "start": 606.42,
+      "end": 607.62,
+      "en": "Let's switch here.",
+      "zh": "再修改"
+    },
+    {
+      "start": 607.86,
+      "end": 615.33,
+      "en": "The title of the column, Heather, and let's display here to the user the duration of the lesson.",
+      "zh": "表頭標題，並顯示單元長度。"
+    },
+    {
+      "start": 615.51,
+      "end": 620.26,
+      "en": "Let's hear a specific thesis class here to this table cell.",
+      "zh": "替這個儲存格加上特定 CSS 類別。"
+    },
+    {
+      "start": 620.43,
+      "end": 624.85,
+      "en": "We're we have here the duration cell class.",
+      "zh": "這裡使用 duration-cell。"
+    },
+    {
+      "start": 625.23,
+      "end": 630.42,
+      "en": "And with this, we now have defined here the free templates for our free columns.",
+      "zh": "這樣就定義好了三個欄位的三組範本。"
+    },
+    {
+      "start": 630.63,
+      "end": 634.82,
+      "en": "But this is not sufficient yet to display that table to the user.",
+      "zh": "但還不足以把表格顯示給使用者。"
+    },
+    {
+      "start": 634.86,
+      "end": 637.59,
+      "en": "So we also need to provide here.",
+      "zh": "除了表頭和儲存格，還需要提供"
+    },
+    {
+      "start": 637.89,
+      "end": 645.21,
+      "en": "Besides the headers and the cells, we need to provide a template for the table row itself, and we",
+      "zh": "資料列本身的範本，"
+    },
+    {
+      "start": 645.21,
+      "end": 652.38,
+      "en": "can provide this template by defining here at Table Row and applying it the material directive.",
+      "zh": "可以定義一個表格列，再套用 mat-row 指令。"
+    },
+    {
+      "start": 652.5,
+      "end": 656.73,
+      "en": "So again, this is going to apply certain styles to the table row.",
+      "zh": "它同樣會替資料列套用某些樣式。"
+    },
+    {
+      "start": 656.97,
+      "end": 664.5,
+      "en": "But if you want to define this as template, you need a separate structural detective called Matt wrote Def.",
+      "zh": "如果要把它定義為範本，還需要另一個結構型指令 matRowDef。"
+    },
+    {
+      "start": 664.92,
+      "end": 668.55,
+      "en": "And again, you need to always provide the two separate directives.",
+      "zh": "一樣要提供這兩個獨立指令。"
+    },
+    {
+      "start": 668.55,
+      "end": 670.23,
+      "en": "Otherwise this won't work.",
+      "zh": "否則無法運作。"
+    },
+    {
+      "start": 670.56,
+      "end": 673.89,
+      "en": "If you are wondering why is this template needed?",
+      "zh": "你可能會問，為什麼需要這個範本？"
+    },
+    {
+      "start": 674.07,
+      "end": 679.77,
+      "en": "Well, this is useful, for example, for detecting cliques on a given row and reacting to those events.",
+      "zh": "例如可以用它偵測某一列上的點擊，並回應事件。"
+    },
+    {
+      "start": 679.98,
+      "end": 687,
+      "en": "So here to the Material Rule Definition Directive, we need to pass in the list of displayed columns.",
+      "zh": "matRowDef 需要接收要顯示的欄位清單。"
+    },
+    {
+      "start": 687.3,
+      "end": 696.72,
+      "en": "So first, we're going to be applying here the let syntax that is going to allow us to access the lesson of the current row in our data table.",
+      "zh": "先使用 let 語法，取得目前資料列對應的 lesson。"
+    },
+    {
+      "start": 696.75,
+      "end": 699.75,
+      "en": "This is useful, for example, for implementing a click handler.",
+      "zh": "這對實作點擊處理函式等功能很有用。"
+    },
+    {
+      "start": 699.99,
+      "end": 707.2,
+      "en": "And next, we can provide here some configuration properties, one of them being the columns of the data table.",
+      "zh": "接著提供設定屬性，其中之一就是資料表格的欄位。"
+    },
+    {
+      "start": 707.49,
+      "end": 711.09,
+      "en": "So let's pass in here our displayed columns array.",
+      "zh": "傳入 displayedColumns 陣列。"
+    },
+    {
+      "start": 711.45,
+      "end": 717.3,
+      "en": "And now the last thing that we need to add is a template for the row of our heather.",
+      "zh": "最後還要加入表頭列的範本。"
+    },
+    {
+      "start": 717.36,
+      "end": 727.8,
+      "en": "So we are going to leave here as second table row each HTML element and to it this time around, we are going to be applying the math Heather Row Directive.",
+      "zh": "再定義第二個 HTML 表格列元素，這次套用 mat-header-row 指令。"
+    },
+    {
+      "start": 728.16,
+      "end": 735.39,
+      "en": "This template, as usual, also needs a separate structural directive called Matt Heather Road Definition,",
+      "zh": "和往常一樣，它也需要另一個結構型指令 matHeaderRowDef，"
+    },
+    {
+      "start": 735.63,
+      "end": 740.86,
+      "en": "and to this directive, we are going to be passing the list of columns of our table.",
+      "zh": "並把表格欄位清單傳給它。"
+    },
+    {
+      "start": 740.88,
+      "end": 747.09,
+      "en": "In this case, the displayed columns array, and with these, we have finished the implementation of our data table.",
+      "zh": "這裡傳入 displayedColumns 陣列，就完成資料表格的實作。"
+    },
+    {
+      "start": 747.27,
+      "end": 755.67,
+      "en": "So as you can see inside the table, we're going to be defining a series of templates that the table is then going to be using internally.",
+      "zh": "可以看到，我們在表格裡定義了一系列範本，讓表格內部使用。"
+    },
+    {
+      "start": 755.67,
+      "end": 760.77,
+      "en": "And we always need to apply the correct CIUSSS classes to the template using muscle.",
+      "zh": "而且一定要透過 mat-cell、"
+    },
+    {
+      "start": 760.8,
+      "end": 771.18,
+      "en": "Matt, Heather, so, etc. And then we always need to apply a second directive, which is a structural directive that is going to identify this as a given type of template.",
+      "zh": "mat-header-cell 等指令套用正確的 CSS 類別，再加上第二個結構型指令，標記這是哪一類範本。"
+    },
+    {
+      "start": 771.21,
+      "end": 775.41,
+      "en": "Let's then have a look at this table in action and would switch here to a larger window.",
+      "zh": "現在切換到較大的視窗，看看表格效果。"
+    },
+    {
+      "start": 775.59,
+      "end": 777.84,
+      "en": "And let's click here on view course.",
+      "zh": "按下 View Course。"
+    },
+    {
+      "start": 778.05,
+      "end": 782.55,
+      "en": "And as we can see, we have here our table nicely displayed to the user.",
+      "zh": "可以看到，表格已經漂亮地顯示出來。"
+    },
+    {
+      "start": 782.7,
+      "end": 788.76,
+      "en": "And if you notice there is even some styling already applied to it, so there is some custom styling",
+      "zh": "注意它甚至已套用了一些樣式，各欄"
+    },
+    {
+      "start": 788.76,
+      "end": 795.3,
+      "en": "applied here for the different columns we can see here that this code has here a black right baller.",
+      "zh": "都有自訂樣式；例如這一欄有黑色右邊框。"
+    },
+    {
+      "start": 795.3,
+      "end": 800.13,
+      "en": "We can see that this column is in italic, etc. So how did we do this?",
+      "zh": "另一欄則是斜體等等；這是怎麼做到的？"
+    },
+    {
+      "start": 800.4,
+      "end": 807.18,
+      "en": "That's we're going to learn in our next lesson, we're going to learn how to easily style angular material data tables.",
+      "zh": "下一堂會介紹如何輕鬆替 Angular Material 資料表格設定樣式。"
+    }
+  ]
+}

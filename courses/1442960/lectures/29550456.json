@@ -1,0 +1,1135 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29550456",
+  "title": "Angular Material Drag and Drop - Complete Step-by-Step Example",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "bc5ce932c184ed2fbff50ca671ea8987739c60863ab1abfd0ab24a00e29c24d0",
+  "cues": [
+    {
+      "start": 3.81,
+      "end": 5.85,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.3,
+      "end": 12.81,
+      "en": "The next few lessons in this section, we're going to talk about the powerful drag and drop functionality of angular material.",
+      "zh": "這個部分接下來幾堂，要介紹 Angular Material 強大的拖放功能。"
+    },
+    {
+      "start": 13.08,
+      "end": 19.47,
+      "en": "So for that, in order to build our example, we're going to be using here the drag and drop component",
+      "zh": "為了建立範例，我們會使用 DragAndDrop 元件，"
+    },
+    {
+      "start": 19.47,
+      "end": 25.2,
+      "en": "that you can find here and there, the source app folder here in the drag and drop folder.",
+      "zh": "它位於 src/app 裡的 drag-and-drop 資料夾。"
+    },
+    {
+      "start": 25.38,
+      "end": 32.85,
+      "en": "So this is a component that we're going to reveal in a moment that we are going to be using as a starting point for this section.",
+      "zh": "稍後會檢查這個元件，並用它作為這部分的起點。"
+    },
+    {
+      "start": 33.03,
+      "end": 37.56,
+      "en": "The first thing that we need to do is to link this component to our application.",
+      "zh": "首先要將它接到應用程式中。"
+    },
+    {
+      "start": 37.74,
+      "end": 42.9,
+      "en": "So let's give access to this component here using the saved menu of the application.",
+      "zh": "透過應用程式的側邊選單，就能進入這個元件。"
+    },
+    {
+      "start": 43.11,
+      "end": 51.96,
+      "en": "Let's say that here below the about page, we are going to be having here a new menu entry in our application that I'm going to paste in.",
+      "zh": "在 About 頁面下方貼上一個新的選單項目。"
+    },
+    {
+      "start": 52.14,
+      "end": 59.49,
+      "en": "So this is going to be the drag and drop screen, and we are going to be activating here the drag and drop example around.",
+      "zh": "這會進入 Drag and Drop 畫面，啟用拖放範例的路由。"
+    },
+    {
+      "start": 59.76,
+      "end": 63.51,
+      "en": "Now this route is already configured in our application.",
+      "zh": "這個路由已經在應用程式裡設定好了。"
+    },
+    {
+      "start": 63.66,
+      "end": 70.92,
+      "en": "So if we now drive this out in a larger window, we are going to see that when we click here on the",
+      "zh": "切換到較大的視窗測試，點擊"
+    },
+    {
+      "start": 70.92,
+      "end": 75.78,
+      "en": "hamburger menu, we are going to have here a new entry, drag and drop that we have just added.",
+      "zh": "漢堡選單，就會看到剛加入的 Drag and Drop 項目。"
+    },
+    {
+      "start": 75.78,
+      "end": 81.49,
+      "en": "And if we click on it, we have here that the drag and drop component, which is currently empty.",
+      "zh": "按下後，會看到目前還空白的 DragAndDrop 元件。"
+    },
+    {
+      "start": 81.51,
+      "end": 83.4,
+      "en": "Let's quickly review this component.",
+      "zh": "快速檢查這個元件。"
+    },
+    {
+      "start": 83.52,
+      "end": 90.42,
+      "en": "So if we open here, the source app folder and we go to drag and drop, we're going to find here the component.",
+      "zh": "打開 src/app，再進入 drag-and-drop，就能找到。"
+    },
+    {
+      "start": 90.6,
+      "end": 93.44,
+      "en": "So the component is currently mostly empty.",
+      "zh": "這個元件目前大致是空的。"
+    },
+    {
+      "start": 93.45,
+      "end": 98.31,
+      "en": "Its template does not have any functionality other than here and initial title.",
+      "zh": "範本除了初始標題，還沒有任何功能。"
+    },
+    {
+      "start": 98.52000000000001,
+      "end": 102.9,
+      "en": "And we can see here some CSC says that we're going to be using.",
+      "zh": "另外可以看到一些稍後會用到的 CSS。"
+    },
+    {
+      "start": 103.05,
+      "end": 109.17,
+      "en": "So the focus of the lesson will be on the drag and drop functionality itself and not on the styling.",
+      "zh": "這一堂專注在拖放本身，不處理樣式設計。"
+    },
+    {
+      "start": 109.17,
+      "end": 111.78,
+      "en": "The styling is already here ready to be used.",
+      "zh": "樣式已經準備好，可以直接使用。"
+    },
+    {
+      "start": 111.96000000000001,
+      "end": 114.69,
+      "en": "Let's have a quick look here at the component itself.",
+      "zh": "再快速看看元件本身。"
+    },
+    {
+      "start": 114.96000000000001,
+      "end": 123.21,
+      "en": "So as we can see, the component is currently empty, but we already have here some data to use in our example.",
+      "zh": "目前元件是空的，但已經有範例資料。"
+    },
+    {
+      "start": 123.24,
+      "end": 132.18,
+      "en": "Currently, this just contains a list of lessons in a notable application, that data would be read from the back end and fed into the template.",
+      "zh": "只有一份單元清單；一般應用程式會從後端讀取資料，再交給範本。"
+    },
+    {
+      "start": 132.39,
+      "end": 140.16,
+      "en": "But in this case, to keep things simple and focused on the drag and drop functionality, we're going to be using these lessons array instead.",
+      "zh": "但為了簡化並專注在拖放功能，這裡直接使用 lessons 陣列。"
+    },
+    {
+      "start": 140.46,
+      "end": 143.34,
+      "en": "Let's then start building our drag and drop example.",
+      "zh": "現在開始建立拖放範例。"
+    },
+    {
+      "start": 143.37,
+      "end": 153.43,
+      "en": "We are going to create here a list of lessons that the user is going to be able to drag and is going to be able to reposition the lesson inside the list to a new position.",
+      "zh": "我們會建立單元清單，讓使用者拖曳單元，改放到清單中的新位置。"
+    },
+    {
+      "start": 153.45,
+      "end": 160.47,
+      "en": "So we will be able, for example, to drag lesson number one and put it on position number seven of the array, etc..",
+      "zh": "例如把第一個單元拖到陣列中的第七個位置。"
+    },
+    {
+      "start": 160.62,
+      "end": 164.61,
+      "en": "Let's then start by building this list and displaying it here on the screen.",
+      "zh": "先建立清單，顯示到畫面上。"
+    },
+    {
+      "start": 164.76,
+      "end": 171.63,
+      "en": "So we are going to create here a container for our list, and we're going to be adding some styling that's up here.",
+      "zh": "建立清單容器，再加上樣式，也就是"
+    },
+    {
+      "start": 171.63,
+      "end": 173.85,
+      "en": "The lessons list CIUSSS class.",
+      "zh": "lessons-list CSS 類別。"
+    },
+    {
+      "start": 174,
+      "end": 179.26,
+      "en": "Next, we're going to loop through the list of lessons and we're going to print them out to the screen.",
+      "zh": "接著走訪單元清單，將內容印到畫面上。"
+    },
+    {
+      "start": 179.34,
+      "end": 186.99,
+      "en": "So let's add here a new element, which is going to correspond to a lesson role in our list, and we're going to be adding it here.",
+      "zh": "加入一個元素，代表清單中的某一列單元，並加上"
+    },
+    {
+      "start": 187.02,
+      "end": 189.15,
+      "en": "The thesis class lesson.",
+      "zh": "lesson CSS 類別。"
+    },
+    {
+      "start": 189.36,
+      "end": 194.37,
+      "en": "Let's look for the lessons using energy for let's apply here the syntax.",
+      "zh": "使用 ngFor 走訪單元，採用"
+    },
+    {
+      "start": 194.55,
+      "end": 196.82999999999998,
+      "en": "Let the lesson of lessons.",
+      "zh": "let lesson of lessons 語法。"
+    },
+    {
+      "start": 197.07,
+      "end": 199.41,
+      "en": "So now we have here the lesson data.",
+      "zh": "現在就能取得 lesson 資料。"
+    },
+    {
+      "start": 199.42000000000002,
+      "end": 202.44,
+      "en": "Let's go ahead and let's bring the lesson title.",
+      "zh": "把單元標題顯示出來。"
+    },
+    {
+      "start": 202.59,
+      "end": 206.79,
+      "en": "Let's now have a quick look at this list by switching here to a larger window.",
+      "zh": "切換到較大的視窗，快速看看這個清單。"
+    },
+    {
+      "start": 206.94,
+      "end": 210.84,
+      "en": "And as we can see, we are printing out here our list of lessons.",
+      "zh": "可以看到單元清單已經顯示。"
+    },
+    {
+      "start": 211.11,
+      "end": 216.78,
+      "en": "But if we click here on the list, no drag and drop functionality is yet in place.",
+      "zh": "但點擊清單，還沒有任何拖放功能。"
+    },
+    {
+      "start": 217.05,
+      "end": 218.37,
+      "en": "Let's start by having it.",
+      "zh": "接著加入它。"
+    },
+    {
+      "start": 218.52,
+      "end": 224.94,
+      "en": "We are going to switch back here to our template and we're going to make this list drag of well, meaning",
+      "zh": "回到範本，讓這個清單支援拖放，也就是"
+    },
+    {
+      "start": 224.94,
+      "end": 234.09,
+      "en": "that there are elements inside of it that we can drag and drop by adding here to this container element the directive CDK drop list.",
+      "zh": "在容器上加入 cdkDropList，表示裡面的元素可以拖放。"
+    },
+    {
+      "start": 234.27,
+      "end": 237.36,
+      "en": "Notice the prefix CDK in this directive.",
+      "zh": "注意指令的 CDK 前綴。"
+    },
+    {
+      "start": 237.36,
+      "end": 241.1,
+      "en": "So this is not a typical mutt prefix from angular material.",
+      "zh": "它不是 Angular Material 常見的 mat 前綴。"
+    },
+    {
+      "start": 241.11,
+      "end": 251.52,
+      "en": "This is the CDK prefix from the angular component development kit that angular material uses internally, and that is also developed by the same angular team.",
+      "zh": "而是 Angular Component Development Kit 的 CDK；Angular Material 內部會使用它，同樣由 Angular 團隊開發。"
+    },
+    {
+      "start": 251.76,
+      "end": 255.72,
+      "en": "So now we have declared this container as a drag and drop container.",
+      "zh": "現在已將這個容器宣告為拖放容器。"
+    },
+    {
+      "start": 255.9,
+      "end": 258.75,
+      "en": "Let's now identify the elements that can be tracked.",
+      "zh": "接著標記哪些元素可以拖曳。"
+    },
+    {
+      "start": 259.11,
+      "end": 261.66,
+      "en": "We can do so by applying here to each lesson.",
+      "zh": "在每個單元上套用"
+    },
+    {
+      "start": 261.96,
+      "end": 264.51,
+      "en": "See the key drag directive.",
+      "zh": "cdkDrag 指令。"
+    },
+    {
+      "start": 264.84,
+      "end": 268.35,
+      "en": "And with these, each lesson in our list is not trackable.",
+      "zh": "這樣清單中的每個單元就可以拖曳。"
+    },
+    {
+      "start": 268.62,
+      "end": 269.7,
+      "en": "Let's try these out.",
+      "zh": "來測試。"
+    },
+    {
+      "start": 269.94,
+      "end": 276.39,
+      "en": "If we switch here to lecture, we know we're going to select here any of these lessons and as we can see, we can now drag it.",
+      "zh": "切換到較大的視窗，選取任一單元，可以看到現在已能拖動。"
+    },
+    {
+      "start": 276.54,
+      "end": 278.4,
+      "en": "But notice a couple of things.",
+      "zh": "但注意幾件事。"
+    },
+    {
+      "start": 278.67,
+      "end": 282.51,
+      "en": "The styling applied to the drag element is not a video.",
+      "zh": "拖曳元素的樣式並不理想。"
+    },
+    {
+      "start": 282.52,
+      "end": 285.24,
+      "en": "You can see that the font is different, for example.",
+      "zh": "例如字型和原本不同。"
+    },
+    {
+      "start": 285.39,
+      "end": 292.08,
+      "en": "And also, whenever we move these, for the least, we can see that there is no drop zone in place.",
+      "zh": "而且移動到清單各處時，看不到放置區域。"
+    },
+    {
+      "start": 292.08,
+      "end": 297.24,
+      "en": "It would be nice to see here a drop zone where we can drop our drag element.",
+      "zh": "如果能看到拖曳元素即將放下的位置，就更好了。"
+    },
+    {
+      "start": 297.42,
+      "end": 299.94,
+      "en": "Also, when we release the mouse, we're.",
+      "zh": "另外，放開滑鼠時，"
+    },
+    {
+      "start": 300.02,
+      "end": 306.84,
+      "en": "And see that the least remains the same so we can drag the element, but the element is not switching position.",
+      "zh": "清單仍保持原樣；元素可以拖曳，但不會改變位置。"
+    },
+    {
+      "start": 306.86,
+      "end": 307.74,
+      "en": "This is normal.",
+      "zh": "這是正常的。"
+    },
+    {
+      "start": 307.76,
+      "end": 317.93,
+      "en": "This is because even though the element is dragger, we are not reacting to the drop event so that there can drop directives are going to emit a drop event.",
+      "zh": "雖然元素已能拖曳，但我們還沒處理放下事件；拖放指令會發出 drop 事件。"
+    },
+    {
+      "start": 317.99,
+      "end": 322.21,
+      "en": "And when we receive that event, we need to take some action on the list.",
+      "zh": "收到事件後，必須對清單採取動作。"
+    },
+    {
+      "start": 322.43,
+      "end": 324.92,
+      "en": "In our particular case, we want to reorder that.",
+      "zh": "在這個範例中，就是依照"
+    },
+    {
+      "start": 324.92,
+      "end": 329.03,
+      "en": "At the least, according to the drag and drop operation performed the they use it.",
+      "zh": "使用者的拖放操作，重新排列清單。"
+    },
+    {
+      "start": 329.3,
+      "end": 331.4,
+      "en": "So let's see how we're going to do that.",
+      "zh": "看看如何實作。"
+    },
+    {
+      "start": 331.52,
+      "end": 336.38,
+      "en": "The way that we capture here the drop event is by having an event handler.",
+      "zh": "透過事件處理函式攔截放下事件。"
+    },
+    {
+      "start": 336.40999999999997,
+      "end": 343.61,
+      "en": "So this is a plane angular event handler and we need to detect the city gate drop police drop event.",
+      "zh": "這是一般 Angular 事件處理，要偵測 cdkDropListDropped 事件。"
+    },
+    {
+      "start": 343.97,
+      "end": 350.27,
+      "en": "And here we need to have here a new method to our class that we are simply going to call drop.",
+      "zh": "在類別新增一個方法，就叫 drop。"
+    },
+    {
+      "start": 350.6,
+      "end": 354.14,
+      "en": "And we need to pass in here to drag and drop event itself.",
+      "zh": "並傳入拖放事件本身。"
+    },
+    {
+      "start": 354.29,
+      "end": 356.36,
+      "en": "We can have access to it using here.",
+      "zh": "可以透過"
+    },
+    {
+      "start": 356.39,
+      "end": 359.06,
+      "en": "They'll let event using Alt enter.",
+      "zh": "$event 取得事件；使用 Alt+Enter，"
+    },
+    {
+      "start": 359.3,
+      "end": 362.03,
+      "en": "Let's go ahead and let's create this method here.",
+      "zh": "建立這個方法。"
+    },
+    {
+      "start": 362.24,
+      "end": 368.39,
+      "en": "So we have here a new drop method, and let's add here the correct type to this event here.",
+      "zh": "現在有新的 drop 方法，再替事件加上正確型別。"
+    },
+    {
+      "start": 368.57,
+      "end": 372.44,
+      "en": "This is an event of type C, the K drag drop.",
+      "zh": "事件型別是 CdkDragDrop。"
+    },
+    {
+      "start": 372.65,
+      "end": 375.32,
+      "en": "So that's the correct name for this event.",
+      "zh": "這就是正確的型別名稱。"
+    },
+    {
+      "start": 375.59,
+      "end": 383.24,
+      "en": "And it takes one generic parameter, which is going to be the type of the least where we are dragging and dropping.",
+      "zh": "它接受一個泛型參數，表示拖放操作所用清單的型別。"
+    },
+    {
+      "start": 383.27,
+      "end": 386.39,
+      "en": "So in this case, this is the list of lessons.",
+      "zh": "這裡就是 Lesson 陣列。"
+    },
+    {
+      "start": 386.63,
+      "end": 390.35,
+      "en": "Let's now have a look at the EPA here of the drag and drop event.",
+      "zh": "接著看看拖放事件的 API。"
+    },
+    {
+      "start": 390.59,
+      "end": 399.05,
+      "en": "So the event contains all the necessary information for understanding exactly what the user did while doing the drag and drop operation.",
+      "zh": "事件包含所有必要資訊，能確切知道使用者拖放時做了什麼。"
+    },
+    {
+      "start": 399.32,
+      "end": 401.31,
+      "en": "So we have here a container element.",
+      "zh": "其中有 container。"
+    },
+    {
+      "start": 401.33,
+      "end": 407.18,
+      "en": "This is going to point to the quick drop lists where the drag and drop operation occurred.",
+      "zh": "它會指向發生拖放操作的 cdkDropList。"
+    },
+    {
+      "start": 407.51,
+      "end": 412.58,
+      "en": "We also have here elements such as, for example, the previous index and the current index.",
+      "zh": "還有 previousIndex 和 currentIndex 等屬性。"
+    },
+    {
+      "start": 412.79,
+      "end": 421.58,
+      "en": "So this is going to tell us exactly what element was dragged by the user and exactly where the element was dropped.",
+      "zh": "它們會告訴我們，使用者拖曳了哪個元素，以及放到了哪個位置。"
+    },
+    {
+      "start": 421.82,
+      "end": 433.55,
+      "en": "We also have here other elements, such as previous container that we're going to be covering in our next lessons, where we have multiple drag and drop target zones with multiple lists that we can drag",
+      "zh": "另外還有 previousContainer，下一堂會介紹多個放置區域，"
+    },
+    {
+      "start": 433.55,
+      "end": 435.05,
+      "en": "from one list to the other.",
+      "zh": "讓項目能在不同清單之間拖放時，就會用到。"
+    },
+    {
+      "start": 435.23,
+      "end": 445.4,
+      "en": "Right now in this simple drag and drop example, we are going to be focusing here on the previous and the current index to make sure that we really understand how these indexes work.",
+      "zh": "目前這個簡單範例先專注在 previousIndex 和 currentIndex，確保理解索引如何運作。"
+    },
+    {
+      "start": 445.55,
+      "end": 448.4,
+      "en": "Let's go ahead and let's bring them out here to the screen.",
+      "zh": "把它們印出來。"
+    },
+    {
+      "start": 448.58,
+      "end": 457.1,
+      "en": "So we are going to be starting here with the previous index, and let's clearly identified these here in the logging statement.",
+      "zh": "先印出 previousIndex，並在記錄訊息中清楚標示。"
+    },
+    {
+      "start": 457.28,
+      "end": 461.04,
+      "en": "And let's also add here some logging for the current index.",
+      "zh": "也加入 currentIndex 的記錄。"
+    },
+    {
+      "start": 461.06,
+      "end": 464.48,
+      "en": "Let's try this out to see what we get here in the console.",
+      "zh": "測試看看主控台會顯示什麼。"
+    },
+    {
+      "start": 464.6,
+      "end": 468.14,
+      "en": "So we have here the same component with the left tools opened.",
+      "zh": "這裡是同一個元件，已經打開開發人員工具。"
+    },
+    {
+      "start": 468.29,
+      "end": 471.2,
+      "en": "Let's grab here, for example, the first element.",
+      "zh": "先選取這裡的元素。"
+    },
+    {
+      "start": 471.47,
+      "end": 474.37,
+      "en": "So this is going to be positioned zero, one and two.",
+      "zh": "位置依序是 0、1、2。"
+    },
+    {
+      "start": 474.38,
+      "end": 481.75,
+      "en": "So we are grabbing the element on position two and we're going to drag it and we're going to drop it here on position zero.",
+      "zh": "我們取得索引 2 的元素，拖到索引 0 放下。"
+    },
+    {
+      "start": 481.76,
+      "end": 488.48,
+      "en": "And as we can see, the previous and the current index work, as one would expect as we can see, the",
+      "zh": "可以看到 previousIndex 和 currentIndex 都符合預期，"
+    },
+    {
+      "start": 488.48,
+      "end": 497.06,
+      "en": "drag and drop event is getting correctly detected and the drop event contains all the information that we need to modify our lists.",
+      "zh": "拖放事件已正確偵測，也包含修改清單所需的全部資訊。"
+    },
+    {
+      "start": 497.24,
+      "end": 504.2,
+      "en": "Now, instead of writing that code manually ourselves based here on the previous and the current index,",
+      "zh": "接下來不需要依照這兩個索引，自己手寫"
+    },
+    {
+      "start": 504.44,
+      "end": 512.57,
+      "en": "we're going to instead use a utility method from angular material that makes it very simple to perform the drag and drop operation.",
+      "zh": "重排邏輯，而是使用 Angular Material 的工具函式，簡化拖放操作。"
+    },
+    {
+      "start": 512.81,
+      "end": 523.67,
+      "en": "We could also write this logic ourselves, but think about it, this is logic that you're going to need in just about every example of drag and drop that you use in your application, right?",
+      "zh": "當然也能自行撰寫，但幾乎每個拖放範例都會需要這段邏輯，對吧？"
+    },
+    {
+      "start": 524,
+      "end": 526.01,
+      "en": "It's always going to be the same logic.",
+      "zh": "邏輯始終一樣。"
+    },
+    {
+      "start": 526.25,
+      "end": 529.91,
+      "en": "You want to reposition the dropped element in an existing array.",
+      "zh": "就是將放下的元素，移到現有陣列中的新位置。"
+    },
+    {
+      "start": 530.24,
+      "end": 536.39,
+      "en": "So in order to make things very simple for us, we're going to be using the following utility move item",
+      "zh": "為了簡化，使用 moveItemInArray"
+    },
+    {
+      "start": 536.39,
+      "end": 542.3,
+      "en": "injury, which is included in angular material and makes drag and drop super convenient.",
+      "zh": "工具函式；它包含在 Angular Material 裡，讓拖放非常方便。"
+    },
+    {
+      "start": 542.39,
+      "end": 549.23,
+      "en": "So the first argument that we need to pass in here is the array where we want to perform our drag and drop operation.",
+      "zh": "第一個引數是要執行拖放重排的陣列。"
+    },
+    {
+      "start": 549.24,
+      "end": 552.44,
+      "en": "So we are going to be pointing these to the license array.",
+      "zh": "這裡指向 lessons 陣列。"
+    },
+    {
+      "start": 552.53,
+      "end": 558.01,
+      "en": "Notice that this operation here is going to mutate the license array directly.",
+      "zh": "注意這個操作會直接修改 lessons 陣列。"
+    },
+    {
+      "start": 558.02,
+      "end": 564.62,
+      "en": "So if you don't want this operation to mutate the array, you might want to create a copy of the array first.",
+      "zh": "如果不希望修改原陣列，可以先建立副本。"
+    },
+    {
+      "start": 564.89,
+      "end": 568.37,
+      "en": "There won't be any return type here from this method.",
+      "zh": "這個方法不會回傳結果。"
+    },
+    {
+      "start": 568.64,
+      "end": 571.02,
+      "en": "This is going to directly mutate here.",
+      "zh": "它會直接修改"
+    },
+    {
+      "start": 571.04,
+      "end": 578.9,
+      "en": "The license array The second argument that you need passing here is going to be the previous index of the drop event.",
+      "zh": "lessons 陣列；第二個引數是放下事件的 previousIndex。"
+    },
+    {
+      "start": 578.99,
+      "end": 583.91,
+      "en": "And the last argument that we need to pass in here is going to be the current index.",
+      "zh": "最後一個引數是 currentIndex。"
+    },
+    {
+      "start": 584.03,
+      "end": 591.59,
+      "en": "So this is all the information that the move item in the raid method needs in order to perform the drag and drop correctly.",
+      "zh": "moveItemInArray 只需要這些資訊，就能正確執行重排。"
+    },
+    {
+      "start": 591.83,
+      "end": 594.32,
+      "en": "Let's now have a quick look at this in action.",
+      "zh": "現在快速看看實際效果。"
+    },
+    {
+      "start": 594.47,
+      "end": 599.9,
+      "en": "If you not, try again the same drag and drop operation, so I'm going to select here element in position.",
+      "zh": "再執行同樣的拖放操作，選取索引"
+    },
+    {
+      "start": 600.02,
+      "end": 600.47,
+      "en": "Two.",
+      "zh": "2 的元素。"
+    },
+    {
+      "start": 600.68,
+      "end": 603.41,
+      "en": "And I'm going to drag it here to position zero.",
+      "zh": "將它拖到索引 0。"
+    },
+    {
+      "start": 603.62,
+      "end": 606.98,
+      "en": "And notice that this time around, the drop took place.",
+      "zh": "注意這次放下後，確實改變了位置。"
+    },
+    {
+      "start": 607.22,
+      "end": 613.22,
+      "en": "The list has been reordered and this element data the tables is not the first one in theory.",
+      "zh": "清單已重新排列，Data Tables 這個元素現在變成陣列第一項。"
+    },
+    {
+      "start": 613.43,
+      "end": 618.32,
+      "en": "So the basic drag and drop functionality is already working correctly as expected.",
+      "zh": "基本拖放功能已經如預期正常運作。"
+    },
+    {
+      "start": 618.35,
+      "end": 621.17,
+      "en": "We're going to take this one step further, though.",
+      "zh": "不過我們還要更進一步。"
+    },
+    {
+      "start": 621.17,
+      "end": 624.56,
+      "en": "We are going to improve here the drag and drop experience.",
+      "zh": "改善拖放的使用體驗。"
+    },
+    {
+      "start": 624.74,
+      "end": 636.36,
+      "en": "Notice the following Whenever I select Hear an element and they drag it, we can see that there are some strange looking styles applied here to this particular elements.",
+      "zh": "注意，選取元素並拖曳時，會看到它套用了奇怪的樣式。"
+    },
+    {
+      "start": 636.65,
+      "end": 641.99,
+      "en": "So you might not notice that, for example, the font is not the same as the rest of the page.",
+      "zh": "例如你可能注意到，字型與頁面其他部分不一致。"
+    },
+    {
+      "start": 642.29,
+      "end": 649.31,
+      "en": "Also, when we drag this element here to a given position, there is no clear drop zone in place, so",
+      "zh": "另外，拖到某個位置時，也沒有清楚的放置區域，"
+    },
+    {
+      "start": 649.31,
+      "end": 659.42,
+      "en": "it would be great to know exactly where the element is going to be dropped when I release it by visualizing the drop zone in an explicit way.",
+      "zh": "如果能明確顯示放置位置，就能知道放開時元素會放在哪裡。"
+    },
+    {
+      "start": 659.57,
+      "end": 663.29,
+      "en": "So that will improve a lot the drag and drop experience.",
+      "zh": "這能大幅改善拖放體驗。"
+    },
+    {
+      "start": 663.44,
+      "end": 665.85,
+      "en": "Let's see, how can we implement these features?",
+      "zh": "看看如何實作這些功能。"
+    },
+    {
+      "start": 665.87,
+      "end": 674.99,
+      "en": "We're going to go back here to our application and we're going to be adding here to the drag and drop component, some specific drag and drop styles.",
+      "zh": "回到應用程式，替 DragAndDrop 元件加入特定的拖放樣式。"
+    },
+    {
+      "start": 675.02,
+      "end": 681.92,
+      "en": "Now this tells you might need to apply them to multiple components in your application that also have",
+      "zh": "這些樣式可能也需要套用到應用程式的其他"
+    },
+    {
+      "start": 681.92,
+      "end": 687.86,
+      "en": "a drag and drop functionality in place, so they are not specific to this drag and drop example component.",
+      "zh": "拖放元件，因此不是這個範例專用的。"
+    },
+    {
+      "start": 688.07,
+      "end": 689.51,
+      "en": "Let's have a look at these styles.",
+      "zh": "看看這些樣式。"
+    },
+    {
+      "start": 689.75,
+      "end": 695.6,
+      "en": "Confine them here in your project here in these mix ins partial cessful file.",
+      "zh": "可以在專案的 _mixins.scss 部分檔找到。"
+    },
+    {
+      "start": 695.84,
+      "end": 697.94,
+      "en": "So notice the underscore here.",
+      "zh": "注意前面的底線。"
+    },
+    {
+      "start": 698.24,
+      "end": 704.42,
+      "en": "This means that this is a partial success file that can be easily included in any other sess file.",
+      "zh": "它表示這是部分 SCSS 檔，可以輕鬆匯入其他 SCSS 檔。"
+    },
+    {
+      "start": 704.75,
+      "end": 713.03,
+      "en": "We can take some of the contents here of this file and include it here into the drag and drop component SAS file, for example.",
+      "zh": "例如取出其中的內容，加入 DragAndDrop 元件的 Sass 樣式檔。"
+    },
+    {
+      "start": 713.12,
+      "end": 721.46,
+      "en": "So SAS is a CIUSSS preprocessor that you are probably familiar with that has these extension SPSS and",
+      "zh": "Sass 是你可能很熟悉的 CSS 前置處理器，使用 .scss 副檔名，"
+    },
+    {
+      "start": 721.46,
+      "end": 725.15,
+      "en": "that provides us with an extended version of CCIs.",
+      "zh": "提供 CSS 的擴充版本。"
+    },
+    {
+      "start": 725.42,
+      "end": 732.71,
+      "en": "One of the functionalities of SAS that we have available that we don't have in place to assess are mix ins.",
+      "zh": "其中一項一般 CSS 沒有的功能，就是 mixin。"
+    },
+    {
+      "start": 732.89,
+      "end": 739.94,
+      "en": "So mix since are small snippets of cases that can be easily included in other cases files.",
+      "zh": "mixin 是一小段 CSS，能輕鬆引入其他樣式檔。"
+    },
+    {
+      "start": 740.15,
+      "end": 742.43,
+      "en": "We're going to see how to do that in a moment.",
+      "zh": "稍後會示範如何做。"
+    },
+    {
+      "start": 742.7,
+      "end": 747.56,
+      "en": "First, let's have a look here at the styles that we're going to be including in our component.",
+      "zh": "先看看要引入元件的樣式。"
+    },
+    {
+      "start": 747.74,
+      "end": 753.68,
+      "en": "We have here several different styles that mark the drag element in a more visible way.",
+      "zh": "這裡有好幾種樣式，讓拖曳中的元素更明顯。"
+    },
+    {
+      "start": 753.83,
+      "end": 759.5,
+      "en": "We have here a couple of nice animations that are going to make the experience more fluid, and we have",
+      "zh": "也有幾個漂亮動畫，讓體驗更流暢，還有"
+    },
+    {
+      "start": 759.5,
+      "end": 770.42,
+      "en": "here a style for a drop place holder that is going to identify very clearly the drop zones using here a dotted border and an element with a gray background.",
+      "zh": "放置位置提示的樣式，以虛線邊框和灰色背景清楚標示放置區域。"
+    },
+    {
+      "start": 770.66,
+      "end": 779.27,
+      "en": "So all of these styles are not specific to our component, and you're going to need it in any screen in your application where you are using drag and drop.",
+      "zh": "這些樣式不是這個元件專用，任何使用拖放的應用程式畫面都會需要。"
+    },
+    {
+      "start": 779.36,
+      "end": 785.12,
+      "en": "Let's then see how can we quickly include these styles here in our drag and drop component?",
+      "zh": "來看看如何快速引入 DragAndDrop 元件。"
+    },
+    {
+      "start": 785.39,
+      "end": 793.13,
+      "en": "We are going to open here the drag and drop SAS file of this component, and we're going to start by importing here.",
+      "zh": "打開元件的 Sass 檔，先匯入"
+    },
+    {
+      "start": 793.31,
+      "end": 794.84,
+      "en": "Our mic since file.",
+      "zh": "mixins 檔案。"
+    },
+    {
+      "start": 794.96,
+      "end": 799.86,
+      "en": "So we are going to be using the syntax at import and we are going to axis here.",
+      "zh": "使用 @import 語法，指定"
+    },
+    {
+      "start": 799.88,
+      "end": 804.8,
+      "en": "The mix ins file that contains our SAS mix in can see it here.",
+      "zh": "包含 Sass mixin 的 mixins 檔案，就在這裡。"
+    },
+    {
+      "start": 804.95,
+      "end": 808.54,
+      "en": "So we have imported here mix ins without the underscore.",
+      "zh": "可以看到，匯入 mixins 時沒有寫前面的底線。"
+    },
+    {
+      "start": 808.55,
+      "end": 809.6,
+      "en": "This is important.",
+      "zh": "這點很重要。"
+    },
+    {
+      "start": 809.81,
+      "end": 814.94,
+      "en": "The underscore means that it's a partial file that can be easily supportive in other files.",
+      "zh": "底線表示它是部分檔，可以方便地匯入其他檔案。"
+    },
+    {
+      "start": 815.15,
+      "end": 818.54,
+      "en": "Without that underscore, this functionality would not work.",
+      "zh": "講師指出，沒有底線就無法使用這個部分檔功能。"
+    },
+    {
+      "start": 818.9,
+      "end": 824.51,
+      "en": "Now, all we have to do is to include the drag and drop cases here in this component.",
+      "zh": "接著只要在元件中引入拖放 CSS。"
+    },
+    {
+      "start": 824.72,
+      "end": 826.45,
+      "en": "We can do so in the following way.",
+      "zh": "可以這樣做。"
+    },
+    {
+      "start": 826.46,
+      "end": 828.56,
+      "en": "We are going to use and include that.",
+      "zh": "使用 @include。"
+    },
+    {
+      "start": 828.57,
+      "end": 839,
+      "en": "Again, it's a SAS specific functionality that we don't have available on plain access, and we are going to call here our drag and drop mix in.",
+      "zh": "這同樣是 Sass 特有、一般 CSS 沒有的功能，並呼叫拖放 mixin。"
+    },
+    {
+      "start": 839.21,
+      "end": 846.2,
+      "en": "So a mixing is like a function that you call that includes some success here on the place where you called it.",
+      "zh": "mixin 像函式一樣，會在呼叫位置引入一段 CSS。"
+    },
+    {
+      "start": 846.44,
+      "end": 856.58,
+      "en": "So whenever we call here this function, we are actually taking this recess and we are applying it at the place where this mixing function was called.",
+      "zh": "呼叫時，就是將這些 CSS 套用到呼叫 mixin 的位置。"
+    },
+    {
+      "start": 856.7,
+      "end": 861.96,
+      "en": "You could even provide here arguments and use them internally here inside your mixing.",
+      "zh": "甚至能提供引數，並在 mixin 內部使用。"
+    },
+    {
+      "start": 861.98,
+      "end": 864.86,
+      "en": "It's a very powerful functionality of SAS.",
+      "zh": "這是 Sass 很強大的功能。"
+    },
+    {
+      "start": 865.16,
+      "end": 870.15,
+      "en": "So now our drag and drop styling is included here on our component.",
+      "zh": "現在元件已經包含拖放樣式。"
+    },
+    {
+      "start": 870.17,
+      "end": 872.03,
+      "en": "Let's go ahead and let's try this out.",
+      "zh": "接著測試。"
+    },
+    {
+      "start": 872.3,
+      "end": 874.7,
+      "en": "So if we now select an element?",
+      "zh": "現在選取一個元素，"
+    },
+    {
+      "start": 874.94,
+      "end": 878.15,
+      "en": "Notice that the font of the element is correctly applied.",
+      "zh": "注意字型已經正確套用。"
+    },
+    {
+      "start": 878.18,
+      "end": 881.96,
+      "en": "You can see a nice drop shadow around the drag element.",
+      "zh": "拖曳元素周圍也有漂亮陰影。"
+    },
+    {
+      "start": 882.23,
+      "end": 885.35,
+      "en": "And if we see here, we can drop it.",
+      "zh": "可以在這裡放下它。"
+    },
+    {
+      "start": 885.53,
+      "end": 889.16,
+      "en": "But the target drop zone is still missing.",
+      "zh": "不過，目標放置區域仍沒有出現。"
+    },
+    {
+      "start": 889.28,
+      "end": 899.09,
+      "en": "In order to add this drop zone, where we switch back here to our template and we are going to add here in Save the Lesson element.",
+      "zh": "要加入放置區域，回到範本，在單元元素裡加入"
+    },
+    {
+      "start": 899.86,
+      "end": 901.6,
+      "en": "Drag and drop place holder.",
+      "zh": "拖放位置提示元素。"
+    },
+    {
+      "start": 901.93,
+      "end": 909.09,
+      "en": "So this is going to be a blatant dive, and we are going to apply it here, the CIUSSS class drop place holder.",
+      "zh": "它只是一般 div，套用 drop-placeholder CSS 類別。"
+    },
+    {
+      "start": 909.37,
+      "end": 914.47,
+      "en": "So this is one of the thesis classes that we have imported from our mixing.",
+      "zh": "這是剛剛從 mixin 引入的其中一個 CSS 類別。"
+    },
+    {
+      "start": 914.64,
+      "end": 923.46,
+      "en": "In order to make this a drag and drop place holder, we need to apply the structural detective CDK Drag Place holder before dragging these out.",
+      "zh": "要讓它成為拖放位置提示，必須套用 cdkDragPlaceholder 結構型指令；測試之前，"
+    },
+    {
+      "start": 923.47,
+      "end": 930.49,
+      "en": "Let's also add here to our list as the asset class that is part of our drag and drop mix in.",
+      "zh": "也替清單加上拖放 mixin 裡的 CSS 類別。"
+    },
+    {
+      "start": 930.79,
+      "end": 935.02,
+      "en": "So we are going to be marking this as a drag and drop list.",
+      "zh": "把它標示為 drag-and-drop-list。"
+    },
+    {
+      "start": 935.41,
+      "end": 941.2,
+      "en": "These extra cases classes are going to be adding some nice animations to our user experience.",
+      "zh": "這些額外 CSS 類別會為介面加上漂亮動畫。"
+    },
+    {
+      "start": 941.5,
+      "end": 943.29,
+      "en": "Let's have a look at these in action.",
+      "zh": "來看看實際效果。"
+    },
+    {
+      "start": 943.3,
+      "end": 948.85,
+      "en": "So if we switch here to our larger window, you're going to select here one of the elements and notice",
+      "zh": "切換到較大視窗，選取其中一個元素，注意"
+    },
+    {
+      "start": 948.85,
+      "end": 958.21,
+      "en": "that when I drag it here over the list, there is a nice drop zone with a dotted border in the gray background where we can drop our element.",
+      "zh": "拖過清單時，會看到虛線邊框和灰色背景的放置區域，讓我們知道可以放在哪裡。"
+    },
+    {
+      "start": 958.33,
+      "end": 967.42,
+      "en": "But also we have here some nice animations whenever we do the transition here between the elements and when we drop the element in place.",
+      "zh": "而且在元素之間移動，以及將元素放定位時，都有漂亮的動畫。"
+    },
+    {
+      "start": 967.6,
+      "end": 971.98,
+      "en": "So this all adds up for a better drag and drop user experience.",
+      "zh": "這些細節能帶來更好的拖放體驗。"
+    },
+    {
+      "start": 972.25,
+      "end": 976.27,
+      "en": "And with this, we have covered our basic drag and drop functionality.",
+      "zh": "到這裡，就完成基本拖放功能的介紹。"
+    },
+    {
+      "start": 976.48,
+      "end": 983.46,
+      "en": "Next, we are going to show you a more advanced example of drag and drop where we have multiple target drop zones.",
+      "zh": "接下來示範更進階的拖放範例，包含多個目標放置區域。"
+    },
+    {
+      "start": 983.47,
+      "end": 988.21,
+      "en": "So we're going to show you how to drag an item from one list to another.",
+      "zh": "我們會示範如何將項目從一個清單拖到另一個清單。"
+    },
+    {
+      "start": 988.42,
+      "end": 991.03,
+      "en": "This is coming right up in our next lesson.",
+      "zh": "下一堂就會開始。"
+    }
+  ]
+}

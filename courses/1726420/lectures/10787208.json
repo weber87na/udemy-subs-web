@@ -1,0 +1,727 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10787208",
+  "title": "Learn How Observables Work Under the Hood, Build Your Own HTTP Observable",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1dda332bcbbf3590b91d6c14642207539487086319c2f6226a3b8d23c6aad460",
+  "cues": [
+    {
+      "start": 3.88,
+      "end": 6.06,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.07,
+      "end": 14.35,
+      "en": "In this lesson, we are going to create our own observable similar to the interval observable or the click observable that we have here.",
+      "zh": "這堂課要建立自己的 Observable，類似這裡的 interval 或 click Observable。"
+    },
+    {
+      "start": 14.35,
+      "end": 19.84,
+      "en": "And we are going to do that Using a practical example, we are going to do a call to the back end.",
+      "zh": "我們會透過實際範例來做，也就是呼叫後端。"
+    },
+    {
+      "start": 19.84,
+      "end": 26.08,
+      "en": "We're going to fetch a list of courses that we are going to be displaying here on the courses screen.",
+      "zh": "我們將取得課程清單，並顯示在這裡的課程畫面上。"
+    },
+    {
+      "start": 26.08,
+      "end": 33.4,
+      "en": "This will give us a great insight into how observables are built and is going to help us a lot to introduce",
+      "zh": "這能幫助我們深入理解 Observable 是如何建立的，也會大大有助於介紹"
+    },
+    {
+      "start": 33.4,
+      "end": 39,
+      "en": "all the rxjs operators that we are going to be introducing after this lesson.",
+      "zh": "這堂課之後要學的所有 RxJS 運算子。"
+    },
+    {
+      "start": 39.01,
+      "end": 46.36,
+      "en": "Before continuing, let's take a moment to clear here the initialization method of our component so",
+      "zh": "繼續之前，先花一點時間清空元件的初始化方法，"
+    },
+    {
+      "start": 46.36,
+      "end": 54.01,
+      "en": "that we don't have these logging messages in the console as we develop our Http observable, the data",
+      "zh": "這樣在開發 HTTP Observable 時，主控台就不會出現那些記錄訊息。我們"
+    },
+    {
+      "start": 54.01,
+      "end": 61.61,
+      "en": "that we are going to be loading into our application is coming here from our rest API backend running on Port 9000.",
+      "zh": "要載入應用程式的資料，來自執行於連接埠 9000 的 REST API 後端。"
+    },
+    {
+      "start": 61.61,
+      "end": 65.66,
+      "en": "So make sure you have it running at this point in the course.",
+      "zh": "所以學到這裡，請確保它已經啟動。"
+    },
+    {
+      "start": 65.66,
+      "end": 69.38,
+      "en": "Let's have a look at the data that we are going to be fetching from the backend.",
+      "zh": "我們來看看將從後端取得的資料。"
+    },
+    {
+      "start": 69.41,
+      "end": 80.09,
+      "en": "We are going to switch here to a larger window and we are going to access here our rest API server and we are going to access here the URL slash API slash courses.",
+      "zh": "先切換到較大的視窗，存取 REST API 伺服器上的 /api/courses 網址。"
+    },
+    {
+      "start": 80.09,
+      "end": 86.9,
+      "en": "So as you can see, we have here a Json payload that is getting returned to us containing here a list",
+      "zh": "如你所見，它傳回了一份 JSON 資料，包含"
+    },
+    {
+      "start": 86.9,
+      "end": 93.32,
+      "en": "of courses if you want to have your Json payload formatted like we have here on the screen, you can",
+      "zh": "課程清單。如果你想讓 JSON 資料像畫面上這樣排版，可以"
+    },
+    {
+      "start": 93.32,
+      "end": 99.38,
+      "en": "install a Chrome plugin such as, for example, Json formatter that we are using here.",
+      "zh": "安裝 Chrome 外掛，例如我們這裡使用的 JSON Formatter。"
+    },
+    {
+      "start": 99.38,
+      "end": 105.53,
+      "en": "Let's now go back to our application and see how we are going to fetch this data under the form of an",
+      "zh": "現在回到應用程式，看看如何把這些資料包裝成"
+    },
+    {
+      "start": 105.53,
+      "end": 112.64,
+      "en": "observable that is going to emit one value containing this complete payload and then it's going to complete.",
+      "zh": "Observable，讓它發出一個包含完整回應資料的值，然後完成。"
+    },
+    {
+      "start": 112.64,
+      "end": 116.72,
+      "en": "Let's first see how we are going to be making this call to the backend.",
+      "zh": "先看看要如何呼叫後端。"
+    },
+    {
+      "start": 116.75,
+      "end": 120.37,
+      "en": "We are going to be using directly the browser fetch API.",
+      "zh": "我們會直接使用瀏覽器的 fetch API。"
+    },
+    {
+      "start": 120.37,
+      "end": 130.67,
+      "en": "So if we call fetch and we pass it a URL, so we are going to pass the URL slash API slash courses and this is going to get us back a promise.",
+      "zh": "呼叫 fetch 並傳入網址，這裡傳入 /api/courses，就會取得 Promise。"
+    },
+    {
+      "start": 130.69,
+      "end": 137.71,
+      "en": "This promise is going to be evaluated successfully if the request succeeds and it's going to fail if",
+      "zh": "如果請求成功，這個 Promise 就會成功履行；如果"
+    },
+    {
+      "start": 137.71,
+      "end": 143.44,
+      "en": "the request fails due to some fatal error, such as, for example, the network is down.",
+      "zh": "請求因致命錯誤而失敗，例如網路中斷，Promise 就會失敗。"
+    },
+    {
+      "start": 143.44,
+      "end": 147.4,
+      "en": "Notice that a promise is very different from an observable.",
+      "zh": "注意，Promise 與 Observable 非常不同。"
+    },
+    {
+      "start": 147.43,
+      "end": 151.81,
+      "en": "A promise will get immediately executed once we define it.",
+      "zh": "Promise 一旦定義就會立即執行。"
+    },
+    {
+      "start": 151.81,
+      "end": 157.96,
+      "en": "This is unlike the observable that when it gets defined, it does not trigger any requests.",
+      "zh": "Observable 則不同，定義它時不會觸發任何請求。"
+    },
+    {
+      "start": 157.96,
+      "end": 162.43,
+      "en": "It will only trigger the request in response to a subscription.",
+      "zh": "只有收到訂閱時才會觸發請求。"
+    },
+    {
+      "start": 162.43,
+      "end": 169.57,
+      "en": "So let's see how we are going to turn this http call to the backend into an rxjs stream.",
+      "zh": "接著看看如何把這個呼叫後端的 HTTP 請求轉成 RxJS 串流。"
+    },
+    {
+      "start": 169.57,
+      "end": 174.57999999999998,
+      "en": "Let's see how we are going to create an observable that represents this Http request.",
+      "zh": "我們來建立代表這個 HTTP 請求的 Observable。"
+    },
+    {
+      "start": 174.61,
+      "end": 183.46,
+      "en": "We are going to be creating a custom observable for that and we are going to be using the observable dot create method.",
+      "zh": "為此，我們會建立自訂 Observable，使用 Observable.create 方法。"
+    },
+    {
+      "start": 183.49,
+      "end": 188.29,
+      "en": "This method will allow you to create an observable from scratch.",
+      "zh": "這個方法讓你從零建立 Observable。"
+    },
+    {
+      "start": 188.29,
+      "end": 198.4,
+      "en": "And this is how all those observables that we have seen before, such as, for example, interval or timer, are created by calling observable dot create.",
+      "zh": "講師表示，先前看過的 interval、timer 等 Observable，都是透過呼叫 Observable.create 建立的。"
+    },
+    {
+      "start": 198.43,
+      "end": 203.92000000000002,
+      "en": "Now we are going to take the output of this call and we are going to assign it to a variable.",
+      "zh": "現在把這個呼叫的輸出指定給一個變數。"
+    },
+    {
+      "start": 203.92000000000002,
+      "end": 212.89,
+      "en": "So let's remember the output of this is going to be an observable that is going to model here, this network call to our backend.",
+      "zh": "記得，它的輸出是 Observable，用來描述這個呼叫後端的網路請求。"
+    },
+    {
+      "start": 212.89,
+      "end": 219.52,
+      "en": "In order to create the observable, we need to pass here to the create method a function.",
+      "zh": "要建立 Observable，必須傳入一個函式給 create 方法。"
+    },
+    {
+      "start": 219.52,
+      "end": 224.44,
+      "en": "This function is going to implement the behavior of our observable.",
+      "zh": "這個函式會實作 Observable 的行為。"
+    },
+    {
+      "start": 224.44,
+      "end": 228.76,
+      "en": "In this case, it's this function that is going to do the network fetch.",
+      "zh": "在這個例子中，就是由這個函式執行網路 fetch。"
+    },
+    {
+      "start": 228.76,
+      "end": 234.7,
+      "en": "So this function takes one parameter which is known as the observer.",
+      "zh": "這個函式接受一個稱為 Observer 的參數。"
+    },
+    {
+      "start": 234.73,
+      "end": 244.19,
+      "en": "The observer is what is going to allow us to emit new values, error out the observable or complete the observable.",
+      "zh": "Observer 讓我們能發出新值、讓 Observable 以錯誤結束，或讓它完成。"
+    },
+    {
+      "start": 244.19,
+      "end": 249.56,
+      "en": "So the observable here does not allow us to emit values on its behalf.",
+      "zh": "因此，這裡的 Observable 本身不讓我們代它發出值。"
+    },
+    {
+      "start": 249.56,
+      "end": 254.9,
+      "en": "Instead, we can only subscribe to it and get values from the stream of values.",
+      "zh": "我們只能訂閱它，從數值串流中取得值。"
+    },
+    {
+      "start": 254.93,
+      "end": 261.23,
+      "en": "The observer, on the other hand, should be kept private here to the implementation of the observable.",
+      "zh": "相對地，Observer 應該保留在 Observable 的內部實作中，不對外公開。"
+    },
+    {
+      "start": 261.23,
+      "end": 272.3,
+      "en": "And this is what will allow us to either emit a new value for our stream calling next or error it, calling error on it, or even complete it.",
+      "zh": "它讓我們可以呼叫 next 發出新值、呼叫 error 讓串流以錯誤結束，或讓串流完成，"
+    },
+    {
+      "start": 272.3,
+      "end": 273.89,
+      "en": "Calling complete.",
+      "zh": "也就是呼叫 complete。"
+    },
+    {
+      "start": 273.92,
+      "end": 279.02,
+      "en": "The observer is what we use internally to implement the observable.",
+      "zh": "Observer 是內部用來實作 Observable 的工具。"
+    },
+    {
+      "start": 279.02,
+      "end": 282.17,
+      "en": "This function here that takes as argument.",
+      "zh": "這個以"
+    },
+    {
+      "start": 282.17,
+      "end": 289.22,
+      "en": "The observer will only be called when we subscribe here to our Http observable.",
+      "zh": "Observer 為引數的函式，只有在我們訂閱 HTTP Observable 時才會被呼叫。"
+    },
+    {
+      "start": 289.22,
+      "end": 300.53,
+      "en": "So when that happens and only when that happens, then we are going to be calling here fetch and we are going to be hitting here this slash api slash courses URL.",
+      "zh": "只有在訂閱發生時，我們才會呼叫 fetch，存取 /api/courses 網址。"
+    },
+    {
+      "start": 300.93,
+      "end": 303.92,
+      "en": "What will happen if the request is successful.",
+      "zh": "如果請求成功，會發生什麼事？"
+    },
+    {
+      "start": 303.93,
+      "end": 304.74,
+      "en": "Let's see.",
+      "zh": "我們來看看。"
+    },
+    {
+      "start": 304.74,
+      "end": 309.87,
+      "en": "We are going to apply here then, because this is a promise and we are going to get back here.",
+      "zh": "因為這是 Promise，所以在這裡接上 then，就會取得"
+    },
+    {
+      "start": 309.87,
+      "end": 313.61,
+      "en": "The Http response that came back from the backend.",
+      "zh": "後端傳回的 HTTP 回應。"
+    },
+    {
+      "start": 313.62,
+      "end": 316.71,
+      "en": "Let's have a look at what we have in this response.",
+      "zh": "我們來看看這個回應裡有哪些內容。"
+    },
+    {
+      "start": 316.71,
+      "end": 317.94,
+      "en": "So we have a body.",
+      "zh": "其中有 body。"
+    },
+    {
+      "start": 317.94,
+      "end": 323.55,
+      "en": "We have here an okay flag that is going to tell us if a fatal error occurred or not.",
+      "zh": "這裡有 ok 旗標，講師用它來判斷是否發生致命錯誤。"
+    },
+    {
+      "start": 323.55,
+      "end": 325.92,
+      "en": "And we have here a status code.",
+      "zh": "還有狀態碼。"
+    },
+    {
+      "start": 325.92,
+      "end": 334.47,
+      "en": "We also have here a Json method that returns a promise containing the response payload.",
+      "zh": "也有 json 方法，會傳回包含回應資料的 Promise。"
+    },
+    {
+      "start": 334.47,
+      "end": 344.58,
+      "en": "So if we want to retrieve the response body containing all the courses from this response payload, we need to call response dot Json.",
+      "zh": "因此，若要從回應中取得包含所有課程的回應主體，就需要呼叫 response.json。"
+    },
+    {
+      "start": 344.61,
+      "end": 346.83,
+      "en": "This is going to get us back a promise.",
+      "zh": "它會傳回 Promise。"
+    },
+    {
+      "start": 346.83,
+      "end": 352.68,
+      "en": "So we are going to return it and this is going to be further evaluated down this promise chain.",
+      "zh": "我們把它傳回，讓後續的 Promise 鏈繼續處理。"
+    },
+    {
+      "start": 352.68,
+      "end": 364.63,
+      "en": "And what this means is that if we now call Dot, then here we are going to be getting here the Json body of the response and not the response object itself.",
+      "zh": "這表示，如果現在再接上 .then，取得的就是回應的 JSON 主體，而不是回應物件本身。"
+    },
+    {
+      "start": 364.63,
+      "end": 369.01,
+      "en": "We now have here the Json payload that we were looking for.",
+      "zh": "現在我們已經取得需要的 JSON 資料。"
+    },
+    {
+      "start": 369.04,
+      "end": 376.39,
+      "en": "So what we're going to do now with this Json payload is we are going to emit it as the value emitted by this observable.",
+      "zh": "接下來，要將這份 JSON 資料作為這個 Observable 發出的值。"
+    },
+    {
+      "start": 376.39,
+      "end": 381.58,
+      "en": "We are going to call the observer and we are going to call the next method on it.",
+      "zh": "我們使用 Observer，呼叫它的 next 方法。"
+    },
+    {
+      "start": 381.58,
+      "end": 386.95,
+      "en": "So this is the method that is used to emit values in the observable.",
+      "zh": "這個方法就是用來讓 Observable 發出值的。"
+    },
+    {
+      "start": 386.95,
+      "end": 396.15999999999997,
+      "en": "Now, after emitting this initial value, what we want to do now is to complete the observable because nothing else is going to be returning from the backend.",
+      "zh": "發出第一個值後，接著要讓 Observable 完成，因為後端不會再傳回任何內容。"
+    },
+    {
+      "start": 396.15999999999997,
+      "end": 400.93,
+      "en": "So we already know that we won't be able to emit any further values.",
+      "zh": "所以我們已經知道，不會再發出其他值。"
+    },
+    {
+      "start": 400.93,
+      "end": 404.53,
+      "en": "So we are going to be calling here observer dot complete.",
+      "zh": "因此，這裡呼叫 observer.complete。"
+    },
+    {
+      "start": 404.53,
+      "end": 408.61,
+      "en": "And this way we have terminated our Http stream.",
+      "zh": "這樣就結束了 HTTP 串流。"
+    },
+    {
+      "start": 408.61,
+      "end": 420.37,
+      "en": "Now in this initial implementation, let's also cover the case when a fatal error occurred, such as, for example, a DNS error or a network error, let's say that a network is down.",
+      "zh": "在這個初步實作中，也來涵蓋發生致命錯誤的情況，例如 DNS 錯誤或網路錯誤，假設網路中斷。"
+    },
+    {
+      "start": 420.37,
+      "end": 429.79,
+      "en": "So in that case, in that fatal error scenario case, we are going to be calling here the catch method here in our promise chain.",
+      "zh": "發生這類致命錯誤時，會呼叫 Promise 鏈中的 catch 方法。"
+    },
+    {
+      "start": 429.79,
+      "end": 436.39,
+      "en": "We are going to get back here an error and we are going to now error out our observable.",
+      "zh": "這裡會取得錯誤，接著讓 Observable 以錯誤結束。"
+    },
+    {
+      "start": 436.39,
+      "end": 440.89,
+      "en": "We are going to call observer dot error and we are going to pass it.",
+      "zh": "我們呼叫 observer.error，並傳入"
+    },
+    {
+      "start": 440.89,
+      "end": 444.88,
+      "en": "The error that we just got here in this catch callback.",
+      "zh": "剛才在 catch 回呼中取得的錯誤。"
+    },
+    {
+      "start": 444.88,
+      "end": 455.23,
+      "en": "So like this, we are making sure that we are respecting the observable contract and then we are either completing the observable or we are calling error here.",
+      "zh": "這樣能確保遵守 Observable 契約：不是讓 Observable 完成，就是呼叫 error。"
+    },
+    {
+      "start": 455.23,
+      "end": 464.68,
+      "en": "Notice that when we are creating here our own observables, it's up to us to make sure that we respect and understand the observable contract.",
+      "zh": "注意，建立自己的 Observable 時，要由我們確保理解並遵守 Observable 契約。"
+    },
+    {
+      "start": 464.68,
+      "end": 476.2,
+      "en": "So if we would create here another value in this observable here by calling next after calling complete, we would be essentially breaking the observable contract.",
+      "zh": "因此，如果呼叫 complete 之後，又呼叫 next 試圖發出另一個值，本質上就違反了 Observable 契約。"
+    },
+    {
+      "start": 476.2,
+      "end": 481,
+      "en": "So there is no way what our program would do in this scenario.",
+      "zh": "講師表示，這種情況下就無法確定程式會如何運作。"
+    },
+    {
+      "start": 481,
+      "end": 489.49,
+      "en": "So very important if you are creating your own observables like we are doing here, please make sure that you follow the observable contract.",
+      "zh": "所以這點非常重要：如果像這樣建立自己的 Observable，請確保遵守 Observable 契約。"
+    },
+    {
+      "start": 489.49,
+      "end": 497.62,
+      "en": "This is absolutely essential in order for all the other operators that we want to combine with Http, for example, to work.",
+      "zh": "這對於讓其他要與 HTTP 串流組合使用的運算子正常運作，是絕對必要的。"
+    },
+    {
+      "start": 497.62,
+      "end": 502.36,
+      "en": "So we now have here an initial implementation of our Http observable.",
+      "zh": "現在，HTTP Observable 的初步實作已經完成。"
+    },
+    {
+      "start": 502.36,
+      "end": 510.31,
+      "en": "We are going to be coming back to this implementation and add unsubscription logic and error handling more than what we have here.",
+      "zh": "之後我們會回來補上取消訂閱邏輯，以及比目前更完整的錯誤處理。"
+    },
+    {
+      "start": 510.31,
+      "end": 519.22,
+      "en": "But right now we already want to demonstrate that this is working and that our Http observable is indeed working as expected.",
+      "zh": "不過，現在先示範它能正常運作，確認 HTTP Observable 符合預期。"
+    },
+    {
+      "start": 519.22,
+      "end": 520.6,
+      "en": "Let's try this out.",
+      "zh": "來試試看。"
+    },
+    {
+      "start": 520.6,
+      "end": 527.56,
+      "en": "The first thing that we are going to do is we are going to try to execute our program without subscribing to this observable.",
+      "zh": "首先，試著執行程式，但不訂閱這個 Observable。"
+    },
+    {
+      "start": 527.56,
+      "end": 530.95,
+      "en": "So let's refresh the application and run here.",
+      "zh": "重新整理應用程式，執行這裡的"
+    },
+    {
+      "start": 530.95,
+      "end": 533.17,
+      "en": "This component initialization method.",
+      "zh": "元件初始化方法。"
+    },
+    {
+      "start": 533.17,
+      "end": 537.04,
+      "en": "And as we can see, nothing is happening in the console.",
+      "zh": "如你所見，主控台什麼事都沒發生。"
+    },
+    {
+      "start": 537.04,
+      "end": 540.76,
+      "en": "And also no Ajax requests were made.",
+      "zh": "也沒有發出任何 Ajax 請求。"
+    },
+    {
+      "start": 540.76,
+      "end": 546.43,
+      "en": "This is just a request made to our development server to enable the hot reloading mode.",
+      "zh": "這裡只是一個送往開發伺服器、用來啟用熱重載模式的請求。"
+    },
+    {
+      "start": 546.43,
+      "end": 553.45,
+      "en": "But this is not the request made here to slash API slash courses just like it happened before.",
+      "zh": "它不是對 /api/courses 發出的請求。就像先前一樣，"
+    },
+    {
+      "start": 553.48,
+      "end": 562.48,
+      "en": "This observable here is just the definition of an Http stream, but we have not created a concrete instance of that stream.",
+      "zh": "這個 Observable 只是 HTTP 串流的定義，我們還沒建立這個串流的具體實例。"
+    },
+    {
+      "start": 562.48,
+      "end": 566.08,
+      "en": "In order to do that, we need to subscribe to this observable.",
+      "zh": "要做到這點，必須訂閱這個 Observable。"
+    },
+    {
+      "start": 566.08,
+      "end": 573.61,
+      "en": "Let's add here the multiple callbacks to this Http subscription and see how this is working in practice.",
+      "zh": "我們替這次 HTTP 訂閱加入幾個回呼，看看實際如何運作。"
+    },
+    {
+      "start": 573.61,
+      "end": 580,
+      "en": "So here we are going to be getting here the courses, so let's print them out here to the screen.",
+      "zh": "這裡會收到課程資料，把它們輸出到畫面上。"
+    },
+    {
+      "start": 580,
+      "end": 587.35,
+      "en": "We will also be providing here an error handling callback and because we are not expecting any error",
+      "zh": "我們也會提供錯誤處理回呼。因為目前不預期發生錯誤，"
+    },
+    {
+      "start": 587.35,
+      "end": 596.65,
+      "en": "at this stage and we will be revisiting error handling in the future in this course, we are going to be providing here an empty implementation for this callback.",
+      "zh": "而且課程後面還會再談錯誤處理，所以這裡先提供空的回呼實作。"
+    },
+    {
+      "start": 596.68,
+      "end": 600.59,
+      "en": "We will also be providing here a completion call.",
+      "zh": "另外也會提供完成"
+    },
+    {
+      "start": 600.69,
+      "end": 608.16,
+      "en": "Work so that we can confirm that our stream is indeed completed in order to make our code a bit more readable.",
+      "zh": "回呼，確認串流確實完成。為了讓程式碼更好讀，"
+    },
+    {
+      "start": 608.16,
+      "end": 615.39,
+      "en": "Instead of passing in here this empty callback, we can also refer here to the Rxjs Noop function.",
+      "zh": "除了傳入這個空回呼，也可以改用 RxJS 的 noop 函式。"
+    },
+    {
+      "start": 615.39,
+      "end": 618.42,
+      "en": "So Noop stands for no operation.",
+      "zh": "noop 代表 no operation，也就是不做任何操作。"
+    },
+    {
+      "start": 618.42,
+      "end": 622.71,
+      "en": "That is essentially the same thing that we had here before.",
+      "zh": "它與剛才的寫法本質上相同。"
+    },
+    {
+      "start": 622.71,
+      "end": 624.81,
+      "en": "It's just a bit more readable.",
+      "zh": "只是更容易閱讀。"
+    },
+    {
+      "start": 624.81,
+      "end": 633.21,
+      "en": "So with this in place we are going to reload our application and have a look at the console to see what we have here this time around.",
+      "zh": "設定好之後，重新載入應用程式，看看這次主控台出現什麼。"
+    },
+    {
+      "start": 633.21,
+      "end": 640.35,
+      "en": "So as you can see, we are printing out here an object and if we hit here, this drop down arrow, we",
+      "zh": "如你所見，這裡印出了一個物件，按一下這個展開箭頭，"
+    },
+    {
+      "start": 640.35,
+      "end": 647.06,
+      "en": "are going to see that indeed this object is the payload containing here all the courses.",
+      "zh": "就能看到物件確實是包含所有課程的回應資料。"
+    },
+    {
+      "start": 647.07,
+      "end": 654.18,
+      "en": "This is not yet under the form of an array and we are going to transform it into an array by using the Rxjs map.",
+      "zh": "它目前還不是陣列，我們會透過 RxJS 的 map"
+    },
+    {
+      "start": 654.18,
+      "end": 655.02,
+      "en": "Operator.",
+      "zh": "運算子，將它轉換成陣列。"
+    },
+    {
+      "start": 655.02,
+      "end": 659.25,
+      "en": "That's going to be the first operator that we're going to use in the next lesson.",
+      "zh": "這會是下一堂課使用的第一個運算子。"
+    },
+    {
+      "start": 659.25,
+      "end": 661.24,
+      "en": "After emitting here.",
+      "zh": "在這裡發出"
+    },
+    {
+      "start": 661.24,
+      "end": 664.33,
+      "en": "The value of the course is to the console via here.",
+      "zh": "課程資料的值到主控台之後，也就是透過這個"
+    },
+    {
+      "start": 664.33,
+      "end": 670.66,
+      "en": "This success callback we are going to be completing here our Http stream.",
+      "zh": "成功回呼，接著就會讓 HTTP 串流完成。"
+    },
+    {
+      "start": 670.66,
+      "end": 680.41,
+      "en": "So as you can see, our Http stream is working as expected and our Http observable is indeed respecting the observable contract.",
+      "zh": "如你所見，HTTP 串流符合預期，HTTP Observable 也確實遵守 Observable 契約。"
+    },
+    {
+      "start": 680.44,
+      "end": 690.25,
+      "en": "Now you might think why go through this work of transforming a promise based fetch call that already fetched our data into an observable?",
+      "zh": "你可能會想，fetch 呼叫已經能透過 Promise 取得資料，為什麼還要費工把它轉成 Observable？"
+    },
+    {
+      "start": 690.25,
+      "end": 692.2,
+      "en": "So what is the advantage here?",
+      "zh": "這樣有什麼優點？"
+    },
+    {
+      "start": 692.23,
+      "end": 700.42,
+      "en": "The advantage is that we can now use all the rxjs operators to easily combine our Http stream with other",
+      "zh": "優點是，現在可以使用所有 RxJS 運算子，輕鬆將 HTTP 串流與其他"
+    },
+    {
+      "start": 700.42,
+      "end": 705.43,
+      "en": "streams, such as, for example, click handlers, timeouts, other Http requests.",
+      "zh": "串流組合，例如點擊處理、timeout，或其他 HTTP 請求。"
+    },
+    {
+      "start": 705.43,
+      "end": 712.96,
+      "en": "We have a whole world of operators that makes it really simple to combine streams of values.",
+      "zh": "我們有非常豐富的運算子，可以輕鬆組合數值串流。"
+    },
+    {
+      "start": 712.96,
+      "end": 716.38,
+      "en": "Let's then give a concrete example of one of those operators.",
+      "zh": "接著來看其中一個運算子的具體範例。"
+    },
+    {
+      "start": 716.38,
+      "end": 727.15,
+      "en": "We are going to be using the Rxjs map operator that is going to take the Json payload of the response and it's going to transform it into an array of courses.",
+      "zh": "我們會使用 RxJS 的 map 運算子，取得回應的 JSON 資料，並把它轉成課程陣列。"
+    }
+  ]
+}

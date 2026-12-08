@@ -1,0 +1,73 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323386",
+  "title": "Module Summary",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "059b91a7ead7b733bc2bf50d5902d037439020069ad204d90272ccdaa83d67d9",
+  "cues": [
+    {
+      "start": 1.49,
+      "end": 13.19,
+      "en": "In this section, we've learned a lot about Pipeable Operators. We can use them to create new Observables with some extra logic applied on top of the already existing Observables.",
+      "zh": "本章學了許多可串接運算子，可以在既有 Observable 上加入邏輯，建立新的 Observable。"
+    },
+    {
+      "start": 14.03,
+      "end": 21.5,
+      "en": "The Pipeable Operators transform the notifications in many ways. From simply filtering the emitted values",
+      "zh": "它們以多種方式轉換通知，從依條件篩選"
+    },
+    {
+      "start": 21.5,
+      "end": 28.13,
+      "en": "based on the provided condition, through mapping, debugging and investigating the code by using the",
+      "zh": "值，到映射、使用 tap 偵錯與觀察程式，"
+    },
+    {
+      "start": 28.13,
+      "end": 37.49,
+      "en": "'tap' operator and debouncing the emissions to improve the app's performance, to catching the errors and providing fallback source.",
+      "zh": "再到防抖提升效能，以及攔截錯誤、提供備援來源。"
+    },
+    {
+      "start": 38.24,
+      "end": 49.29,
+      "en": "Finally, we've learned about the very powerful Flattening Operators which generate new Observables based on the emitted values and create inner Subscriptions to them.",
+      "zh": "最後學會強大的展平運算子，根據發出值產生新 Observable，建立內部訂閱。"
+    },
+    {
+      "start": 50.15,
+      "end": 57.47,
+      "en": "We've also learned that we can stack as many operators as we want. And that each operator's output can",
+      "zh": "也學到可堆疊任意數量，每個運算子的輸出"
+    },
+    {
+      "start": 57.47,
+      "end": 63.86,
+      "en": "be another operator's input, which enables us to create really complex and powerful asynchronous code.",
+      "zh": "都能成為另一個的輸入，讓我們建立複雜又強大的非同步程式。"
+    },
+    {
+      "start": 64.81,
+      "end": 70.69,
+      "en": "Of course, there is much more to explore in RxJS regarding the Pipeable Operators, however,",
+      "zh": "當然，RxJS 可串接運算子還有更多可探索，"
+    },
+    {
+      "start": 70.69,
+      "end": 78.1,
+      "en": "this set of operators and use cases should provide you a great start and an idea what the operators are capable of.",
+      "zh": "不過這組運算子與使用情境，應提供很好的起點，讓你了解能力。"
+    },
+    {
+      "start": 78.58,
+      "end": 80.47,
+      "en": "See you in the next chapter.",
+      "zh": "下一章見。"
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322548",
+  "title": "map",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c379fedea900a51f68c5e85a85296c39b1455c8fefd0d67aaece667b19c8c81c",
+  "cues": [
+    {
+      "start": 1.54,
+      "end": 10.61,
+      "en": "Now, let's have a look at another operator, which is a counterpart of the one available in JavaScript arrays. Namely, the 'map' operator.",
+      "zh": "接著看另一個與 JavaScript 陣列方法相對應的運算子，也就是 map。"
+    },
+    {
+      "start": 11.26,
+      "end": 17.62,
+      "en": "So, for each emitted value, the 'map' operator can provide a new value.",
+      "zh": "針對每個發出的值，map 都能提供新值。"
+    },
+    {
+      "start": 18.16,
+      "end": 24.73,
+      "en": "The new value can be calculated based on the value emitted by the source or just a new unrelated value.",
+      "zh": "新值可以根據來源值計算，也可以完全無關。"
+    },
+    {
+      "start": 25.7,
+      "end": 32.42,
+      "en": "As it was with the 'filter' operator, the 'map' operator also isn't interested in the error and complete",
+      "zh": "和 filter 一樣，map 也不處理 error 與 complete，"
+    },
+    {
+      "start": 32.42,
+      "end": 38.27,
+      "en": "notifications, which are also reemitted to the output in an unchanged form.",
+      "zh": "會原封不動傳到輸出。"
+    },
+    {
+      "start": 41.62,
+      "end": 49.46,
+      "en": "Let's now see some scenario in a diagram. Our source will emit a few next notifications with some numeric values.",
+      "zh": "看圖，來源會發出幾個帶數字值的 next 通知。"
+    },
+    {
+      "start": 50.05,
+      "end": 57.76,
+      "en": "We'll use the 'map' operator to take each of these values and multiply it by 2, before reemitting it further.",
+      "zh": "使用 map，將每個值乘以 2，再傳出。"
+    },
+    {
+      "start": 58.54,
+      "end": 63.96,
+      "en": "Once again, we first subscribe to the Observable created by applying the 'map' operator.",
+      "zh": "同樣，先訂閱套用 map 建立的 Observable，"
+    },
+    {
+      "start": 64.45,
+      "end": 69.52,
+      "en": "Then, underneath, it will subscribe to our number generating Observable.",
+      "zh": "底層再訂閱產生數字的 Observable。"
+    },
+    {
+      "start": 70.3,
+      "end": 75.94,
+      "en": "And finally, at the bottom, we'll see the output of the 'map' operator.",
+      "zh": "最後，在最下方看到 map 的輸出。"
+    },
+    {
+      "start": 76.83,
+      "end": 85.65,
+      "en": "Let's say the first value we receive is 3. It will reach the map's logic and will be transformed using the provided expression.",
+      "zh": "假設第一個值是 3，抵達 map 後，依提供的運算式轉換。"
+    },
+    {
+      "start": 86.25,
+      "end": 89.78999999999999,
+      "en": "The result will be reemitted to the output. And that's it!",
+      "zh": "結果傳到輸出，就這樣。"
+    },
+    {
+      "start": 89.82,
+      "end": 94.95,
+      "en": "So, if you'd have a value of 4, it will be reemitted as 8.",
+      "zh": "如果值是 4，輸出就是 8。"
+    },
+    {
+      "start": 95.31,
+      "end": 99.75,
+      "en": "And for value 1, we would receive 2 in the output.",
+      "zh": "如果值是 1，輸出是 2。"
+    },
+    {
+      "start": 101.3,
+      "end": 109.94,
+      "en": "It's a very simple operator, which is useful to organize our code better and make our Observables emit the values the way we want them to.",
+      "zh": "這是簡單的運算子，能整理程式，讓 Observable 發出我們想要形式的值。"
+    },
+    {
+      "start": 111.34,
+      "end": 118.12,
+      "en": "Let's now switch to the coding part where we'll use the 'map' operator to make our code cleaner and easier to read.",
+      "zh": "切到實作，用 map 讓程式更清楚、易讀。"
+    },
+    {
+      "start": 121.36,
+      "end": 127.21,
+      "en": "In this coding section, we'll go back to the code, which we've made when we explored the 'forkJoin'",
+      "zh": "回到探索 forkJoin"
+    },
+    {
+      "start": 127.21,
+      "end": 137.92000000000002,
+      "en": "creation function and where we've made three HTTP requests to the Random Data API to fetch random first name, city and the name of a dish.",
+      "zh": "建立函式時寫的程式，向 Random Data API 發出三個 HTTP 請求，取得名字、城市與菜名。"
+    },
+    {
+      "start": 138.73,
+      "end": 143.81,
+      "en": "We were using the responses from those requests to put them into a single sentence.",
+      "zh": "使用這些回應，組成句子。"
+    },
+    {
+      "start": 144.25,
+      "end": 147.61,
+      "en": "So let's run this code and see what it was about.",
+      "zh": "執行看看原本內容。"
+    },
+    {
+      "start": 150.07999999999998,
+      "end": 158.24,
+      "en": "OK, we can see that we have this random sentence: \"Chuck is from Riyadh and likes to eat Linguine with Clams\".",
+      "zh": "可以看到隨機句子：「Chuck 來自利雅德，喜歡吃蛤蜊義大利扁麵。」"
+    },
+    {
+      "start": 158.48,
+      "end": 158.93,
+      "en": "Great!",
+      "zh": "很棒！"
+    },
+    {
+      "start": 159.62,
+      "end": 171.36,
+      "en": "But there's one thing that I don't like in this code. The console log at the end is very complicated as it has those 'nameAjax.response.first_name'",
+      "zh": "但有個地方我不喜歡，最後 console.log 很複雜，充滿 nameAjax.response.first_name"
+    },
+    {
+      "start": 171.38,
+      "end": 174.17000000000002,
+      "en": "things which are not the easiest to read and work with.",
+      "zh": "這類不容易閱讀與操作的路徑。"
+    },
+    {
+      "start": 174.8,
+      "end": 178.55,
+      "en": "Thanks to the 'map' operator, we can organize this much better.",
+      "zh": "透過 map，可以整理得更好。"
+    },
+    {
+      "start": 179.46,
+      "end": 186.63,
+      "en": "Let's move back a little bit first and I'll comment out the 'forkJoin' part for now, and I'll add",
+      "zh": "先退回一點，暫時註解 forkJoin，加入"
+    },
+    {
+      "start": 186.63,
+      "end": 196.96,
+      "en": "those Subscriptions to each Ajax Observable, and will simply console log the value of each.",
+      "zh": "每個 AJAX Observable 的訂閱，只記錄各自的值。"
+    },
+    {
+      "start": 197.13,
+      "end": 199.98,
+      "en": "Let's also do this for the remaining ones.",
+      "zh": "另外兩個也一樣，"
+    },
+    {
+      "start": 201.47,
+      "end": 202.13,
+      "en": "Like so.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 203.36,
+      "end": 211.1,
+      "en": "OK, so if I would save the code now, we can see that we're back to the basics. Each Ajax response",
+      "zh": "儲存後，可以看到回到基本狀態，每個 AJAX 回應"
+    },
+    {
+      "start": 211.1,
+      "end": 220.04,
+      "en": "has this complicated path to the data that we are interested in. So, we can use the 'map' operator to make",
+      "zh": "都有複雜路徑，才能找到需要的資料。因此，可以用 map 建立"
+    },
+    {
+      "start": 220.04,
+      "end": 224.28,
+      "en": "a new Observable, which will emit just the parts of the response that we need.",
+      "zh": "只發出需要部分的新 Observable。"
+    },
+    {
+      "start": 224.3,
+      "end": 226.81,
+      "en": "So let's do this for all the Ajax responses.",
+      "zh": "對所有 AJAX 回應都這樣做。"
+    },
+    {
+      "start": 227.48,
+      "end": 236.63,
+      "en": "So for the random name request, let's use 'pipe' method to apply the 'map' operator, which we need to",
+      "zh": "對隨機姓名請求，使用 pipe 套用 map，需要"
+    },
+    {
+      "start": 236.63,
+      "end": 239.48,
+      "en": "import from 'rxjs/operators'.",
+      "zh": "從 rxjs/operators 匯入。"
+    },
+    {
+      "start": 240.08,
+      "end": 244.16,
+      "en": "And we'd like to map the Ajax response.",
+      "zh": "我們想映射 AJAX 回應，"
+    },
+    {
+      "start": 247.45,
+      "end": 254.08,
+      "en": "To 'ajaxResponse.response.first_name'. Like this.",
+      "zh": "轉成 ajaxResponse.response.first_name，像這樣。"
+    },
+    {
+      "start": 254.38,
+      "end": 260.35,
+      "en": "OK, so now let's rename this Observable as it's right now, it's random first name.",
+      "zh": "現在重新命名 Observable，因為它已經是隨機名字。"
+    },
+    {
+      "start": 261.88,
+      "end": 269.74,
+      "en": "OK, so let's also adjust this below here. And let's do the same for the other Observables. Let's copy",
+      "zh": "下方也調整，再對其他 Observable 做相同處理。複製"
+    },
+    {
+      "start": 269.74,
+      "end": 276.1,
+      "en": "the 'pipe' and 'map' operator and apply to the other Ajax Observables.",
+      "zh": "pipe 與 map，套用到其他 AJAX Observable。"
+    },
+    {
+      "start": 277.31,
+      "end": 287.29,
+      "en": "And instead of random nation, we'll have random capital. And we'll map the capital over here as well.",
+      "zh": "random nation 改成 random capital，也在這裡映射 capital。"
+    },
+    {
+      "start": 288.7,
+      "end": 293.44,
+      "en": "And finally, instead of random food, we'll have random dish.",
+      "zh": "最後，random food 改成 random dish。"
+    },
+    {
+      "start": 294.64,
+      "end": 299.02,
+      "en": "And we'll map it to the 'response.dish' here as well.",
+      "zh": "映射為 response.dish。"
+    },
+    {
+      "start": 299.69,
+      "end": 300.1,
+      "en": "OK.",
+      "zh": "好了。"
+    },
+    {
+      "start": 301.01,
+      "end": 304.55,
+      "en": "So let's also adjust the Subscriptions below.",
+      "zh": "也調整下方訂閱，"
+    },
+    {
+      "start": 307.59,
+      "end": 310.05,
+      "en": "And see what they will get now.",
+      "zh": "看看現在會收到什麼。"
+    },
+    {
+      "start": 310.5,
+      "end": 312.33,
+      "en": "OK, I'll save the code now.",
+      "zh": "儲存。"
+    },
+    {
+      "start": 315.06,
+      "end": 323.43,
+      "en": "And we can see that we've only received the things that we need. Great! So, let's now use this in the 'forkJoin' below.",
+      "zh": "現在只收到需要的內容。很好，接著用在下方 forkJoin。"
+    },
+    {
+      "start": 324.15,
+      "end": 332.87,
+      "en": "So first, let's remove those Subscriptions as we won't need them anymore, and let's uncomment the 'forkJoin' part.",
+      "zh": "先移除不再需要的訂閱，取消註解 forkJoin。"
+    },
+    {
+      "start": 333.87,
+      "end": 337.82,
+      "en": "OK, now we can simplify it by using our new Observables.",
+      "zh": "現在能用新 Observable 簡化。"
+    },
+    {
+      "start": 337.83,
+      "end": 350.21,
+      "en": "So let's use the 'randomFirstName$', 'randomCapital$' and 'randomDish$' as the source Observables. And below,",
+      "zh": "以 randomFirstName$、randomCapital$ 與 randomDish$ 為來源。下方"
+    },
+    {
+      "start": 350.22,
+      "end": 359.34000000000003,
+      "en": "we won't have any Ajax responses anymore, but instead, first name - the actual value, the capital and the dish.",
+      "zh": "不再是 AJAX 回應，而是實際的名字值、首都與菜名。"
+    },
+    {
+      "start": 360.24,
+      "end": 369.87,
+      "en": "So right now we don't need to perform this difficult to read mapping in the console log as we already have those exact values. So we can change the console",
+      "zh": "已經有精確的值，不需要在 console.log 做難讀的映射，因此可以改為"
+    },
+    {
+      "start": 369.87,
+      "end": 379.01,
+      "en": "log to be: '${firstName} is from ${capital} and likes to eat",
+      "zh": "`${firstName} is from ${capital} and likes to eat"
+    },
+    {
+      "start": 381.46,
+      "end": 386.88,
+      "en": "${dish}.'. Much nicer and easier to read. So, let's run this code now.",
+      "zh": "${dish}.`，更清楚、易讀。現在執行。"
+    },
+    {
+      "start": 389.22,
+      "end": 396.81,
+      "en": "And we can see that the result is the same, while the code is much nicer to read and to work with. Summarizing,",
+      "zh": "結果相同，程式卻更好閱讀與使用。總結來說，"
+    },
+    {
+      "start": 396.81,
+      "end": 401.54,
+      "en": "the 'map' operator can be used to transform the values into something else.",
+      "zh": "map 可以將值轉成其他內容。"
+    },
+    {
+      "start": 401.79,
+      "end": 411.8,
+      "en": "In this example we used it to extract the needed parts of the Ajax responses so the resulting Observables were much easier to use in our context.",
+      "zh": "這裡用它擷取 AJAX 回應的必要部分，讓結果 Observable 更符合情境，也更容易使用。"
+    },
+    {
+      "start": 412.35,
+      "end": 414.84000000000003,
+      "en": "Let's now have a look at the 'tap' operator.",
+      "zh": "接著看看 tap。"
+    }
+  ]
+}

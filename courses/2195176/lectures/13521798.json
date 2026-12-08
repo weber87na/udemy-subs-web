@@ -1,0 +1,475 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521798",
+  "title": "Extension User Interface",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6b6b2000296b3d616c8d90e99f267c203e642df42da15ff2f42382eac6733191",
+  "cues": [
+    {
+      "start": 6.92,
+      "end": 13.16,
+      "en": "In this video, we are going to take a look at the user interface of the extension by the UI.",
+      "zh": "這支影片要看擴充功能的使用者介面，也就是 UI。"
+    },
+    {
+      "start": 13.19,
+      "end": 25.13,
+      "en": "I mean not the actual JavaScript, which will inject the page and the visualization of that, but things such as icon of our extension in the extension page or in the extension bar.",
+      "zh": "這裡指的不是注入網頁的 JavaScript 或其視覺效果，而是擴充功能頁面、工具列上的圖示等。"
+    },
+    {
+      "start": 25.13,
+      "end": 30.02,
+      "en": "As we can see now, we don't have any icons, so let's give our extension our first icon.",
+      "zh": "目前沒有圖示，所以先加入第一個圖示。"
+    },
+    {
+      "start": 30.53,
+      "end": 33.68,
+      "en": "I have got an icon for our dark mode extension.",
+      "zh": "我已準備好深色模式擴充功能的圖示，"
+    },
+    {
+      "start": 33.68,
+      "end": 37.04,
+      "en": "We can just copy paste it here and the icon pops up.",
+      "zh": "複製貼上到這裡，就會出現。"
+    },
+    {
+      "start": 37.4,
+      "end": 42.78,
+      "en": "We go to the manifest file and we need to let the extension know that it actually has an icon.",
+      "zh": "到 manifest 檔，告訴擴充功能，它有一個圖示。"
+    },
+    {
+      "start": 42.8,
+      "end": 49.34,
+      "en": "So let's start with the simple one, which is in the icons, we define a key icons, which takes on",
+      "zh": "先從簡單的做法開始，指定 icons 索引鍵，值是一個，"
+    },
+    {
+      "start": 49.34,
+      "end": 55.91,
+      "en": "an object of different icons resolution such as 1648 128.",
+      "zh": "物件，包含不同解析度的圖示，例如 16、48、128。"
+    },
+    {
+      "start": 55.91,
+      "end": 63.02,
+      "en": "And here we can just point to our icon, which is in this case it's our icon, dot B and G in production.",
+      "zh": "這裡指向我們的圖示，也就是 icon.png。正式發佈時，"
+    },
+    {
+      "start": 63.02,
+      "end": 67.31,
+      "en": "We could specify the specifying pixels, but we don't have them here.",
+      "zh": "可以提供對應像素尺寸，但目前沒有，"
+    },
+    {
+      "start": 68.44,
+      "end": 71.77,
+      "en": "So I will just point to the same icon everywhere.",
+      "zh": "所以，每個尺寸都先指向同一張圖。"
+    },
+    {
+      "start": 73.25,
+      "end": 75.8,
+      "en": "Now when we have the icon we save.",
+      "zh": "設定好圖示，儲存。"
+    },
+    {
+      "start": 75.98,
+      "end": 84.89,
+      "en": "Go back to the extension page, refresh and voila, we can see our icon has been updated as well as in the extension pane.",
+      "zh": "回到擴充功能頁面，重新整理，就能看到圖示已更新，工具列上也是。"
+    },
+    {
+      "start": 84.89,
+      "end": 92.39,
+      "en": "But for now, notice that when I'm on the extension page, the extension is not active because it's not matching our matching path.",
+      "zh": "注意，在擴充功能頁面時，它沒有啟用狀態，因為網址不符合設定的模式。"
+    },
+    {
+      "start": 92.39,
+      "end": 95.53,
+      "en": "But when I go to YouTube, it's matching the path.",
+      "zh": "但到 YouTube，就符合模式，"
+    },
+    {
+      "start": 95.53999999999999,
+      "end": 99.32,
+      "en": "Therefore the extension is visualized as as it's an active extension.",
+      "zh": "所以，圖示會顯示成啟用的擴充功能。"
+    },
+    {
+      "start": 99.32,
+      "end": 102.08,
+      "en": "So this is how we get an icon to our extension.",
+      "zh": "這就是加入圖示的方法。"
+    },
+    {
+      "start": 102.08,
+      "end": 113.09,
+      "en": "Now let's move on to the browser actions in browser actions which we also specify in the manifest file, we can specify different things such as default popup or default title.",
+      "zh": "接著看 browser action，也在 manifest 檔設定，可以指定 default_popup、default_title 等。"
+    },
+    {
+      "start": 113.09,
+      "end": 119.12,
+      "en": "For example, let's say we want to write a message when a user hover over the icon, we don't want to show the name.",
+      "zh": "例如，希望使用者把游標移到圖示時，不顯示名稱，"
+    },
+    {
+      "start": 119.12,
+      "end": 120.89,
+      "en": "We want to show some useful text.",
+      "zh": "而是顯示有用的文字，"
+    },
+    {
+      "start": 120.89,
+      "end": 123.8,
+      "en": "For example, we want to say created by Thomas.",
+      "zh": "像 Created by Thomas。"
+    },
+    {
+      "start": 123.8,
+      "end": 132.11,
+      "en": "So we go to browser actions, declare default title and write created by Thomas.",
+      "zh": "就在 browser action 中，宣告 default_title，寫 Created by Thomas，"
+    },
+    {
+      "start": 132.11,
+      "end": 135.32,
+      "en": "Enjoy, save refresh.",
+      "zh": "Enjoy，儲存、重新整理。"
+    },
+    {
+      "start": 135.47,
+      "end": 136.79,
+      "en": "Oh, an error occurred.",
+      "zh": "哎呀，出錯了。"
+    },
+    {
+      "start": 136.79,
+      "end": 140.75,
+      "en": "Let's check what is that unrecognized manifest key browser actions.",
+      "zh": "看看是什麼：Unrecognized Manifest Key，browser_actions。"
+    },
+    {
+      "start": 140.75,
+      "end": 144.32,
+      "en": "Oh yeah, it's browser action, not actions.",
+      "zh": "對，應該是 browser_action，不是 actions 複數。"
+    },
+    {
+      "start": 144.35,
+      "end": 149.24,
+      "en": "Let's hit clear all back refresh and now it doesn't complain.",
+      "zh": "選 Clear All，再重新整理，現在就不報錯了。"
+    },
+    {
+      "start": 149.54,
+      "end": 152.09,
+      "en": "Let's check created by Thomas.",
+      "zh": "看看，Created by Thomas，"
+    },
+    {
+      "start": 152.09,
+      "end": 153.74,
+      "en": "Enjoy so we can see it.",
+      "zh": "Enjoy，可以看到了。"
+    },
+    {
+      "start": 153.74,
+      "end": 154.55,
+      "en": "It works.",
+      "zh": "成功。"
+    },
+    {
+      "start": 154.88,
+      "end": 157.7,
+      "en": "Now let's say the user installs the extension.",
+      "zh": "假設使用者安裝擴充功能，"
+    },
+    {
+      "start": 157.74,
+      "end": 167.54,
+      "en": "Has no idea how it works, so we can give him some information in the tooltip, but usually the user will click on extensions when he or she clicks.",
+      "zh": "卻不知道怎麼用，我們可以用提示文字提供資訊，但使用者通常會按圖示，按下時，"
+    },
+    {
+      "start": 167.54,
+      "end": 171.2,
+      "en": "We can see we don't really have any feedback what we can do.",
+      "zh": "目前卻沒有任何反應。"
+    },
+    {
+      "start": 171.23,
+      "end": 172.94,
+      "en": "Maybe we can give him some guide.",
+      "zh": "也許能提供一些指引，"
+    },
+    {
+      "start": 172.94,
+      "end": 183.68,
+      "en": "We can do this by specifying the default popup, which means when the user clicks and this just points to a file, which is an HTML file, let's say popup dot html.",
+      "zh": "做法是指定 default_popup，按下圖示時就會顯示。它指向 HTML 檔，例如 popup.html。"
+    },
+    {
+      "start": 183.92,
+      "end": 190.85,
+      "en": "In regards to the browser action in manifest version three, this has been renamed into the action.",
+      "zh": "至於 Manifest V3 中的 browser_action，已改名為 action，"
+    },
+    {
+      "start": 190.85,
+      "end": 193.64,
+      "en": "So in the manifest file we have to change this.",
+      "zh": "所以，manifest 檔這裡必須修改。"
+    },
+    {
+      "start": 193.64,
+      "end": 204.32,
+      "en": "Moreover, in the background script where we are using Chrome browser action, we have to also keep in mind to change this to Chrome dot action instead.",
+      "zh": "另外，背景指令碼中用到 chrome.browserAction 的地方，也要記得改成 chrome.action，"
+    },
+    {
+      "start": 204.32,
+      "end": 205.82,
+      "en": "And then we are good to go.",
+      "zh": "這樣就好了。"
+    },
+    {
+      "start": 205.82,
+      "end": 213.14,
+      "en": "Now we go ahead, create this file, pop up dot HTML and this is just basic HTML.",
+      "zh": "接著建立 popup.html，這只是基本 HTML，"
+    },
+    {
+      "start": 213.14,
+      "end": 217.52,
+      "en": "So we specify HTML head and then the body.",
+      "zh": "指定 html、head，再來是 body。"
+    },
+    {
+      "start": 219.69,
+      "end": 226.91,
+      "en": "And in here, let's say we want to specify an image of our extension and all the paths are relative.",
+      "zh": "假設想顯示擴充功能的圖片，這裡所有路徑都是相對路徑，"
+    },
+    {
+      "start": 226.92000000000002,
+      "end": 230.16,
+      "en": "So in this case, it's our icon.",
+      "zh": "所以，使用我們的 icon。"
+    },
+    {
+      "start": 230.16,
+      "end": 241.83,
+      "en": "And let's not make it too big, let's say 40 and let's tell the user, head over to YouTube and a new",
+      "zh": "不要太大，先設 40。再告訴使用者：前往 YouTube，新的，"
+    },
+    {
+      "start": 242.28,
+      "end": 244.89,
+      "en": "icon will appear.",
+      "zh": "圖示就會出現。"
+    },
+    {
+      "start": 245.16,
+      "end": 246.33,
+      "en": "Let's hit save.",
+      "zh": "儲存，"
+    },
+    {
+      "start": 247.64,
+      "end": 248.72,
+      "en": "Refresh.",
+      "zh": "重新整理。"
+    },
+    {
+      "start": 248.99,
+      "end": 256.4,
+      "en": "And now when we click on the extension, we can see actually a new popup appeared with the HTML we specified.",
+      "zh": "按擴充功能圖示，可以看到新的彈出視窗，顯示我們指定的 HTML。"
+    },
+    {
+      "start": 256.97,
+      "end": 266.12,
+      "en": "You can also embed the scripts, so if you have any script, you can just embed it by writing a script source point to the file, which is relative.",
+      "zh": "也能加入指令碼，用 script 的 src，指向相對路徑的檔案即可。"
+    },
+    {
+      "start": 266.15,
+      "end": 269.54,
+      "en": "Let's say we will have a script called Popup.",
+      "zh": "假設有一個叫 popup，"
+    },
+    {
+      "start": 270.06,
+      "end": 277.12,
+      "en": "Though the choice which could execute some JavaScript and when the user would click the JavaScript would be executed here.",
+      "zh": ".js 的指令碼，就能執行 JavaScript；使用者按下時，會在這裡執行。"
+    },
+    {
+      "start": 277.24,
+      "end": 281.92,
+      "en": "The next week can also let the user know that he or she can visit our homepage.",
+      "zh": "再來，也可以告訴使用者，能造訪我們的首頁。"
+    },
+    {
+      "start": 281.92,
+      "end": 283.65999999999997,
+      "en": "So let's actually add the button.",
+      "zh": "來加一個按鈕，"
+    },
+    {
+      "start": 285.38,
+      "end": 292.19,
+      "en": "We have the text visit home page and let's just point it for now to Google.",
+      "zh": "文字是 Visit Homepage，目前先指向 Google。"
+    },
+    {
+      "start": 292.58,
+      "end": 293.6,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 293.6,
+      "end": 295.52,
+      "en": "This should do it.",
+      "zh": "應該可以了。"
+    },
+    {
+      "start": 295.76,
+      "end": 298.99,
+      "en": "Let's hit save refresh extension.",
+      "zh": "儲存，再重新整理擴充功能。"
+    },
+    {
+      "start": 299,
+      "end": 301.14,
+      "en": "Let's click here and we can actually see.",
+      "zh": "點這裡，確實能看到，"
+    },
+    {
+      "start": 301.16,
+      "end": 306.52,
+      "en": "But when we click on the visit home page, it doesn't actually do anything.",
+      "zh": "但按 Visit Homepage，卻沒有任何作用。"
+    },
+    {
+      "start": 306.53,
+      "end": 310.46,
+      "en": "And the reason for that is we need to specify the target.",
+      "zh": "原因是，需要指定 target，"
+    },
+    {
+      "start": 310.46,
+      "end": 313.37,
+      "en": "So it will open actually as a as a new page.",
+      "zh": "才能把它當作新頁面開啟。"
+    },
+    {
+      "start": 313.37,
+      "end": 315.08,
+      "en": "So we say target blank.",
+      "zh": "所以，設定 target 為 _blank。"
+    },
+    {
+      "start": 315.77,
+      "end": 321.29,
+      "en": "We hit save refresh, open click and the user is redirected to the Google.",
+      "zh": "儲存、重新整理、開啟，再按一下，使用者就會前往 Google。"
+    },
+    {
+      "start": 321.29,
+      "end": 326.72,
+      "en": "Or in our case it could be home page of the extension where we can have more information.",
+      "zh": "實際上，也可以指向擴充功能首頁，放更多資訊。"
+    },
+    {
+      "start": 326.87,
+      "end": 334.25,
+      "en": "You can also make a for example, login to your server or any.",
+      "zh": "還可以提供伺服器登入，或任何，"
+    },
+    {
+      "start": 335.49,
+      "end": 338.67,
+      "en": "Any authentication you want before displaying some other content.",
+      "zh": "顯示其他內容前需要的身分驗證。"
+    },
+    {
+      "start": 338.67,
+      "end": 343.02,
+      "en": "So you can have actually kind of like a mini website over here.",
+      "zh": "因此，這裡其實可以像個迷你網站，"
+    },
+    {
+      "start": 343.53,
+      "end": 355.02,
+      "en": "But always keep in mind that it should be as simple as possible so user will not get overloaded because the primary purpose of extension is to enhance or extend the browser experience, not really to get",
+      "zh": "但記得，應該盡量簡單，不要讓使用者負擔太重，因為擴充功能的主要目的，是增強瀏覽體驗，不是讓，"
+    },
+    {
+      "start": 355.02,
+      "end": 357.32,
+      "en": "him swallow in this little world.",
+      "zh": "使用者陷入這個小世界。"
+    },
+    {
+      "start": 357.33,
+      "end": 358.92,
+      "en": "All right, so there we have it.",
+      "zh": "好，完成了。"
+    },
+    {
+      "start": 359.04,
+      "end": 361.74,
+      "en": "We specify icon in the icons.",
+      "zh": "透過 icons 指定圖示，"
+    },
+    {
+      "start": 362.13,
+      "end": 371.22,
+      "en": "We can specify the different DPI and the browser will try to get the one which is as close as possible to the current DPI of the user.",
+      "zh": "也能提供不同 DPI，瀏覽器會盡量選擇最接近使用者目前 DPI 的版本。"
+    },
+    {
+      "start": 371.22,
+      "end": 373.77,
+      "en": "Then we can specify different browser action.",
+      "zh": "接著，也能指定不同的 browser action，"
+    },
+    {
+      "start": 373.77,
+      "end": 381.51,
+      "en": "We can specify default title, which is kind of like a popover, and we can specify a popup, which is when the user clicks.",
+      "zh": "例如 default_title，像是游標提示；以及 default_popup，也就是按下時，"
+    },
+    {
+      "start": 381.51,
+      "end": 383.61,
+      "en": "The menu which will pop up.",
+      "zh": "跳出的選單。"
+    },
+    {
+      "start": 383.61,
+      "end": 392.7,
+      "en": "Here can be information about extension links to home page or any authorization is when it's needed and it should be as simple as possible.",
+      "zh": "裡面可以有擴充功能資訊、首頁連結，或需要的授權驗證，並應盡可能簡單。"
+    },
+    {
+      "start": 392.7,
+      "end": 398.28,
+      "en": "So there you have it, a very simple UI of the extension and these are the fundamentals.",
+      "zh": "這就是很簡單的擴充功能 UI，也是基本概念。"
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29406184",
+  "title": "Angular Material Dialogs - How To Create a Dialog",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a1b11eb34852cf8ddbe178c3c7c5e511ad7fefb5be24e658cf5e55de668114a5",
+  "cues": [
+    {
+      "start": 3.93,
+      "end": 6.03,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.18,
+      "end": 13.03,
+      "en": "In this new section of the course where we talk about angular of material dialogues, I'm sure you are familiar with dialogues.",
+      "zh": "課程這一部分要談 Angular Material 對話框，相信你已經很熟悉這類介面。"
+    },
+    {
+      "start": 13.05,
+      "end": 19.2,
+      "en": "These are those modal elements that show up here on the center of the page and that have a dark background.",
+      "zh": "就是顯示在頁面中央、後方有深色背景的模態元素。"
+    },
+    {
+      "start": 19.5,
+      "end": 24.81,
+      "en": "They are looks that are very powerfully UI butter, but that it can easily be misused.",
+      "zh": "對話框是很強大的介面模式，但也很容易用錯。"
+    },
+    {
+      "start": 25.02,
+      "end": 32.13,
+      "en": "So a great example of when a dialogue is a good choice is, for example, for asking confirmation to",
+      "zh": "例如執行有風險的操作之前，向"
+    },
+    {
+      "start": 32.13,
+      "end": 39,
+      "en": "the user before doing a dangerous operation, such as, for example, deleting a course when the user clicks on delete.",
+      "zh": "使用者要求確認，就很適合；例如使用者按下刪除課程時，"
+    },
+    {
+      "start": 39,
+      "end": 49.59,
+      "en": "Because you might want to show here a confirmation dialog just to avoid that, the user clicks on the button accidentally and deletes data without intending to.",
+      "zh": "先顯示確認對話框，避免誤按按鈕而不小心刪除資料。"
+    },
+    {
+      "start": 49.65,
+      "end": 58.24,
+      "en": "Besides those common use cases, dialogs are also sometimes very useful for implementing your data modification user interface.",
+      "zh": "除了這類常見情境，對話框有時也很適合用來實作資料編輯介面。"
+    },
+    {
+      "start": 58.26,
+      "end": 63.72,
+      "en": "For example, here we are displaying here a course in a list of cards.",
+      "zh": "例如這裡以卡片清單顯示課程。"
+    },
+    {
+      "start": 63.93,
+      "end": 67.59,
+      "en": "So here we don't have firm controls in order to edit here.",
+      "zh": "目前沒有表單控制項，能直接編輯"
+    },
+    {
+      "start": 67.74,
+      "end": 73.89,
+      "en": "The title of the course, the description, the thumbnail, etc. But because it's not a lot of data,",
+      "zh": "課程標題、描述、縮圖等資訊；不過因為資料量不大，"
+    },
+    {
+      "start": 73.89,
+      "end": 85.35,
+      "en": "it would be great to be able to click here on this edit course button and show here a modal dialog with a couple of form fields that would allow the user to modify the data over the course.",
+      "zh": "可以讓使用者按下 Edit Course，開啟含幾個欄位的模態對話框，修改課程資料。"
+    },
+    {
+      "start": 85.62,
+      "end": 89.01,
+      "en": "The user would then click on the OK button in the dialog.",
+      "zh": "接著按下對話框的 OK。"
+    },
+    {
+      "start": 89.22,
+      "end": 92.85,
+      "en": "That data would be safe to the backend and that they would close.",
+      "zh": "資料就會儲存到後端，並關閉對話框。"
+    },
+    {
+      "start": 93.06,
+      "end": 99.93,
+      "en": "Their looks are very powerful user interface feature, but they are also easy to miss, use and abuse.",
+      "zh": "對話框是很強大的介面功能，但也容易誤用或濫用。"
+    },
+    {
+      "start": 100.14,
+      "end": 108.74000000000001,
+      "en": "So right now in this lesson, we're going to start a simple example of how to use a veil for modifying the data here, of course.",
+      "zh": "所以這一堂先從簡單範例開始，使用對話框修改課程資料。"
+    },
+    {
+      "start": 108.75,
+      "end": 114.9,
+      "en": "And then later on, we're going to talk about best practices of when to use and when not use dialogs.",
+      "zh": "稍後會談何時該用、何時不該用，以及最佳做法。"
+    },
+    {
+      "start": 115.08,
+      "end": 118.41,
+      "en": "Let's then start here the implementation of the edit course dialog.",
+      "zh": "現在開始實作編輯課程對話框。"
+    },
+    {
+      "start": 118.47,
+      "end": 122.13,
+      "en": "So the first thing to do is to find where this button is.",
+      "zh": "首先找到這個按鈕的位置。"
+    },
+    {
+      "start": 122.31,
+      "end": 130.35,
+      "en": "So we are going to find this top level component, which is the home component that you can find here, their source app home.",
+      "zh": "先找到最上層的 Home 元件，位於 src/app/home。"
+    },
+    {
+      "start": 130.44,
+      "end": 135.96,
+      "en": "So here, if you open the template of the home component that you can see here on the screen, you're",
+      "zh": "打開畫面上的 Home 元件範本，"
+    },
+    {
+      "start": 135.96,
+      "end": 143.79,
+      "en": "going to find here the two tabs that we see here with two lists of courses, the beginner courses and the advanced courses.",
+      "zh": "就會找到兩個頁籤，分別包含入門課程與進階課程清單。"
+    },
+    {
+      "start": 143.94,
+      "end": 150.69,
+      "en": "If we click here on the courses card list component by holding the command or control key and then clicking",
+      "zh": "按住 Command 或 Control 再點擊 CoursesCardList 元件，"
+    },
+    {
+      "start": 150.69,
+      "end": 159.15,
+      "en": "into it, we're going to reach the course card list component and here the same thing for reaching the template of the component.",
+      "zh": "就能進入課程卡片清單元件；同樣方式也能開啟元件範本。"
+    },
+    {
+      "start": 159.24,
+      "end": 166.35,
+      "en": "We can see here that this is a material character component and that we have here our edit course button.",
+      "zh": "可以看到這裡使用 Material 卡片元件，而且有 Edit Course 按鈕。"
+    },
+    {
+      "start": 166.5,
+      "end": 172.29,
+      "en": "So whenever we click here on Edit Course, we are going to be opening a new dialog.",
+      "zh": "每次點擊 Edit Course，就會開啟新的對話框。"
+    },
+    {
+      "start": 172.68,
+      "end": 180.27,
+      "en": "This edit course dialog that we are about to build is a completely separate component from the course list component.",
+      "zh": "即將建立的編輯課程對話框，是與課程清單完全分開的元件。"
+    },
+    {
+      "start": 180.48,
+      "end": 188.85,
+      "en": "It could potentially be opened in multiple places in the application, and it belongs to a completely separate component tree.",
+      "zh": "它可能從應用程式多個地方開啟，也屬於完全不同的元件樹。"
+    },
+    {
+      "start": 189,
+      "end": 195.93,
+      "en": "So we are going to see here the skeleton for our dialogue that we can find here under the Course Dialogue folder.",
+      "zh": "在 CourseDialog 資料夾裡可以找到對話框骨架。"
+    },
+    {
+      "start": 196.14,
+      "end": 203.04,
+      "en": "So if we open this folder, we are going to find here just the initial skeleton of our course dialog.",
+      "zh": "打開資料夾，就會看到初始的課程對話框骨架。"
+    },
+    {
+      "start": 203.28,
+      "end": 208.62,
+      "en": "As we can see, this is just an empty component that we are going to be using as a starting point.",
+      "zh": "目前只是空元件，作為實作起點。"
+    },
+    {
+      "start": 208.86,
+      "end": 215.67000000000002,
+      "en": "The dialog is going to contain a small form that is going to allow us to edit the title and a long description of the course.",
+      "zh": "對話框裡會有小型表單，用來編輯課程標題和完整描述。"
+    },
+    {
+      "start": 215.67000000000002,
+      "end": 223.44,
+      "en": "So we already have here the forum builder injected in our constructed let's then start building the user interface of our dialogue.",
+      "zh": "建構函式已經注入 FormBuilder，接著建立對話框介面。"
+    },
+    {
+      "start": 223.59,
+      "end": 232.82999999999998,
+      "en": "So if we check here on the course, they look component template, we're going to see that the template is currently empty and we have here, some come into the code.",
+      "zh": "查看 CourseDialog 元件範本，目前是空的，下面有一些註解掉的程式碼。"
+    },
+    {
+      "start": 232.95,
+      "end": 240.49,
+      "en": "So this code contains here just a series of form fields that we are going to be using to build the dialog.",
+      "zh": "這些程式碼包含我們會用來建立對話框的一系列表單欄位。"
+    },
+    {
+      "start": 240.6,
+      "end": 246.27,
+      "en": "So these form fields are the normal form fields that we have already covered previously in the course,",
+      "zh": "都是課程前面介紹過的一般表單欄位，"
+    },
+    {
+      "start": 246.27,
+      "end": 254.43,
+      "en": "such as input boxes, text areas, etc. So there is nothing special about these four elements that you see here.",
+      "zh": "例如輸入框、文字區域等等；這四個元素沒有特別之處。"
+    },
+    {
+      "start": 254.58,
+      "end": 261.64,
+      "en": "And because we have already covered all these material elements previously in the course, we are not going to go through them again.",
+      "zh": "因為這些 Material 元素都介紹過，就不再重講。"
+    },
+    {
+      "start": 261.78,
+      "end": 268.68,
+      "en": "So we are going to be using here this comment about code in order to quickly build our edit course forum.",
+      "zh": "我們會利用這段已註解的程式碼，快速建立編輯課程表單。"
+    },
+    {
+      "start": 268.68,
+      "end": 274.47,
+      "en": "In this lesson, we are going to instead focus on the dialogue structure instead.",
+      "zh": "這一堂要專注在對話框的結構。"
+    },
+    {
+      "start": 274.56,
+      "end": 281.34000000000003,
+      "en": "So we are going to start by creating here in our dialogue, an outer container just to add some basic styling.",
+      "zh": "先在對話框加入外層容器，方便設定基本樣式。"
+    },
+    {
+      "start": 281.61,
+      "end": 284.52,
+      "en": "We're going to be adding here the edit course form.",
+      "zh": "加上 edit-course-form 類別。"
+    },
+    {
+      "start": 284.74,
+      "end": 287.73,
+      "en": "Now let's talk about the structure of the dialogue.",
+      "zh": "接著談對話框結構。"
+    },
+    {
+      "start": 287.76,
+      "end": 292.08,
+      "en": "The first thing that we're going to be adding to the dialogue is going to be a title.",
+      "zh": "第一個要加入的是標題。"
+    },
+    {
+      "start": 292.23,
+      "end": 299.76,
+      "en": "Let's add here in H2 dialogue, and this dialogue is going to contain the description of the court.",
+      "zh": "加入 h2 元素，裡面顯示課程描述。"
+    },
+    {
+      "start": 300.3,
+      "end": 306.87,
+      "en": "The title of the dialogue is going to be available here in a member variable that is not going to be populated yet.",
+      "zh": "對話框標題會放在成員變數中，目前還沒有填入值。"
+    },
+    {
+      "start": 306.89,
+      "end": 311.22,
+      "en": "We are going to call it simply description and we're going to set it to a string.",
+      "zh": "它叫 description，型別設成 string。"
+    },
+    {
+      "start": 311.31,
+      "end": 318.48,
+      "en": "So we are going to assume that this data is going to be filled in by whatever part of the application opens the dialog.",
+      "zh": "假設資料會由應用程式中開啟對話框的部分填入。"
+    },
+    {
+      "start": 318.51,
+      "end": 322.26,
+      "en": "So we're going to learn how to pass input data to a dialogue.",
+      "zh": "因此稍後會學習如何將輸入資料傳給對話框。"
+    },
+    {
+      "start": 322.44,
+      "end": 325.56,
+      "en": "Right now, we just want to focus on the dialogue layout.",
+      "zh": "現在先專注在對話框版面。"
+    },
+    {
+      "start": 325.83,
+      "end": 328.44,
+      "en": "So we want to make this the title of the dialogue.",
+      "zh": "要把這個元素設為對話框標題，"
+    },
+    {
+      "start": 328.59,
+      "end": 335.67,
+      "en": "For that, we are going to be applying here the angular material accelerated directive matt dialogue title.",
+      "zh": "就套用 Angular Material 的 mat-dialog-title 指令。"
+    },
+    {
+      "start": 335.79,
+      "end": 346.98,
+      "en": "Now let's look at what the main content of the dialogue in order to make it easy for us to build the dialogues in a standard way, making sure that all of their looks look more or less the same.",
+      "zh": "再看看主要內容；為了用標準方式建立對話框，讓所有對話框的外觀大致一致，"
+    },
+    {
+      "start": 347.07,
+      "end": 351.33,
+      "en": "We're going to be using here the MUT Dialogue Content Directive.",
+      "zh": "我們會使用 mat-dialog-content 指令。"
+    },
+    {
+      "start": 351.65999999999997,
+      "end": 362.25,
+      "en": "Inside this directive, we're going to be adding here the main content of the dialogue, which is going to be our forum fields that we have here below the main content of the dialogue.",
+      "zh": "裡面放對話框主要內容，也就是這些表單欄位；主要內容下方，"
+    },
+    {
+      "start": 362.31,
+      "end": 366.3,
+      "en": "We're going to be adding action buttons at the bottom of the dialogue.",
+      "zh": "會在對話框底部加入操作按鈕。"
+    },
+    {
+      "start": 366.51,
+      "end": 370.74,
+      "en": "So for that, we're going to be using here the Mat Dialogue Actions Directive.",
+      "zh": "這裡使用 mat-dialog-actions 指令。"
+    },
+    {
+      "start": 370.95,
+      "end": 376.56,
+      "en": "And this is the typical structure of any dialogue that you will build using angular material.",
+      "zh": "這就是 Angular Material 對話框的典型結構。"
+    },
+    {
+      "start": 376.59,
+      "end": 385.8,
+      "en": "You have a container element, you have a title, you have the main content of the dialogue and you have the dialogue actions at the bottom of the dialogue.",
+      "zh": "包含容器、標題、主要內容，以及底部的對話框操作區。"
+    },
+    {
+      "start": 385.95,
+      "end": 387.96,
+      "en": "Let's now implement here our content.",
+      "zh": "現在實作內容。"
+    },
+    {
+      "start": 388.17,
+      "end": 393.15,
+      "en": "As we have mentioned, we are going to be using these calls that we have commented out here.",
+      "zh": "如前面所說，使用這段註解掉的程式碼。"
+    },
+    {
+      "start": 393.27,
+      "end": 393.99,
+      "en": "Let's go, Heather.",
+      "zh": "接著"
+    },
+    {
+      "start": 393.99,
+      "end": 405.57,
+      "en": "Let's selective and let's quickly review it together in order to confirm that indeed, there is nothing special with this code and that we have covered all of these before in our course.",
+      "zh": "選取它，快速一起檢查，確認沒有特別之處，而且都已在課程中介紹過。"
+    },
+    {
+      "start": 405.81,
+      "end": 412.35,
+      "en": "So if we check here is just a couple of farm fields we have here a plain input for editing here, the",
+      "zh": "這裡只是幾個表單欄位：一般輸入框用來編輯"
+    },
+    {
+      "start": 412.35,
+      "end": 418.08,
+      "en": "course title we have here, another field that is going to allow us to edit the course category.",
+      "zh": "課程標題，另一個欄位用來編輯課程分類。"
+    },
+    {
+      "start": 418.35,
+      "end": 422.07,
+      "en": "This is going to be a material select already covered in the course.",
+      "zh": "分類使用前面介紹過的 Material 下拉選單。"
+    },
+    {
+      "start": 422.25,
+      "end": 426.69,
+      "en": "And we also have here an example of how to use a date picker.",
+      "zh": "另外也有日期選擇器的使用範例。"
+    },
+    {
+      "start": 426.99,
+      "end": 431.67,
+      "en": "The last for a field that we are going to be using here is going to be a plain text area.",
+      "zh": "最後一個欄位是一般文字區域。"
+    },
+    {
+      "start": 431.76,
+      "end": 437.64,
+      "en": "So as you can see, these are just for standard form fields that we already covered previously.",
+      "zh": "可以看到，這只是前面介紹過的四個標準表單欄位。"
+    },
+    {
+      "start": 437.79,
+      "end": 443.52,
+      "en": "Let's then now implement here the angular material actions as actions for our dialogue.",
+      "zh": "接著實作對話框的 Material 操作區。"
+    },
+    {
+      "start": 443.53,
+      "end": 446.19,
+      "en": "We're going to be adding here a couple of buttons.",
+      "zh": "我們要加入幾個按鈕。"
+    },
+    {
+      "start": 446.49,
+      "end": 457.44,
+      "en": "So let's add here first our close dialog, but then this button should be used by the user if he wants to close the dialog without doing any data modifications.",
+      "zh": "先加入關閉按鈕，讓使用者不修改資料就能關閉對話框。"
+    },
+    {
+      "start": 457.44,
+      "end": 459.51,
+      "en": "So it's like a cancel button.",
+      "zh": "它相當於取消按鈕。"
+    },
+    {
+      "start": 459.52,
+      "end": 465.87,
+      "en": "Let's go ahead, and let's make this a normal angular material raised button by applying this directive.",
+      "zh": "套用這個指令，將它設成一般的 Material 凸起按鈕。"
+    },
+    {
+      "start": 466.05,
+      "end": 469.26,
+      "en": "Let's add a click handler here to this button.",
+      "zh": "再加入點擊處理函式。"
+    },
+    {
+      "start": 469.26,
+      "end": 473.97,
+      "en": "So whenever this button gets clicked, we're going to be adding here and new close method.",
+      "zh": "按下時會呼叫新的 close 方法。"
+    },
+    {
+      "start": 473.97,
+      "end": 481.17,
+      "en": "We can automatically create here this method by using Alt Enter and choosing here the option create Meffert.",
+      "zh": "可以使用 Alt+Enter，再選擇 Create method，自動建立方法。"
+    },
+    {
+      "start": 481.23,
+      "end": 484.98,
+      "en": "So as we can see, we get here, the new method already created.",
+      "zh": "這樣新方法就建立好了。"
+    },
+    {
+      "start": 485.19,
+      "end": 493.59,
+      "en": "And now going back here to the template, let's add here a second button, which is going to be the primary action button of our dialogue.",
+      "zh": "回到範本，加入第二個按鈕，作為對話框的主要操作。"
+    },
+    {
+      "start": 493.65,
+      "end": 495.84,
+      "en": "This is going to be the save button.",
+      "zh": "也就是儲存按鈕。"
+    },
+    {
+      "start": 496.05,
+      "end": 499.02,
+      "en": "We're going to make this again, a raised button.",
+      "zh": "同樣使用凸起按鈕。"
+    },
+    {
+      "start": 499.29,
+      "end": 509.37,
+      "en": "But this time around, we're going to give it the primary color of our theme in order to call a bit more attention to this particular button compared to the close button.",
+      "zh": "不過這次使用主題的 primary 配色，讓它比關閉按鈕更醒目。"
+    },
+    {
+      "start": 509.55,
+      "end": 513.21,
+      "en": "Let's also add here a click handler for this button.",
+      "zh": "也加上點擊處理函式。"
+    },
+    {
+      "start": 513.36,
+      "end": 519.33,
+      "en": "So this time around, whenever we click this button, we're going to be calling here a new save method.",
+      "zh": "按下這個按鈕時，就呼叫新的 save 方法。"
+    },
+    {
+      "start": 519.45,
+      "end": 523.14,
+      "en": "Let's go ahead and let's created also here in our component.",
+      "zh": "同樣在元件中建立它。"
+    },
+    {
+      "start": 523.26,
+      "end": 528.39,
+      "en": "So with these, we have the initial implementation of our component almost ready.",
+      "zh": "如此，元件的初步實作已經幾乎完成。"
+    },
+    {
+      "start": 528.51,
+      "end": 540,
+      "en": "So if you can see this is a form that we are adding here, so we are going to need to add a form container here to the Material Dialog Content Directive.",
+      "zh": "這裡加入的是表單，因此還需要在 mat-dialog-content 裡加上表單容器。"
+    },
+    {
+      "start": 540.18,
+      "end": 545.91,
+      "en": "Let's apply here the Form Group Directive, and let's link these to a reactive form.",
+      "zh": "套用 formGroup 指令，連結到回應式表單。"
+    },
+    {
+      "start": 546.06,
+      "end": 553.2,
+      "en": "Let's now go ahead, and let's define this form here using our form builder so we can call it directly here.",
+      "zh": "接著使用 FormBuilder 定義這個表單，可以直接在這裡呼叫。"
+    },
+    {
+      "start": 553.21,
+      "end": 559.71,
+      "en": "We are going to be accessing here the Forum Builder Service, and we're going to be creating a form group.",
+      "zh": "存取 FormBuilder 服務，建立 FormGroup。"
+    },
+    {
+      "start": 560.01,
+      "end": 563.43,
+      "en": "We're going to be adding here a couple of fields to our form.",
+      "zh": "在表單中加入幾個欄位。"
+    },
+    {
+      "start": 563.7,
+      "end": 570.9,
+      "en": "So the first field that we can find on the form is the description that corresponds here to this form control name.",
+      "zh": "第一個是 description，對應這個 formControlName。"
+    },
+    {
+      "start": 571.11,
+      "end": 578.07,
+      "en": "This is going to be a plain text field that we're going to be initializing for the moment with the empty string.",
+      "zh": "它是一般文字欄位，目前先初始化為空字串。"
+    },
+    {
+      "start": 578.34,
+      "end": 581.34,
+      "en": "Let's make these amendatory field by applying here.",
+      "zh": "加上"
+    },
+    {
+      "start": 581.34,
+      "end": 583.26,
+      "en": "The required validated.",
+      "zh": "required 驗證器，將它設為必填。"
+    },
+    {
+      "start": 583.53,
+      "end": 587.31,
+      "en": "The second field of our form is going to be the category field.",
+      "zh": "第二個欄位是 category。"
+    },
+    {
+      "start": 587.55,
+      "end": 594.84,
+      "en": "So let's check here what are the possible values for the category we have here beginner, intermediate and advanced.",
+      "zh": "看看分類的可能值，有 beginner、intermediate 和 advanced。"
+    },
+    {
+      "start": 595.02,
+      "end": 599.52,
+      "en": "Let's set by default beginner for the moment, and let's make it.",
+      "zh": "目前先預設為 beginner，並將它"
+    },
+    {
+      "start": 599.73,
+      "end": 605.85,
+      "en": "Also, a required field, the next field in our form is going to be the release date.",
+      "zh": "也設為必填；下一個欄位是發布日期。"
+    },
+    {
+      "start": 605.97,
+      "end": 609.66,
+      "en": "So let's call the field, for example, released at.",
+      "zh": "例如命名為 releasedAt。"
+    },
+    {
+      "start": 609.9,
+      "end": 618.57,
+      "en": "And let's set these to the current date and time just as an initial example, and let's make this also a required field.",
+      "zh": "先用目前日期與時間作為初始範例，並設成必填。"
+    },
+    {
+      "start": 618.87,
+      "end": 626.94,
+      "en": "And now the left field of our form, which is going to be the long description that we're going to be editing with our text area.",
+      "zh": "最後一個欄位是 longDescription，透過文字區域編輯。"
+    },
+    {
+      "start": 627.18,
+      "end": 628.8,
+      "en": "Let's set the initial value.",
+      "zh": "設定它的初始值。"
+    },
+    {
+      "start": 628.83,
+      "end": 633.3,
+      "en": "Let's set it to the empty string and let's also make this a mandatory field.",
+      "zh": "使用空字串，也將它設為必填。"
+    },
+    {
+      "start": 633.45,
+      "end": 640.2,
+      "en": "So we know if you're a simple form that is being displayed here inside a dialogue in order to be able",
+      "zh": "現在有一個顯示在對話框裡的簡單表單；要能"
+    },
+    {
+      "start": 640.2,
+      "end": 646.35,
+      "en": "to even see this form that we have just created, we are going to have to first instantiate the dialogue.",
+      "zh": "看到剛建立的表單，必須先實例化對話框。"
+    },
+    {
+      "start": 646.5,
+      "end": 648.21,
+      "en": "So that's what we're going to be doing.",
+      "zh": "接著就要處理這件事。"
+    },
+    {
+      "start": 648.21,
+      "end": 654.57,
+      "en": "In our next lesson, we will talk about best practices for opening dialogues, using angular material,",
+      "zh": "下一堂介紹使用 Angular Material 開啟對話框的最佳做法，"
+    },
+    {
+      "start": 654.57,
+      "end": 661.08,
+      "en": "and we're going to show you how to pass data to a dialogue and consume it here to initialize our form.",
+      "zh": "並示範如何將資料傳給對話框，再用來初始化表單。"
+    }
+  ]
+}

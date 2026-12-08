@@ -1,0 +1,211 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322540",
+  "title": "Operator Stacking",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2128997ea7046788d9fe1829ea762a82aff9a172b4cc5e6a97a6f590b5b11c14",
+  "cues": [
+    {
+      "start": 1.54,
+      "end": 7.6,
+      "en": "Let's start with a regular Subscription scenario where we don't use any Pipeable Operators, just as",
+      "zh": "先從不使用可串接運算子的一般訂閱情境開始，就像"
+    },
+    {
+      "start": 7.6,
+      "end": 14.14,
+      "en": "we did so far. So, we have some source Observable to which we can subscribe",
+      "zh": "目前的做法。有個可訂閱的來源 Observable，"
+    },
+    {
+      "start": 14.35,
+      "end": 23.94,
+      "en": "and the logic inside of this Observable will be able to emit various notifications which will reach our Observer. Just as we did so far.",
+      "zh": "它的邏輯能發出各種通知，傳到 Observer，和先前一樣。"
+    },
+    {
+      "start": 25.18,
+      "end": 32.15,
+      "en": "Let's now say that we'd like to add a Pipeable Operator between our source Observable and Observer.",
+      "zh": "假設現在想在來源與 Observer 之間加入可串接運算子。"
+    },
+    {
+      "start": 32.53,
+      "end": 35.28,
+      "en": "Let's see how can we do this and how it works.",
+      "zh": "看看如何加入，以及運作方式。"
+    },
+    {
+      "start": 38.85,
+      "end": 45.68,
+      "en": "Once again, we have some source Observable, and this time we will add a Pipeable Operator to it.",
+      "zh": "同樣有來源 Observable，這次替它加上運算子。"
+    },
+    {
+      "start": 46.41,
+      "end": 56.52,
+      "en": "So, an operator takes an Observable as input, which in this case is our source Observable above, and returns a newly made Observable.",
+      "zh": "運算子接受 Observable 作為輸入，這裡是上方來源，並傳回新建立的 Observable。"
+    },
+    {
+      "start": 57.48,
+      "end": 67.8,
+      "en": "So, instead of changing the original source Observable, the operator creates a new one which is extended with the logic introduced by this operator.",
+      "zh": "因此，不是修改原始來源，而是建立新的 Observable，加入這個運算子的邏輯。"
+    },
+    {
+      "start": 68.97,
+      "end": 75.66,
+      "en": "So, in the case we can see here, we have the source Observable to which we've applied an operator.",
+      "zh": "畫面上的情況，就是對來源套用運算子，"
+    },
+    {
+      "start": 76.28999999999999,
+      "end": 80.08,
+      "en": "This created a new Observable with the extended logic.",
+      "zh": "建立邏輯擴充後的新 Observable。"
+    },
+    {
+      "start": 81.24,
+      "end": 84.53999999999999,
+      "en": "Now, we can subscribe to this new Observable.",
+      "zh": "現在能訂閱這個新 Observable。"
+    },
+    {
+      "start": 85.84,
+      "end": 92.59,
+      "en": "So, let's now think what will happen when we subscribe to such combination of the source Observable and an operator.",
+      "zh": "想想訂閱這種來源與運算子的組合，會發生什麼事。"
+    },
+    {
+      "start": 93.43,
+      "end": 100.15,
+      "en": "So if we subscribe to such Observable, the operator's logic will be run first, which will underneath",
+      "zh": "訂閱時，先執行運算子邏輯，它會在底層"
+    },
+    {
+      "start": 100.15,
+      "end": 107.22999999999999,
+      "en": "subscribe to the source Observable, which in effect will run its logic and start emitting notifications.",
+      "zh": "訂閱來源，讓來源執行邏輯並開始發出通知。"
+    },
+    {
+      "start": 108.36,
+      "end": 114.6,
+      "en": "Every time the source Observable emits something, this notification will first reach the operator's",
+      "zh": "來源每次發出內容，通知會先抵達運算子"
+    },
+    {
+      "start": 114.6,
+      "end": 123.57,
+      "en": "logic before reaching our Observer. So the operator's logic will decide whether this notification will reach our Observer or not.",
+      "zh": "邏輯，再抵達 Observer。因此，運算子會決定是否將通知傳到 Observer。"
+    },
+    {
+      "start": 124.17,
+      "end": 130.71,
+      "en": "Also, it can change the emitted notifications in any way it wants or even produce its own emissions.",
+      "zh": "也可以任意更改通知，甚至自行產生通知。"
+    },
+    {
+      "start": 131.49,
+      "end": 141.81,
+      "en": "In other words, each notification emitted by the source Observable is transformed by the operator, which decides what to do with that notification further.",
+      "zh": "換句話說，來源發出的每個通知，都會經過運算子處理，決定後續如何處置。"
+    },
+    {
+      "start": 142.82999999999998,
+      "end": 146.17000000000002,
+      "en": "We can also stack multiple operators together.",
+      "zh": "也能堆疊多個運算子。"
+    },
+    {
+      "start": 146.31,
+      "end": 147.24,
+      "en": "Let's have a look.",
+      "zh": "來看看。"
+    },
+    {
+      "start": 150.34,
+      "end": 157.29,
+      "en": "And once again, we need some source of emissions and then we can apply any number of operators to it.",
+      "zh": "同樣需要來源，再對它套用任意數量的運算子。"
+    },
+    {
+      "start": 158.31,
+      "end": 165.66,
+      "en": "Each operator accepts an input Observable, which is the part above it in the pipeline, and returns",
+      "zh": "每個運算子接受輸入 Observable，也就是管線上方的部分，並傳回"
+    },
+    {
+      "start": 165.66,
+      "end": 172.98,
+      "en": "an output Observable, which is used by the operators or our Subscription below in the pipeline. So,",
+      "zh": "輸出 Observable，供下方運算子或訂閱使用。因此，"
+    },
+    {
+      "start": 172.98,
+      "end": 179.91,
+      "en": "we can stack and a number of operators. If we would subscribe to the Observable we can see on the",
+      "zh": "可以堆疊任意數量。如果訂閱目前畫面上的 Observable，"
+    },
+    {
+      "start": 179.91,
+      "end": 189.54,
+      "en": "screen right now, the 'Operator 3' will run its code first subscribing to 'Operator 2', which will then subscribe to 'Operator 1'.",
+      "zh": "Operator 3 會先執行，訂閱 Operator 2，後者再訂閱 Operator 1，"
+    },
+    {
+      "start": 189.72,
+      "end": 194.07,
+      "en": "And which will finally subscribe to the actual source of emissions at the top.",
+      "zh": "最後才訂閱最上方真正的資料來源。"
+    },
+    {
+      "start": 195.11,
+      "end": 201.9,
+      "en": "At this point, if the source Observable would emit something, this notification would reach the 'Operator",
+      "zh": "這時，如果來源發出通知，它會先抵達 Operator"
+    },
+    {
+      "start": 201.9,
+      "end": 208.38,
+      "en": "1' first, then the outcome will be passed to 'Operator 2' and so on.",
+      "zh": "1，結果再傳給 Operator 2，依此類推。"
+    },
+    {
+      "start": 208.56,
+      "end": 215.5,
+      "en": "And finally, the notification might reach our Observer. As we have so many operators applied here,",
+      "zh": "最後，通知可能抵達 Observer。因為這裡套用多個運算子，"
+    },
+    {
+      "start": 215.73,
+      "end": 221.73,
+      "en": "it is possible that the set of notifications which will reach our Observer will be completely different",
+      "zh": "最後抵達 Observer 的通知集合，可能與"
+    },
+    {
+      "start": 221.73,
+      "end": 233.16,
+      "en": "from those originally emitted by the source Observable. Summarizing, Pipeable Operators allow us to transform the notifications before they reach our Observer.",
+      "zh": "來源原始通知完全不同。總結來說，可串接運算子讓我們在通知抵達 Observer 前，先做轉換。"
+    },
+    {
+      "start": 233.73,
+      "end": 240.93,
+      "en": "We can apply as many operators as we want because one operator's output can be another operator's input.",
+      "zh": "想用多少個都可以，因為一個運算子的輸出，能成為另一個的輸入。"
+    },
+    {
+      "start": 241.56,
+      "end": 247.23,
+      "en": "OK, let's now start with the first operator, which is the 'filter' operator.",
+      "zh": "接著從第一個，也就是 filter 開始。"
+    }
+  ]
+}

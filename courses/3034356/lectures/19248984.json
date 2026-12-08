@@ -1,0 +1,655 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19248984",
+  "title": "camera",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f242e90e654c362c701bd044e00873186998f06ccb7088f24c7f6ca34b7718f9",
+  "cues": [
+    {
+      "start": 0.83,
+      "end": 1.91,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.91,
+      "end": 4.27,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 4.46,
+      "end": 10.01,
+      "en": "In this lesson we will learn how to create this camera illustration using CSI as you can see.",
+      "zh": "這一堂學習用 CSS 製作這個相機插畫，可以看到，"
+    },
+    {
+      "start": 10.01,
+      "end": 20.82,
+      "en": "We have the camera body the flash the camera button and the lens which contains three circles inside each other the outer white circle.",
+      "zh": "它包含機身、閃光燈、快門按鈕，以及由三個同心圓組成的鏡頭；最外面是白色圓形，"
+    },
+    {
+      "start": 20.96,
+      "end": 22.22,
+      "en": "Then a dark green one.",
+      "zh": "裡面是深綠色圓形，"
+    },
+    {
+      "start": 22.22,
+      "end": 27.14,
+      "en": "Inside it then another circle which consists of those four green colors.",
+      "zh": "再裡面則是由四種綠色組成的圓形。"
+    },
+    {
+      "start": 27.14,
+      "end": 29.87,
+      "en": "So let's build that camera together.",
+      "zh": "一起製作這台相機。"
+    },
+    {
+      "start": 29.93,
+      "end": 37,
+      "en": "I will start here in my HD now by adding a div and giving it a class of camera",
+      "zh": "先在 HTML 加入 div，類別設成 camera。"
+    },
+    {
+      "start": 39.63,
+      "end": 44.06,
+      "en": "then inside that I will add another div.",
+      "zh": "再在裡面加入另一個 div。"
+    },
+    {
+      "start": 44.23,
+      "end": 47.98,
+      "en": "Give it a class of lens and this will be the white circle",
+      "zh": "類別設成 lens，它會是白色圓形。"
+    },
+    {
+      "start": 50.87,
+      "end": 51.83,
+      "en": "and inside of it.",
+      "zh": "在它裡面，"
+    },
+    {
+      "start": 51.86,
+      "end": 56.79,
+      "en": "I will add another div and give it a class of inner lens.",
+      "zh": "再加入 div，類別設成 inner-lens。"
+    },
+    {
+      "start": 56.99,
+      "end": 59.42,
+      "en": "And that will be the dark green lens",
+      "zh": "它會是深綠色鏡頭。"
+    },
+    {
+      "start": 62.34,
+      "end": 70.8,
+      "en": "then inside of that I will add another third div and give it a class of inner lens 2 which will become",
+      "zh": "然後再加入第三個 div，類別設成 inner-lens2，作為"
+    },
+    {
+      "start": 70.8,
+      "end": 76.86,
+      "en": "the core lens that is made up of four colors now after adding the three lenses.",
+      "zh": "由四種顏色組成的核心鏡頭；三層鏡頭加好後，"
+    },
+    {
+      "start": 76.88,
+      "end": 82.88,
+      "en": "I will go below the lens div and I will add a new div.",
+      "zh": "到 lens 這個 div 下方，加入新的 div。"
+    },
+    {
+      "start": 83.03,
+      "end": 84.74,
+      "en": "Give it a class of flash",
+      "zh": "類別設成 flash。"
+    },
+    {
+      "start": 87.64,
+      "end": 92.75,
+      "en": "and then finally the last div and give it a class of button",
+      "zh": "最後再加入一個 div，類別設成 button。"
+    },
+    {
+      "start": 96.17,
+      "end": 96.95,
+      "en": "all right.",
+      "zh": "好。"
+    },
+    {
+      "start": 97.00999999999999,
+      "end": 100.46000000000001,
+      "en": "Now let's go to our CSF to start working on those Divs.",
+      "zh": "接著到 CSS，開始處理這些 div。"
+    },
+    {
+      "start": 100.61,
+      "end": 111.44,
+      "en": "I will start by targeting the div with the class of camera which represents the camera body and I will set its with two two hundred and five pixels",
+      "zh": "先選取代表機身的 camera，將寬度設為 205px。"
+    },
+    {
+      "start": 114.17,
+      "end": 124.77,
+      "en": "and its height to one hundred and fifty five pixels then I will add background color this nice grey",
+      "zh": "高度設為 155px，再把背景設成這個漂亮的灰"
+    },
+    {
+      "start": 124.77,
+      "end": 131.22,
+      "en": "color good onto the next step I will add border radius",
+      "zh": "色；接下來加入 border-radius，"
+    },
+    {
+      "start": 134.38,
+      "end": 151.4,
+      "en": "15 pixels to get some curves on the corners then box shadow 0 10 pixels 15 pixels minus 13 pixels and",
+      "zh": "設為 15px，讓角落有圓弧，再加入 box-shadow: 0 10px 15px -13px，顏色"
+    },
+    {
+      "start": 151.4,
+      "end": 153.81,
+      "en": "black so everyone.",
+      "zh": "設成 black。各位，"
+    },
+    {
+      "start": 153.84,
+      "end": 159.23,
+      "en": "If you're wondering what those values I just added for the box shadow property are well the first value",
+      "zh": "如果好奇剛才 box-shadow 那些值是什麼意思，第一個值"
+    },
+    {
+      "start": 159.24,
+      "end": 165.96,
+      "en": "here is the horizontal distance of the shadow from the element we want it to be exactly below the element.",
+      "zh": "代表陰影與元素的水平距離；我們希望陰影正好在元素下方，"
+    },
+    {
+      "start": 165.96,
+      "end": 167.34,
+      "en": "So we added zero.",
+      "zh": "所以使用 0。"
+    },
+    {
+      "start": 167.49,
+      "end": 174.8,
+      "en": "But for example if we wanted it to be five pixels to the right of the element we could just add five pixels.",
+      "zh": "如果希望陰影在元素右邊 5px，就可以改成 5px。"
+    },
+    {
+      "start": 175.07999999999998,
+      "end": 177.7,
+      "en": "Then the next value is the vertical distance.",
+      "zh": "下一個值是垂直距離。"
+    },
+    {
+      "start": 177.78,
+      "end": 179.93,
+      "en": "And we set it to 10 pixels.",
+      "zh": "這裡設為 10px。"
+    },
+    {
+      "start": 179.94,
+      "end": 185.32,
+      "en": "Now this will make the distance or length of the shadow 10 pixels next.",
+      "zh": "也就是陰影往垂直方向偏移 10px；接著，"
+    },
+    {
+      "start": 185.64,
+      "end": 189.45,
+      "en": "The third value is how blurry the shadow is.",
+      "zh": "第三個值是陰影的模糊程度。"
+    },
+    {
+      "start": 189.45,
+      "end": 193.5,
+      "en": "So if it's a high value the shadow will be very blurry.",
+      "zh": "值越大，陰影就越模糊。"
+    },
+    {
+      "start": 193.5,
+      "end": 202.27,
+      "en": "And the fourth value is called the spread and basically tells the browser over What distance do we want the shadow to be blurred out.",
+      "zh": "第四個叫 spread；講師在這裡描述為陰影擴散的距離。"
+    },
+    {
+      "start": 202.56,
+      "end": 208.61,
+      "en": "If we add a high value it will be blurred out over a large distance and if you're wondering how I know",
+      "zh": "設成較大值，就會擴散到更大範圍；如果你想知道我怎麼知道"
+    },
+    {
+      "start": 208.61,
+      "end": 215.63,
+      "en": "these values are what we want I usually use a generator for box shadow values that I add so I can play",
+      "zh": "這些是需要的值，我通常使用 box-shadow 產生器，方便"
+    },
+    {
+      "start": 215.63,
+      "end": 221.1,
+      "en": "around and see the effect I want and then just copy the code that was generated for me.",
+      "zh": "調整並查看效果，再複製產生的程式碼。"
+    },
+    {
+      "start": 221.27,
+      "end": 230.4,
+      "en": "I usually use a site called C.C. asthmatic dot com slash box hyphen shadow.",
+      "zh": "我通常使用 cssmatic.com/box-shadow 這個網站。"
+    },
+    {
+      "start": 230.51,
+      "end": 232.14,
+      "en": "All right let's get back to work.",
+      "zh": "好，繼續。"
+    },
+    {
+      "start": 232.25,
+      "end": 236.45,
+      "en": "I will finally add position relative",
+      "zh": "最後加上 position: relative。"
+    },
+    {
+      "start": 240.24,
+      "end": 243.98,
+      "en": "and now you can see we have the camera body sitting in the browser.",
+      "zh": "現在瀏覽器裡已經有相機機身。"
+    },
+    {
+      "start": 244.02,
+      "end": 252.22,
+      "en": "OK now that that's done we will work on the lenses but before working on them I want you to take a look at this demo.",
+      "zh": "接著製作鏡頭，不過開始前先看看這個示範。"
+    },
+    {
+      "start": 252.27,
+      "end": 260.94,
+      "en": "Those are our lenses but I've removed their border radius values so that you can see that there are just three squares centered in the camera body.",
+      "zh": "這些就是鏡頭，但我移除了 border-radius，讓你看出它們只是機身中三個置中的正方形。"
+    },
+    {
+      "start": 261.12,
+      "end": 268.44,
+      "en": "First is the outer white square and then centered inside it is a smaller green square then in that green",
+      "zh": "最外面是白色正方形，裡面置中放著較小的綠色正方形，而綠色"
+    },
+    {
+      "start": 268.44,
+      "end": 276.14,
+      "en": "square is another smaller square that is formed from four identical triangles with different green colors.",
+      "zh": "正方形裡面又有一個更小的正方形，由四個不同綠色、相同大小的三角形組成。"
+    },
+    {
+      "start": 276.18,
+      "end": 278.64,
+      "en": "We will use borders to create those triangles.",
+      "zh": "會使用邊框製作這些三角形。"
+    },
+    {
+      "start": 278.64,
+      "end": 288.45,
+      "en": "The way we learned in the Batman logo lesson those four triangles are just for borders to an element which doesn't have any width or height.",
+      "zh": "就像蝙蝠俠標誌那堂學到的，沒有寬高的元素，其四條邊框會形成四個三角形。"
+    },
+    {
+      "start": 288.46,
+      "end": 293.44,
+      "en": "I just wanted to let you see this demo so you can get a good idea of what we're going to do.",
+      "zh": "先讓你看看示範，了解接下來要做什麼。"
+    },
+    {
+      "start": 294.19,
+      "end": 299.04,
+      "en": "OK now let's go back and start working on the outer white square.",
+      "zh": "好，回去處理最外面的白色正方形。"
+    },
+    {
+      "start": 299.2,
+      "end": 309.2,
+      "en": "Remember it's the one with the class of lens so I will target it and add width.",
+      "zh": "它的類別是 lens，先選取並加入 width，"
+    },
+    {
+      "start": 309.41,
+      "end": 314.85,
+      "en": "One hundred and twenty five pixels.",
+      "zh": "設為 125px。"
+    },
+    {
+      "start": 314.98,
+      "end": 317.81,
+      "en": "One hundred and twenty five pixels as well.",
+      "zh": "height 也設為 125px。"
+    },
+    {
+      "start": 318.01,
+      "end": 326.5,
+      "en": "Background color this nice white color.",
+      "zh": "background-color 使用這個漂亮的白色。"
+    },
+    {
+      "start": 326.54,
+      "end": 330.25,
+      "en": "So now you can see it sits in the top left corner by default.",
+      "zh": "現在它預設位於左上角。"
+    },
+    {
+      "start": 330.35,
+      "end": 335.51,
+      "en": "We want to center it horizontally and vertically inside the camera body and we can do that.",
+      "zh": "我們希望它在機身內水平與垂直置中，這很容易。"
+    },
+    {
+      "start": 335.51,
+      "end": 346.42,
+      "en": "No problem by going back to the camera body and adding display flex justify content center to center",
+      "zh": "回到機身，加入 display: flex，並用 justify-content: center 水平"
+    },
+    {
+      "start": 346.42,
+      "end": 352.09000000000003,
+      "en": "it horizontally and align items center the center it vertically",
+      "zh": "置中，再用 align-items: center 垂直置中。"
+    },
+    {
+      "start": 354.72,
+      "end": 355.5,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 355.53,
+      "end": 358.55,
+      "en": "Now you can see it's centered inside the camera body.",
+      "zh": "現在它已經置中於機身。"
+    },
+    {
+      "start": 358.62,
+      "end": 366.64,
+      "en": "So remember every time you want to center an element inside a container you can do that very easily using flex box.",
+      "zh": "記得，每次想將元素放在容器中央，都能很容易使用 Flexbox。"
+    },
+    {
+      "start": 366.69,
+      "end": 370.26,
+      "en": "You just go to the container and add those three values.",
+      "zh": "只要到容器加上這三個設定。"
+    },
+    {
+      "start": 370.26,
+      "end": 376.86,
+      "en": "If that sounds intriguing or if you want to learn more and master flex box I have a course covering it in depth.",
+      "zh": "如果覺得有趣，或想深入掌握 Flexbox，我也有一門完整介紹的課程，"
+    },
+    {
+      "start": 376.86,
+      "end": 382.23,
+      "en": "Here are new to me anyway we want to add some shadow to the White square.",
+      "zh": "就在 Udemy；總之，接著替白色正方形加入陰影。"
+    },
+    {
+      "start": 382.23,
+      "end": 397.01,
+      "en": "I will go back inside the lens selector and I will add box shadow 0 8 pixels 0 0 and this gray color",
+      "zh": "回到 lens 選擇器，加入 box-shadow: 0 8px 0 0，使用這個灰色。"
+    },
+    {
+      "start": 400.8,
+      "end": 401.56,
+      "en": "awesome.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 401.58,
+      "end": 404.68,
+      "en": "Next let's work on the inner Green Square.",
+      "zh": "接著處理裡面的綠色正方形。"
+    },
+    {
+      "start": 404.7,
+      "end": 409.38,
+      "en": "I will go to my C Ss and target the div with the class of inner lens",
+      "zh": "到 CSS 選取 inner-lens，"
+    },
+    {
+      "start": 413.26,
+      "end": 414.52,
+      "en": "then inside it.",
+      "zh": "在裡面"
+    },
+    {
+      "start": 414.55,
+      "end": 418.9,
+      "en": "I will add width one hundred and five pixels",
+      "zh": "加入 width: 105px。"
+    },
+    {
+      "start": 422.87,
+      "end": 434.36,
+      "en": "one hundred and five pixels background color this dark green color and you can see it sits in the top",
+      "zh": "height 也是 105px，背景使用這個深綠色；可以看到它位於白色正方形的"
+    },
+    {
+      "start": 434.36,
+      "end": 436.28,
+      "en": "left corner of the white square.",
+      "zh": "左上角。"
+    },
+    {
+      "start": 436.28,
+      "end": 440.03,
+      "en": "So in order to center it we will copy the Flex box code",
+      "zh": "為了置中，複製 Flexbox 程式碼，"
+    },
+    {
+      "start": 442.82,
+      "end": 451,
+      "en": "and paste it inside its container which is the white square that has the class of lens cool.",
+      "zh": "貼到它的容器，也就是類別為 lens 的白色正方形，完成。"
+    },
+    {
+      "start": 451.02,
+      "end": 461.56,
+      "en": "Now we have one lens left which has the class of inner lens too so I will target it.",
+      "zh": "現在剩下一個 inner-lens2，先選取它。"
+    },
+    {
+      "start": 461.76,
+      "end": 465.65,
+      "en": "And as we said the four triangles will be created using borders.",
+      "zh": "如前面所說，使用邊框製作四個三角形。"
+    },
+    {
+      "start": 465.75,
+      "end": 485.46,
+      "en": "So I will add Border top 31 pixels solid green then border right 31 pixels solid another tone of green",
+      "zh": "加入 border-top: 31px solid，使用一種綠色；border-right: 31px solid，換另一種綠色。"
+    },
+    {
+      "start": 486.39,
+      "end": 497.2,
+      "en": "border bottom 31 pixels solid a third tone of green and border left",
+      "zh": "border-bottom: 31px solid，使用第三種綠色；最後 border-left，"
+    },
+    {
+      "start": 500.82,
+      "end": 505.02,
+      "en": "solid a fourth tone of green.",
+      "zh": "設為 solid，使用第四種綠色。"
+    },
+    {
+      "start": 505.63,
+      "end": 510.37,
+      "en": "And of course in order to center it we will add the Flex box code to its container",
+      "zh": "當然，為了置中，同樣在容器加上 Flexbox 程式碼。"
+    },
+    {
+      "start": 515.36,
+      "end": 516.04,
+      "en": "awesome.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 516.08,
+      "end": 520.15,
+      "en": "So now you can see the three squares are looking exactly the way we want.",
+      "zh": "三個正方形的樣子已經符合預期。"
+    },
+    {
+      "start": 520.16,
+      "end": 528.41,
+      "en": "Now let's turn them into circles and we'll go inside each one of them and add border radius 50 percent so that they will become circles",
+      "zh": "接著逐一加入 border-radius: 50%，讓它們變成圓形。"
+    },
+    {
+      "start": 539.3,
+      "end": 540.23,
+      "en": "perfect.",
+      "zh": "很好。"
+    },
+    {
+      "start": 540.24,
+      "end": 543.62,
+      "en": "Now let's work on the flash and button parts of the camera.",
+      "zh": "現在製作閃光燈和按鈕。"
+    },
+    {
+      "start": 543.62,
+      "end": 545.67,
+      "en": "Let's start with the Flash.",
+      "zh": "先從閃光燈開始。"
+    },
+    {
+      "start": 545.72,
+      "end": 550.21,
+      "en": "If you remember the flash was placed in the top right corner of the camera body.",
+      "zh": "還記得閃光燈位於機身右上角。"
+    },
+    {
+      "start": 550.31,
+      "end": 552.17,
+      "en": "So let's target it first.",
+      "zh": "先選取它。"
+    },
+    {
+      "start": 554.33,
+      "end": 561.53,
+      "en": "Then add position absolute width 20 pixels",
+      "zh": "加入 position: absolute，width: 20px，"
+    },
+    {
+      "start": 565.25,
+      "end": 572.26,
+      "en": "20 pixels as well background color our white color",
+      "zh": "height 也設為 20px，背景使用白色。"
+    },
+    {
+      "start": 575.98,
+      "end": 594.64,
+      "en": "border radius 50 percent and box shadow 0 4 pixels 0 0 and gray.",
+      "zh": "border-radius: 50%，box-shadow: 0 4px 0 0，顏色使用 gray。"
+    },
+    {
+      "start": 594.65,
+      "end": 600.74,
+      "en": "So now you can see it's centered inside the camera body due to the Flex box code that we added inside",
+      "zh": "現在它因為機身裡加入的 Flexbox 設定，位於機身中央；"
+    },
+    {
+      "start": 600.74,
+      "end": 606.83,
+      "en": "the code for the camera body which is actually the container of our flash so we can override this position",
+      "zh": "機身就是閃光燈的容器，可以用其他定位設定覆寫這個位置。"
+    },
+    {
+      "start": 606.86,
+      "end": 617.96,
+      "en": "by going back here and adding right 15 pixels and top 15 pixels as well",
+      "zh": "回去加入 right: 15px，以及 top: 15px。"
+    },
+    {
+      "start": 620.99,
+      "end": 626.62,
+      "en": "and now you can see the flash is positioned on the top right corner and looking good.",
+      "zh": "現在閃光燈位於右上角，看起來很好。"
+    },
+    {
+      "start": 626.67,
+      "end": 628.87,
+      "en": "Now let's work on the camera button.",
+      "zh": "接著處理相機按鈕。"
+    },
+    {
+      "start": 629.07,
+      "end": 632.87,
+      "en": "It was position on top of the camera body on the left side.",
+      "zh": "它位於機身上方偏左。"
+    },
+    {
+      "start": 633,
+      "end": 633.75,
+      "en": "Let's targeted",
+      "zh": "先選取它，"
+    },
+    {
+      "start": 637.01,
+      "end": 644.24,
+      "en": "an ad position absolute width 30 pixels",
+      "zh": "加入 position: absolute，width: 30px，"
+    },
+    {
+      "start": 647.44,
+      "end": 659.32,
+      "en": "five pixels background color our green color and border radius 60 pixels",
+      "zh": "height: 5px，背景使用綠色，border-radius 設為 60px。"
+    },
+    {
+      "start": 662.79,
+      "end": 663.64,
+      "en": "O K.",
+      "zh": "好。"
+    },
+    {
+      "start": 663.65,
+      "end": 664.69,
+      "en": "Here we have it.",
+      "zh": "按鈕已經出現。"
+    },
+    {
+      "start": 664.7,
+      "end": 666.41,
+      "en": "Let's just position it right.",
+      "zh": "接著正確定位。"
+    },
+    {
+      "start": 666.44,
+      "end": 668.84,
+      "en": "I will go back and add.",
+      "zh": "回去加入"
+    },
+    {
+      "start": 668.84,
+      "end": 682.52,
+      "en": "Left 16 pixels and top minus five pixels to make it sit on top of the camera body awesome so you can",
+      "zh": "left: 16px 和 top: -5px，讓它位於機身上方；很好，現在可以"
+    },
+    {
+      "start": 682.52,
+      "end": 684.74,
+      "en": "see it properly sits in its position.",
+      "zh": "看到它正確放在預期位置。"
+    },
+    {
+      "start": 684.74,
+      "end": 688.55,
+      "en": "And with that we finished our camera and it looks great.",
+      "zh": "如此就完成相機，看起來很棒。"
+    }
+  ]
+}

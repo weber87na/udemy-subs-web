@@ -1,0 +1,121 @@
+{
+  "courseId": "3548982",
+  "lectureId": "22602050",
+  "title": "Course Introduction",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "49d492f3d595a56af994ea51f8d7ef57e871847c441840fb4c97f6587e47da97",
+  "cues": [
+    {
+      "start": 1.45,
+      "end": 2.32,
+      "en": "Hi, everyone.",
+      "zh": "大家好。"
+    },
+    {
+      "start": 2.71,
+      "end": 9.73,
+      "en": "Welcome to my RxJS and Observables introduction course, I'm very excited to have you on board.",
+      "zh": "歡迎來到我的 RxJS 與 Observable 入門課程，很高興你能參與。"
+    },
+    {
+      "start": 10.66,
+      "end": 17.01,
+      "en": "A couple of years ago, I've joined a very interesting project which used many recent technologies,",
+      "zh": "幾年前，我加入了一個很有趣的專案，使用許多當時的新技術，"
+    },
+    {
+      "start": 17.77,
+      "end": 29.22,
+      "en": "one of those technologies was RxJS. Everybody was excited about it and tried to use it for everything without a good understanding of what it is and how it works.",
+      "zh": "其中之一就是 RxJS。大家都很興奮，還沒充分理解它是什麼、如何運作，就嘗試到處使用。"
+    },
+    {
+      "start": 30.38,
+      "end": 41.9,
+      "en": "It ended up with a lot of memory leaks, unpredictable behavior and other hard to trace bugs at which I spent countless hours trying to figure out what's wrong.",
+      "zh": "結果產生許多記憶體洩漏、無法預期的行為，以及難以追查的錯誤，我花了無數時間找出問題。"
+    },
+    {
+      "start": 42.99,
+      "end": 52.87,
+      "en": "As I got to know RxJS more and more, I really fell in love with it and now it is the easiest way for me to write more complex asynchronous code.",
+      "zh": "隨著對 RxJS 越來越熟悉，我真的喜歡上它，現在它是我撰寫較複雜非同步程式碼最輕鬆的方式。"
+    },
+    {
+      "start": 53.66,
+      "end": 57.33,
+      "en": "Also, I actually make far less bugs than ever before.",
+      "zh": "而且，實際產生的錯誤也比以往少很多。"
+    },
+    {
+      "start": 58.33,
+      "end": 61.84,
+      "en": "This course comes straight from my heart, and I really like RxJS.",
+      "zh": "這門課來自我的熱情，我真的很喜歡 RxJS。"
+    },
+    {
+      "start": 61.93,
+      "end": 64.75,
+      "en": "I'm really excited about making this course happen.",
+      "zh": "我很期待把這門課製作出來。"
+    },
+    {
+      "start": 64.96,
+      "end": 70.84,
+      "en": "And I put all my RxJS experience and knowledge to explain it the easiest possible way.",
+      "zh": "也把所有 RxJS 經驗與知識投入其中，盡可能用最容易理解的方式說明。"
+    },
+    {
+      "start": 71.85,
+      "end": 78.33,
+      "en": "In this course, you will learn about the Observables and other RxJS features. They can be used",
+      "zh": "這門課會學習 Observable 與其他 RxJS 功能。你可以用它們"
+    },
+    {
+      "start": 78.33,
+      "end": 85.05,
+      "en": "to write simple and complex asynchronous code that's easy to read and maintain, and also much more.",
+      "zh": "撰寫簡單或複雜的非同步程式碼，讓程式容易閱讀和維護，還能做到更多事。"
+    },
+    {
+      "start": 85.68,
+      "end": 93.63,
+      "en": "We will focus on the key topics of RxJS and we'll cover everything step by step, so it's easy to understand.",
+      "zh": "我們會聚焦 RxJS 的關鍵主題，逐步說明所有內容，讓你容易理解。"
+    },
+    {
+      "start": 94.78999999999999,
+      "end": 101.97999999999999,
+      "en": "When you start working on your first project with RxJS, it can be really challenging to understand how to use it.",
+      "zh": "開始第一個 RxJS 專案時，要理解如何使用它，可能很有挑戰性。"
+    },
+    {
+      "start": 102.92,
+      "end": 108.94,
+      "en": "Even with a lot of practice, we often lack the basics and RxJS surprises us from time to time.",
+      "zh": "即使已有許多練習，也常因基礎不完整，偶爾被 RxJS 的行為弄得意外。"
+    },
+    {
+      "start": 109.91,
+      "end": 117.65,
+      "en": "In any case, this is a perfect course to really understand the core concepts of the Observables and RxJS.",
+      "zh": "無論是哪種情況，這門課都很適合用來真正理解 Observable 與 RxJS 的核心概念。"
+    },
+    {
+      "start": 118.53,
+      "end": 120.22,
+      "en": "I can't wait to get started.",
+      "zh": "我迫不及待想開始了。"
+    },
+    {
+      "start": 120.84,
+      "end": 123.84,
+      "en": "Let's now have a look at what RxJS is.",
+      "zh": "接著先看看 RxJS 是什麼。"
+    }
+  ]
+}

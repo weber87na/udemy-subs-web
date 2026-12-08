@@ -1,0 +1,571 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19245670",
+  "title": "panda drawing",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2867e31eb69d23d289da5455d77ef222baba858f3c03a3da916ee8c310339e48",
+  "cues": [
+    {
+      "start": 0.84,
+      "end": 1.71,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.71,
+      "end": 3.65,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.72,
+      "end": 7.84,
+      "en": "In this lesson we are going to create this nice angry panda drawing.",
+      "zh": "這一堂製作漂亮的生氣熊貓圖案。"
+    },
+    {
+      "start": 7.98,
+      "end": 12.14,
+      "en": "You can see it's just a simple drawing of a face that consists of five parts.",
+      "zh": "這是一張簡單的臉，由五個部分組成。"
+    },
+    {
+      "start": 12.27,
+      "end": 16.4,
+      "en": "The face itself which is just a white circle with a black border around it.",
+      "zh": "臉本身是白色圓形，周圍有黑色邊框。"
+    },
+    {
+      "start": 16.41,
+      "end": 23.97,
+      "en": "Then the ears on both sides of the face the nose which is a tiny circle the mouth which is just a horizontal line.",
+      "zh": "兩側有耳朵，鼻子是小圓形，嘴巴則是水平線。"
+    },
+    {
+      "start": 23.97,
+      "end": 25.87,
+      "en": "And finally the eyes.",
+      "zh": "最後是眼睛。"
+    },
+    {
+      "start": 26.22,
+      "end": 36.98,
+      "en": "And if we take a look at the left eye for example you can see it's just a black semicircle which is rotated and contains a smaller black semicircle with the white border around it.",
+      "zh": "以左眼為例，是旋轉過的黑色半圓，裡面有較小的黑色半圓，周圍帶白色邊框。"
+    },
+    {
+      "start": 36.99,
+      "end": 40.77,
+      "en": "So let's see how we can create this nice panda face.",
+      "zh": "看看如何製作這張熊貓臉。"
+    },
+    {
+      "start": 40.77,
+      "end": 46.63,
+      "en": "I will go right here in my HMO and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 46.77,
+      "end": 48.42,
+      "en": "Give it a class of panda",
+      "zh": "類別設為 panda。"
+    },
+    {
+      "start": 51.4,
+      "end": 54.79,
+      "en": "so this will be the circle that creates the face of the panda.",
+      "zh": "這會是形成熊貓臉的圓形。"
+    },
+    {
+      "start": 54.79,
+      "end": 58.89,
+      "en": "Then inside it I will add another div.",
+      "zh": "再在裡面加入 div，"
+    },
+    {
+      "start": 59.06,
+      "end": 61.13,
+      "en": "Give it a class of I left",
+      "zh": "類別設為 eye-left。"
+    },
+    {
+      "start": 63.98,
+      "end": 67.71,
+      "en": "so obviously this will be the left eye of the panda drawing.",
+      "zh": "它當然就是熊貓圖案的左眼。"
+    },
+    {
+      "start": 67.82,
+      "end": 72.71000000000001,
+      "en": "Then inside it I will add one more div was the class of left ball",
+      "zh": "再在裡面加入 div，類別設為 left-ball。"
+    },
+    {
+      "start": 76.28,
+      "end": 87.08,
+      "en": "so the div with the class of I will be the outer black semicircle and the inner one with the class of ball will be the inner small semi circle that has a white border around it.",
+      "zh": "eye 是外層黑色半圓，裡面的 ball 則是周圍有白色邊框的小半圓。"
+    },
+    {
+      "start": 87.08,
+      "end": 87.53,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 87.56,
+      "end": 93.44,
+      "en": "Now I will copy those two divs paste them again and I will change.",
+      "zh": "複製這兩個 div，再貼上，並修改"
+    },
+    {
+      "start": 93.44,
+      "end": 102.15,
+      "en": "I left to I write and left ball to right ball and below that I will add a div",
+      "zh": "eye-left 為 eye-right、left-ball 為 right-ball；下面再加入 div，"
+    },
+    {
+      "start": 105.19,
+      "end": 107,
+      "en": "and give it a class of no's.",
+      "zh": "類別設為 nose。"
+    },
+    {
+      "start": 107.02000000000001,
+      "end": 111.31,
+      "en": "So this will be the tiny circle that is the nose of the panda.",
+      "zh": "它是小圓形，形成熊貓鼻子。"
+    },
+    {
+      "start": 111.31,
+      "end": 119.19,
+      "en": "Then I will add another div for the mouth as well and I will give it a class of mouth and finally I",
+      "zh": "再加入嘴巴的 div，類別設為 mouth，最後"
+    },
+    {
+      "start": 119.19,
+      "end": 123.63,
+      "en": "will add two divs one for the left ear and it has a class of your left",
+      "zh": "加入兩個 div，一個用來做左耳，類別為 ear-left，"
+    },
+    {
+      "start": 126.38,
+      "end": 130.52,
+      "en": "and the other for the right ear and it will have a class of ear right",
+      "zh": "另一個做右耳，類別為 ear-right。"
+    },
+    {
+      "start": 134.78,
+      "end": 135.41,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 135.47,
+      "end": 141.8,
+      "en": "Now let's go to our C Ss to start creating the panda face we want I will target the div with the class",
+      "zh": "接著到 CSS 製作熊貓臉；選取"
+    },
+    {
+      "start": 141.8,
+      "end": 157.17000000000002,
+      "en": "of panda and I will add width 300 pixels and height 300 pixels as well then background color",
+      "zh": "panda，加入 width: 300px，height 也是 300px，再設定背景色，"
+    },
+    {
+      "start": 160.47,
+      "end": 165.36,
+      "en": "and border 12 pixels solid",
+      "zh": "以及 border: 12px solid。"
+    },
+    {
+      "start": 168.59,
+      "end": 177.43,
+      "en": "and in order to make it a circle I will add border radius 50 percent then finally I will add position",
+      "zh": "加入 border-radius: 50%，讓它變成圓形，最後 position:"
+    },
+    {
+      "start": 178.32999999999998,
+      "end": 181.37,
+      "en": "relative.",
+      "zh": "relative。"
+    },
+    {
+      "start": 181.58,
+      "end": 188.45,
+      "en": "So now you can see we have a white circle with the black border around it that creates the pandas head all right.",
+      "zh": "現在有一個白色圓形，周圍帶黑色邊框，形成熊貓的頭。"
+    },
+    {
+      "start": 188.46,
+      "end": 197.23,
+      "en": "Now let's move to the eyes of the Panda I will target the div with the class of I left and I will add",
+      "zh": "接著做眼睛，選取 eye-left，加入"
+    },
+    {
+      "start": 197.23,
+      "end": 204.7,
+      "en": "position absolute width one hundred and fifteen pixels",
+      "zh": "position: absolute，width: 115px，"
+    },
+    {
+      "start": 207.67000000000002,
+      "end": 218.86,
+      "en": "fifty eight pixels and background color black remember the div with the class of I left is the outer",
+      "zh": "height: 58px，背景黑色；記得 eye-left 是外層"
+    },
+    {
+      "start": 218.92000000000002,
+      "end": 221.77,
+      "en": "bigger semicircle.",
+      "zh": "較大的半圓。"
+    },
+    {
+      "start": 221.82999999999998,
+      "end": 227.52,
+      "en": "So now you can see we just have a black square that is sitting on the top left corner of our circle.",
+      "zh": "現在只是在大圓形左上角的一塊黑色方形。"
+    },
+    {
+      "start": 227.68,
+      "end": 229.53,
+      "en": "So I will go back to position it right.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 229.66,
+      "end": 242.08,
+      "en": "I will add left ten pixels and Top Forty five percent then in order to make it a semicircle I will add",
+      "zh": "加入 left: 10px、top: 45%，再為了做成半圓，加入"
+    },
+    {
+      "start": 242.17,
+      "end": 252.3,
+      "en": "border radius zero from the top left corner zero from the top right corner as well and one hundred and",
+      "zh": "border-radius，左上角 0、右上角也是 0，"
+    },
+    {
+      "start": 252.3,
+      "end": 263.34,
+      "en": "fifteen pixels from the bottom left and bottom right corner is so now you can see the rectangle became a semicircle and moved to this new position.",
+      "zh": "左下角和右下角都設為 115px，長方形就會變成半圓，並移到新位置。"
+    },
+    {
+      "start": 263.46,
+      "end": 264.07,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 264.15,
+      "end": 267.62,
+      "en": "Now I will target the div with the class of left ball.",
+      "zh": "接著選取 left-ball。"
+    },
+    {
+      "start": 267.69,
+      "end": 278.83,
+      "en": "That creates the inner black semicircle and I will add position absolute width 30 pixels",
+      "zh": "它會形成裡面的黑色小半圓；加入 position: absolute，width: 30px，"
+    },
+    {
+      "start": 282.22,
+      "end": 284.17,
+      "en": "30 pixels as well.",
+      "zh": "height 也設為 30px。"
+    },
+    {
+      "start": 284.35,
+      "end": 285.19,
+      "en": "Background color",
+      "zh": "再設定背景色，"
+    },
+    {
+      "start": 288.96,
+      "end": 294.35,
+      "en": "and border 12 pixels solid",
+      "zh": "以及 border: 12px solid。"
+    },
+    {
+      "start": 298.81,
+      "end": 307.62,
+      "en": "so here you can see we have a black square with a white border around it sitting in the top left corner of the outer black semicircle.",
+      "zh": "現在外層黑色半圓左上角，有一個帶白色邊框的黑色正方形。"
+    },
+    {
+      "start": 307.63,
+      "end": 311.44,
+      "en": "Now let's go back and position it right and make it a circle.",
+      "zh": "回去正確定位，再讓它變圓。"
+    },
+    {
+      "start": 311.44,
+      "end": 328.91,
+      "en": "I will go here and add top minus 50 percent and left 32 percent then I will add border radius 50 percent.",
+      "zh": "加入 top: -50%、left: 32%，再加上 border-radius: 50%。"
+    },
+    {
+      "start": 328.94,
+      "end": 334.24,
+      "en": "So now you can see this black square is now a circle and it's positioned in its new position.",
+      "zh": "現在黑色正方形變成圓形，也移到新位置。"
+    },
+    {
+      "start": 334.31,
+      "end": 341.08,
+      "en": "Now only one thing left which is rotating the eye and removing the part of the ball that goes outside of the eye.",
+      "zh": "只剩旋轉眼睛，並移除眼球超出眼睛的部分。"
+    },
+    {
+      "start": 341.09000000000003,
+      "end": 343.1,
+      "en": "So let's take care of this really quick.",
+      "zh": "快速處理一下。"
+    },
+    {
+      "start": 343.13,
+      "end": 351.65999999999997,
+      "en": "I will go back here and add transform rotate 30 degrees and overflow",
+      "zh": "回去加入 transform: rotate(30deg)，以及 overflow: hidden。"
+    },
+    {
+      "start": 356.46,
+      "end": 362.39,
+      "en": "and just like that you can see the left eye is finished and it's looking exactly the way we want the right.",
+      "zh": "左眼就完成了，外觀符合預期；右"
+    },
+    {
+      "start": 362.4,
+      "end": 364.63,
+      "en": "I will be identical to the left one.",
+      "zh": "眼會與左眼相同。"
+    },
+    {
+      "start": 364.74,
+      "end": 366.54,
+      "en": "We will just change a few things.",
+      "zh": "只需要改幾個地方。"
+    },
+    {
+      "start": 366.54,
+      "end": 368.13,
+      "en": "So let's make it really quick.",
+      "zh": "快速製作。"
+    },
+    {
+      "start": 368.13,
+      "end": 378.72,
+      "en": "I will copy the div with the class of I left paste it and change I left to I Right then inside the div",
+      "zh": "複製 eye-left 的樣式，再貼上，改成 eye-right，並在裡面"
+    },
+    {
+      "start": 378.81,
+      "end": 382.97,
+      "en": "I will change left to right to position it on the right side of the face.",
+      "zh": "將 left 改成 right，放到臉部右側。"
+    },
+    {
+      "start": 383.91,
+      "end": 390.36,
+      "en": "And I will also change the rotation degree to minus 30 degrees instead of 30 to make it rotate in the",
+      "zh": "再把旋轉角度從 30 度改為 -30 度，讓它往"
+    },
+    {
+      "start": 390.39,
+      "end": 399.49,
+      "en": "opposite direction then I will copy the div with the class of left ball and I will change it to right ball",
+      "zh": "相反方向旋轉；接著複製 left-ball，改成 right-ball，"
+    },
+    {
+      "start": 402.48,
+      "end": 404.88,
+      "en": "and I will just change left to right",
+      "zh": "只要將 left 改為 right。"
+    },
+    {
+      "start": 408.24,
+      "end": 409.3,
+      "en": "and just like that.",
+      "zh": "就這樣，"
+    },
+    {
+      "start": 409.32,
+      "end": 414.33,
+      "en": "You can see we now have the right eye that looks identical to the left one all right.",
+      "zh": "右眼也做好了，看起來和左眼相同。"
+    },
+    {
+      "start": 414.39,
+      "end": 417.73,
+      "en": "Now let's move to the nose which is very simple.",
+      "zh": "接著做很簡單的鼻子。"
+    },
+    {
+      "start": 417.87,
+      "end": 419.58,
+      "en": "It will just be a tiny circle.",
+      "zh": "它只是小圓形。"
+    },
+    {
+      "start": 419.64,
+      "end": 428.12,
+      "en": "So I will create the div with the class of nose and I will add position absolute",
+      "zh": "選取 nose，加入 position: absolute，"
+    },
+    {
+      "start": 431.27,
+      "end": 432.41,
+      "en": "16 pixels",
+      "zh": "寬度 16px，"
+    },
+    {
+      "start": 436.78,
+      "end": 440.19,
+      "en": "16 pixels background color",
+      "zh": "高度也是 16px，再設定背景色，"
+    },
+    {
+      "start": 444.5,
+      "end": 457.5,
+      "en": "and border radius 50 percent and in order to position it right I will add top 60 percent and I want",
+      "zh": "border-radius: 50%；為了正確定位，加入 top: 60%，而且希望"
+    },
+    {
+      "start": 457.5,
+      "end": 471.9,
+      "en": "to center it horizontally so I will add left 50 percent and transform translate X minus 50 percent so",
+      "zh": "水平置中，所以加入 left: 50% 和 transform: translateX(-50%)。"
+    },
+    {
+      "start": 471.9,
+      "end": 477.81,
+      "en": "here you can see we had this tiny little circle in this position creating the nose for us now let's",
+      "zh": "現在這個位置就有小圓點，形成鼻子；接著"
+    },
+    {
+      "start": 477.81,
+      "end": 485.41,
+      "en": "move on to the mouth which if you remember was just a horizontal line so I will target the div with",
+      "zh": "處理嘴巴，記得它只是水平線，選取"
+    },
+    {
+      "start": 485.41,
+      "end": 495.79,
+      "en": "the class of mouth and I will add position absolute width 50 pixels",
+      "zh": "mouth，加入 position: absolute，width: 50px，"
+    },
+    {
+      "start": 500.25,
+      "end": 503.42,
+      "en": "10 pixels background color",
+      "zh": "height: 10px，再設定背景色。"
+    },
+    {
+      "start": 507,
+      "end": 515.91,
+      "en": "then we want some border radius around the corners so I will add border radius 10 pixels and in order",
+      "zh": "希望角落有圓弧，所以加入 border-radius: 10px；要把它"
+    },
+    {
+      "start": 515.91,
+      "end": 530.48,
+      "en": "to position it below the nose I will add top 75 percent and left 50 percent then transform translate",
+      "zh": "放在鼻子下面，加入 top: 75%、left: 50%，再加上 transform: translate-"
+    },
+    {
+      "start": 530.6,
+      "end": 540.3,
+      "en": "X minus 50 percent and just like that you can see the mouth is now created and it sits below the nose.",
+      "zh": "X(-50%)，嘴巴就完成了，而且位於鼻子下方。"
+    },
+    {
+      "start": 540.33,
+      "end": 545.04,
+      "en": "Now one thing left to finish the panda drawing which is the ears of the panda.",
+      "zh": "只剩最後一件事，就是熊貓耳朵。"
+    },
+    {
+      "start": 545.19,
+      "end": 551.84,
+      "en": "If you remember they were just two black circles that sit on the top left and top right corners of the panda face.",
+      "zh": "記得它們是兩個黑色圓形，位於臉部左上與右上。"
+    },
+    {
+      "start": 552.33,
+      "end": 553.82,
+      "en": "So let's create them.",
+      "zh": "現在製作。"
+    },
+    {
+      "start": 553.89,
+      "end": 568.68,
+      "en": "I will target the div with the class of ear left and I will add position absolute width 130 pixels",
+      "zh": "選取 ear-left，加入 position: absolute、width: 130px，"
+    },
+    {
+      "start": 572.83,
+      "end": 584.48,
+      "en": "130 pixels as well background color black so here you can see we have a big black square sitting on",
+      "zh": "height 也是 130px，背景黑色；現在有個大黑色正方形，位於"
+    },
+    {
+      "start": 584.48,
+      "end": 587.22,
+      "en": "the top left corner of the panda face.",
+      "zh": "熊貓臉左上角。"
+    },
+    {
+      "start": 587.51,
+      "end": 598.39,
+      "en": "So let's keep working on it I will go back here and add border radius 50 percent then to position it",
+      "zh": "繼續處理，回去加上 border-radius: 50%，再為了定位，"
+    },
+    {
+      "start": 598.43,
+      "end": 607.59,
+      "en": "I will add top minus 30 pixels and left minus 35 pixels",
+      "zh": "加入 top: -30px、left: -35px。"
+    },
+    {
+      "start": 610.85,
+      "end": 620.89,
+      "en": "and finally in order to make it appear underneath the face we will add z index minus one and just like",
+      "zh": "最後加入 z-index: -1，讓它出現在臉部下方，就"
+    },
+    {
+      "start": 620.89,
+      "end": 629.59,
+      "en": "that you can see the left ear is now a circle and its position properly and it appears tucked underneath the face just the way we want.",
+      "zh": "可以看到左耳成為圓形、位置正確，而且依預期藏在臉部後方。"
+    },
+    {
+      "start": 629.59,
+      "end": 638.49,
+      "en": "Now let's create the right ear I will copy this code paste it again and change your left to your right",
+      "zh": "接著做右耳，複製這段再貼上，將 ear-left 改為 ear-right，"
+    },
+    {
+      "start": 638.64,
+      "end": 648.17,
+      "en": "to target the right ear then inside it I will just change left to right and just like that you can see",
+      "zh": "選取右耳，裡面只要將 left 改為 right，就能看到"
+    },
+    {
+      "start": 648.17,
+      "end": 651.44,
+      "en": "the right ear is now created as well and that's it.",
+      "zh": "右耳也做好了，就完成了。"
+    },
+    {
+      "start": 651.44,
+      "end": 659.99,
+      "en": "Guys we have finished our angry face panda Joy I hope you enjoy creating this drawing as much as I did and I will see you in the next lesson.",
+      "zh": "各位，生氣熊貓圖案完成了，希望你和我一樣享受製作過程，我們下一堂見。"
+    }
+  ]
+}

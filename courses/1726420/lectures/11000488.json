@@ -1,0 +1,235 @@
+{
+  "courseId": "1726420",
+  "lectureId": "11000488",
+  "title": "Refactoring the Course Component for Using the Store",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5020f27afc148e4f06f41cdb67e73fe18af74fe85a17074ff99bf4e85ba46385",
+  "cues": [
+    {
+      "start": 3.68,
+      "end": 6.1,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.11,
+      "end": 11.63,
+      "en": "In this lesson, we are going to refactor the course component in order to use the store solution.",
+      "zh": "這堂課要重構 Course 元件，改用 Store 解決方案。"
+    },
+    {
+      "start": 11.63,
+      "end": 19.88,
+      "en": "And we are also going to present a couple of extra rxjs operators that are usually useful in the context of store solutions.",
+      "zh": "也會介紹幾個在 Store 情境下通常很有用的其他 RxJS 運算子。"
+    },
+    {
+      "start": 19.88,
+      "end": 27.41,
+      "en": "So first, let's refactor here our course component to fetch the course data directly from the store.",
+      "zh": "首先，重構 Course 元件，直接從 Store 取得課程資料。"
+    },
+    {
+      "start": 27.41,
+      "end": 36.95,
+      "en": "Instead of making this extra Http request, we are going to start by injecting here the store in the constructor with the store.",
+      "zh": "不再額外發出這個 HTTP 請求，先在建構函式注入 Store。"
+    },
+    {
+      "start": 36.95,
+      "end": 43.49,
+      "en": "We are going to search for the course using a new selector method that we are about to write.",
+      "zh": "接著透過即將撰寫的新選取方法，搜尋課程。"
+    },
+    {
+      "start": 43.49,
+      "end": 54.47,
+      "en": "We are going to call to this new selector method, select course by ID and we are going to pass it the course identifier that we have defined here.",
+      "zh": "新方法稱為 selectCourseById，傳入這裡定義的課程識別碼。"
+    },
+    {
+      "start": 54.5,
+      "end": 57.17,
+      "en": "Let's then define this new selector.",
+      "zh": "來定義這個新選取方法。"
+    },
+    {
+      "start": 57.17,
+      "end": 61.77,
+      "en": "We are going to add it here just below the other selector methods.",
+      "zh": "把它加在其他選取方法下方。"
+    },
+    {
+      "start": 61.8,
+      "end": 69.96000000000001,
+      "en": "We're going to add here the argument course ID of type number and we're going to add here a filtering operation.",
+      "zh": "加入 number 型別的 courseId 引數，並加入篩選操作。"
+    },
+    {
+      "start": 69.96000000000001,
+      "end": 74.4,
+      "en": "This is going to be very similar to the filtering that we have done here.",
+      "zh": "這與先前做的篩選非常相似。"
+    },
+    {
+      "start": 74.4,
+      "end": 76.86,
+      "en": "So we are going to copy this logic.",
+      "zh": "因此，複製這段邏輯。"
+    },
+    {
+      "start": 76.86,
+      "end": 80.4,
+      "en": "We are going to paste it here and we are going to modify it.",
+      "zh": "貼在這裡，再修改。"
+    },
+    {
+      "start": 80.4,
+      "end": 85.23,
+      "en": "So first, we don't really want to search here by the course category.",
+      "zh": "首先，這次不是依課程分類搜尋。"
+    },
+    {
+      "start": 85.23,
+      "end": 89.64,
+      "en": "Instead, we want to search for the course with a given course ID.",
+      "zh": "而是搜尋具有指定 courseId 的課程。"
+    },
+    {
+      "start": 89.97,
+      "end": 97.8,
+      "en": "The next thing that we want to change is we don't want to use here the filter operator, because this is going to get us back an array.",
+      "zh": "接著，不想使用這裡的 filter，因為它會傳回陣列。"
+    },
+    {
+      "start": 97.8,
+      "end": 106.14,
+      "en": "Instead, we want to use the array find method because that is going to give us back any unique course value.",
+      "zh": "改用陣列的 find 方法，因為它會傳回單一課程值。"
+    },
+    {
+      "start": 106.14,
+      "end": 109.05,
+      "en": "And with this we have finished implementing our selector.",
+      "zh": "這樣就完成了選取方法。"
+    },
+    {
+      "start": 109.05,
+      "end": 114.47999999999999,
+      "en": "Let's now switch here to the course component and fix here a small compilation problem.",
+      "zh": "切回 Course 元件，修正一個小編譯問題。"
+    },
+    {
+      "start": 114.47999999999999,
+      "end": 118.65,
+      "en": "So the course ID is of type number and not a string.",
+      "zh": "courseId 是 number 型別，而不是 string。"
+    },
+    {
+      "start": 118.65,
+      "end": 122.91,
+      "en": "And with this we have finished the refactoring here of our course component.",
+      "zh": "至此，Course 元件的重構完成。"
+    },
+    {
+      "start": 122.91,
+      "end": 131.16,
+      "en": "We are now getting the course information from the in-memory store, but we are still fetching the search data from the backend, which makes sense.",
+      "zh": "現在從記憶體 Store 取得課程資訊，但仍向後端取得搜尋資料，這很合理。"
+    },
+    {
+      "start": 131.16,
+      "end": 140.79,
+      "en": "We want the search to contain the most up to date values possible while the course we already know that it's data that it's not likely to change very often.",
+      "zh": "我們希望搜尋包含盡可能最新的值，而課程資料已知不太可能經常變動。"
+    },
+    {
+      "start": 140.79,
+      "end": 143.37,
+      "en": "So we want to keep it in memory on the client side.",
+      "zh": "因此，希望把課程保留在用戶端記憶體。"
+    },
+    {
+      "start": 143.37,
+      "end": 147.15,
+      "en": "Let's then try out this new version of the course component.",
+      "zh": "接著測試新版 Course 元件。"
+    },
+    {
+      "start": 147.15,
+      "end": 152.1,
+      "en": "We are going to refresh the application and we're going to navigate here to the course screen.",
+      "zh": "重新整理應用程式，進入課程畫面。"
+    },
+    {
+      "start": 152.1,
+      "end": 159.6,
+      "en": "So as you can see, our course data and our thumbnail is being displayed here correctly as expected.",
+      "zh": "如你所見，課程資料與縮圖都如預期正確顯示。"
+    },
+    {
+      "start": 159.6,
+      "end": 170.7,
+      "en": "What we're going to do next is we are going to present a couple of extra rxjs operators that are useful in handling observables that are derived from stores.",
+      "zh": "接下來，要介紹幾個其他 RxJS 運算子，協助處理從 Store 衍生的 Observable。"
+    },
+    {
+      "start": 170.7,
+      "end": 176.57,
+      "en": "So what is particular about this observable here course derived from the store?",
+      "zh": "這個從 Store 衍生的 course Observable，有什麼特別？"
+    },
+    {
+      "start": 176.57999999999998,
+      "end": 186.39,
+      "en": "It's that this observable, unlike all the observables that we have been using so far, this observable here does not complete.",
+      "zh": "與先前一直使用的 Observable 不同，它不會完成。"
+    },
+    {
+      "start": 186.39,
+      "end": 196.5,
+      "en": "And this is because our store service observable here this course is array where all the data is getting derived from using these selector methods.",
+      "zh": "這是因為 Store 服務中的課程陣列 Observable，也就是所有資料透過選取方法衍生的來源，"
+    },
+    {
+      "start": 196.5,
+      "end": 199.62,
+      "en": "These observable here never completes.",
+      "zh": "永遠不會完成。"
+    },
+    {
+      "start": 199.62,
+      "end": 204.99,
+      "en": "So we are doing here multiple backend requests, for example, while saving a course.",
+      "zh": "例如，我們儲存課程時，會發出多個後端請求。"
+    },
+    {
+      "start": 204.99,
+      "end": 214.82999999999998,
+      "en": "But if these requests fail, then it's the observable that is returned here to the color of save course that is going to error out.",
+      "zh": "如果這些請求失敗，以錯誤結束的是傳回給 saveCourse 呼叫者的 Observable。"
+    },
+    {
+      "start": 214.82999999999998,
+      "end": 220.23,
+      "en": "But the observable of our service itself, the course is observable.",
+      "zh": "服務本身的 Observable，也就是 courses Observable，"
+    },
+    {
+      "start": 220.23,
+      "end": 222.57,
+      "en": "That will not error out.",
+      "zh": "則不會以錯誤結束。"
+    },
+    {
+      "start": 222.57,
+      "end": 230.52,
+      "en": "Let's then introduce a couple of new rxjs operators that are going to help us to handle this particular type of observable.",
+      "zh": "接著介紹幾個新的 RxJS 運算子，協助處理這種特定類型的 Observable。"
+    }
+  ]
+}

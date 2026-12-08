@@ -1,0 +1,475 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10787498",
+  "title": "What are RxJs Operators? Learn the Map Operator",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d1413e861a813834783ea45d54a62a57f44b8dea9032f07b262c7caf382c9ab1",
+  "cues": [
+    {
+      "start": 3.61,
+      "end": 5.7,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.71,
+      "end": 9.64,
+      "en": "In this lesson, we are going to introduce our first Rxjs operator.",
+      "zh": "這堂課要介紹第一個 RxJS 運算子。"
+    },
+    {
+      "start": 9.64,
+      "end": 11.65,
+      "en": "It's going to be the map operator.",
+      "zh": "也就是 map 運算子。"
+    },
+    {
+      "start": 11.65,
+      "end": 13.81,
+      "en": "Let's see what we're going to do with this.",
+      "zh": "看看我們要用它做什麼。"
+    },
+    {
+      "start": 13.84,
+      "end": 21.22,
+      "en": "We are going to be calling here again the same slash API slash courses URL, and we are going to retrieve",
+      "zh": "我們會再次呼叫相同的 /api/courses 網址，取得"
+    },
+    {
+      "start": 21.22,
+      "end": 27.01,
+      "en": "this data and we are going to transform this data into a list of courses.",
+      "zh": "這些資料，並把它們轉成課程清單。"
+    },
+    {
+      "start": 27.01,
+      "end": 33.37,
+      "en": "What we are going to be doing is we are going to take the Http observable that we have defined here.",
+      "zh": "我們要使用這裡定義好的 HTTP Observable。"
+    },
+    {
+      "start": 33.4,
+      "end": 39.49,
+      "en": "And from this observable we are going to define another observable called courses.",
+      "zh": "從這個 Observable，定義另一個名為 courses 的 Observable。"
+    },
+    {
+      "start": 39.49,
+      "end": 49.21,
+      "en": "This courses observable is going to emit as values arrays of courses instead of the exact payload that came from the server.",
+      "zh": "courses Observable 發出的值會是課程陣列，而不是伺服器傳回的原始資料。"
+    },
+    {
+      "start": 49.21,
+      "end": 52.6,
+      "en": "Let's have a look here at the documentation of the map.",
+      "zh": "我們來看看 map"
+    },
+    {
+      "start": 52.6,
+      "end": 53.38,
+      "en": "Operator.",
+      "zh": "運算子的文件。"
+    },
+    {
+      "start": 53.38,
+      "end": 59.95,
+      "en": "So as you can see, this is the original stream of values that we will be mapping this type of diagram.",
+      "zh": "如你所見，這是要進行映射的原始數值串流。這種圖"
+    },
+    {
+      "start": 59.95,
+      "end": 64.85,
+      "en": "Actually, it's called a marble diagram, and here is the resulting stream.",
+      "zh": "稱為彈珠圖，這裡則是產生的結果串流。"
+    },
+    {
+      "start": 64.85,
+      "end": 70.1,
+      "en": "So we are going to be applying an operator called Map that is going to take a function.",
+      "zh": "我們會套用名為 map 的運算子，它會接受一個函式。"
+    },
+    {
+      "start": 70.1,
+      "end": 75.53,
+      "en": "The output of calling the map operator is going to give us back another observable.",
+      "zh": "呼叫 map 運算子的輸出，會讓我們取得另一個 Observable。"
+    },
+    {
+      "start": 75.53,
+      "end": 80.96000000000001,
+      "en": "So an operator is a way of deriving one observable from another.",
+      "zh": "因此，運算子就是從一個 Observable 衍生另一個 Observable 的方式。"
+    },
+    {
+      "start": 80.99,
+      "end": 87.35,
+      "en": "The way that this mapping function is going to work is we are going to listen for values in the source observable.",
+      "zh": "映射函式的運作方式，是監聽來源 Observable 發出的值。"
+    },
+    {
+      "start": 87.35,
+      "end": 97.22,
+      "en": "We can see here that the source observable is emitting values like one, two, three, etcetera, not necessarily at regular intervals.",
+      "zh": "這裡可以看到來源 Observable 發出 1、2、3 等值，不一定按照固定時間間隔。"
+    },
+    {
+      "start": 97.22,
+      "end": 102.89,
+      "en": "Now from this initial observable, that is going to be our Http observable.",
+      "zh": "從這個起始 Observable，也就是我們的 HTTP Observable，"
+    },
+    {
+      "start": 102.89,
+      "end": 109.37,
+      "en": "We are going to be deriving a second observable and the values of the second observable are going to",
+      "zh": "我們會衍生第二個 Observable。而第二個 Observable 的值，"
+    },
+    {
+      "start": 109.37,
+      "end": 116.15,
+      "en": "be the result of taking the values of the initial observable and applying them a function.",
+      "zh": "就是將起始 Observable 的值套用某個函式後的結果。"
+    },
+    {
+      "start": 116.15,
+      "end": 118.43,
+      "en": "So in this case we are multiplying by ten.",
+      "zh": "這個例子是乘以 10。"
+    },
+    {
+      "start": 118.43,
+      "end": 129.14,
+      "en": "So if we take here the value one, we are going to see that multiplied by ten we have here, ten two will give us 23 will give us 30, etcetera.",
+      "zh": "因此，這裡的值 1 乘以 10 得到 10；2 得到 20；3 得到 30，依此類推。"
+    },
+    {
+      "start": 129.14,
+      "end": 137.45,
+      "en": "So all values of the output observable are the result of applying this function to the values of the input observable.",
+      "zh": "所以輸出 Observable 的所有值，都是將這個函式套用到輸入 Observable 的值所得的結果。"
+    },
+    {
+      "start": 137.45,
+      "end": 145.07,
+      "en": "The result of the output observable is going to be a sequence of values which is ten, 20, 30, etcetera.",
+      "zh": "輸出 Observable 的結果會是 10、20、30 等數值序列。"
+    },
+    {
+      "start": 145.07,
+      "end": 146.72,
+      "en": "So let's see how this works.",
+      "zh": "我們來看看實際做法。"
+    },
+    {
+      "start": 146.72,
+      "end": 153.05,
+      "en": "We are going to go back here to our application and before going any further, we are going to extract",
+      "zh": "回到應用程式。繼續之前，先把"
+    },
+    {
+      "start": 153.05,
+      "end": 160.64,
+      "en": "here this code into a separate function because we will be creating multiple observables here throughout our course.",
+      "zh": "這段程式碼抽成獨立函式，因為整門課會建立多個 Observable。"
+    },
+    {
+      "start": 160.64,
+      "end": 168.41,
+      "en": "So let's create here a function, create Http observable that is going to take here as input parameter, a URL.",
+      "zh": "我們建立 createHttpObservable 函式，以網址作為輸入參數。"
+    },
+    {
+      "start": 168.44,
+      "end": 173.63,
+      "en": "This function is going to return here, this observable that we have created here.",
+      "zh": "這個函式會傳回剛才建立的 Observable。"
+    },
+    {
+      "start": 173.63,
+      "end": 181.85,
+      "en": "So let's take here this definition of the observable and let's return it here as the output of this function.",
+      "zh": "把這個 Observable 的定義放進來，作為函式的輸出傳回。"
+    },
+    {
+      "start": 181.85,
+      "end": 189.86,
+      "en": "So it's a function that takes a URL, creates using the fetch API, an Http observable and returns it.",
+      "zh": "因此，這個函式接受網址，使用 fetch API 建立 HTTP Observable，然後傳回它。"
+    },
+    {
+      "start": 189.86,
+      "end": 194.93,
+      "en": "This function follows the observable contract as we have described before.",
+      "zh": "這個函式會遵守先前說明的 Observable 契約。"
+    },
+    {
+      "start": 194.93,
+      "end": 204.92000000000002,
+      "en": "So now we are going to take this function and we are going to apply it here to the following URL slash API slash courses.",
+      "zh": "接著我們呼叫這個函式，傳入 /api/courses 網址。"
+    },
+    {
+      "start": 204.92000000000002,
+      "end": 212.42000000000002,
+      "en": "This way we have extracted here this logic into a function that we can easily reuse later in order to",
+      "zh": "這樣就把邏輯抽成了之後能輕鬆重用的函式。為了"
+    },
+    {
+      "start": 212.42000000000002,
+      "end": 224,
+      "en": "make it simpler to reuse this function, we are going to take it from here, from this component and we are going to copy paste it here to this util file that you already have available.",
+      "zh": "讓它更方便重用，我們會把它從這個元件中取出，複製貼到已經準備好的 util 檔案。"
+    },
+    {
+      "start": 224,
+      "end": 231.92000000000002,
+      "en": "This way we have it here in a separate file where we can reuse it in multiple components of our application.",
+      "zh": "這樣它就在獨立檔案中，可以在應用程式的多個元件中重用。"
+    },
+    {
+      "start": 231.92000000000002,
+      "end": 235.43,
+      "en": "So now we have defined here create Http observable.",
+      "zh": "現在已經定義好 createHttpObservable。"
+    },
+    {
+      "start": 235.43,
+      "end": 240.32,
+      "en": "We simply have to import it here in the about component in order to use it.",
+      "zh": "只要在 About 元件中匯入，就可以使用。"
+    },
+    {
+      "start": 240.32,
+      "end": 244.07,
+      "en": "Let's now take the Http observable and we are going to map it.",
+      "zh": "接著對 HTTP Observable 進行映射。"
+    },
+    {
+      "start": 244.07,
+      "end": 245.9,
+      "en": "So how does this work?",
+      "zh": "要怎麼做呢？"
+    },
+    {
+      "start": 245.9,
+      "end": 252.35,
+      "en": "How are we going to define here a courses observable based on this http observable?",
+      "zh": "如何根據這個 HTTP Observable 定義 courses Observable？"
+    },
+    {
+      "start": 252.35,
+      "end": 260.99,
+      "en": "Whenever we want to derive new observables from existing observables, we need to use one of the rxjs operators.",
+      "zh": "每當想從既有 Observable 衍生新的 Observable，都需要使用 RxJS 運算子。"
+    },
+    {
+      "start": 260.99,
+      "end": 261.8,
+      "en": "For that.",
+      "zh": "為此，"
+    },
+    {
+      "start": 261.8,
+      "end": 265.07,
+      "en": "We are going to be needing the pipe function.",
+      "zh": "我們需要 pipe 函式。"
+    },
+    {
+      "start": 265.1,
+      "end": 272.65999999999997,
+      "en": "The pipe function is what allows us to chain multiple operators in order to produce a new observable.",
+      "zh": "pipe 函式讓我們能串接多個運算子，以產生新的 Observable。"
+    },
+    {
+      "start": 272.65999999999997,
+      "end": 279.56,
+      "en": "So we are going to take the Http observable and we are going to pipe it into the rxjs map.",
+      "zh": "因此，我們會將 HTTP Observable 透過 pipe 傳給 RxJS 的 map"
+    },
+    {
+      "start": 279.56,
+      "end": 291.29,
+      "en": "Operator This operator, like we saw in the documentation is going to take a function here that is going to have as a single argument the values that are getting emitted by the Http observable.",
+      "zh": "運算子。如文件所示，這個運算子接受一個函式，函式唯一的引數就是 HTTP Observable 發出的值。"
+    },
+    {
+      "start": 291.29,
+      "end": 295.28,
+      "en": "So this is the Http response that we are receiving here.",
+      "zh": "也就是這裡收到的 HTTP 回應。"
+    },
+    {
+      "start": 295.28,
+      "end": 300.35,
+      "en": "And the output of this is going to be the values that we want to emit.",
+      "zh": "它的輸出則是我們想發出的值。"
+    },
+    {
+      "start": 300.35,
+      "end": 300.62,
+      "en": "So in.",
+      "zh": "在這個"
+    },
+    {
+      "start": 300.82,
+      "end": 302.74,
+      "en": "Case, the array of courses.",
+      "zh": "例子中，就是課程陣列。"
+    },
+    {
+      "start": 302.74,
+      "end": 312.43,
+      "en": "So in order to transform this into an array of courses, we need to go to the response and we need to start by taking the payload property.",
+      "zh": "要轉成課程陣列，首先必須從 response 取得 payload 屬性。"
+    },
+    {
+      "start": 312.43,
+      "end": 324.13,
+      "en": "So if we switch back here to the larger window where we have here our URL slash API slash courses, we can see that all this data here is under the payload property.",
+      "zh": "切回較大的視窗，查看 /api/courses 網址，就可以看到所有資料都放在 payload 屬性底下。"
+    },
+    {
+      "start": 324.16,
+      "end": 327.13,
+      "en": "So that's the first thing that we have applied here.",
+      "zh": "這就是這裡首先進行的操作。"
+    },
+    {
+      "start": 327.13,
+      "end": 334.9,
+      "en": "We have obtained the value of payload and now we are going to take all the values of the payload object.",
+      "zh": "取得 payload 的值後，再取出 payload 物件的所有值。"
+    },
+    {
+      "start": 334.9,
+      "end": 340.15,
+      "en": "We are going to turn the values into an array and for that we are going to use standard JavaScript.",
+      "zh": "我們要把這些值轉成陣列，為此使用標準 JavaScript。"
+    },
+    {
+      "start": 340.15,
+      "end": 343.9,
+      "en": "We are going to apply here object dot values.",
+      "zh": "這裡套用 Object.values。"
+    },
+    {
+      "start": 343.9,
+      "end": 353.32,
+      "en": "So with this we have created here a new observable called courses that is the result of taking the values",
+      "zh": "這樣就建立了一個名為 courses 的新 Observable，做法是取得"
+    },
+    {
+      "start": 353.32,
+      "end": 359.89,
+      "en": "of this initial observable Http and passing them through this function here.",
+      "zh": "原始 HTTP Observable 的值，再將它們傳入這個函式。"
+    },
+    {
+      "start": 359.89,
+      "end": 364.16,
+      "en": "The output will be an observable that emits arrays of courses.",
+      "zh": "輸出就會是發出課程陣列的 Observable。"
+    },
+    {
+      "start": 364.16,
+      "end": 365.24,
+      "en": "Let's check that.",
+      "zh": "我們來確認。"
+    },
+    {
+      "start": 365.24,
+      "end": 369.53,
+      "en": "Let's subscribe here directly to the courses observable.",
+      "zh": "直接訂閱 courses Observable。"
+    },
+    {
+      "start": 369.53,
+      "end": 372.32,
+      "en": "We are going to print here the courses to the console.",
+      "zh": "將課程資料輸出到主控台。"
+    },
+    {
+      "start": 372.32,
+      "end": 375.8,
+      "en": "Let's now try this out and see if everything is working.",
+      "zh": "現在試試看，確認是否正常運作。"
+    },
+    {
+      "start": 375.8,
+      "end": 380.87,
+      "en": "We are going to reload our application and we're going to open here the console.",
+      "zh": "重新載入應用程式，並開啟主控台。"
+    },
+    {
+      "start": 380.87,
+      "end": 389.54,
+      "en": "So as you can see, just like before, we have here one observable that emitted only one value and then completed, as you can see here.",
+      "zh": "如你所見，和剛才一樣，這個 Observable 只發出一個值，然後就完成。"
+    },
+    {
+      "start": 389.54,
+      "end": 394.07,
+      "en": "But now the value emitted is not an Http response.",
+      "zh": "但現在發出的值不是 HTTP 回應。"
+    },
+    {
+      "start": 394.1,
+      "end": 397.13,
+      "en": "This is now an array of courses.",
+      "zh": "而是課程陣列。"
+    },
+    {
+      "start": 397.13,
+      "end": 402.83,
+      "en": "So as you can see, all the course objects are here inside our array.",
+      "zh": "如你所見，所有課程物件都在陣列裡。"
+    },
+    {
+      "start": 402.86,
+      "end": 410.65999999999997,
+      "en": "As we can see, representing an Http request as an observable is a great way to have all these multiple",
+      "zh": "可以看到，把 HTTP 請求表示成 Observable，是很好的方式，因為能使用各種"
+    },
+    {
+      "start": 410.69,
+      "end": 415.4,
+      "en": "rxjs operators available to combine multiple Http requests.",
+      "zh": "RxJS 運算子來組合多個 HTTP 請求。"
+    },
+    {
+      "start": 415.4,
+      "end": 426.77,
+      "en": "What we're going to do now is we're going to take the courses that we are already fetching from the backend and we are going to apply them here on the screen on the courses homepage.",
+      "zh": "接下來，我們會把已經從後端取得的課程，顯示在課程首頁畫面上。"
+    },
+    {
+      "start": 426.77,
+      "end": 435.95,
+      "en": "From there we are going to present the filter Rxjs operator and we're going to, after that dive deep into all the mapping operators.",
+      "zh": "之後介紹 RxJS 的 filter 運算子，再深入學習所有映射運算子。"
+    },
+    {
+      "start": 435.95,
+      "end": 439.72,
+      "en": "Concatmap Merge map exhaust map, switch map.",
+      "zh": "包括 concatMap、mergeMap、exhaustMap、switchMap，"
+    },
+    {
+      "start": 439.76,
+      "end": 440.87,
+      "en": "ET cetera.",
+      "zh": "等等。"
+    },
+    {
+      "start": 440.87,
+      "end": 444.11,
+      "en": "This is coming right up in the next few lessons.",
+      "zh": "接下來幾堂課就會講解。"
+    }
+  ]
+}

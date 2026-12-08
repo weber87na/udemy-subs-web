@@ -1,0 +1,421 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10785282",
+  "title": "Environment Setup - Get the Lessons Code Up and Running",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "df5e78ef9118697ea0447b3d20c57937815861981532b87582d54b48f287a509",
+  "cues": [
+    {
+      "start": 3.73,
+      "end": 10.81,
+      "en": "Hello everyone, and welcome to the Rxjs In practice course, in this course we are going to understand",
+      "zh": "大家好，歡迎來到 RxJS 實務課程。在這門課中，我們會理解"
+    },
+    {
+      "start": 10.81,
+      "end": 18.31,
+      "en": "the Rxjs observable pattern and we are going to learn a lot of the rxjs operators using practical examples.",
+      "zh": "RxJS 的 Observable 模式，並透過實例學習許多 RxJS 運算子。"
+    },
+    {
+      "start": 18.31,
+      "end": 21.85,
+      "en": "For that, we are going to need a working development environment.",
+      "zh": "為此，我們需要一套可以運作的開發環境。"
+    },
+    {
+      "start": 21.85,
+      "end": 24.96,
+      "en": "So that's what we will be setting up in this lesson.",
+      "zh": "這堂課就來設定這個環境。"
+    },
+    {
+      "start": 24.97,
+      "end": 31.87,
+      "en": "The first thing that we are going to need to install in your local development environment machine is going to be NodeJS.",
+      "zh": "首先，你需要在本機開發電腦上安裝 Node.js。"
+    },
+    {
+      "start": 31.9,
+      "end": 37.06,
+      "en": "Let's head over here to Nodejs.org and get the latest version of Node.",
+      "zh": "我們到 nodejs.org，取得最新版的 Node。"
+    },
+    {
+      "start": 37.06,
+      "end": 47.41,
+      "en": "So I recommend you that you take the latest here, which might have a different version number than the one that you see here Instead of the long term support edition.",
+      "zh": "我建議選這裡的最新版，版本號可能與畫面上不同，而不是長期支援版。"
+    },
+    {
+      "start": 47.44,
+      "end": 51.22,
+      "en": "This one tends to work better for development purposes.",
+      "zh": "就開發用途而言，這個版本通常比較合適。"
+    },
+    {
+      "start": 51.25,
+      "end": 57.07,
+      "en": "It tends to work better with the development tools that we are about to use Now, optionally for this",
+      "zh": "它與即將使用的開發工具通常搭配得更好。此外，這門課還可以選擇"
+    },
+    {
+      "start": 57.07,
+      "end": 63.38,
+      "en": "course, besides Node and NPM that comes with it, you can also install Git in your machine.",
+      "zh": "除了 Node 與隨附的 npm，也在電腦上安裝 Git。"
+    },
+    {
+      "start": 63.38,
+      "end": 73.25,
+      "en": "This is going to make it simple to get the code that we will need in the beginning of each section, but we will also be providing zip files in alternative.",
+      "zh": "這樣能輕鬆取得每個章節開頭所需的程式碼，不過我們也會提供 ZIP 檔供你選用。"
+    },
+    {
+      "start": 73.25,
+      "end": 78.41,
+      "en": "So this is not mandatory, but it's a great thing to have in your development machine.",
+      "zh": "因此 Git 並非必要，但在開發電腦上裝好會很方便。"
+    },
+    {
+      "start": 78.41,
+      "end": 83.63,
+      "en": "Next, we are going to be needing a text editor, an integrated development environment.",
+      "zh": "接著，我們需要文字編輯器，也就是整合開發環境。"
+    },
+    {
+      "start": 83.63,
+      "end": 89.96000000000001,
+      "en": "Throughout this course, we are going to be using the Webstorm ID, which is an excellent JavaScript IDE.",
+      "zh": "這門課會使用 WebStorm IDE，它是很棒的 JavaScript IDE。"
+    },
+    {
+      "start": 90.02,
+      "end": 101.99000000000001,
+      "en": "All the code is going to be filmed using this ID, so you might want to follow along and see some of the features you can get here, a free trial that you can use throughout the course.",
+      "zh": "所有程式碼示範都用這套 IDE 錄製，你可以跟著看看它的功能。這裡可取得免費試用版，在課程中使用。"
+    },
+    {
+      "start": 101.99000000000001,
+      "end": 110.75,
+      "en": "Also, if you prefer a free development environment, you can instead use here Visual Studio Code from Microsoft.",
+      "zh": "如果你偏好免費的開發環境，也可以改用 Microsoft 的 Visual Studio Code。"
+    },
+    {
+      "start": 110.75,
+      "end": 114.83,
+      "en": "This is also an excellent idea for TypeScript.",
+      "zh": "它也是非常適合 TypeScript 的 IDE。"
+    },
+    {
+      "start": 114.83,
+      "end": 121.76,
+      "en": "Once you have these things in place, Node a text editor and eventually Git, we can now head over here",
+      "zh": "準備好 Node、文字編輯器，以及選用的 Git 之後，就可以前往"
+    },
+    {
+      "start": 121.76,
+      "end": 129.29,
+      "en": "to the Angular University GitHub page available at GitHub.com slash Angular Dash University.",
+      "zh": "Angular University 的 GitHub 頁面，網址是 github.com/angular-university。"
+    },
+    {
+      "start": 129.29,
+      "end": 140.15,
+      "en": "So here we have all the courses of the Angular University and we are going to search here for the repository of this particular course, the Rxjs in practice course.",
+      "zh": "這裡有 Angular University 的所有課程，我們來搜尋這門 RxJS 實務課程的儲存庫。"
+    },
+    {
+      "start": 140.15,
+      "end": 148.52,
+      "en": "So if we search here for Rxjs in the search box, we are going to see that we have here several courses at a given moment.",
+      "zh": "在搜尋框輸入 RxJS 後，就會看到當時可用的幾門課。"
+    },
+    {
+      "start": 148.52,
+      "end": 151.94,
+      "en": "You will see here the Rxjs Dash course.",
+      "zh": "你會看到 rxjs-course。"
+    },
+    {
+      "start": 151.94,
+      "end": 154.4,
+      "en": "This is the correct repository.",
+      "zh": "這就是正確的儲存庫。"
+    },
+    {
+      "start": 154.4,
+      "end": 160.61,
+      "en": "If you scroll down, you are going to find here the logo for the Rxjs in practice course.",
+      "zh": "往下捲動，就會看到 RxJS 實務課程的標誌。"
+    },
+    {
+      "start": 160.61,
+      "end": 163.52,
+      "en": "So how can we install here the lessons code?",
+      "zh": "那麼，如何安裝課程程式碼呢？"
+    },
+    {
+      "start": 163.52,
+      "end": 166.61,
+      "en": "The lessons code is available on multiple branches.",
+      "zh": "課程程式碼放在多個分支上。"
+    },
+    {
+      "start": 166.61,
+      "end": 172.91,
+      "en": "If you hit here, the branch drop down, you will see in your case multiple branches here.",
+      "zh": "按一下分支下拉選單，你應該會看到多個分支。"
+    },
+    {
+      "start": 172.91,
+      "end": 180.47,
+      "en": "Right now we only have here the initial branch, but you will see other branches when you head over to the repository.",
+      "zh": "目前畫面只有初始分支，但你進入儲存庫時會看到其他分支。"
+    },
+    {
+      "start": 180.47,
+      "end": 188.48,
+      "en": "This branch here, one dash operators contains the code that we will need in the beginning of the course.",
+      "zh": "這個 1-operators 分支包含課程一開始所需的程式碼。"
+    },
+    {
+      "start": 188.48,
+      "end": 194.15,
+      "en": "So let's then select this branch and we can get the code in two different ways.",
+      "zh": "選取這個分支後，有兩種方式可以取得程式碼。"
+    },
+    {
+      "start": 194.19,
+      "end": 199.37,
+      "en": "Can either here clone or download the repository if you prefer a zip file.",
+      "zh": "可以複製儲存庫，或選擇下載 ZIP 檔。"
+    },
+    {
+      "start": 199.37,
+      "end": 207.14,
+      "en": "If you hit here the download Zip, you are going to get a zip file that contains this branch here that is selected.",
+      "zh": "按下 Download ZIP，就會取得包含目前所選分支內容的 ZIP 檔。"
+    },
+    {
+      "start": 207.14,
+      "end": 208.22,
+      "en": "In particular.",
+      "zh": "也就是這個特定分支。"
+    },
+    {
+      "start": 208.22,
+      "end": 214.73,
+      "en": "If instead you prefer to use Git to clone this branch to your local machine, we can copy here this",
+      "zh": "如果你想改用 Git 將這個分支複製到本機，可以先把這個"
+    },
+    {
+      "start": 214.76,
+      "end": 222.74,
+      "en": "URL on the clipboard and we can clone this whole repository in your development machine one way or the other.",
+      "zh": "網址複製到剪貼簿，再將整個儲存庫複製到開發電腦。不論採用哪種方式，"
+    },
+    {
+      "start": 222.74,
+      "end": 229.37,
+      "en": "We are going to get the code in your development machine and we are going to open it using your IDE of choice.",
+      "zh": "我們都會把程式碼放到開發電腦上，並用你選擇的 IDE 開啟。"
+    },
+    {
+      "start": 229.37,
+      "end": 236,
+      "en": "In this case, we have opened here the Rxjs course folder using the Webstorm ID.",
+      "zh": "這裡我們使用 WebStorm IDE 開啟了 rxjs-course 資料夾。"
+    },
+    {
+      "start": 236.09,
+      "end": 246.44,
+      "en": "If you are cloning your repository using git, you will need to switch to the initial branch of the course and you can do that by running the following command that you see here.",
+      "zh": "如果是用 Git 複製儲存庫，你需要切換到課程的初始分支，可以執行畫面上的命令。"
+    },
+    {
+      "start": 246.47,
+      "end": 250.19,
+      "en": "Git checkout minus B a name for your local branch.",
+      "zh": "也就是 git checkout -b，接著指定本機分支名稱。"
+    },
+    {
+      "start": 250.19,
+      "end": 256.64,
+      "en": "In this case we named it one dash operators and then the remote branch that we want to link it to.",
+      "zh": "這裡命名為 1-operators，然後接上要與它連結的遠端分支。"
+    },
+    {
+      "start": 256.67,
+      "end": 262.4,
+      "en": "If you downloaded your code as a zip file, then there is no need to execute this command.",
+      "zh": "如果你下載的是 ZIP 檔，就不需要執行這個命令。"
+    },
+    {
+      "start": 262.43,
+      "end": 265.07,
+      "en": "You already have the lessons code.",
+      "zh": "你已經有課程程式碼了。"
+    },
+    {
+      "start": 265.1,
+      "end": 272.57,
+      "en": "Once we have the code, we are going to now run here, the installation command NPM install and this",
+      "zh": "取得程式碼後，接著執行安裝命令 npm install，"
+    },
+    {
+      "start": 272.57,
+      "end": 277.22,
+      "en": "is going to install all the dependencies that we will be needing throughout the course.",
+      "zh": "它會安裝整門課所需的所有相依套件。"
+    },
+    {
+      "start": 277.22,
+      "end": 287.57,
+      "en": "This includes Rxjs and it also includes a small development server that we will be needing in order to provide realistic examples.",
+      "zh": "其中包括 RxJS，以及用來提供貼近實際情境範例的小型開發伺服器。"
+    },
+    {
+      "start": 287.57,
+      "end": 293.57,
+      "en": "After a moment the installation is going to be completed and our development playground is ready to be used.",
+      "zh": "稍等片刻，安裝就會完成，開發練習環境也就準備好了。"
+    },
+    {
+      "start": 293.57,
+      "end": 300.62,
+      "en": "We are going to be running here locally a small development server that contains a very simple rest API that is.",
+      "zh": "我們會在本機執行小型開發伺服器，裡面有非常簡單的 REST API，"
+    },
+    {
+      "start": 300.73,
+      "end": 304.57,
+      "en": "To serve as some data concerning courses and lessons.",
+      "zh": "用來提供課程與課堂的資料。"
+    },
+    {
+      "start": 304.57,
+      "end": 308.23,
+      "en": "The data is coming here from this DB data file.",
+      "zh": "資料來自這個 DB 資料檔。"
+    },
+    {
+      "start": 308.23,
+      "end": 312.07,
+      "en": "So as you can see, we have here a map containing courses.",
+      "zh": "如你所見，這裡有一個包含課程的對應表。"
+    },
+    {
+      "start": 312.07,
+      "end": 318.24,
+      "en": "We have here a couple of courses and we also have here a list of lessons for each course.",
+      "zh": "裡面有幾門課程，也有每門課程所包含的課堂清單。"
+    },
+    {
+      "start": 318.25,
+      "end": 329.23,
+      "en": "This is going to be very helpful for us to demonstrate how Rxjs works and it's going to be much closer to what we will be doing in your day to day programming.",
+      "zh": "這有助於示範 RxJS 如何運作，也更接近日常程式開發的情境。"
+    },
+    {
+      "start": 329.23,
+      "end": 335.38,
+      "en": "Let's then start our small rest API server that we will be using to build our examples.",
+      "zh": "接著啟動這個小型 REST API 伺服器，用它來建置範例。"
+    },
+    {
+      "start": 335.38,
+      "end": 343.87,
+      "en": "Now that we have here our rest API server up and running, we will also need a client JavaScript program to query it.",
+      "zh": "現在 REST API 伺服器已開始運作，我們還需要用戶端 JavaScript 程式來查詢它。"
+    },
+    {
+      "start": 343.87,
+      "end": 347.68,
+      "en": "That's where we will be running our Rxjs examples.",
+      "zh": "RxJS 範例將在那裡執行。"
+    },
+    {
+      "start": 347.68,
+      "end": 353.11,
+      "en": "So we will need here a small development server with a simple application.",
+      "zh": "因此，我們需要一個執行簡單應用程式的小型開發伺服器。"
+    },
+    {
+      "start": 353.11,
+      "end": 359.38,
+      "en": "Let's then open a separate terminal window and run our front end server.",
+      "zh": "另開一個終端機視窗，啟動前端伺服器。"
+    },
+    {
+      "start": 359.38,
+      "end": 366.17,
+      "en": "We're going to run the command NPM start and this is going to start a simple development server.",
+      "zh": "執行 npm start，這會啟動一個簡單的開發伺服器。"
+    },
+    {
+      "start": 366.2,
+      "end": 374.66,
+      "en": "This is going to take a moment the first time, but after a while you will have a running server and now we are ready to try our application.",
+      "zh": "第一次需要稍等一下，之後伺服器就會開始執行，接著便能試用應用程式。"
+    },
+    {
+      "start": 374.66,
+      "end": 379.85,
+      "en": "We are going to head over here to localhost 4200.",
+      "zh": "我們前往 localhost:4200。"
+    },
+    {
+      "start": 379.85,
+      "end": 382.79,
+      "en": "So that's the URL that we are accessing here.",
+      "zh": "這就是目前存取的網址。"
+    },
+    {
+      "start": 382.79,
+      "end": 388.79,
+      "en": "And you should see here this initial empty screen where we will be adding our examples.",
+      "zh": "你應該會看到這個初始的空白畫面，之後我們會在這裡加入範例。"
+    },
+    {
+      "start": 388.79,
+      "end": 400.79,
+      "en": "If you want to confirm that the application is indeed up and running, you simply click here the mobile menu and you click the about page and you can confirm that indeed the application is working correctly",
+      "zh": "若要確認應用程式確實已經啟動，只要按一下行動版選單，再點 About 頁面，就能確認應用程式運作正常，"
+    },
+    {
+      "start": 400.79,
+      "end": 405.95,
+      "en": "and we are running the playground of the Rxjs in practice course.",
+      "zh": "而且目前執行的是 RxJS 實務課程的練習環境。"
+    },
+    {
+      "start": 405.95,
+      "end": 410.36,
+      "en": "And with this we have completed the setup of our development environment.",
+      "zh": "至此，開發環境的設定就完成了。"
+    },
+    {
+      "start": 410.36,
+      "end": 414.5,
+      "en": "Everything is ready, so let's now dive deep into the topic.",
+      "zh": "一切都準備好了，現在開始深入主題。"
+    },
+    {
+      "start": 414.5,
+      "end": 420.92,
+      "en": "Let's talk about what is an rxjs observable, let's talk about the observable pattern.",
+      "zh": "我們來談談什麼是 RxJS Observable，以及 Observable 模式。"
+    },
+    {
+      "start": 420.92,
+      "end": 428.45,
+      "en": "Let's demonstrate quickly what an observable looks like and what a stream of values looks like.",
+      "zh": "也會快速示範 Observable 和數值串流的樣貌。"
+    }
+  ]
+}

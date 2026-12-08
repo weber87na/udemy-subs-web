@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:3034356:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "3034356",
+    "slug": "creative-css-drawing-course-make-art-with-css",
+    "title": "Creative CSS Drawing Course : Make Art With CSS",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 41,
+    "articles": 1,
+    "cues": 4483
+  },
+  "lectures": [
+    {
+      "lectureId": "19595244",
+      "title": "course introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19595244.json",
+      "sha256": "ba979bfc46de9980ffd5bdfa8ae585db17bdac2d41c03da2836ea23fff93f760",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "19240270",
+      "title": "diamond",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19240270.json",
+      "sha256": "f45b84841a69320b4ca8bf84273636445b7453c4020e1a4be94a820b01500d7c",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "19240700",
+      "title": "envelope with heart",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19240700.json",
+      "sha256": "09c26d0fdd7fd4512f89a06a2bc4d995eaa02a130840f69975028dbe6a880c46",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "19246930",
+      "title": "pepsi logo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19246930.json",
+      "sha256": "6b8966d85a1ac06f2fde2bc8174bea6472daff89c759c45b47df5997c6887c32",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "19248984",
+      "title": "camera",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19248984.json",
+      "sha256": "159693d6776289f13170fc55d45f073f26f92c4b47587197edf3aa4a45889e19",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "19239992",
+      "title": "coffee mug",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19239992.json",
+      "sha256": "6a33e31f9f9dd0aae0bc866f85d5520c917e5dbe9240e6ba7ef9b35472e296a9",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "19239350",
+      "title": "batman",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19239350.json",
+      "sha256": "b6f9df07cbc162f3884b961ae32ff6c2d859436de776b422489324e78c2c8bfc",
+      "cueCount": 190
+    },
+    {
+      "lectureId": "19239764",
+      "title": "captain america",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19239764.json",
+      "sha256": "1a3e773eddb52aa9638bc72d3afef37f0933e88e9112869fa1d7d7e923cccc0e",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "19241168",
+      "title": "gear",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19241168.json",
+      "sha256": "4827ed106d190f1aa46961782e40afd663346b8639becda0e9cd28bb912c3fc5",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "19244950",
+      "title": "git logo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19244950.json",
+      "sha256": "2bd98549b15e82bc9ef1f214bc88791d3981907385745a18b428ddab1ee3cb38",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "19245056",
+      "title": "google logo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19245056.json",
+      "sha256": "341979535c926938c7c3cc67fd4ed229ec9a15bd378749be5ffb0992cedb6cc0",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "19245306",
+      "title": "instagram logo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19245306.json",
+      "sha256": "3f39e7e3512950fa970e54a530ef649570aa5522dbbf64022534b809ddeb1874",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "19245670",
+      "title": "panda drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19245670.json",
+      "sha256": "caf82500150656c164517a42201475bbcb85bb88af56db6c4deabeeb35f9ec97",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "19247502",
+      "title": "watermelon drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19247502.json",
+      "sha256": "f00b02aa0cb9d5bf0310235812121aa9ace83ff1de6e0b07bc99fd1572cad7db",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "19582292",
+      "title": "adidas logo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19582292.json",
+      "sha256": "19e22fc767cf3d6b757e4b57f4e13cb09e9a81445980b9dcc8689c1176bb11be",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "19591988",
+      "title": "Brackets logo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19591988.json",
+      "sha256": "77ae34566f8615aef44e8b3fac6921bed4a796fde40410c0c04f40bfc7482d36",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "19592546",
+      "title": "donut drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/19592546.json",
+      "sha256": "355f6b9c4f45e5254522906b5a427565d00365a3d58d4e19792a15368f7052f5",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "21214720",
+      "title": "figma logo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/21214720.json",
+      "sha256": "56c289358c998fee567edf4279a7078bf40fba498eea867c0a6bc210d2af4f7b",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "21791910",
+      "title": "react logo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/21791910.json",
+      "sha256": "0635132fcb7fb901293119e037b025c5bb7bd5a7e9496b4ac214137f6dcbc5b7",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "21806384",
+      "title": "LG logo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/21806384.json",
+      "sha256": "e2ce821e326bb63b18a8a0e4b0b318d937c060956b23ed8033f630c4b31f6340",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "42399284",
+      "title": "ice cream drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/42399284.json",
+      "sha256": "ca9e48757c52286944b6f24b422def591ae669a5b6cb23473196635797035629",
+      "cueCount": 155
+    },
+    {
+      "lectureId": "42419694",
+      "title": "pikachu drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/42419694.json",
+      "sha256": "95712d4b87d039b83e0279981100091096a8eae1e5d14a433a06cb12eb1767ff",
+      "cueCount": 169
+    },
+    {
+      "lectureId": "42430302",
+      "title": "koala drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/42430302.json",
+      "sha256": "101a413d8ee0a1bec977433b195a75b8aeccfee51743af988720154e7d726f5d",
+      "cueCount": 151
+    },
+    {
+      "lectureId": "42720404",
+      "title": "owl drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/42720404.json",
+      "sha256": "5702211f24dd5340803f456c5c685b636cca32251107655dc85deed4535c9eef",
+      "cueCount": 288
+    },
+    {
+      "lectureId": "44147532",
+      "title": "bear drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/44147532.json",
+      "sha256": "79ec6c26679f80ba6c2e8e8ff49f442845baa812a46174099969c1b6e7c64c0a",
+      "cueCount": 156
+    },
+    {
+      "lectureId": "44154896",
+      "title": "snowman drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/44154896.json",
+      "sha256": "8e85687db1c4d8e971c2efbe03dc86ea11d0746c5ec2fc0a01f5f3c8dedc5f79",
+      "cueCount": 263
+    },
+    {
+      "lectureId": "44172204",
+      "title": "bomber man drawing",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/44172204.json",
+      "sha256": "9ce80ff909eaab877aac4e18b4c3a89fc8d1c007a55a5cef0428447a84e65876",
+      "cueCount": 345
+    },
+    {
+      "lectureId": "44183870",
+      "title": "vampire part 1",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/44183870.json",
+      "sha256": "e50e488e28d162139fb4595112e53ad125e08d9995dbd18e68ea2f6d1a5dcf54",
+      "cueCount": 258
+    },
+    {
+      "lectureId": "44210886",
+      "title": "vampire part 2",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/44210886.json",
+      "sha256": "5ae1ae97d49f63d3843457effb4a9417ae19320e76ef272507fc29eb07861de8",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "19247630",
+      "title": "beaver part 1",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/19247630.json",
+      "sha256": "c30d16e55e853fd27833d62eaf5e0cb8627ebe2d157592fcd965d3840efc144a",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "19247746",
+      "title": "beaver part 2",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/19247746.json",
+      "sha256": "38aae36d97039547ccfb83e19d46ff8d1cb63e8df78244848f78cc58a6842779",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "19247896",
+      "title": "beaver part 3",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/19247896.json",
+      "sha256": "dbcea55e6d4e40779143f8e34d101b27b531976f5af04931d9c16936c393922c",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "19588646",
+      "title": "beaver part 4",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/19588646.json",
+      "sha256": "370c63db80e7b3cf22d32cf99364a8599ebcea116efdabe9a6cdbc9b6c29426c",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "19248600",
+      "title": "part 1",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/19248600.json",
+      "sha256": "d96867eda56f1fab060a5fe7af3d056aefca830ba458dd612a086962a5d06fba",
+      "cueCount": 158
+    },
+    {
+      "lectureId": "19248662",
+      "title": "part 2",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/19248662.json",
+      "sha256": "52d34ff68840b78817071f342ddc491a58d756209df6591ebda0e272cae2bb5d",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "19248810",
+      "title": "part 3",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/19248810.json",
+      "sha256": "c2a81e9140d04b3268947be50f5f1dd99aed0b597c1d81e4a5104df73a44ea58",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "19591058",
+      "title": "homer drawing part 1",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/19591058.json",
+      "sha256": "506b3788be39ab0744adda57023809d0afa3d35be1fd7cdeefd52ee49e43f1a0",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "19591354",
+      "title": "homer drawing part 2",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/19591354.json",
+      "sha256": "0dd2d8c1fc1865b99929ea9924f257e75c984aed3993675aae709872b47a6140",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "19593696",
+      "title": "homer drawing part 3",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/19593696.json",
+      "sha256": "ab4de8ca5c6303354502de7a2adeab0f51fc36812c935fab069712db53fda97f",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "19591706",
+      "title": "homer drawing part 4",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/19591706.json",
+      "sha256": "7e1b3cdb89d4ae97f3964461393656149325ca971a96e80bb37dd2649ef5090c",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "19591964",
+      "title": "homer drawing part 5",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/19591964.json",
+      "sha256": "db08efac08bc17a9e84e19aba7649148df5684836f5bbb8dc41dfd8e7ec7fca1",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "21825746",
+      "title": "Bonus Lecture",
+      "section": 6,
+      "status": "article"
+    }
+  ]
+}

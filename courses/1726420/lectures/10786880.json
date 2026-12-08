@@ -1,0 +1,379 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10786880",
+  "title": "3 Core RxJs Concepts - Errors, Completion and Subscriptions",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8e32a9c5dc2f6a230036b4d3b2a26d86a262d6ef4d74d575bcff804db9d49aa9",
+  "cues": [
+    {
+      "start": 3.61,
+      "end": 6.04,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.27,
+      "end": 9.91,
+      "en": "The last lesson we have covered the notion of rxjs observable.",
+      "zh": "上一堂課講解了 RxJS Observable 的概念。"
+    },
+    {
+      "start": 9.91,
+      "end": 14.25,
+      "en": "And we have learned that an observable is a blueprint for a stream.",
+      "zh": "我們學到 Observable 是串流的藍圖。"
+    },
+    {
+      "start": 14.26,
+      "end": 19.57,
+      "en": "We can derive concrete instances of streams from an observable by calling.",
+      "zh": "只要對 Observable 呼叫"
+    },
+    {
+      "start": 19.57,
+      "end": 20.98,
+      "en": "Subscribe on it.",
+      "zh": "subscribe，就能建立具體的串流實例。"
+    },
+    {
+      "start": 21.01,
+      "end": 25.63,
+      "en": "Let's now learn what other things can we do using the subscribe method.",
+      "zh": "接著看看 subscribe 方法還能做什麼。"
+    },
+    {
+      "start": 25.63,
+      "end": 30.48,
+      "en": "The Subscribe method has a couple more arguments that we can pass to it.",
+      "zh": "subscribe 方法還可以接受另外幾個引數。"
+    },
+    {
+      "start": 30.49,
+      "end": 39.88,
+      "en": "So as we have seen, the first argument is this value callback that gives us the values that are being emitted by the stream itself.",
+      "zh": "如我們所見，第一個引數是接收值的回呼，會取得串流本身發出的值。"
+    },
+    {
+      "start": 39.88,
+      "end": 45.91,
+      "en": "Now the second argument that we can pass here to the subscribe method is an error handler.",
+      "zh": "第二個可以傳給 subscribe 的引數是錯誤處理函式。"
+    },
+    {
+      "start": 45.91,
+      "end": 49.09,
+      "en": "Some of these streams might go wrong.",
+      "zh": "有些串流可能出錯。"
+    },
+    {
+      "start": 49.09,
+      "end": 56.29,
+      "en": "We might have a stream that represents a series of calls that we are doing to the backend to fetch data periodically.",
+      "zh": "某個串流可能代表一連串定期向後端取得資料的呼叫。"
+    },
+    {
+      "start": 56.29,
+      "end": 64.49,
+      "en": "Let's say an application that displays stock values on the screen that is continuously pulling the backend for new values.",
+      "zh": "例如在畫面上顯示股價的應用程式，持續向後端輪詢新值。"
+    },
+    {
+      "start": 64.49,
+      "end": 68.42,
+      "en": "Let's say once a minute that might trigger an error on the server.",
+      "zh": "假設每分鐘查詢一次，這可能在伺服器端觸發錯誤。"
+    },
+    {
+      "start": 68.42,
+      "end": 75.11,
+      "en": "So the stream might emit one or more values over time, but it might also error out.",
+      "zh": "因此，串流可能隨時間發出一個或多個值，但也可能以錯誤結束。"
+    },
+    {
+      "start": 75.11,
+      "end": 83.21000000000001,
+      "en": "And in that case we might want to do some error handling logic in order to try, for example, to recover from the error.",
+      "zh": "這時我們可能想執行錯誤處理邏輯，例如嘗試從錯誤中復原。"
+    },
+    {
+      "start": 83.24,
+      "end": 90.77,
+      "en": "We will do that here at the level of this callback, which is the error callback for this subscription.",
+      "zh": "可以在這個回呼中處理，它就是這次訂閱的錯誤回呼。"
+    },
+    {
+      "start": 90.77,
+      "end": 98.53999999999999,
+      "en": "Now the stream might error out, but it might also emit its last value and then complete.",
+      "zh": "串流可能以錯誤結束，也可能發出最後一個值後完成。"
+    },
+    {
+      "start": 98.53999999999999,
+      "end": 103.28,
+      "en": "So this is the case where the stream has simply terminated itself.",
+      "zh": "後者就是串流單純自行結束的情況。"
+    },
+    {
+      "start": 103.28,
+      "end": 112.00999999999999,
+      "en": "It will no longer emit any further values, but we want to somehow report that back to the user of the stream.",
+      "zh": "它不會再發出任何值，但我們想以某種方式通知串流的使用者。"
+    },
+    {
+      "start": 112.00999999999999,
+      "end": 118.22,
+      "en": "We want to say that the stream did not error out, but it's completed nevertheless.",
+      "zh": "也就是告知串流並沒有出錯，但已經完成。"
+    },
+    {
+      "start": 118.22,
+      "end": 126.65,
+      "en": "So in order to do that, we can use here this callback here, which is called whenever the stream is completed.",
+      "zh": "為此，可以使用這裡的回呼，串流完成時就會呼叫它。"
+    },
+    {
+      "start": 126.68,
+      "end": 135.02,
+      "en": "So here is where we are going to add any specific logic that deals with the case of when the stream has completed.",
+      "zh": "我們會在這裡加入專門處理串流完成情況的邏輯。"
+    },
+    {
+      "start": 135.02,
+      "end": 142.91,
+      "en": "Notice that if the stream errors out then we can no longer emit values using this observable.",
+      "zh": "注意，如果串流以錯誤結束，就不能再使用這個 Observable 發出值。"
+    },
+    {
+      "start": 142.91,
+      "end": 154.19,
+      "en": "So here we are sure that whenever the stream finishes emitting values and it either errors out or completes, it will never emit further values again.",
+      "zh": "因此，只要串流停止發出值，並以錯誤或完成結束，就可以確定它永遠不會再發出任何值。"
+    },
+    {
+      "start": 154.19,
+      "end": 160.64,
+      "en": "So those are the guarantees that are given to us by the so called observable contract according to the",
+      "zh": "這些保證來自所謂的 Observable 契約。根據"
+    },
+    {
+      "start": 160.64,
+      "end": 171.5,
+      "en": "observable contract, which all of these streams follow, the observable will emit its values and then it's going to either error out or complete.",
+      "zh": "所有這些串流都遵守的 Observable 契約，Observable 會先發出值，之後以錯誤結束或完成。"
+    },
+    {
+      "start": 171.5,
+      "end": 176.3,
+      "en": "So if it errors out, it will not afterward complete.",
+      "zh": "如果以錯誤結束，之後就不會再完成。"
+    },
+    {
+      "start": 176.3,
+      "end": 185.54,
+      "en": "Instead, it will not emit anything Again, completion and error, according to the observable contract, are exclusive.",
+      "zh": "它也不會再發出任何內容。根據 Observable 契約，完成與錯誤是互斥的。"
+    },
+    {
+      "start": 185.54,
+      "end": 188.24,
+      "en": "It's either going to be one or the other.",
+      "zh": "只會是其中一種。"
+    },
+    {
+      "start": 188.27,
+      "end": 197.12,
+      "en": "The observable might also continue to emit output values without any of these two things occurring without erroring out or completing.",
+      "zh": "Observable 也可以持續發出值，既不出錯也不完成。"
+    },
+    {
+      "start": 197.12,
+      "end": 203.51,
+      "en": "That is the case, for example, here of interval that continues to emit new values once per second.",
+      "zh": "例如這裡的 interval，就持續每秒發出新值。"
+    },
+    {
+      "start": 203.51,
+      "end": 204.65,
+      "en": "So this is okay.",
+      "zh": "這是可以的。"
+    },
+    {
+      "start": 204.65,
+      "end": 206.99,
+      "en": "This is according to the observable contract.",
+      "zh": "這符合 Observable 契約。"
+    },
+    {
+      "start": 207.02,
+      "end": 217.1,
+      "en": "What it cannot happen is that the observable continues to emit values after erroring out or completing besides error handling and completion.",
+      "zh": "不允許的情況，是 Observable 在出錯或完成後還繼續發出值。除了錯誤處理與完成，"
+    },
+    {
+      "start": 217.1,
+      "end": 225.17000000000002,
+      "en": "Another important notion in what concerns observables is the notion of subscription and cancellation.",
+      "zh": "另一個與 Observable 有關的重要概念，就是訂閱與取消。"
+    },
+    {
+      "start": 225.17000000000002,
+      "end": 232.22,
+      "en": "So for example, here in interval, like observables that emit a lot of values, over time, we might",
+      "zh": "例如 interval 這類隨時間發出大量值的 Observable，我們可能"
+    },
+    {
+      "start": 232.22,
+      "end": 239.72,
+      "en": "at a given point in time, want to unsubscribe from the observable and no longer handle the values that it might be emitting.",
+      "zh": "在某個時間點想取消訂閱，不再處理它發出的值。"
+    },
+    {
+      "start": 239.72,
+      "end": 249.2,
+      "en": "So for that we need a way of unsubscribing from the stream of values which is given us here by the return value of the subscribe call.",
+      "zh": "因此，我們需要取消訂閱數值串流的方法，而 subscribe 呼叫的傳回值就提供了這個能力。"
+    },
+    {
+      "start": 249.2,
+      "end": 255.47,
+      "en": "So this gives us back here a subscription object that we can use to unsubscribe.",
+      "zh": "它會傳回 Subscription 物件，我們可以用它來取消訂閱。"
+    },
+    {
+      "start": 255.47,
+      "end": 264.47,
+      "en": "Let's then subscribe here to the interval observable and we are going to keep here the result of the subscription.",
+      "zh": "接著訂閱 interval Observable，並保留訂閱的結果。"
+    },
+    {
+      "start": 264.47,
+      "end": 275.24,
+      "en": "We are going to call to this object simply sub that stands for subscription and we are going to use it whenever we want to unsubscribe from this stream of values.",
+      "zh": "我們把物件命名為 sub，也就是 subscription 的縮寫，想取消訂閱這個數值串流時就使用它。"
+    },
+    {
+      "start": 275.24,
+      "end": 281.06,
+      "en": "Let's say that after five seconds we no longer want to receive new values and print them out to the console.",
+      "zh": "假設五秒後，我們不想再接收新值，也不想再輸出到主控台。"
+    },
+    {
+      "start": 281.06,
+      "end": 285.89,
+      "en": "So in that case we would call sub after a given elapsed time.",
+      "zh": "這時就在指定時間經過後，對 sub 進行呼叫。"
+    },
+    {
+      "start": 285.89,
+      "end": 287.57,
+      "en": "So let's do that here.",
+      "zh": "我們來實作。"
+    },
+    {
+      "start": 287.57,
+      "end": 290.27,
+      "en": "Let's use, for example, set timeout.",
+      "zh": "例如使用 setTimeout。"
+    },
+    {
+      "start": 290.3,
+      "end": 297.98,
+      "en": "We are going to say that after five seconds we are going to unsubscribe from the values emitted by this observable.",
+      "zh": "設定五秒後，就取消訂閱這個 Observable 發出的值。"
+    },
+    {
+      "start": 297.98,
+      "end": 300.62,
+      "en": "So we are going to call unsubscribe here.",
+      "zh": "也就是在這裡呼叫 unsubscribe，"
+    },
+    {
+      "start": 300.85,
+      "end": 302.23,
+      "en": "On the object.",
+      "zh": "針對這個物件呼叫。"
+    },
+    {
+      "start": 302.23,
+      "end": 307.29,
+      "en": "And this should prevent any new values from being printed to the console.",
+      "zh": "這應該能阻止任何新值繼續輸出到主控台。"
+    },
+    {
+      "start": 307.3,
+      "end": 308.77,
+      "en": "Let's then try this out.",
+      "zh": "我們來試試看。"
+    },
+    {
+      "start": 308.77,
+      "end": 311.62,
+      "en": "Let's have a look at what we have in the console.",
+      "zh": "看看主控台裡的結果。"
+    },
+    {
+      "start": 311.62,
+      "end": 321.46,
+      "en": "So as we can see, we have here a couple of values that got emitted and that's because we have waited three seconds before starting to emit the first value.",
+      "zh": "如你所見，這裡發出了幾個值，因為在發出第一個值之前，我們先等了三秒。"
+    },
+    {
+      "start": 321.46,
+      "end": 325.84,
+      "en": "And then after five seconds, the unsubscription has kicked in.",
+      "zh": "然後五秒一到，取消訂閱就生效了。"
+    },
+    {
+      "start": 325.84,
+      "end": 332.08,
+      "en": "So as a result, we only really output it to the console two values as expected.",
+      "zh": "因此，最後確實只在主控台輸出了兩個值，符合預期。"
+    },
+    {
+      "start": 332.08,
+      "end": 336.19,
+      "en": "So we now understand a bit more about the behaviour of an observable.",
+      "zh": "現在我們對 Observable 的行為有更多了解了。"
+    },
+    {
+      "start": 336.19,
+      "end": 342.13,
+      "en": "But you might be thinking at this point in this course how to create your own observable.",
+      "zh": "不過學到這裡，你可能會想，該怎麼建立自己的 Observable？"
+    },
+    {
+      "start": 342.13,
+      "end": 347.32,
+      "en": "You might be wondering how does the interval observable work internally?",
+      "zh": "你可能也想知道，interval Observable 的內部是如何運作的？"
+    },
+    {
+      "start": 347.32,
+      "end": 350.26,
+      "en": "So that's what we're going to find out in the next lesson.",
+      "zh": "下一堂課就來找出答案。"
+    },
+    {
+      "start": 350.26,
+      "end": 354.04,
+      "en": "We're going to be building our own observable from scratch.",
+      "zh": "我們會從零開始建立自己的 Observable。"
+    },
+    {
+      "start": 354.04,
+      "end": 357.13,
+      "en": "We're going to be building an Http observable.",
+      "zh": "我們要建立一個 HTTP Observable。"
+    },
+    {
+      "start": 357.13,
+      "end": 360.22,
+      "en": "This is coming right up in the next lesson.",
+      "zh": "下一堂課馬上開始。"
+    }
+  ]
+}

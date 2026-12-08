@@ -1,0 +1,235 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322536",
+  "title": "Module Introduction",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b05a2b94f3f8a826ce9f829b91d4672c11a42ee34f0d32ba5b015d6ed543a083",
+  "cues": [
+    {
+      "start": 1.53,
+      "end": 8.29,
+      "en": "So far, we have seen how the Observables work and how can we easily create them using various sources.",
+      "zh": "目前已看過 Observable 如何運作，以及如何用各種來源輕鬆建立。"
+    },
+    {
+      "start": 8.97,
+      "end": 19.77,
+      "en": "Now it's the time to learn about the Pipeable Operators. In this chapter we'll learn about what are they for and what can we accomplish by using them.",
+      "zh": "現在來學可串接運算子。本章會介紹它們的用途，以及能做到什麼。"
+    },
+    {
+      "start": 20.25,
+      "end": 26.04,
+      "en": "In short, they are one of the most powerful features of RxJS as they allow us to transform the",
+      "zh": "簡單說，它們是 RxJS 最強大的功能之一，能以無數種方式轉換"
+    },
+    {
+      "start": 26.04,
+      "end": 32.94,
+      "en": "notifications emitted by an Observable in countless ways. We can filter and map the emitted values,",
+      "zh": "Observable 發出的通知。可以篩選、映射值，"
+    },
+    {
+      "start": 33.18,
+      "end": 40.43,
+      "en": "provide a fallback for error scenario, or even start new Inner Subscriptions to some other Observables.",
+      "zh": "為錯誤情境提供備援，甚至對其他 Observable 建立新的內部訂閱。"
+    },
+    {
+      "start": 41.01,
+      "end": 51.07,
+      "en": "In other words, the Pipeable Operators enable us to write complex asynchronous logic with just a few lines of code, making it easy to read and work with.",
+      "zh": "換句話說，可串接運算子讓我們只用幾行，就能撰寫容易閱讀與使用的複雜非同步邏輯。"
+    },
+    {
+      "start": 51.72,
+      "end": 57.53,
+      "en": "We'll also have a look at how the Pipeable Operators work and how can we apply them to our code.",
+      "zh": "也會看看它們如何運作，以及如何套用到程式。"
+    },
+    {
+      "start": 58.29,
+      "end": 60.99,
+      "en": "Let's now see what operators will we cover here.",
+      "zh": "先看看將介紹哪些運算子。"
+    },
+    {
+      "start": 64.32,
+      "end": 67.36,
+      "en": "First, we'll cover the 'filter' operator.",
+      "zh": "首先是 filter。"
+    },
+    {
+      "start": 67.71,
+      "end": 74.6,
+      "en": "It is similar to the 'filter' operator in JavaScript arrays. The general idea is the same,",
+      "zh": "與 JavaScript 陣列的 filter 相似，基本概念相同，"
+    },
+    {
+      "start": 74.85,
+      "end": 83.92,
+      "en": "however, instead of filtering the items in an array, the 'filter' Pipeable Operator filters the emitted values and passes them through or not.",
+      "zh": "但不是篩選陣列項目，而是篩選發出的值，決定是否放行。"
+    },
+    {
+      "start": 84.69,
+      "end": 87.01,
+      "en": "Next will be the 'map' operator.",
+      "zh": "接著是 map。"
+    },
+    {
+      "start": 87.53999999999999,
+      "end": 92.61,
+      "en": "Once again, it's a stream world counterpart of the 'map' known from JavaScript arrays.",
+      "zh": "同樣是熟悉的 JavaScript 陣列 map，在串流世界的對應版本。"
+    },
+    {
+      "start": 93.15,
+      "end": 98.28,
+      "en": "This operator takes the emitted value and can transform it into some other value.",
+      "zh": "它取得發出的值，再轉換成另一個值。"
+    },
+    {
+      "start": 98.7,
+      "end": 105.09,
+      "en": "Very useful to extract some single property nested inside of a more complex object.",
+      "zh": "很適合取出複雜物件中巢狀的單一屬性。"
+    },
+    {
+      "start": 106.03,
+      "end": 113.92,
+      "en": "Then we'll see the 'tap' operator. It allows us to cause side effects without changing the notifications.",
+      "zh": "接著介紹 tap，讓我們在不更改通知的情況下產生副作用。"
+    },
+    {
+      "start": 114.22,
+      "end": 118.35,
+      "en": "Among other things, it is useful for debugging and learning purposes.",
+      "zh": "其中一種用途，是偵錯與學習。"
+    },
+    {
+      "start": 118.99000000000001,
+      "end": 129.61,
+      "en": "For example, we can console log the emitted values at any stage of the pipeline of operators if we use multiple operators stacked, which we'll talk about in a second.",
+      "zh": "例如，堆疊多個運算子時，可以在管線任何階段記錄值，稍後會說明。"
+    },
+    {
+      "start": 130.75,
+      "end": 137.98,
+      "en": "The 'debounceTime' is useful if the source Observable emits a lot of values and then settles down.",
+      "zh": "來源發出大量值、接著穩定下來時，debounceTime 很實用。"
+    },
+    {
+      "start": 138.64,
+      "end": 141.41,
+      "en": "This is often used with the input from the user.",
+      "zh": "常搭配使用者輸入。"
+    },
+    {
+      "start": 142.09,
+      "end": 153.12,
+      "en": "An example can be a scenario in which the user types in some value into an input field and the recalculations triggered by each keystroke take some time, are slow.",
+      "zh": "例如，使用者輸入欄位，每次按鍵觸發的重新計算很慢，需要時間。"
+    },
+    {
+      "start": 153.73,
+      "end": 161.56,
+      "en": "By using this operator, we can debounce the events coming from this input and let the user type in the value without slowdown.",
+      "zh": "透過這個運算子，可以對輸入事件防抖，讓使用者輸入時不被拖慢。"
+    },
+    {
+      "start": 161.99,
+      "end": 168.04,
+      "en": "Then, after the user stops typing, the recalculation code would be triggered only once.",
+      "zh": "停止輸入後，只觸發一次重新計算。"
+    },
+    {
+      "start": 168.97,
+      "end": 179.34,
+      "en": "The Pipeable Operators can also use a completely new Observable as its output. An example of such operator is the 'catchError' operator.",
+      "zh": "可串接運算子也可以用全新 Observable 作為輸出，例如 catchError。"
+    },
+    {
+      "start": 179.8,
+      "end": 186.49,
+      "en": "When an error notification is emitted by the source Observable, this operator will not pass this",
+      "zh": "來源發出 error 時，它不會把"
+    },
+    {
+      "start": 186.49,
+      "end": 192.13,
+      "en": "error through, but instead it will use the provided fallback Observable as the new source.",
+      "zh": "錯誤直接傳出，而會用提供的備援 Observable 作為新來源。"
+    },
+    {
+      "start": 193.33,
+      "end": 200.23,
+      "en": "The last operator or actually a group of similar operators we'll cover in this section are so-called",
+      "zh": "最後一個，其實是一組類似運算子，稱為"
+    },
+    {
+      "start": 200.23,
+      "end": 208.02,
+      "en": "Flattening Operators, which we've got a few of in RxJS, such as 'concatMap', 'switchMap', 'mergeMap' and 'exhaustMap'.",
+      "zh": "展平運算子。RxJS 有 concatMap、switchMap、mergeMap 與 exhaustMap 等。"
+    },
+    {
+      "start": 208.66,
+      "end": 211.03,
+      "en": "The general idea behind them is the same.",
+      "zh": "它們基本概念相同，"
+    },
+    {
+      "start": 211.39,
+      "end": 222.11,
+      "en": "They take the incoming emitted value and map it into another Observable. And the 'concatMap' variant is the safest choice if you're not sure which one to choose.",
+      "zh": "取得輸入值，映射成另一個 Observable。講師建議，不確定選哪個時，concatMap 是最保守的選擇。"
+    },
+    {
+      "start": 222.28,
+      "end": 224.89,
+      "en": "However, for the most part, they work the same.",
+      "zh": "不過大致上的工作方式相同。"
+    },
+    {
+      "start": 224.89,
+      "end": 230.41,
+      "en": "And we'll also talk about 'switchMap' and 'mergeMap' and compare the differences between all of them.",
+      "zh": "也會談 switchMap 與 mergeMap，並比較它們的差異。"
+    },
+    {
+      "start": 231.55,
+      "end": 236.92000000000002,
+      "en": "The operators mentioned here are just a small part of what's available in RxJS.",
+      "zh": "這裡提到的只是 RxJS 運算子的一小部分。"
+    },
+    {
+      "start": 237.04,
+      "end": 242.92,
+      "en": "I've chosen these as they make a great starting set and show how different the operators can be.",
+      "zh": "選擇它們，是因為適合入門，也能展示運算子行為多麼不同。"
+    },
+    {
+      "start": 243.43,
+      "end": 254.86,
+      "en": "Some change the emitted value, some pass it further or not, others work in the time domain and others react to the error notifications or even start new Inner Subscriptions.",
+      "zh": "有些改變值，有些決定是否傳遞，有些處理時間，有些回應 error，甚至建立新的內部訂閱。"
+    },
+    {
+      "start": 255.4,
+      "end": 263.5,
+      "en": "I'll explain how each operator works by using the diagrams and by trying it in action in the coding sections. Before we try them,",
+      "zh": "我會用圖與實作，說明每個運算子。嘗試之前，"
+    },
+    {
+      "start": 263.74,
+      "end": 269.52,
+      "en": "let's have a look at where can we put those Pipeable Operators and how they stack up together.",
+      "zh": "先看看可串接運算子放在哪裡，以及如何堆疊。"
+    }
+  ]
+}

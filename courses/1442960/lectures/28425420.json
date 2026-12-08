@@ -1,0 +1,517 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28425420",
+  "title": "How to Add Angular Material to Your Project",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6ea39cb96e19c77bde9ab3fc5bfb52ae3aa62d7cb30374007345f7715930a48d",
+  "cues": [
+    {
+      "start": 3.87,
+      "end": 5.97,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.18,
+      "end": 13.47,
+      "en": "In these new lessons, we're going to talk about what do we need to do to add angular material to an existing angular application?",
+      "zh": "這一堂談如何把 Angular Material 加入現有 Angular 應用程式。"
+    },
+    {
+      "start": 13.56,
+      "end": 16.02,
+      "en": "Let's just give a quick hello world example.",
+      "zh": "先做簡單的 Hello World。"
+    },
+    {
+      "start": 16.23,
+      "end": 27.06,
+      "en": "Let's take one of the simplest components, for example, the material sliver and let's displayed on the screen, proving that the angular material library is correctly installed.",
+      "zh": "選最簡單的元件之一，例如 Material Slider，顯示在畫面，確認函式庫安裝正確。"
+    },
+    {
+      "start": 27.36,
+      "end": 30.18,
+      "en": "So this is the component that we are trying to install.",
+      "zh": "這就是要使用的元件。"
+    },
+    {
+      "start": 30.18,
+      "end": 35.16,
+      "en": "As we can see, this is a slide that we can drag here the value of the slide with a mouse.",
+      "zh": "可以看到是一個滑桿，滑鼠能拖動它的值。"
+    },
+    {
+      "start": 35.37,
+      "end": 43.98,
+      "en": "By the way, the examples of the angular material library arrival here on the Exemples tab, you have here many different examples.",
+      "zh": "順帶一提，Material 函式庫的即時範例在 Examples 分頁，有許多不同範例。"
+    },
+    {
+      "start": 44.16,
+      "end": 50.7,
+      "en": "And if you need the goals associated to these life examples, you can click here on the view called Icon.",
+      "zh": "如果需要範例的程式，可以點 View code 圖示。"
+    },
+    {
+      "start": 50.7,
+      "end": 55.32,
+      "en": "And you have here all the HTML TypeScript and even the CIUSSS code.",
+      "zh": "這裡有 HTML、TypeScript，甚至 CSS。"
+    },
+    {
+      "start": 55.59,
+      "end": 60.27,
+      "en": "Now let's see what we need to do to achieve angular material to our application.",
+      "zh": "看看如何加入 Angular Material。"
+    },
+    {
+      "start": 60.42,
+      "end": 66.87,
+      "en": "First of all, in the concrete case of this simple project, angular material is already correctly installed.",
+      "zh": "首先，這個範例專案已經正確安裝。"
+    },
+    {
+      "start": 67.11,
+      "end": 71.46000000000001,
+      "en": "But how would you add angular material to a project that doesn't have it yet?",
+      "zh": "但如果專案還沒有呢？"
+    },
+    {
+      "start": 71.67,
+      "end": 74.03999999999999,
+      "en": "It's very simple using the angular clay.",
+      "zh": "透過 Angular CLI 很簡單。"
+    },
+    {
+      "start": 74.34,
+      "end": 83.76,
+      "en": "So going to the root of your folder, so where you have your package that JS and your angular JS and file, you can run the following command.",
+      "zh": "到專案根目錄，也就是 package.json 與 angular.json 所在位置，執行以下命令。"
+    },
+    {
+      "start": 83.78999999999999,
+      "end": 86.37,
+      "en": "You don't need to run it for this particular project.",
+      "zh": "這個專案不用執行。"
+    },
+    {
+      "start": 86.49,
+      "end": 94.28999999999999,
+      "en": "But if your project did not have yet angular material, you run the command and ad at angular slash material.",
+      "zh": "如果還沒 Angular Material，執行 ng add @angular/material。"
+    },
+    {
+      "start": 94.47,
+      "end": 96.77000000000001,
+      "en": "Again, you don't need to run this command.",
+      "zh": "再次提醒，不必執行。"
+    },
+    {
+      "start": 96.78,
+      "end": 101.34,
+      "en": "In the case of the one that start branch of this simple application.",
+      "zh": "這個範例的 1-start 分支，"
+    },
+    {
+      "start": 101.49000000000001,
+      "end": 102.96000000000001,
+      "en": "Everything is already installed.",
+      "zh": "全部已經安裝。"
+    },
+    {
+      "start": 103.22999999999999,
+      "end": 108.39,
+      "en": "But if you would want to add angular material to your application, this is how you would do it.",
+      "zh": "但如果想加入其他專案，做法就是這樣。"
+    },
+    {
+      "start": 108.75,
+      "end": 116.28,
+      "en": "This command is going to do all the modifications necessary in your angular project in order to enable angular material.",
+      "zh": "這個命令會替 Angular 專案做所有必要修改，啟用 Angular Material。"
+    },
+    {
+      "start": 116.46000000000001,
+      "end": 119.22,
+      "en": "It's going to install all the necessary dependencies.",
+      "zh": "安裝需要的依賴。"
+    },
+    {
+      "start": 119.43,
+      "end": 123.87,
+      "en": "Let's talk about some of the things that this command is going to do to your project.",
+      "zh": "看看它會做哪些事。"
+    },
+    {
+      "start": 124.02,
+      "end": 131.22,
+      "en": "So one of the things that the command will do is to install the angular material dependencies in your package that js it.",
+      "zh": "其中之一是在 package.json 加入 Material 依賴。"
+    },
+    {
+      "start": 131.38,
+      "end": 135.57,
+      "en": "Another thing that the command will do is to install an angular material theme.",
+      "zh": "另一件是安裝主題。"
+    },
+    {
+      "start": 135.58,
+      "end": 142.02,
+      "en": "So if you open your styles that CIUSSS file, you're going to see here the theme that you have chosen.",
+      "zh": "開啟 styles.css，能看到選取的主題。"
+    },
+    {
+      "start": 142.23,
+      "end": 146.76,
+      "en": "You have here several prebuilt themes with the angular material framework.",
+      "zh": "框架提供幾種預建主題。"
+    },
+    {
+      "start": 146.85,
+      "end": 153.39,
+      "en": "You can have a look at the multiple themes available by using HERE Command Space and using your autocomplete.",
+      "zh": "使用 Command+Space 自動完成，就能看有哪些。"
+    },
+    {
+      "start": 153.39,
+      "end": 157.77,
+      "en": "There you can see here the four default themes available.",
+      "zh": "這裡能看到四個預設主題。"
+    },
+    {
+      "start": 157.95,
+      "end": 161.1,
+      "en": "We are going to go with indigo pink in this course.",
+      "zh": "本課採用 indigo-pink。"
+    },
+    {
+      "start": 161.28,
+      "end": 167.49,
+      "en": "And the other thing that the NGF Command is going to do is to set up some based typography for your application.",
+      "zh": "ng add 也會設定基本字體排版。"
+    },
+    {
+      "start": 167.7,
+      "end": 175.56,
+      "en": "So if you have over here to your index HTML file, you're going to see that now we have here that the angular material icons fonts.",
+      "zh": "到 index.html，能看到 Material Icons 字型。"
+    },
+    {
+      "start": 175.71,
+      "end": 181.17,
+      "en": "So these are the very typical material icons that you see typically on Android interfaces.",
+      "zh": "這就是 Android 介面常見的圖示。"
+    },
+    {
+      "start": 181.41,
+      "end": 189.36,
+      "en": "And you also have here the Roboto font, which is a great looking font that we're going to be using to build our application.",
+      "zh": "也有 Roboto，外觀很好的字型，我們會用來建立應用程式。"
+    },
+    {
+      "start": 189.51,
+      "end": 200.49,
+      "en": "You can already have a look at the multiple icons that you have available to build your application by heading over here to the Fonts Dot, Google dot com website slash icons.",
+      "zh": "到 fonts.google.com/icons，就能查看可用圖示。"
+    },
+    {
+      "start": 200.7,
+      "end": 203.94,
+      "en": "And we have here all the material icons that you have available.",
+      "zh": "這裡有所有 Material Icons。"
+    },
+    {
+      "start": 204.18,
+      "end": 209.82,
+      "en": "So if you scroll down all these material design icons are available to build your application.",
+      "zh": "往下捲，這些都能用於應用程式。"
+    },
+    {
+      "start": 209.94,
+      "end": 216.78,
+      "en": "Let's now see what else the energy at command did in order to prepare our application to use angular material.",
+      "zh": "再看看 ng add 還做了哪些準備。"
+    },
+    {
+      "start": 216.96,
+      "end": 228.78,
+      "en": "So if you open here the root application module of your application here inside the Source App folder, you're going to see that there are a series of angular material modules that were added.",
+      "zh": "開啟 src/app 裡的根模組，能看到一些 Material 模組。"
+    },
+    {
+      "start": 228.93,
+      "end": 233.73,
+      "en": "We can see that the NGF Command adhere to the browser animations module.",
+      "zh": "ng add 加入了 BrowserAnimationsModule。"
+    },
+    {
+      "start": 233.79,
+      "end": 239.28,
+      "en": "This is going to enable all the animations that are available with the Explorer material components.",
+      "zh": "這會啟用 Material 元件的各種動畫。"
+    },
+    {
+      "start": 239.52,
+      "end": 244.17,
+      "en": "If you don't add these, most of the animations are going to be disabled.",
+      "zh": "如果沒加入，多數動畫會停用。"
+    },
+    {
+      "start": 244.29,
+      "end": 248.79,
+      "en": "We can also see that there are here many other angular material modules.",
+      "zh": "也能看到其他 Material 模組。"
+    },
+    {
+      "start": 248.97,
+      "end": 257.76,
+      "en": "Now, these weren't added by the end add command instead of AVX added here all the modules for all the",
+      "zh": "這些不是 ng add 自動加入，而是我事先加入課程"
+    },
+    {
+      "start": 257.76,
+      "end": 261.12,
+      "en": "multiple components that were going to be needing throughout the course.",
+      "zh": "所需的各個模組。"
+    },
+    {
+      "start": 261.42,
+      "end": 267.51,
+      "en": "This means that if you want to use a new material component, then you need to find the corresponding module.",
+      "zh": "也就是說，要用新的 Material 元件，就要找到對應模組。"
+    },
+    {
+      "start": 267.54,
+      "end": 274.86,
+      "en": "You can do so here on the angular material documentation website simply by selecting the component and clicking here on API.",
+      "zh": "在文件網站選元件，再點 API 即可。"
+    },
+    {
+      "start": 275.07,
+      "end": 278.67,
+      "en": "And you have here the import for the module that you need.",
+      "zh": "這裡有需要的 module import。"
+    },
+    {
+      "start": 278.90999999999997,
+      "end": 281.43,
+      "en": "In our case, we are going to be adding a slider.",
+      "zh": "我們要加入 Slider。"
+    },
+    {
+      "start": 281.64,
+      "end": 289.29,
+      "en": "So if you check here our imports, we're going to see that the material slider module is added here already.",
+      "zh": "檢查 imports，可以看到 MatSliderModule 已經加入。"
+    },
+    {
+      "start": 289.32,
+      "end": 293.67,
+      "en": "So our application is ready to use this particular component.",
+      "zh": "應用程式已能使用這個元件。"
+    },
+    {
+      "start": 293.97,
+      "end": 299.96,
+      "en": "Let's then confirm this by using here the materials slider and seeing it in action here on the screen.",
+      "zh": "接著直接使用 Material Slider，在畫面確認效果。"
+    },
+    {
+      "start": 300.36,
+      "end": 307.32,
+      "en": "So for that, let's start here with our application route component, the app, that component, yes, file.",
+      "zh": "從根元件 app.component.ts 開始。"
+    },
+    {
+      "start": 307.56,
+      "end": 316.17,
+      "en": "So this is the root component of our application that if you shake here the HTML template, you're going to see that this is currently empty.",
+      "zh": "這是根元件，檢查 HTML 範本，目前是空的。"
+    },
+    {
+      "start": 316.17,
+      "end": 320.13,
+      "en": "So let's adhere our slider just to drag out angular material.",
+      "zh": "加入滑桿，試用 Angular Material。"
+    },
+    {
+      "start": 320.16,
+      "end": 326.47,
+      "en": "Let's add here the materials labor component instance, and let's fill in here some settings.",
+      "zh": "放入 mat-slider 元件實例，填一些設定。"
+    },
+    {
+      "start": 326.49,
+      "end": 333.47,
+      "en": "Let's give the slider a minimum value of one, and let's say that we give it a maximum value of one hundred.",
+      "zh": "最小值設為 1，最大值設為 100。"
+    },
+    {
+      "start": 333.6,
+      "end": 336.65999999999997,
+      "en": "Let's set also the step of the slider.",
+      "zh": "也設定 step。"
+    },
+    {
+      "start": 336.87,
+      "end": 342.18,
+      "en": "So the step is going to be the increment between the multiple values of the slider.",
+      "zh": "step 是滑桿各個值之間的增量。"
+    },
+    {
+      "start": 342.21,
+      "end": 344.19,
+      "en": "Let's use the value one.",
+      "zh": "使用 1。"
+    },
+    {
+      "start": 344.43,
+      "end": 346.92,
+      "en": "And let's set it an initial value as well.",
+      "zh": "也設定初始值。"
+    },
+    {
+      "start": 346.95,
+      "end": 350.34000000000003,
+      "en": "Let's set the slider to the initial value of 50.",
+      "zh": "初始值設為 50。"
+    },
+    {
+      "start": 350.46,
+      "end": 352.32,
+      "en": "Now let's run our application.",
+      "zh": "執行應用程式。"
+    },
+    {
+      "start": 352.33,
+      "end": 358.98,
+      "en": "We're going to head over to the terminal and making sure that you are on the same folder where you have your package not chosen.",
+      "zh": "到終端機，確認目錄和 package.json 相同。"
+    },
+    {
+      "start": 359.17,
+      "end": 362.22,
+      "en": "You're going to run the following command npm start.",
+      "zh": "執行 npm start。"
+    },
+    {
+      "start": 362.58,
+      "end": 368.92,
+      "en": "Now you might be tempted at this point to simply use the angular selah and run the N.G. serve command.",
+      "zh": "這時你可能想直接用 Angular CLI 的 ng serve。"
+    },
+    {
+      "start": 369.06,
+      "end": 372.01,
+      "en": "I don't recommend that you do this instead.",
+      "zh": "我不建議。"
+    },
+    {
+      "start": 372.27,
+      "end": 377.34,
+      "en": "Police always start your frontend to avoid any issues with npm start.",
+      "zh": "為避免問題，請一直用 npm start 啟動前端。"
+    },
+    {
+      "start": 377.52,
+      "end": 383.52,
+      "en": "NPM Start is going to internally use any set of what we can see that there are a couple of extra options",
+      "zh": "npm start 內部會呼叫 ng serve，但有幾個額外選項，"
+    },
+    {
+      "start": 383.52,
+      "end": 390.72,
+      "en": "being passed to it that are going to be essential for our application to work correctly on future lessons.",
+      "zh": "對後續課程正常運作很重要。"
+    },
+    {
+      "start": 390.96,
+      "end": 400.56,
+      "en": "If you are curious, this is just the proxy configuration for the English Synlait that is going to allow us to work in the transparent way with our local development server.",
+      "zh": "如果好奇，這是 Angular CLI 的 proxy 設定，能透明地與本機開發伺服器互動。"
+    },
+    {
+      "start": 400.71,
+      "end": 404.46,
+      "en": "So this is going to take a moment the first time that you run the application.",
+      "zh": "第一次啟動需要一點時間。"
+    },
+    {
+      "start": 404.64,
+      "end": 408.96,
+      "en": "The angular material components are being compiled in order to be ready to be used.",
+      "zh": "正在編譯 Material 元件，準備使用。"
+    },
+    {
+      "start": 409.17,
+      "end": 417.88,
+      "en": "So after a few minutes, the compilation process is going to be completed and the application is going to be up and running after a couple of minutes.",
+      "zh": "幾分鐘後編譯完成，應用程式會啟動。"
+    },
+    {
+      "start": 417.9,
+      "end": 429.42,
+      "en": "The compilation is going to be completed and we can now try out our application by heading over to local host four thousand two hundred and as we can see, we get here the slide that we can see that this is",
+      "zh": "完成後，前往 localhost:4200，可以看到滑桿，"
+    },
+    {
+      "start": 429.42,
+      "end": 431.35,
+      "en": "working correctly as expected.",
+      "zh": "它依照預期正常運作。"
+    },
+    {
+      "start": 431.59,
+      "end": 435.39,
+      "en": "Any fishbach here, the console of our application.",
+      "zh": "再看主控台，"
+    },
+    {
+      "start": 435.51,
+      "end": 441.34,
+      "en": "We are going to see that in Div Angular has been put strapped to the page and there are no errors.",
+      "zh": "可以看到 Angular 已在頁面啟動，沒有錯誤。"
+    },
+    {
+      "start": 441.36,
+      "end": 443.46,
+      "en": "Everything is working as expected.",
+      "zh": "一切符合預期。"
+    },
+    {
+      "start": 443.7,
+      "end": 449.88,
+      "en": "So we have now completed our Hello World example for our first angular material component.",
+      "zh": "第一個 Material 元件的 Hello World 就完成了。"
+    },
+    {
+      "start": 450.12,
+      "end": 456.48,
+      "en": "Let's now go ahead and build an entire simple application using many of the components available in",
+      "zh": "接著使用更多元件，建立完整的小型應用程式，"
+    },
+    {
+      "start": 456.48,
+      "end": 463.8,
+      "en": "angular material, starting with the structure of the application, meaning the menu and the navigation system.",
+      "zh": "先從結構，也就是選單與導覽開始。"
+    },
+    {
+      "start": 464.07,
+      "end": 473.94,
+      "en": "Let's then in the next section, start implementing the basic skeleton of our application, which is going to be a top menu with a side menu navigation bar.",
+      "zh": "下一章建立基本骨架，包括頂部選單與側邊導覽列。"
+    },
+    {
+      "start": 474.18,
+      "end": 476.90999999999997,
+      "en": "This is coming right up in our next lesson.",
+      "zh": "下一堂就開始。"
+    }
+  ]
+}

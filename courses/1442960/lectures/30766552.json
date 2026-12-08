@@ -1,0 +1,397 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30766552",
+  "title": "Angular Material In Depth - Conclusions & Key Takeaways",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ec8b9fb0a87cacbb2b718c08c241cce85944973bb52284ce9a0568a322e91f66",
+  "cues": [
+    {
+      "start": 4.02,
+      "end": 10.43,
+      "en": "Hello, everyone, welcome and congratulations on completing the angular material in-depth course.",
+      "zh": "各位好，歡迎，也恭喜你完成 Angular Material In Depth 課程。"
+    },
+    {
+      "start": 10.8,
+      "end": 20.04,
+      "en": "So in these last listen, I'm just going to highlight some of the key conclusions and takeaways and summarize some of the main things that we have learned throughout this course.",
+      "zh": "最後這一堂會整理主要結論與重點，並回顧整門課學到的主要內容。"
+    },
+    {
+      "start": 20.43,
+      "end": 26.85,
+      "en": "So as you have learned, the Angular Material Library is the best angular component library out there,",
+      "zh": "如你所學，講師認為 Angular Material 是最好的 Angular 元件庫，"
+    },
+    {
+      "start": 27.09,
+      "end": 34.38,
+      "en": "so I highly recommend it so that you use it in your own projects, at work or your own personal projects.",
+      "zh": "因此強烈建議你用在工作或個人專案中。"
+    },
+    {
+      "start": 34.74,
+      "end": 39.63,
+      "en": "As you might have noticed in the last section of our course, the custom themes section.",
+      "zh": "你可能注意到，課程最後的自訂主題部分，"
+    },
+    {
+      "start": 39.84,
+      "end": 45.63,
+      "en": "You can actually pick and choose the angular material components that are used in a new application.",
+      "zh": "其實可以自行選擇應用程式要使用哪些 Angular Material 元件。"
+    },
+    {
+      "start": 45.64,
+      "end": 54.6,
+      "en": "So if you just want to include, for example, the date picker and the dropdown select box, you can do so by importing only that component.",
+      "zh": "例如只想引入日期選擇器和下拉選單，也能只匯入那些元件。"
+    },
+    {
+      "start": 54.61,
+      "end": 60.63,
+      "en": "So the library has a modular architecture, but they think that you're going to make the most out of",
+      "zh": "所以函式庫採用模組化架構，但我認為要充分發揮"
+    },
+    {
+      "start": 60.63,
+      "end": 71.82,
+      "en": "the library if you use it to implement your whole application, meaning your whole dashboard, including your navigation system, all your forms and all your container components.",
+      "zh": "它的價值，最好用來實作整個應用程式，包含儀表板、導覽系統、所有表單與容器元件。"
+    },
+    {
+      "start": 72.03,
+      "end": 78.48,
+      "en": "If you just use it everywhere, that's how you're going to make the most out of the angular material library.",
+      "zh": "全面使用，就能充分發揮 Angular Material 的優勢。"
+    },
+    {
+      "start": 79.08,
+      "end": 90.57,
+      "en": "When you are designing the screens of your application, I recommend that you not only use the angular material components, but also try to follow some of the material design principles that the library",
+      "zh": "設計應用程式畫面時，我建議不只使用 Angular Material 元件，也盡量遵循函式庫採用的 Material Design"
+    },
+    {
+      "start": 90.57,
+      "end": 91.15,
+      "en": "uses.",
+      "zh": "原則。"
+    },
+    {
+      "start": 91.17,
+      "end": 102.6,
+      "en": "For example, for displaying certain types of data, such as sort of simple displaying a course in our simple course application, we have used the material cad, which is a very typical element.",
+      "zh": "例如範例課程應用程式中，使用典型的 Material 卡片顯示課程資料。"
+    },
+    {
+      "start": 102.84,
+      "end": 114.75,
+      "en": "So wherever possible and wherever it makes sense, try to use some of the typical design elements of material design, such as, for example, material cards to highlight different sections of your page.",
+      "zh": "在合適且合理的地方，盡量採用典型 Material Design 元素，例如用卡片凸顯頁面不同區塊。"
+    },
+    {
+      "start": 115.05,
+      "end": 122.58,
+      "en": "This is going to make your application look more native and more in line with the overall theme of angular material.",
+      "zh": "這會讓應用程式看起來更自然，也更符合 Angular Material 整體主題。"
+    },
+    {
+      "start": 123.06,
+      "end": 131.55,
+      "en": "Besides that, let's talk about some of the typical design patterns and when to use them and when not to use them when designing your user interface.",
+      "zh": "另外，談談設計介面時，常見設計模式何時該用、何時不該用。"
+    },
+    {
+      "start": 132,
+      "end": 134.13,
+      "en": "For example, let's talk about dialogs.",
+      "zh": "例如對話框。"
+    },
+    {
+      "start": 134.55,
+      "end": 142.05,
+      "en": "I see a tendency to overuse dialogues in typical dashboard or form driven applications.",
+      "zh": "我常看到一般儀表板或表單導向應用程式過度使用對話框。"
+    },
+    {
+      "start": 142.47,
+      "end": 150.96,
+      "en": "For example, sometimes we want to edit the data on the table, and our first go to solution is going to be a dialogue.",
+      "zh": "有時只是要編輯表格資料，第一個想到的解法就是對話框。"
+    },
+    {
+      "start": 151.2,
+      "end": 154.77,
+      "en": "More often than not, this is not a good use of a dialogue.",
+      "zh": "但很多時候，這不是合適的對話框用法。"
+    },
+    {
+      "start": 155.01,
+      "end": 162.18,
+      "en": "So unless we are only asking the user a confirmation or, for example, to enter a couple of input fields,",
+      "zh": "除非只是要求確認，或只需要使用者輸入幾個欄位，"
+    },
+    {
+      "start": 162.48,
+      "end": 168.66,
+      "en": "then we probably want to use a master detail instead of a dialogue in a master of detail.",
+      "zh": "否則應該考慮主從式模式，而不是對話框；在主從式介面中，"
+    },
+    {
+      "start": 168.69,
+      "end": 174.63,
+      "en": "We are going to replace the current master review with a detailed view that occupies the full screen.",
+      "zh": "會將目前的主要檢視，換成占滿畫面的詳細檢視。"
+    },
+    {
+      "start": 175.02,
+      "end": 182.43,
+      "en": "This allows us to have a lot of space for our data input components, and the user won't feel crammed,",
+      "zh": "這樣輸入控制項就有充足空間，使用者不會覺得擁擠，"
+    },
+    {
+      "start": 182.67,
+      "end": 189.6,
+      "en": "and it won't have to deal with having to scroll in a dialogue in order to input all the data that it needs.",
+      "zh": "也不必在對話框裡捲動，才能輸入所需的全部資料。"
+    },
+    {
+      "start": 189.87,
+      "end": 201.86,
+      "en": "So whenever you see a dialogue in an application that needs to be scrolled in order to be properly used, that's a good sign that the dialogue is being misused and that you should switch to a master detail",
+      "zh": "所以如果看到應用程式對話框需要捲動才能使用，就表示可能誤用了對話框，應改用主從式"
+    },
+    {
+      "start": 201.87,
+      "end": 203.64,
+      "en": "UI pattern instead.",
+      "zh": "介面模式。"
+    },
+    {
+      "start": 204.12,
+      "end": 213.21,
+      "en": "So another typical example of overusing dialogues is when you have situations where you have dialogues inside dialogues.",
+      "zh": "另一個過度使用的典型例子，是對話框裡再開對話框。"
+    },
+    {
+      "start": 213.48,
+      "end": 217.29,
+      "en": "This is a typical user interface and pattern to be avoided.",
+      "zh": "這是應該避免的介面反模式。"
+    },
+    {
+      "start": 217.53,
+      "end": 223.98,
+      "en": "It's a clear sign that we are using too much dialogues in our application with the Master Detail UI,",
+      "zh": "它清楚顯示應用程式用了太多對話框；採用主從式"
+    },
+    {
+      "start": 223.98,
+      "end": 234.65,
+      "en": "but then we have all the space that we need to implement our user interface without asking the user to scroll in a natural way and without getting off.",
+      "zh": "模式，就有足夠空間實作介面，不必要求使用者以不自然的方式捲動，也能避免裁切。"
+    },
+    {
+      "start": 234.66,
+      "end": 246.33,
+      "en": "For example, certain floating elements such as, for example, drop down panels or date picker overlay panels that sometimes get cropped inside a dialogue.",
+      "zh": "例如下拉面板或日期選擇器浮動面板，有時會在對話框中被裁切，"
+    },
+    {
+      "start": 246.51,
+      "end": 252.42,
+      "en": "If they exceed the dialogue borders, so we don't have to deal with any of those UI issues.",
+      "zh": "因為超出了對話框邊界；改用主從式就不用處理這些介面問題。"
+    },
+    {
+      "start": 252.66,
+      "end": 258.96,
+      "en": "So in general, a massive, detailed pattern is a much better solution for a more scalable UI screen",
+      "zh": "所以一般來說，主從式模式能讓畫面更容易擴充，"
+    },
+    {
+      "start": 259.14,
+      "end": 265.56,
+      "en": "to which we can comfortably continue to add new controls as new requirements come up in the future.",
+      "zh": "未來出現新需求時，也能輕鬆加入控制項。"
+    },
+    {
+      "start": 265.89,
+      "end": 277.02,
+      "en": "Another thing that I wouldn't call an anti pattern, but I would caution you to use carefully is, for example, to have in place editable elements in the data table.",
+      "zh": "另一個我不會稱為反模式、但建議小心使用的功能，是資料表格內的就地編輯。"
+    },
+    {
+      "start": 277.35,
+      "end": 283.47,
+      "en": "So allowing for the user to edit the data table in place can sometimes be convenient.",
+      "zh": "允許使用者直接在表格內編輯，有時確實方便。"
+    },
+    {
+      "start": 283.65,
+      "end": 291.03,
+      "en": "But most of the times we want to make our table of view a only few, and if we want to edit the data,",
+      "zh": "但多數時候，應該讓表格維持唯讀；要編輯資料，"
+    },
+    {
+      "start": 291.24,
+      "end": 299.73,
+      "en": "then again, we should switch to a master detail UI pattern, open the detail that allows us to edit the entry.",
+      "zh": "就切換到主從式介面的詳細畫面，編輯選取的項目。"
+    },
+    {
+      "start": 300.09,
+      "end": 305.04,
+      "en": "They will and then when the user hits save, we go back to the master review again here.",
+      "zh": "使用者按下儲存後，再回到主要檢視。"
+    },
+    {
+      "start": 305.07,
+      "end": 316.05,
+      "en": "Typically, you want to avoid using dialogs for these and you should prefer the massively tilt pattern instead as it scales better and it's easier to maintain in the long run.",
+      "zh": "這種情況通常應避免對話框，優先使用主從式模式，因為更容易擴充，長期也較易維護。"
+    },
+    {
+      "start": 316.5,
+      "end": 318.93,
+      "en": "So again, it's not that in place.",
+      "zh": "再強調一次，不是說資料表格內的"
+    },
+    {
+      "start": 318.93,
+      "end": 321.84,
+      "en": "Everything in the data table is fundamentally wrong.",
+      "zh": "就地編輯本質上有錯。"
+    },
+    {
+      "start": 321.87,
+      "end": 330.36,
+      "en": "It's just that in general, you will have very little space inside a table cell to properly display a control to the user.",
+      "zh": "只是儲存格內的空間通常很小，難以妥善顯示控制項。"
+    },
+    {
+      "start": 330.57,
+      "end": 336.48,
+      "en": "If you need a little bit more data, then you won't have the space there to request it to the user.",
+      "zh": "如果需要使用者多輸入一些資料，就沒有空間可用。"
+    },
+    {
+      "start": 336.72,
+      "end": 343.5,
+      "en": "So in general, a massive detail you white button tends to work much better in most circumstances.",
+      "zh": "因此大多數情況下，主從式介面模式通常更好。"
+    },
+    {
+      "start": 343.98,
+      "end": 349.71,
+      "en": "Also, regarding responsive design with angular material, there is nothing fundamentally wrong about",
+      "zh": "另外，關於 Angular Material 響應式設計，自行"
+    },
+    {
+      "start": 349.71,
+      "end": 356.94,
+      "en": "writing your own thesis media queries, but it's something that it's very easy to go wrong with.",
+      "zh": "撰寫 CSS 媒體查詢並沒有根本上的問題，但很容易出錯。"
+    },
+    {
+      "start": 357.15,
+      "end": 362.97,
+      "en": "So in general with angular and this is the approach that I take in my own projects and that they recommend",
+      "zh": "所以一般而言，我自己專案採用、也建議你使用的方式，"
+    },
+    {
+      "start": 362.97,
+      "end": 373.8,
+      "en": "to you is that you avoid writing your own media queries and instead use the Responsive Breakpoint Observer service in order to make your angular screen responsive.",
+      "zh": "是避免手寫媒體查詢，改用 BreakpointObserver，讓 Angular 畫面具有響應式行為。"
+    },
+    {
+      "start": 374.04,
+      "end": 377.76,
+      "en": "Using simple techniques that we taught throughout the course.",
+      "zh": "搭配課程中介紹的簡單技巧即可。"
+    },
+    {
+      "start": 378.39,
+      "end": 384.03,
+      "en": "Another thing that I just want to point out to finish the course is about virtual scrolling.",
+      "zh": "結束前，還想提醒虛擬捲動這件事。"
+    },
+    {
+      "start": 384.33,
+      "end": 386.73,
+      "en": "So as you saw, it's very powerful.",
+      "zh": "你已經看到它非常強大。"
+    },
+    {
+      "start": 386.94,
+      "end": 389.58,
+      "en": "But again, we should not overuse it.",
+      "zh": "但同樣不應過度使用。"
+    },
+    {
+      "start": 389.82,
+      "end": 398.37,
+      "en": "In general, we should choose to paginated the data of our application and not loathe huge amounts of data to the front end.",
+      "zh": "一般應該將應用程式資料分頁，而不是把大量資料載入前端。"
+    },
+    {
+      "start": 398.79,
+      "end": 404.49,
+      "en": "This just makes sense in very particular use cases such as, for example, if we would be developing",
+      "zh": "只有很特定的情境才合理，例如開發"
+    },
+    {
+      "start": 404.49,
+      "end": 413.13,
+      "en": "something that resembles an application spreadsheet, then in that case, yes, you might want to with a lot of data to the front end.",
+      "zh": "類似試算表的應用程式，這時才可能需要在前端載入大量資料。"
+    },
+    {
+      "start": 413.37,
+      "end": 417.03,
+      "en": "But in general, you should be using the data instead.",
+      "zh": "但一般情況應該使用資料分頁。"
+    },
+    {
+      "start": 417.33,
+      "end": 422.13,
+      "en": "And with this, we have reached the end of the angular material in-depth course.",
+      "zh": "到這裡，Angular Material In Depth 課程就結束了。"
+    },
+    {
+      "start": 422.19,
+      "end": 425.43,
+      "en": "So again, I hope that you enjoyed the course.",
+      "zh": "再次希望你喜歡這門課。"
+    },
+    {
+      "start": 425.44,
+      "end": 428.13,
+      "en": "Congratulations on completing the course.",
+      "zh": "恭喜完成課程。"
+    },
+    {
+      "start": 428.43,
+      "end": 433.32,
+      "en": "And if you have any issues or questions, let me know in the comments section below.",
+      "zh": "有任何問題，請在下方留言告訴我。"
+    },
+    {
+      "start": 433.68,
+      "end": 437.97,
+      "en": "Also, let me know what other content you would like to see in the future.",
+      "zh": "也請告訴我，未來希望看到哪些其他內容。"
+    },
+    {
+      "start": 438.12,
+      "end": 443.46,
+      "en": "From the angular diversity, I want to thank you for watching and I will see you next time.",
+      "zh": "Angular University 感謝你的收看，我們下次見。"
+    }
+  ]
+}

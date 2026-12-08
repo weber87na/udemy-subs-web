@@ -1,0 +1,529 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19588646",
+  "title": "beaver part 4",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fd3a77b42214241e724d1b65fc8a986297f74d6c91084b0f97f95d8e39a537d2",
+  "cues": [
+    {
+      "start": 0.52,
+      "end": 1.36,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.36,
+      "end": 3.49,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.49,
+      "end": 6.97,
+      "en": "And in this lesson we will continue working on that beaver drawing.",
+      "zh": "這一堂繼續製作海狸圖案。"
+    },
+    {
+      "start": 7.09,
+      "end": 9.61,
+      "en": "We only have two things we didn't finish yet.",
+      "zh": "只剩兩件事還沒完成。"
+    },
+    {
+      "start": 9.67,
+      "end": 11.41,
+      "en": "The whiskers and the ears.",
+      "zh": "就是鬍鬚和耳朵。"
+    },
+    {
+      "start": 11.41,
+      "end": 12.84,
+      "en": "Let's start with the whiskers.",
+      "zh": "先從鬍鬚開始。"
+    },
+    {
+      "start": 12.88,
+      "end": 17.8,
+      "en": "If we take a look here we can see that the whiskers consist of three lines.",
+      "zh": "可以看到，鬍鬚由三條線組成。"
+    },
+    {
+      "start": 17.8,
+      "end": 20.09,
+      "en": "The first line is rotated clockwise.",
+      "zh": "第一條順時針旋轉。"
+    },
+    {
+      "start": 20.14,
+      "end": 22.09,
+      "en": "The second line is horizontal.",
+      "zh": "第二條水平。"
+    },
+    {
+      "start": 22.09,
+      "end": 25.31,
+      "en": "And the third line is rotated counter clockwise.",
+      "zh": "第三條逆時針旋轉。"
+    },
+    {
+      "start": 25.36,
+      "end": 29.37,
+      "en": "We will create the first line using a div with the class of whiskers left.",
+      "zh": "第一條用 whiskers-left 這個 div 製作。"
+    },
+    {
+      "start": 29.44,
+      "end": 34.94,
+      "en": "And we will use the before and after pseudo elements to create the second and the third lines.",
+      "zh": "第二與第三條使用 ::before 和 ::after。"
+    },
+    {
+      "start": 34.96,
+      "end": 36.82,
+      "en": "So let's get to it.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 36.88,
+      "end": 41.66,
+      "en": "I will go right here in my HDL now and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 41.84,
+      "end": 43.88,
+      "en": "Give it a class of whiskers left",
+      "zh": "類別設為 whiskers-left。"
+    },
+    {
+      "start": 46.99,
+      "end": 51.79,
+      "en": "then below that I will add another div.",
+      "zh": "下面再加入 div，"
+    },
+    {
+      "start": 51.99,
+      "end": 54.32,
+      "en": "Give it a class of whiskers right",
+      "zh": "類別設為 whiskers-right。"
+    },
+    {
+      "start": 57.82,
+      "end": 61.36,
+      "en": "then I will go to my C Ss to start creating those whiskers.",
+      "zh": "接著到 CSS 開始製作鬍鬚。"
+    },
+    {
+      "start": 61.51,
+      "end": 73.09,
+      "en": "I will target the div with the class of whiskers left and I will add position absolute width.",
+      "zh": "選取 whiskers-left，加入 position: absolute、width，"
+    },
+    {
+      "start": 73.28999999999999,
+      "end": 74.87,
+      "en": "One hundred and five pixels",
+      "zh": "設為 105px，"
+    },
+    {
+      "start": 77.99,
+      "end": 89.65,
+      "en": "two pixels background color this dark brown color so you can see we have a thin brown line that sitting",
+      "zh": "height: 2px，背景使用深棕色；現在有一條棕色細線，位於"
+    },
+    {
+      "start": 89.65,
+      "end": 92.03999999999999,
+      "en": "on the top left corner of the frame.",
+      "zh": "frame 左上角。"
+    },
+    {
+      "start": 92.17,
+      "end": 94.89,
+      "en": "So let's go back and position it in the place we want it.",
+      "zh": "回去放到需要的位置。"
+    },
+    {
+      "start": 94.9,
+      "end": 103.03999999999999,
+      "en": "I will go here and add left 10 percent and top 48 percent",
+      "zh": "加入 left: 10%、top: 48%。"
+    },
+    {
+      "start": 105.75,
+      "end": 110.13,
+      "en": "so here you can see the first line of the whiskers is positioned in the place we want.",
+      "zh": "第一條鬍鬚現在就在需要的位置。"
+    },
+    {
+      "start": 110.13,
+      "end": 113.46000000000001,
+      "en": "It just needs to be rotated a little so let's do that.",
+      "zh": "只要稍微旋轉。"
+    },
+    {
+      "start": 113.46000000000001,
+      "end": 119.55,
+      "en": "I will go back here and add transform rotate just 10 degrees",
+      "zh": "回去加入 transform: rotate(10deg)。"
+    },
+    {
+      "start": 122.3,
+      "end": 126.58,
+      "en": "and now you can see the first line is now rotated clockwise by 10 degrees.",
+      "zh": "第一條線現在順時針旋轉 10 度。"
+    },
+    {
+      "start": 126.74,
+      "end": 127.35,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 127.37,
+      "end": 130.75,
+      "en": "Now it's time to create the second horizontal line.",
+      "zh": "接著做第二條水平線。"
+    },
+    {
+      "start": 130.82,
+      "end": 133.74,
+      "en": "We will use the before pseudo element to create that.",
+      "zh": "使用 ::before。"
+    },
+    {
+      "start": 133.79,
+      "end": 138.35,
+      "en": "I will go here below the whiskers left selector and I will say whiskers left",
+      "zh": "在 whiskers-left 選擇器下面加入 .whiskers-left"
+    },
+    {
+      "start": 141.44,
+      "end": 154.63,
+      "en": "colon before and inside that I will add position absolute content empty strings and because we want",
+      "zh": "的 ::before，裡面設定 position: absolute、content: 空字串；因為要"
+    },
+    {
+      "start": 154.63,
+      "end": 166.9,
+      "en": "it to be identical to the first line we will add width 100 percent and height 100 percent and of course",
+      "zh": "和第一條相同，加入 width: 100%、height: 100%，當然"
+    },
+    {
+      "start": 166.93,
+      "end": 173.82,
+      "en": "we will add background color our dark brown color.",
+      "zh": "也加上深棕色背景。"
+    },
+    {
+      "start": 173.89,
+      "end": 184.09,
+      "en": "So now you can see nothing changed because the before pseudo element is appearing on top of the first line and because they are identical they appear as one line.",
+      "zh": "現在沒有變化，因為 ::before 蓋在第一條上，兩者完全相同，所以看起來是一條。"
+    },
+    {
+      "start": 184.09,
+      "end": 187.75,
+      "en": "So let's go back and change its position to make it appear under the first line.",
+      "zh": "回去改變位置，讓它出現在第一條下方。"
+    },
+    {
+      "start": 188.05,
+      "end": 196.57999999999998,
+      "en": "I will go here and add top just 15 pixels and I want to push it a little bit to the left.",
+      "zh": "加入 top: 15px，也想稍微往左移，"
+    },
+    {
+      "start": 196.65,
+      "end": 206.87,
+      "en": "So I will add left to pixels and here you can see it's now appearing beneath the first line and because",
+      "zh": "這裡加入 left: 2px；可以看到它位於第一條下面，而且"
+    },
+    {
+      "start": 206.87,
+      "end": 211.09,
+      "en": "it's rotated by 10 degrees along with the first line it appears like this.",
+      "zh": "跟著第一條旋轉 10 度，所以目前是這個樣子。"
+    },
+    {
+      "start": 211.1,
+      "end": 213.85,
+      "en": "But we want it to be a horizontal line.",
+      "zh": "但我們希望它水平。"
+    },
+    {
+      "start": 214.04,
+      "end": 225.32,
+      "en": "So why we go back here and add transform rotate and I will rotate it back by minus 10 degrees and now",
+      "zh": "回去加入 transform: rotate(-10deg)，讓它轉回來，現在"
+    },
+    {
+      "start": 225.32,
+      "end": 228.37,
+      "en": "you can see the second line is now horizontal.",
+      "zh": "第二條就水平了。"
+    },
+    {
+      "start": 228.41,
+      "end": 230.45,
+      "en": "All right let's work on the third one.",
+      "zh": "接著做第三條。"
+    },
+    {
+      "start": 230.6,
+      "end": 239.98,
+      "en": "I will copy the before sudo element paste it again and change before to after and inside that I will",
+      "zh": "複製 ::before，再貼上，改成 ::after，裡面"
+    },
+    {
+      "start": 239.98,
+      "end": 251.44,
+      "en": "change top to 30 pixels instead of 15 because we want it to sit under the second line and I will also change left to five pixels to push it a little inward",
+      "zh": "將 top 從 15px 改成 30px，放在第二條下方；left 也改成 5px，稍微往內移。"
+    },
+    {
+      "start": 254.31,
+      "end": 265.1,
+      "en": "and now you can see the third line is sitting in the place we want but we want to rotate it by 10 degrees counter-clockwise is not rotated by 10 degrees but in the other direction.",
+      "zh": "第三條已在需要的位置，但希望逆時針旋轉 10 度，也就是和原本相反方向。"
+    },
+    {
+      "start": 265.44,
+      "end": 270.12,
+      "en": "So to make that happen I will go here and add minus 20 degrees",
+      "zh": "因此在這裡改成 -20 度。"
+    },
+    {
+      "start": 272.92,
+      "end": 278.15,
+      "en": "and now you can see the third line is now rotated and looking exactly the way we want.",
+      "zh": "第三條現在已旋轉，外觀符合預期。"
+    },
+    {
+      "start": 278.17,
+      "end": 280.81,
+      "en": "So we finished the left whiskers.",
+      "zh": "左邊鬍鬚完成了。"
+    },
+    {
+      "start": 280.81,
+      "end": 282.67,
+      "en": "Let's quickly work on the right one.",
+      "zh": "快速製作右邊。"
+    },
+    {
+      "start": 282.82,
+      "end": 291.89,
+      "en": "So I will go up here and copy the div with the class of whiskers left and I will change left to right",
+      "zh": "複製 whiskers-left 的樣式，改成 whiskers-right。"
+    },
+    {
+      "start": 292.49,
+      "end": 295.59000000000003,
+      "en": "then inside that I will just change left to right.",
+      "zh": "裡面的 left 也改成 right，"
+    },
+    {
+      "start": 295.64,
+      "end": 299.21,
+      "en": "Because we want it to be positioned on the right side of course.",
+      "zh": "因為要放在右側。"
+    },
+    {
+      "start": 299.21,
+      "end": 306.88,
+      "en": "Then I will also change the rotation direction so I will make this minus 10 degrees instead of 10 so",
+      "zh": "再把旋轉從 10 度改成 -10 度，"
+    },
+    {
+      "start": 306.88,
+      "end": 312.65,
+      "en": "here you can see the first line of the right whiskers is now rotated and looking good.",
+      "zh": "右邊第一條鬍鬚現在已旋轉，外觀很好。"
+    },
+    {
+      "start": 312.67,
+      "end": 315.38,
+      "en": "Now let's move to the other two lines.",
+      "zh": "接著處理另外兩條。"
+    },
+    {
+      "start": 315.4,
+      "end": 318.61,
+      "en": "I will copy the before sudo element of the Left whiskers",
+      "zh": "複製左鬍鬚的 ::before，"
+    },
+    {
+      "start": 321.74,
+      "end": 327.6,
+      "en": "and paste it here and change whiskers left to whiskers right and inside it.",
+      "zh": "貼到這裡，將 whiskers-left 改為 whiskers-right，裡面"
+    },
+    {
+      "start": 327.63,
+      "end": 337.1,
+      "en": "I will change left to right and change this minus 10 degrees to 10 degrees then I will also copy the",
+      "zh": "把 left 改成 right，-10 度改成 10 度；也複製"
+    },
+    {
+      "start": 337.13,
+      "end": 344.4,
+      "en": "after pseudo element of the Left whiskers paste it and change left to right",
+      "zh": "左鬍鬚的 ::after，貼上後把類別改成右邊。"
+    },
+    {
+      "start": 347.1,
+      "end": 350.21,
+      "en": "then inside it I will change left to right as well.",
+      "zh": "裡面的 left 也改成 right，"
+    },
+    {
+      "start": 351.1,
+      "end": 361.34,
+      "en": "And the rotation degrees to 20 degrees and just like that the other two whiskers are now created and sitting in their position and by creating them.",
+      "zh": "旋轉角度改為 20 度；另外兩條鬍鬚就會做好，位於需要的位置。"
+    },
+    {
+      "start": 361.36,
+      "end": 363.79,
+      "en": "Well we've finished the whiskers.",
+      "zh": "這樣鬍鬚就完成了。"
+    },
+    {
+      "start": 364.01,
+      "end": 366.11,
+      "en": "Now let's move to the ears.",
+      "zh": "接著做耳朵。"
+    },
+    {
+      "start": 366.11,
+      "end": 372.2,
+      "en": "Let's go to our H T now to add the markup for the years I will go right here below the body div and",
+      "zh": "到 HTML 加入耳朵的標記，在 body 下面"
+    },
+    {
+      "start": 372.2,
+      "end": 383.65,
+      "en": "I will add div give it a class of ear left and below that I will add another div and give it a class",
+      "zh": "新增 div，類別設為 ear-left，再在下面新增另一個 div，類別"
+    },
+    {
+      "start": 383.65,
+      "end": 392.63,
+      "en": "of ear right then I will go to my C Ss to start creating those two years I will start by targeting the",
+      "zh": "設為 ear-right；接著到 CSS 製作這兩隻耳朵，先選取"
+    },
+    {
+      "start": 392.63,
+      "end": 405.45,
+      "en": "div with the class of ear left and I will add position absolute width 38 pixels",
+      "zh": "ear-left，加入 position: absolute、width: 38px，"
+    },
+    {
+      "start": 409.51,
+      "end": 422.16,
+      "en": "forty six pixels and background color this light brown color then I will add Border eight pixels solid",
+      "zh": "height: 46px，背景使用淺棕色，再加入 border: 8px solid，"
+    },
+    {
+      "start": 423.48,
+      "end": 428.18,
+      "en": "and this darker brown color.",
+      "zh": "使用較深棕色。"
+    },
+    {
+      "start": 428.37,
+      "end": 434.56,
+      "en": "So now you can see we have a rectangle with the border around it sitting on the top left corner.",
+      "zh": "現在左上角有一個周圍帶邊框的長方形。"
+    },
+    {
+      "start": 434.67,
+      "end": 436.85,
+      "en": "So let's go back and position it right.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 436.96,
+      "end": 449.42,
+      "en": "I will go here and add top 15 percent and left 18 percent so here you can see the rectangle is not located",
+      "zh": "加入 top: 15%、left: 18%；這裡字幕接著說，長方形還沒在"
+    },
+    {
+      "start": 449.42,
+      "end": 460.73,
+      "en": "in the position we want now we have two things left to finish the left ear first we need to add border radius to make it circular then we need to rotate it to make it look the way we want.",
+      "zh": "想要的位置。左耳還有兩件事：加上 border-radius 變圓，再旋轉成需要的樣子。"
+    },
+    {
+      "start": 460.76,
+      "end": 463.94,
+      "en": "So I will go back here and add border radius",
+      "zh": "回去加入 border-radius，"
+    },
+    {
+      "start": 466.54,
+      "end": 478.18,
+      "en": "50 percent and transform rotate minus 45 degrees.",
+      "zh": "設為 50%，以及 transform: rotate(-45deg)。"
+    },
+    {
+      "start": 478.35,
+      "end": 485.34,
+      "en": "So now you can see the ear is looking exactly the way we want but there is one problem because the ear",
+      "zh": "耳朵現在符合預期，但有個問題，因為它"
+    },
+    {
+      "start": 485.34,
+      "end": 496.26,
+      "en": "comes after the body in the H T AML markup it's appearing on top of it we can fix that easily by going into our HDMI out and adding the ears divs",
+      "zh": "在 HTML 裡位於 body 之後，所以會蓋在 body 上；很容易修正，只要回到 HTML，把耳朵的 div"
+    },
+    {
+      "start": 499.01,
+      "end": 500.09,
+      "en": "above the body div",
+      "zh": "移到 body 前面。"
+    },
+    {
+      "start": 503.26,
+      "end": 509.39,
+      "en": "and just like that the left ear now appears underneath the body and looks the way we want.",
+      "zh": "左耳就會出現在身體下面，符合預期。"
+    },
+    {
+      "start": 509.41,
+      "end": 513.34,
+      "en": "So let's quickly create the right ear and we'll just copy the left ear.",
+      "zh": "快速做右耳，複製左耳的"
+    },
+    {
+      "start": 513.34,
+      "end": 528.09,
+      "en": "Code paste it again change your left to your right and inside the code I will change left to right and",
+      "zh": "程式碼，再貼上，把 ear-left 改成 ear-right，裡面的 left 改成 right，"
+    },
+    {
+      "start": 528.09,
+      "end": 537.24,
+      "en": "the rotation degree I will make is forty five degrees instead of minus forty five and just like that",
+      "zh": "旋轉角度從 -45 度改成 45 度，就這樣，"
+    },
+    {
+      "start": 537.3,
+      "end": 549.06,
+      "en": "you can see the right years now created and looks amazing and here it is everybody we have now finished the beaver drawing that we started a few lessons ago and it was a little bit advanced but I hope you",
+      "zh": "右耳也完成了，看起來很棒；各位，幾堂前開始的海狸圖案終於完成，雖然稍微進階，希望你"
+    },
+    {
+      "start": 549.06,
+      "end": 551.31,
+      "en": "enjoy creating it as much as I did.",
+      "zh": "和我一樣享受製作過程。"
+    }
+  ]
+}

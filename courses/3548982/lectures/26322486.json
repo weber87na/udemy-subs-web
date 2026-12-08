@@ -1,0 +1,385 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322486",
+  "title": "of - How Creation Functions work",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "25c1f6deda63eb9ada68efd4851a0610af56b6163336481a20c3da9da643a2f8",
+  "cues": [
+    {
+      "start": 2.63,
+      "end": 12.57,
+      "en": "Let's start with the 'of' creation function. The 'of' function allows us to create an Observable, which emits a set of values and completes.",
+      "zh": "先從 of 建立函式開始，它讓我們建立發出一組值後完成的 Observable。"
+    },
+    {
+      "start": 13.1,
+      "end": 19.55,
+      "en": "So, when we subscribe to such Observable, all values that we have provided as arguments will be",
+      "zh": "訂閱這種 Observable 時，作為引數提供的所有值，都會"
+    },
+    {
+      "start": 19.55,
+      "end": 26.9,
+      "en": "emitted immediately as next notifications, and then, the Observable will complete, ending the Subscription.",
+      "zh": "立即以 next 通知發出，然後 Observable 完成、結束訂閱。"
+    },
+    {
+      "start": 27.71,
+      "end": 30.65,
+      "en": "Let's try this Creation Function in the coding part.",
+      "zh": "在實作中試試。"
+    },
+    {
+      "start": 33.62,
+      "end": 39.96,
+      "en": "In this coding section, we'll use the 'of' creation function and pass a few arguments to it. The",
+      "zh": "這個實作會使用 of，傳入幾個引數。以 of 建立的"
+    },
+    {
+      "start": 39.98,
+      "end": 45.86,
+      "en": "Observable created using the 'of' function works like a function with multiple return values.",
+      "zh": "Observable，就像能傳回多個值的函式。"
+    },
+    {
+      "start": 46.08,
+      "end": 52.07,
+      "en": "So, it will emit all provided values immediately when calling the subscribe method and then complete.",
+      "zh": "因此，呼叫 subscribe 時，立即發出所有提供的值，再完成。"
+    },
+    {
+      "start": 52.76,
+      "end": 59.06,
+      "en": "After trying that, we'll recreate the same behavior by using the 'new Observable' constructor.",
+      "zh": "試過後，會用 new Observable 重建相同行為。"
+    },
+    {
+      "start": 59.48,
+      "end": 63.53,
+      "en": "And finally, we'll try to recreate the 'of' creation function.",
+      "zh": "最後，試著重建 of 建立函式。"
+    },
+    {
+      "start": 63.54,
+      "end": 66.8,
+      "en": "So, we'll create a Creation Function ourselves.",
+      "zh": "也就是自行撰寫建立函式。"
+    },
+    {
+      "start": 67.61,
+      "end": 70.53999999999999,
+      "en": "Let's start with using the 'of' function.",
+      "zh": "先使用 of。"
+    },
+    {
+      "start": 71,
+      "end": 80.91,
+      "en": "We need to import it from 'rxjs'. And now, we can pass all values that will be emitted by this Observable created using the 'of' creation function.",
+      "zh": "從 rxjs 匯入，接著傳入這個 Observable 應發出的所有值。"
+    },
+    {
+      "start": 81.23,
+      "end": 89.65,
+      "en": "So, let's use the string values: 'Alice', 'Ben' and 'Charlie', like so.",
+      "zh": "使用字串 Alice、Ben 與 Charlie，像這樣。"
+    },
+    {
+      "start": 90.22,
+      "end": 95.81,
+      "en": "So, the 'of' function returns an Observable, so we can subscribe to it.",
+      "zh": "of 會傳回 Observable，因此能訂閱它。"
+    },
+    {
+      "start": 97.50999999999999,
+      "end": 102.37,
+      "en": "And let's just console log the values.",
+      "zh": "只把值記錄到主控台。"
+    },
+    {
+      "start": 104.11,
+      "end": 108.00999999999999,
+      "en": "OK, I'll run the code now to see how this works.",
+      "zh": "現在執行看看。"
+    },
+    {
+      "start": 110.91,
+      "end": 116.28,
+      "en": "And we can see that all values were emitted immediately after subscribing as we've expected.",
+      "zh": "如預期，所有值都在訂閱後立即發出。"
+    },
+    {
+      "start": 117.25999999999999,
+      "end": 123.6,
+      "en": "We also expect this Observable to emit a complete notification directly after emitting the last value.",
+      "zh": "也預期它在最後一個值發出後，立即發出 complete。"
+    },
+    {
+      "start": 123.62,
+      "end": 125.79,
+      "en": "So, let's check whether that happens.",
+      "zh": "確認是否如此。"
+    },
+    {
+      "start": 126.17,
+      "end": 130.67,
+      "en": "We need to transform our Observer into an object.",
+      "zh": "需要把 Observer 轉成物件，"
+    },
+    {
+      "start": 132.08,
+      "end": 139.97,
+      "en": "And let's specify this as the next handler, and let's also add a complete notification handler.",
+      "zh": "將這裡指定為 next 處理函式，再加入 complete 處理函式。"
+    },
+    {
+      "start": 140.9,
+      "end": 148.02,
+      "en": "And in case of complete notification, we'll console log 'Completed', like so.",
+      "zh": "收到 complete，就記錄「Completed」，像這樣。"
+    },
+    {
+      "start": 148.57999999999998,
+      "end": 151.01,
+      "en": "OK, let's now run this code once again.",
+      "zh": "再次執行。"
+    },
+    {
+      "start": 153.18,
+      "end": 158.79,
+      "en": "And we can see that the Observable indeed completes exactly as we've expected.",
+      "zh": "Observable 確實如預期完成。"
+    },
+    {
+      "start": 159.93,
+      "end": 170.16,
+      "en": "Now, let's try to implement an Observable, which will have the same logic as the one created using the 'of' function. So, we would get the idea what happens inside.",
+      "zh": "接著試著實作與 of 建立出來具有相同邏輯的 Observable，理解內部發生什麼事。"
+    },
+    {
+      "start": 171.06,
+      "end": 175.17000000000002,
+      "en": "Actually, this will be similar to many examples that we've done so far.",
+      "zh": "其實會與先前許多例子類似。"
+    },
+    {
+      "start": 175.5,
+      "end": 185.37,
+      "en": "So first, let's use a const 'names$' and use the 'new Observable' constructor, which we need to import from 'rxjs'.",
+      "zh": "先建立 const names$，使用需要從 rxjs 匯入的 new Observable 建構函式。"
+    },
+    {
+      "start": 186.12,
+      "end": 194.22,
+      "en": "And we'll emit string values, so let's provide 'string' as the type over here. And now, let's provide",
+      "zh": "我們發出字串，所以指定 string 型別。接著提供"
+    },
+    {
+      "start": 195.74,
+      "end": 198.02,
+      "en": "the logic of our Observable.",
+      "zh": "Observable 邏輯。"
+    },
+    {
+      "start": 198.93,
+      "end": 204.57,
+      "en": "And we'll simply emit three values and complete. So let's use the subscriber",
+      "zh": "只發出三個值再完成，使用 subscriber"
+    },
+    {
+      "start": 206.36,
+      "end": 214.85,
+      "en": "object and the next method three times. And let's emit values: 'Alice', 'Ben'",
+      "zh": "物件，呼叫三次 next，發出 Alice、Ben"
+    },
+    {
+      "start": 216.32,
+      "end": 224.9,
+      "en": "and 'Charlie'. And lastly, let's emit the complete notification. OK, looks good.",
+      "zh": "與 Charlie，最後發出 complete。看起來很好。"
+    },
+    {
+      "start": 225.59,
+      "end": 227.17000000000002,
+      "en": "Let's now subscribe to it.",
+      "zh": "接著訂閱。"
+    },
+    {
+      "start": 229,
+      "end": 239.93,
+      "en": "And I'll copy the whole subscribe part from above, as we'd like to react in the same way as previously.",
+      "zh": "複製上方整段 subscribe，因為希望反應與先前相同。"
+    },
+    {
+      "start": 240.7,
+      "end": 247.68,
+      "en": "OK, let's now comment out the previous 'of' section, so we can test our new code separately.",
+      "zh": "將前面 of 那段註解，才能單獨測試新程式碼。"
+    },
+    {
+      "start": 248.81,
+      "end": 253.76,
+      "en": "And I'll now save our new code to see how it works.",
+      "zh": "儲存看看效果。"
+    },
+    {
+      "start": 254.92,
+      "end": 264.38,
+      "en": "And we can see that the outcome of subscribing to our Observable is the same as the one when using the Observable, which we've created using the 'of' creation function above.",
+      "zh": "可以看到，訂閱的結果，與上方用 of 建立的 Observable 相同。"
+    },
+    {
+      "start": 265.15,
+      "end": 269.91,
+      "en": "So, we now know how does the Observable created using the 'of' function works.",
+      "zh": "現在知道 of 所建立的 Observable 如何運作了。"
+    },
+    {
+      "start": 270.16,
+      "end": 273.09000000000003,
+      "en": "Let's now see how does a Creation Function work?",
+      "zh": "接著看看建立函式如何運作。"
+    },
+    {
+      "start": 273.64,
+      "end": 281.86,
+      "en": "Let's implement a Creation Function, which will work like 'of' creation function. So, it will accept multiple",
+      "zh": "我們要實作像 of 一樣的建立函式，接受多個"
+    },
+    {
+      "start": 281.86,
+      "end": 288.22,
+      "en": "arguments with the values, and create and return an Observable, which will emit those values and complete.",
+      "zh": "引數作為值，建立並傳回 Observable，發出這些值後完成。"
+    },
+    {
+      "start": 288.67,
+      "end": 296.53,
+      "en": "So, let's try to implement it. We'll call this function 'ourOwnOf'.",
+      "zh": "試著實作，函式名稱是 ourOwnOf。"
+    },
+    {
+      "start": 296.92,
+      "end": 304.55,
+      "en": "And to simplify the typings, let's say it will accept 'string' values only.",
+      "zh": "為了簡化型別，假設只接受 string。"
+    },
+    {
+      "start": 304.87,
+      "end": 310.18,
+      "en": "So our function will accept any number of arguments of string type.",
+      "zh": "因此，函式接受任意數量的字串引數。"
+    },
+    {
+      "start": 311.27,
+      "end": 317.81,
+      "en": "And when we run this function, it will return an Observable returning string values.",
+      "zh": "執行時會傳回發出字串值的 Observable。"
+    },
+    {
+      "start": 319.03,
+      "end": 325.81,
+      "en": "OK, so now inside, let's return and a new Observable.",
+      "zh": "接著在裡面傳回新的 Observable，"
+    },
+    {
+      "start": 327.76,
+      "end": 331.09,
+      "en": "And use the string type and provide the logic.",
+      "zh": "指定 string 型別，提供邏輯。"
+    },
+    {
+      "start": 333.3,
+      "end": 340.2,
+      "en": "And inside of here, we'll simply iterate over the arguments using the 'for' loop. So we'll start",
+      "zh": "在內部，透過 for 迴圈逐一走訪引數。先以"
+    },
+    {
+      "start": 340.2,
+      "end": 352.40999999999997,
+      "en": "with the 'let i = 0', and then continue, 'i < args.length', arguments' length and increment",
+      "zh": "let i = 0 開始，條件是 i < args.length，也就是引數數量，並在"
+    },
+    {
+      "start": 352.40999999999997,
+      "end": 361.23,
+      "en": "the 'i' every loop. For each 'i' we'll call the subscriber next and emit the",
+      "zh": "每次迴圈遞增 i。對每個 i，呼叫 subscriber.next，發出"
+    },
+    {
+      "start": 363.34,
+      "end": 365.12,
+      "en": "value for that argument.",
+      "zh": "對應引數的值。"
+    },
+    {
+      "start": 365.65,
+      "end": 370.48,
+      "en": "And lastly, after we finish, let's emit the complete notification.",
+      "zh": "最後，結束時發出 complete。"
+    },
+    {
+      "start": 371.71,
+      "end": 372.4,
+      "en": "Like so.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 373.59,
+      "end": 383.61,
+      "en": "OK, now let's comment out the 'names$' Observable and the Subscription to it. And uncomment the part",
+      "zh": "接著註解 names$ Observable 及其訂閱，取消註解"
+    },
+    {
+      "start": 383.61,
+      "end": 390.42,
+      "en": "with the 'of' function, and change it to use 'ourOwnOf'.",
+      "zh": "of 那段，並改用 ourOwnOf。"
+    },
+    {
+      "start": 392.38,
+      "end": 397.09000000000003,
+      "en": "OK, so let's now run this and see if it works the same.",
+      "zh": "現在執行，看看是否相同。"
+    },
+    {
+      "start": 399.82,
+      "end": 402.4,
+      "en": "And we can see that it indeed works the same.",
+      "zh": "確實有相同結果。"
+    },
+    {
+      "start": 403.28,
+      "end": 413.13,
+      "en": "As a side note, the 'of' function in the RxJS library has a few more features and performance tweaks, however, the general idea is the same. OK!",
+      "zh": "順帶一提，RxJS 的 of 還有其他功能與效能調整，但基本概念相同。"
+    },
+    {
+      "start": 413.21,
+      "end": 420.92,
+      "en": "In this example, we could see that the 'of' creation function creates an Observable which emits a set of provided values and completes.",
+      "zh": "這個例子看到，of 會建立發出所有提供值，再完成的 Observable。"
+    },
+    {
+      "start": 421.49,
+      "end": 425.3,
+      "en": "We could also see how Creation Functions work in general.",
+      "zh": "也看到一般建立函式如何運作。"
+    },
+    {
+      "start": 425.66,
+      "end": 434.24,
+      "en": "They simply create a new Observable for us, so we can use these already existing building blocks, instead of implementing every Observable on our own.",
+      "zh": "它們替我們建立 Observable，讓我們使用既有積木，不必全部自行實作。"
+    },
+    {
+      "start": 435.02,
+      "end": 437.63,
+      "en": "Let's now have a look at the 'from' creation function.",
+      "zh": "接著看看 from。"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10799008",
+  "title": "Observable Concatenation - In-Depth Explanation",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "40ba8d1772015ba4b8ca7ca5b0fcf4da1b80bb2698ade97a738e179abc8606a5",
+  "cues": [
+    {
+      "start": 3.79,
+      "end": 5.87,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.89,
+      "end": 12.5,
+      "en": "In the next series of lessons, we are going to be introducing new ways of combining observables together.",
+      "zh": "接下來幾堂課，我們會介紹組合 Observable 的新方式。"
+    },
+    {
+      "start": 12.52,
+      "end": 17.68,
+      "en": "We are first going to be covering in this lesson observable concatenation.",
+      "zh": "這堂課首先介紹 Observable 的依序串接。"
+    },
+    {
+      "start": 17.68,
+      "end": 21.1,
+      "en": "We are going to introduce concatenation in general here.",
+      "zh": "我們會先從一般概念介紹串接。"
+    },
+    {
+      "start": 21.1,
+      "end": 26.92,
+      "en": "We are going to do a quick demo and then in the next lesson we are going to give a practical use case",
+      "zh": "先做個簡短示範，下一堂課再提供實際使用情境，"
+    },
+    {
+      "start": 26.92,
+      "end": 33.31,
+      "en": "of concatenation in the scenario of Http requests by using the Concatmap operator.",
+      "zh": "以 concatMap 運算子來串接 HTTP 請求。"
+    },
+    {
+      "start": 33.31,
+      "end": 44.77,
+      "en": "So let's get started by switching here to the about component, which should be clean at the beginning of this lesson, let's then introduce the notion of observable concatenation.",
+      "zh": "先切換到 About 元件，這堂課開始時它應該是空的。接著介紹 Observable 串接的概念。"
+    },
+    {
+      "start": 44.77,
+      "end": 49.42,
+      "en": "For that, we are going to be defining here a couple of simple observables.",
+      "zh": "為此，我們先定義幾個簡單的 Observable。"
+    },
+    {
+      "start": 49.42,
+      "end": 58.3,
+      "en": "Let's start by defining here an observable that only emits three values the values one, two, three and then it completes.",
+      "zh": "先定義只會發出三個值，也就是 1、2、3，然後完成的 Observable。"
+    },
+    {
+      "start": 58.3,
+      "end": 61.34,
+      "en": "We are going to be calling to this observable source.",
+      "zh": "我們把這個 Observable 稱為 source"
+    },
+    {
+      "start": 61.34,
+      "end": 67.34,
+      "en": "One this observable is going to be defined here using the of function.",
+      "zh": "one，並透過 of 函式定義它。"
+    },
+    {
+      "start": 67.34,
+      "end": 72.32,
+      "en": "This function is very useful for defining all sorts of observables.",
+      "zh": "這個函式很適合用來定義各種 Observable。"
+    },
+    {
+      "start": 72.32,
+      "end": 81.28999999999999,
+      "en": "In this case, we are going to quickly define here a simple observable that emits the values one, two, three, and then it completes.",
+      "zh": "這裡快速定義一個簡單的 Observable，發出 1、2、3 後就完成。"
+    },
+    {
+      "start": 81.32,
+      "end": 85.73,
+      "en": "Next, we are going to define here one second observable.",
+      "zh": "接著定義第二個 Observable。"
+    },
+    {
+      "start": 85.73,
+      "end": 92.87,
+      "en": "We are going to call it source two, and we are going to say that this contains the values four, five and six.",
+      "zh": "稱為 source two，包含 4、5、6 這些值。"
+    },
+    {
+      "start": 92.9,
+      "end": 97.82,
+      "en": "Now that we have defined these two observables, we would like to combine them together.",
+      "zh": "定義這兩個 Observable 後，我們想把它們組合起來。"
+    },
+    {
+      "start": 97.82,
+      "end": 104.96000000000001,
+      "en": "We would like the combined observable to first emit the source one values, and then only after this",
+      "zh": "希望組合後的 Observable 先發出 source one 的值，而且必須等這個"
+    },
+    {
+      "start": 104.96000000000001,
+      "end": 110.72,
+      "en": "observable completes, only then we would like to show the values of the second observable.",
+      "zh": "Observable 完成後，才顯示第二個 Observable 的值。"
+    },
+    {
+      "start": 110.72,
+      "end": 116.06,
+      "en": "So this is a sequential concatenation of all the values of each stream.",
+      "zh": "這就是把各個串流的所有值依序串接起來。"
+    },
+    {
+      "start": 116.06,
+      "end": 127.01,
+      "en": "In order to better understand what the concatenation operation looks like, let's switch here to a marble diagram so that we can go through it in more detail.",
+      "zh": "為了更理解串接操作的樣貌，我們切換到彈珠圖，更詳細地說明。"
+    },
+    {
+      "start": 127.01,
+      "end": 131.39,
+      "en": "This is an example of the concatenation of two observables.",
+      "zh": "這是兩個 Observable 串接的例子。"
+    },
+    {
+      "start": 131.39,
+      "end": 141.2,
+      "en": "The first observable is here and it emits two values A and B, and then it completes, as we see here in this bar.",
+      "zh": "第一個 Observable 在這裡，發出 A、B 兩個值後完成，如這個豎線所示。"
+    },
+    {
+      "start": 141.2,
+      "end": 148.76,
+      "en": "Next we have here one separate observable that starts after the completion of this observable here and",
+      "zh": "接著是另一個獨立的 Observable，在前一個 Observable 完成後才開始，"
+    },
+    {
+      "start": 148.76,
+      "end": 155.09,
+      "en": "emits a couple of values X and Y, and then it completes the observable that we are trying to create.",
+      "zh": "發出 X、Y 幾個值後完成。我們想建立的 Observable，"
+    },
+    {
+      "start": 155.09,
+      "end": 161.9,
+      "en": "It's this one here which is the result of concatenating these two previous observables.",
+      "zh": "就是這裡這個，也就是串接前面兩個 Observable 的結果。"
+    },
+    {
+      "start": 161.9,
+      "end": 165.2,
+      "en": "So what does it mean to concatenate two observables?",
+      "zh": "那麼，串接兩個 Observable 是什麼意思？"
+    },
+    {
+      "start": 165.2,
+      "end": 170.78,
+      "en": "We are going to take the first observable of the list that we want to concatenate and we're going to subscribe to it.",
+      "zh": "我們會取出待串接清單中的第一個 Observable，並訂閱它。"
+    },
+    {
+      "start": 170.81,
+      "end": 176.12,
+      "en": "We are going to get the values A, B, etcetera, for each of the values of the first observable.",
+      "zh": "取得第一個 Observable 的 A、B 等值後，針對每一個值，"
+    },
+    {
+      "start": 176.12,
+      "end": 180.65,
+      "en": "We are going to output it here in our output observable.",
+      "zh": "都讓輸出的 Observable 發出它。"
+    },
+    {
+      "start": 180.65,
+      "end": 183.74,
+      "en": "So values A and B are shown here.",
+      "zh": "因此，這裡會顯示 A 與 B。"
+    },
+    {
+      "start": 183.74,
+      "end": 190.19,
+      "en": "We are going to be continuing to emit values from this observable until the observable completes.",
+      "zh": "我們會持續發出來自這個 Observable 的值，直到它完成。"
+    },
+    {
+      "start": 190.22,
+      "end": 196.07,
+      "en": "Only when this observable completes, then we are going to subscribe to the second observable and we",
+      "zh": "只有等它完成後，才會訂閱第二個 Observable，"
+    },
+    {
+      "start": 196.07,
+      "end": 202.67000000000002,
+      "en": "are going to take its output values and add it here to the combined observable.",
+      "zh": "取得它輸出的值，再加入這個組合後的 Observable。"
+    },
+    {
+      "start": 202.67000000000002,
+      "end": 210.68,
+      "en": "When this observable completes, then we have concatenated all the observables that we were trying to concatenate.",
+      "zh": "第二個 Observable 完成後，就已經串接了所有原本要串接的 Observable。"
+    },
+    {
+      "start": 210.68,
+      "end": 217.52,
+      "en": "In this case there were only two, so the result concatenated observable will also be completed.",
+      "zh": "這裡只有兩個，因此串接結果的 Observable 也會完成。"
+    },
+    {
+      "start": 217.52,
+      "end": 223.37,
+      "en": "As we can see, the key notion in observable concatenation is the notion of completion.",
+      "zh": "可以看到，Observable 串接的關鍵概念就是完成。"
+    },
+    {
+      "start": 223.37,
+      "end": 230.39,
+      "en": "We subscribe to one observable, we emit all its values until it completes and only then we subscribe",
+      "zh": "我們訂閱一個 Observable，發出它的所有值直到完成，之後才訂閱"
+    },
+    {
+      "start": 230.39,
+      "end": 235.76,
+      "en": "to further observables in our list that we are trying to concatenate.",
+      "zh": "待串接清單中的後續 Observable。"
+    },
+    {
+      "start": 235.79,
+      "end": 239.54,
+      "en": "We can concatenate as many observables as we want.",
+      "zh": "想串接多少個 Observable 都可以。"
+    },
+    {
+      "start": 239.57,
+      "end": 247.97,
+      "en": "In this example, we are concatenating only two observables, but we can concatenate any number of observables that we want.",
+      "zh": "這個例子只串接兩個，但可以串接任意數量的 Observable。"
+    },
+    {
+      "start": 247.97,
+      "end": 254.78,
+      "en": "So let's now go back here to our program and see what the concatenated observable will look like.",
+      "zh": "現在回到程式，看看串接後的 Observable 會是什麼樣子。"
+    },
+    {
+      "start": 254.78,
+      "end": 263.57,
+      "en": "We are going to create here one observable we are going to call result and we are going to apply here the Concat operator.",
+      "zh": "我們建立名為 result 的 Observable，並套用 concat 運算子。"
+    },
+    {
+      "start": 263.57,
+      "end": 268.67,
+      "en": "We are even going to create here one for observable source free.",
+      "zh": "這裡再建立另一個 Observable，稱為 source three。"
+    },
+    {
+      "start": 268.67,
+      "end": 278.36,
+      "en": "So this will emit the values seven, eight and nine and the result observable is going to be the result of concatenating all previous observables.",
+      "zh": "它會發出 7、8、9，而 result Observable 就是串接所有先前 Observable 的結果。"
+    },
+    {
+      "start": 278.36,
+      "end": 282.83,
+      "en": "So source one, source two and source three.",
+      "zh": "也就是 source one、source two 與 source three。"
+    },
+    {
+      "start": 282.86,
+      "end": 288.05,
+      "en": "As usual, these result observable is only a blueprint for a stream of values.",
+      "zh": "一如往常，result Observable 只是數值串流的藍圖。"
+    },
+    {
+      "start": 288.05,
+      "end": 293.63,
+      "en": "So if we would run the program just like it is, there are no subscriptions here, so nothing would happen.",
+      "zh": "如果就這樣執行程式，因為沒有任何訂閱，所以什麼事都不會發生。"
+    },
+    {
+      "start": 293.63,
+      "end": 295.94,
+      "en": "We would see nothing on the console.",
+      "zh": "主控台也不會顯示任何內容。"
+    },
+    {
+      "start": 295.94,
+      "end": 300.68,
+      "en": "These observables would not result in the creation of streams in order.",
+      "zh": "這些 Observable 不會因此建立串流。為了"
+    },
+    {
+      "start": 300.71,
+      "end": 301.37,
+      "en": "To do that.",
+      "zh": "做到這件事，"
+    },
+    {
+      "start": 301.37,
+      "end": 306.37,
+      "en": "We're going to call here the subscribe method on the result observable.",
+      "zh": "我們要對 result Observable 呼叫 subscribe 方法。"
+    },
+    {
+      "start": 306.38,
+      "end": 311.42,
+      "en": "Notice that we don't need to call subscribe on any of these source observables.",
+      "zh": "注意，不需要對這些來源 Observable 各自呼叫 subscribe。"
+    },
+    {
+      "start": 311.42,
+      "end": 321.11,
+      "en": "It's the Concat operator that is going to internally subscribe to each of these observables when the previous observable has completed.",
+      "zh": "concat 運算子會在內部訂閱各個 Observable，而且要等前一個 Observable 完成才訂閱下一個。"
+    },
+    {
+      "start": 321.11,
+      "end": 322.43,
+      "en": "Let's see this in action.",
+      "zh": "我們來看看實際運作。"
+    },
+    {
+      "start": 322.43,
+      "end": 329.87,
+      "en": "We are going to print the results to the console directly here in the subscribe method by calling console dot log.",
+      "zh": "直接在 subscribe 方法裡呼叫 console.log，把結果輸出到主控台。"
+    },
+    {
+      "start": 329.87,
+      "end": 337.88,
+      "en": "So here we are defining inline a function that takes one argument and calls console.log.",
+      "zh": "這裡是以行內函式接受一個引數，再呼叫 console.log。"
+    },
+    {
+      "start": 337.88,
+      "end": 339.35,
+      "en": "Another option.",
+      "zh": "另一個選擇是，"
+    },
+    {
+      "start": 339.35,
+      "end": 347.15,
+      "en": "If you feel comfortable using this alternative is to pass a reference to console.log directly.",
+      "zh": "如果你習慣這種寫法，也可以直接傳入 console.log 的參考。"
+    },
+    {
+      "start": 347.15,
+      "end": 354.26,
+      "en": "This is in the end also a function that takes one argument, which is the value and logs it to the screen.",
+      "zh": "畢竟它也是接受值作為引數，再將其輸出到畫面的函式。"
+    },
+    {
+      "start": 354.26,
+      "end": 362.16,
+      "en": "So here in the subscribe method, we can also pass references to functions defined elsewhere in our program.",
+      "zh": "因此，在 subscribe 方法中，也可以傳入程式其他地方定義的函式參考。"
+    },
+    {
+      "start": 362.16,
+      "end": 366.45,
+      "en": "Let's now have a look at what the result observable looks like.",
+      "zh": "接著看看 result Observable 的樣貌。"
+    },
+    {
+      "start": 366.45,
+      "end": 372.81,
+      "en": "We are going to open here the console and we are going to see that the output is exactly what we were expecting.",
+      "zh": "開啟主控台，就會看到輸出完全符合預期。"
+    },
+    {
+      "start": 372.81,
+      "end": 378.45,
+      "en": "We can see that we have here the numbers one, two, three that correspond to the source, one observable",
+      "zh": "這裡有 1、2、3，對應 source one Observable，"
+    },
+    {
+      "start": 378.45,
+      "end": 388.92,
+      "en": "followed by four, five, six, which are the values of source two and 789, which are the values of source three as expected.",
+      "zh": "接著是 source two 的 4、5、6，以及 source three 的 7、8、9，符合預期。"
+    },
+    {
+      "start": 388.92,
+      "end": 394.38,
+      "en": "So the key notion when it comes to concatenation is the notion of completion.",
+      "zh": "所以，串接的關鍵概念就是完成。"
+    },
+    {
+      "start": 394.38,
+      "end": 404.04,
+      "en": "For example, if this observable would never end, then the values of source two and source three would never be outputted to the screen.",
+      "zh": "例如，如果這個 Observable 永遠不結束，source two 與 source three 的值就永遠不會輸出到畫面。"
+    },
+    {
+      "start": 404.04,
+      "end": 405.93,
+      "en": "Let's confirm that that is the case.",
+      "zh": "我們來確認。"
+    },
+    {
+      "start": 405.93,
+      "end": 414.15,
+      "en": "We are going to replace this by, for example, the interval observable that emits new values and never completes.",
+      "zh": "把它替換成例如 interval Observable，它會持續發出新值，而且永不完成。"
+    },
+    {
+      "start": 414.15,
+      "end": 420.39,
+      "en": "We are going to reload here our program and confirm that on the console we are going to see the values",
+      "zh": "重新載入程式，確認主控台上會出現"
+    },
+    {
+      "start": 420.42,
+      "end": 426.9,
+      "en": "zero one, two, three, etcetera, which correspond here to the source one observable.",
+      "zh": "0、1、2、3 等值，也就是 source one Observable 發出的值。"
+    },
+    {
+      "start": 426.9,
+      "end": 433.44,
+      "en": "But we are never going to see here the output of source two or source three.",
+      "zh": "但我們永遠不會看到 source two 或 source three 的輸出。"
+    },
+    {
+      "start": 433.44,
+      "end": 440.1,
+      "en": "And this is because source one Switching back here to our marble diagram, if this is source one and",
+      "zh": "原因是 source one。切回彈珠圖，如果這是 source one，"
+    },
+    {
+      "start": 440.1,
+      "end": 447.48,
+      "en": "source one never completes, we are never going to be subscribing here to source two or source three.",
+      "zh": "而 source one 永遠不完成，我們就永遠不會訂閱 source two 或 source three。"
+    },
+    {
+      "start": 447.48,
+      "end": 452.49,
+      "en": "So with that, we have introduced the notion of observable concatenation in general.",
+      "zh": "至此，我們介紹了 Observable 串接的一般概念。"
+    },
+    {
+      "start": 452.52,
+      "end": 458.49,
+      "en": "But you are probably wondering at this point what is the practical use case of this operation?",
+      "zh": "不過你現在可能想知道，這個操作的實際使用情境是什麼？"
+    },
+    {
+      "start": 458.49,
+      "end": 467.97,
+      "en": "That's exactly what we will be covering in the next lesson, where we will be introducing the Concatmap operator that is very frequently used.",
+      "zh": "下一堂課就會講解，並介紹非常常用的 concatMap 運算子。"
+    }
+  ]
+}

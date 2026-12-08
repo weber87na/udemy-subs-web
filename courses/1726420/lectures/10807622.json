@@ -1,0 +1,235 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10807622",
+  "title": "Understanding the merge Observable combination Strategy",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "85efd879b842a1482073d3f29f51d53775bede96e2a7c6579c2f02f72144648b",
+  "cues": [
+    {
+      "start": 4.06,
+      "end": 6.36,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.37,
+      "end": 12.76,
+      "en": "In the last couple of lessons we have introduced the Concat strategy for combining Observable's.",
+      "zh": "前幾堂課介紹了組合 Observable 的 concat 策略。"
+    },
+    {
+      "start": 12.76,
+      "end": 22.84,
+      "en": "Concat as we have seen, is all about completion, waiting for one observable to complete before subscribing and using the next observable.",
+      "zh": "如我們所見，concat 的重點在於完成：先等一個 Observable 完成，才訂閱並使用下一個 Observable。"
+    },
+    {
+      "start": 22.84,
+      "end": 31.96,
+      "en": "In this lesson and in the following one we are going to be covering a new strategy for combining observables, which is going to be the merge strategy.",
+      "zh": "這堂課和下一堂課，會介紹另一種組合 Observable 的策略，也就是 merge。"
+    },
+    {
+      "start": 31.96,
+      "end": 36.58,
+      "en": "Let's first introduce, Merge and then cover merge map.",
+      "zh": "先介紹 merge，再講解 mergeMap。"
+    },
+    {
+      "start": 36.58,
+      "end": 41.95,
+      "en": "Let's switch here to the about component in order to give a simple merge example.",
+      "zh": "切換到 About 元件，提供一個簡單的 merge 範例。"
+    },
+    {
+      "start": 41.95,
+      "end": 45.22,
+      "en": "So what is the use case for merge?",
+      "zh": "那麼，merge 的使用情境是什麼？"
+    },
+    {
+      "start": 45.22,
+      "end": 50.95,
+      "en": "Going back here to our marble diagram, we are going to see that merge should be used.",
+      "zh": "回到彈珠圖，可以看到應該使用 merge 的情況。"
+    },
+    {
+      "start": 50.95,
+      "end": 58.81,
+      "en": "If we want to take multiple observables, subscribe to all of them and notice here at the same time",
+      "zh": "如果我們想取得多個 Observable，訂閱它們全部，而且注意，是同時訂閱，"
+    },
+    {
+      "start": 58.81,
+      "end": 67.25,
+      "en": "and take the values of each of these observables merge is ideal for performing a synchronous operations in parallel.",
+      "zh": "再取得各個 Observable 的值，那麼 merge 就非常適合平行執行非同步操作。"
+    },
+    {
+      "start": 67.25,
+      "end": 70.13,
+      "en": "Let's have a look here at the output of merge.",
+      "zh": "看看 merge 的輸出。"
+    },
+    {
+      "start": 70.13,
+      "end": 77.06,
+      "en": "So as you can see, the first observable is emitting values more or less at the same time as the second observable.",
+      "zh": "如你所見，第一個 Observable 與第二個 Observable 發出值的時間大致重疊。"
+    },
+    {
+      "start": 77.06,
+      "end": 82.91,
+      "en": "Once one of the two observables emits a value, we are going to take it and add it to the output.",
+      "zh": "其中任一個 Observable 發出值時，我們就取出它，加入輸出。"
+    },
+    {
+      "start": 82.91,
+      "end": 85.28,
+      "en": "The same for the second observable.",
+      "zh": "第二個 Observable 也是如此。"
+    },
+    {
+      "start": 85.28,
+      "end": 90.41,
+      "en": "As each of these observables emit a new value, we are going to immediately add it here to the output",
+      "zh": "每個 Observable 發出新值時，都立即加入輸出，"
+    },
+    {
+      "start": 90.41,
+      "end": 100.58,
+      "en": "and we are going to consider that our combined merged observable is completed only when all the merged observables are completed.",
+      "zh": "而且只有等所有合併的 Observable 都完成，才會認定組合後的 merge Observable 已完成。"
+    },
+    {
+      "start": 100.58,
+      "end": 104.57,
+      "en": "So our result observable is not completed here.",
+      "zh": "因此，結果 Observable 不會因為這裡"
+    },
+    {
+      "start": 104.57,
+      "end": 108.11,
+      "en": "With the completion of one of the merged observables.",
+      "zh": "其中一個合併來源 Observable 完成，就跟著完成。"
+    },
+    {
+      "start": 108.11,
+      "end": 113.47999999999999,
+      "en": "It's only completed here when all merged observables are completed.",
+      "zh": "只有等所有合併來源 Observable 都完成，才會完成。"
+    },
+    {
+      "start": 113.47999999999999,
+      "end": 122.54,
+      "en": "On the other hand, if any of these observables throws an error, then the resulting merged observable is going to error out immediately.",
+      "zh": "相反地，只要其中任何一個 Observable 拋出錯誤，合併結果的 Observable 就會立即以錯誤結束。"
+    },
+    {
+      "start": 122.54,
+      "end": 126.23,
+      "en": "Let's give a concrete example of merge to see how this works.",
+      "zh": "來看一個具體的 merge 範例，了解如何運作。"
+    },
+    {
+      "start": 126.23,
+      "end": 129.41,
+      "en": "We are going to start by defining here one stream.",
+      "zh": "先定義一個串流。"
+    },
+    {
+      "start": 129.41,
+      "end": 138.41,
+      "en": "We are going to call it interval one and we are going to make this using the interval function and we are going to be emitting values each second.",
+      "zh": "稱為 interval one，用 interval 函式建立，每秒發出值。"
+    },
+    {
+      "start": 138.44,
+      "end": 140.93,
+      "en": "Now let's define a second stream.",
+      "zh": "接著定義第二個串流。"
+    },
+    {
+      "start": 140.93,
+      "end": 143.6,
+      "en": "We are going to be calling it interval two.",
+      "zh": "稱為 interval two。"
+    },
+    {
+      "start": 143.63,
+      "end": 147.35,
+      "en": "This is going to be derived from the first interval.",
+      "zh": "它會從第一個 interval 衍生而來。"
+    },
+    {
+      "start": 147.35,
+      "end": 152.03,
+      "en": "We are going to pipe this and we are going to apply here the map operator.",
+      "zh": "我們呼叫 pipe，並套用 map 運算子。"
+    },
+    {
+      "start": 152.03,
+      "end": 158.96,
+      "en": "This is going to take the value emitted here by interval one and it's going to simply multiply it by ten.",
+      "zh": "取得 interval one 發出的值，再單純乘以 10。"
+    },
+    {
+      "start": 158.96,
+      "end": 166.79,
+      "en": "Let's now define our result stream, which is going to be the result of merging these two observables together.",
+      "zh": "現在定義結果串流，也就是合併這兩個 Observable 的結果。"
+    },
+    {
+      "start": 166.79,
+      "end": 170.57,
+      "en": "We are going to be merging interval one with interval two.",
+      "zh": "我們會合併 interval one 與 interval two。"
+    },
+    {
+      "start": 170.57,
+      "end": 176.69,
+      "en": "Let's now subscribe to the result observable and log it out to the console.",
+      "zh": "接著訂閱結果 Observable，並輸出到主控台。"
+    },
+    {
+      "start": 176.69,
+      "end": 181.16,
+      "en": "Let's now see what the result of the merge operator is in the console.",
+      "zh": "看看 merge 運算子在主控台產生的結果。"
+    },
+    {
+      "start": 181.16,
+      "end": 186.41,
+      "en": "We are going to reload our application and we're going to head over here to the about page.",
+      "zh": "重新載入應用程式，前往 About 頁面。"
+    },
+    {
+      "start": 186.43,
+      "end": 191.66,
+      "en": "We open the console, we are going to see that this is working exactly as we would expect.",
+      "zh": "開啟主控台，就會看到它完全符合預期。"
+    },
+    {
+      "start": 191.66,
+      "end": 199.55,
+      "en": "Both observables are having their values outputted here to the result observable due to the use of merge.",
+      "zh": "由於使用 merge，兩個 Observable 的值都輸出到了結果 Observable。"
+    },
+    {
+      "start": 199.55,
+      "end": 211.4,
+      "en": "As we can see, the merge strategy is ideal for performing long running operations in parallel and getting the results of each of the operations combined.",
+      "zh": "可見 merge 策略適合平行執行長時間運作的操作，並組合各個操作的結果。"
+    },
+    {
+      "start": 211.4,
+      "end": 217.1,
+      "en": "Let's then give a practical example of when would we like to use the merge strategy?",
+      "zh": "接著來提供一個實際例子，看看何時會想使用 merge 策略。"
+    }
+  ]
+}

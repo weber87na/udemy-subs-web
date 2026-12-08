@@ -1,0 +1,457 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10999220",
+  "title": "Store Service Design - What Subject to Use?",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2a7ffef04a9fb1ac1288a686c5a612319146b52522b465f1f096564db32ee81b",
+  "cues": [
+    {
+      "start": 3.97,
+      "end": 6.41,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.43,
+      "end": 11.85,
+      "en": "In the last few lessons, we have introduced several types of rxjs subjects.",
+      "zh": "前幾堂課介紹了幾種 RxJS Subject。"
+    },
+    {
+      "start": 11.86,
+      "end": 19.06,
+      "en": "We are now going to put subjects to a practical use by implementing a very common design pattern in",
+      "zh": "現在要把 Subject 實際用在常見的設計模式上，"
+    },
+    {
+      "start": 19.06,
+      "end": 26.83,
+      "en": "our application, we are going to be implementing a centralized store in order to understand what are the benefits of this approach.",
+      "zh": "在應用程式裡實作集中式 Store。為了理解這種做法的優點，"
+    },
+    {
+      "start": 26.86,
+      "end": 30.91,
+      "en": "Have a look here at our home component that is displayed here.",
+      "zh": "看看畫面上的 Home 元件。"
+    },
+    {
+      "start": 31,
+      "end": 41.95,
+      "en": "As you can see with the current design of the home component, every time that we navigate into it by using here the navigation menu, we are going to trigger here a new Http request.",
+      "zh": "如你所見，目前 Home 元件的設計，每次透過導覽選單進入它，都會觸發新的 HTTP 請求。"
+    },
+    {
+      "start": 41.95,
+      "end": 46.78,
+      "en": "So we will be fetching our course data from the backend again and again.",
+      "zh": "因此，會反覆從後端取得課程資料。"
+    },
+    {
+      "start": 46.78,
+      "end": 49.45,
+      "en": "Let's now confirm that that is indeed the case.",
+      "zh": "我們來確認確實如此。"
+    },
+    {
+      "start": 49.45,
+      "end": 61.19,
+      "en": "We are going to switch here to a larger window and we are going to trigger here our home component by navigating, for example, to the about page and then back here to the home component.",
+      "zh": "切換到較大的視窗，例如先前往 About 頁面，再回到 Home 元件。"
+    },
+    {
+      "start": 61.19,
+      "end": 67.94,
+      "en": "So as you can see, we have triggered here one request to slash API slash courses.",
+      "zh": "如你所見，觸發了一次對 /api/courses 的請求。"
+    },
+    {
+      "start": 67.94,
+      "end": 75.92,
+      "en": "If we now head over here to the View course page and we click back to the home component, we are going to see that again.",
+      "zh": "如果現在前往 View Course 頁面，再點回 Home 元件，又會看到，"
+    },
+    {
+      "start": 75.92,
+      "end": 82.34,
+      "en": "We did a duplicate Http request which is fetching the data from the server once again.",
+      "zh": "再次發出重複的 HTTP 請求，從伺服器取得相同資料。"
+    },
+    {
+      "start": 82.34,
+      "end": 84.62,
+      "en": "So this data did not change.",
+      "zh": "這些資料並沒有改變。"
+    },
+    {
+      "start": 84.62,
+      "end": 89.78,
+      "en": "We are just fetching it back because we have not kept it in memory on the client.",
+      "zh": "只是因為沒有在用戶端記憶體保留資料，才重新取得。"
+    },
+    {
+      "start": 89.78,
+      "end": 100.28,
+      "en": "So whenever we navigate between two routes and we discarded and recreated our home component, we lost this data that we had here.",
+      "zh": "因此，每當在兩個路由間切換，Home 元件被丟棄再重建，原本的資料就遺失了。"
+    },
+    {
+      "start": 100.31,
+      "end": 102.2,
+      "en": "We would like to avoid that.",
+      "zh": "我們想避免這種情況。"
+    },
+    {
+      "start": 102.2,
+      "end": 113.75,
+      "en": "We have to make this Http requests constantly to the server and instead we would like to be able to store the data here on the client side independently of the home component.",
+      "zh": "不想一直向伺服器發出 HTTP 請求，而是希望在用戶端儲存資料，且獨立於 Home 元件。"
+    },
+    {
+      "start": 113.75,
+      "end": 119.66,
+      "en": "So whenever the home component gets discarded, our data should not get discarded with it.",
+      "zh": "因此，Home 元件被丟棄時，資料不應一起被丟棄。"
+    },
+    {
+      "start": 119.69,
+      "end": 128.18,
+      "en": "We need a central place in memory on the client to store our data whenever our home component needs the data.",
+      "zh": "我們需要在用戶端記憶體中有個集中位置來存資料。Home 元件需要資料時，"
+    },
+    {
+      "start": 128.18,
+      "end": 135.2,
+      "en": "It simply needs to subscribe to it and it's going to receive the latest version of the data.",
+      "zh": "只要訂閱，就能收到最新版本。"
+    },
+    {
+      "start": 135.2,
+      "end": 139.13,
+      "en": "So we have here an indication of what our design will be.",
+      "zh": "這已經提示了我們的設計。"
+    },
+    {
+      "start": 139.16,
+      "end": 149.6,
+      "en": "We are going to design a centralized service that is going to contain our data, and that service is going to expose a couple of observables.",
+      "zh": "我們會設計集中式服務來存放資料，並公開幾個 Observable。"
+    },
+    {
+      "start": 149.6,
+      "end": 156.05,
+      "en": "That service is going to be responsible for fetching the data from the backend at the appropriate moment.",
+      "zh": "服務會負責在適當時機向後端取得資料。"
+    },
+    {
+      "start": 156.05,
+      "end": 165.68,
+      "en": "And also it's going to be responsible for storing the data in memory, providing it to the rest of the application under the form of an observable.",
+      "zh": "也負責把資料保留在記憶體，透過 Observable 提供給應用程式其他部分。"
+    },
+    {
+      "start": 165.68,
+      "end": 170.09,
+      "en": "Let's then see what this shared observable service will look like.",
+      "zh": "看看這個共享的 Observable 服務會是什麼樣子。"
+    },
+    {
+      "start": 170.09,
+      "end": 176.06,
+      "en": "We are going to start creating it by going here to the common directory and we're going to create here a file.",
+      "zh": "先前往 common 目錄，建立一個檔案。"
+    },
+    {
+      "start": 176.06,
+      "end": 179.87,
+      "en": "We are going to call it store dot service dot ts.",
+      "zh": "稱為 store.service.ts。"
+    },
+    {
+      "start": 179.9,
+      "end": 183.77,
+      "en": "This is going to contain our centralized observable store.",
+      "zh": "裡面會包含集中式 Observable Store。"
+    },
+    {
+      "start": 183.77,
+      "end": 187.16,
+      "en": "We are going to write this under the form of a class.",
+      "zh": "我們會把它寫成類別。"
+    },
+    {
+      "start": 187.16,
+      "end": 193.01,
+      "en": "So we are going to call the class store and we are going to make it an angular service.",
+      "zh": "類別名稱是 Store，並讓它成為 Angular 服務。"
+    },
+    {
+      "start": 193.01,
+      "end": 201.14,
+      "en": "Since this application here is an angular application, there will be minimal angular related code in this class.",
+      "zh": "因為這是 Angular 應用程式，這個類別只需要少量 Angular 相關程式碼。"
+    },
+    {
+      "start": 201.17000000000002,
+      "end": 205.19,
+      "en": "We are only going to need here the injectable decorator.",
+      "zh": "只需要 Injectable 裝飾器。"
+    },
+    {
+      "start": 205.19,
+      "end": 216.62,
+      "en": "Also, we need to configure the service in our application so that we can easily inject it in other services and components such as, for example, here, the home component.",
+      "zh": "另外，要在應用程式設定服務，才能輕鬆注入其他服務與元件，例如 Home 元件。"
+    },
+    {
+      "start": 216.62,
+      "end": 227.63,
+      "en": "So we are going to make this service injectable in the rest of the application by specifying here the provide in property and we are going to assign it the value of root.",
+      "zh": "透過指定 providedIn 屬性為 root，讓應用程式其他部分能注入這個服務。"
+    },
+    {
+      "start": 227.66,
+      "end": 234.02,
+      "en": "This configuration here simply means that there is only one store for the whole application.",
+      "zh": "這個設定表示整個應用程式只有一個 Store。"
+    },
+    {
+      "start": 234.02,
+      "end": 238.73,
+      "en": "We are going to go ahead and inject it here directly in our home component.",
+      "zh": "接著直接把它注入 Home 元件。"
+    },
+    {
+      "start": 238.73,
+      "end": 245.75,
+      "en": "We are going to create a constructor for the home component and we are going to have the store injected here.",
+      "zh": "為 Home 元件建立建構函式，在這裡注入 Store。"
+    },
+    {
+      "start": 245.75,
+      "end": 249.53,
+      "en": "So as you can see, we now can access the store service.",
+      "zh": "如你所見，現在能存取 Store 服務。"
+    },
+    {
+      "start": 249.53,
+      "end": 257.39,
+      "en": "The store service is going to contain our data and we will be able to consume the data under the form of an observable.",
+      "zh": "Store 服務會包含資料，我們能透過 Observable 使用這些資料。"
+    },
+    {
+      "start": 257.39,
+      "end": 260,
+      "en": "Let's then define that observable.",
+      "zh": "接著定義這個 Observable。"
+    },
+    {
+      "start": 260,
+      "end": 267.11,
+      "en": "We are going to switch here to the store class and we are going to define the public API of our store.",
+      "zh": "切換到 Store 類別，定義 Store 的公開 API。"
+    },
+    {
+      "start": 267.14,
+      "end": 274.94,
+      "en": "We are going to define here an observable called courses, which is going to be of type observable of course array.",
+      "zh": "我們會定義名為 courses 的 Observable，型別為 Observable<Course[]>。"
+    },
+    {
+      "start": 274.94,
+      "end": 283.52,
+      "en": "So this is where we are going to store this list of courses that we see here on the screen, both the beginner courses and the advanced courses.",
+      "zh": "畫面上的課程清單，包含初階與進階課程，都會存放在這裡。"
+    },
+    {
+      "start": 283.52,
+      "end": 290.84000000000003,
+      "en": "They will all be available here to the remainder of the application by subscribing to this courses observable.",
+      "zh": "應用程式其他部分只要訂閱 courses Observable，就能取得它們。"
+    },
+    {
+      "start": 290.84000000000003,
+      "end": 294.98,
+      "en": "The question now is how are we going to define this observable?",
+      "zh": "現在的問題是，該如何定義這個 Observable？"
+    },
+    {
+      "start": 294.98,
+      "end": 300.56,
+      "en": "This is one of those situations where it's really not convenient to use observable dot create or.",
+      "zh": "這就是不方便使用 Observable.create 或"
+    },
+    {
+      "start": 300.81,
+      "end": 304.47,
+      "en": "One of the existing methods in the Rxjs library.",
+      "zh": "RxJS 函式庫既有方法的情況之一。"
+    },
+    {
+      "start": 304.47,
+      "end": 309.33,
+      "en": "So this is a good situation for using a subject to create this observable.",
+      "zh": "所以，適合用 Subject 來建立這個 Observable。"
+    },
+    {
+      "start": 309.33,
+      "end": 315.09,
+      "en": "Let's then define here a private member variable, which is going to be our subject.",
+      "zh": "先定義私有成員變數，也就是 Subject。"
+    },
+    {
+      "start": 315.12,
+      "end": 323.46,
+      "en": "We are going to make this private to this class so that only this class has the ability for emitting values for this observable.",
+      "zh": "它只在這個類別內可用，讓只有這個類別能為 Observable 發出值。"
+    },
+    {
+      "start": 323.46,
+      "end": 327.96,
+      "en": "We want to keep that power constraint here inside this class.",
+      "zh": "我們希望把這個權限限制在類別內。"
+    },
+    {
+      "start": 327.96,
+      "end": 337.47,
+      "en": "We wouldn't want parts of the application, such as, for example, the home component, to be able to emit a list of courses on behalf of the store itself.",
+      "zh": "不希望應用程式其他部分，例如 Home 元件，能代替 Store 發出課程清單。"
+    },
+    {
+      "start": 337.5,
+      "end": 340.74,
+      "en": "Only the store has the power of emitting new values.",
+      "zh": "只有 Store 有權發出新值。"
+    },
+    {
+      "start": 340.74,
+      "end": 350.85,
+      "en": "For this observable, the subject is just a private implementation detail that we are using to essentially create this courses observable.",
+      "zh": "對這個 Observable 而言，Subject 只是私有的實作細節，用來建立 courses Observable。"
+    },
+    {
+      "start": 350.85,
+      "end": 355.44,
+      "en": "So let's start by defining here a plain rxjs subject.",
+      "zh": "先定義一般 RxJS Subject。"
+    },
+    {
+      "start": 355.44,
+      "end": 365.47,
+      "en": "And we are going to build this observable here by deriving it from the subject, just like we did before using the as observable method.",
+      "zh": "和先前一樣，使用 asObservable 方法，從 Subject 衍生這個 Observable。"
+    },
+    {
+      "start": 365.47,
+      "end": 376.56,
+      "en": "With this subject, we are going to be able to emit values here for the courses observable, which can then be consumed in other parts of the application, such as, for example, the home component.",
+      "zh": "透過 Subject，就能為 courses Observable 發出值，再由 Home 元件等其他部分使用。"
+    },
+    {
+      "start": 376.57,
+      "end": 381.91,
+      "en": "Let's now discuss what type of subject do we want to use for this store implementation.",
+      "zh": "接著討論，這個 Store 實作要使用哪種 Subject。"
+    },
+    {
+      "start": 381.91,
+      "end": 389.74,
+      "en": "It's important for our application that late subscribers to this observable to also get the latest emitted value.",
+      "zh": "對應用程式而言，較晚訂閱者也能收到最新發出的值，很重要。"
+    },
+    {
+      "start": 389.74,
+      "end": 396.13,
+      "en": "So whenever we navigate throughout the application going to the about screen, for example, and back",
+      "zh": "在應用程式中導覽時，例如前往 About 畫面，再回到"
+    },
+    {
+      "start": 396.13,
+      "end": 402.76,
+      "en": "to the courses screen, we will have each time new instances of the home component created, each time",
+      "zh": "課程畫面，每次都會建立新的 Home 元件實例，"
+    },
+    {
+      "start": 402.76,
+      "end": 408.58,
+      "en": "the component gets destroyed and recreated as we navigate back to the courses route.",
+      "zh": "因為切回課程路由時，元件會被銷毀並重新建立。"
+    },
+    {
+      "start": 408.58,
+      "end": 415.3,
+      "en": "So we want that the later instances of this component to also get the courses data.",
+      "zh": "所以，我們希望較晚建立的元件實例，也能取得課程資料。"
+    },
+    {
+      "start": 415.33,
+      "end": 420.58,
+      "en": "This means that the subject that we are looking for is the behavior subject.",
+      "zh": "這表示，需要的是 BehaviorSubject。"
+    },
+    {
+      "start": 420.58,
+      "end": 429.22,
+      "en": "This is the subject implementation that is going to ensure that the late subscribers always get the latest version of the course array.",
+      "zh": "它能確保較晚訂閱者總是收到課程陣列的最新版本。"
+    },
+    {
+      "start": 429.22,
+      "end": 434.71,
+      "en": "So we are going to provide here an initial value for that array, which is going to be the empty array.",
+      "zh": "因此，需要提供陣列的初始值，這裡是空陣列。"
+    },
+    {
+      "start": 434.71,
+      "end": 438.7,
+      "en": "So initially there are no courses loaded in the store.",
+      "zh": "所以，一開始 Store 沒有載入任何課程。"
+    },
+    {
+      "start": 438.7,
+      "end": 445.18,
+      "en": "Notice also that we have specified here the parametric type course array in our behavior subject.",
+      "zh": "另外注意，BehaviorSubject 指定了 Course[] 這個型別參數。"
+    },
+    {
+      "start": 445.21,
+      "end": 449.05,
+      "en": "This is going to help us to write our code in a type safe way.",
+      "zh": "這能協助我們以型別安全的方式撰寫程式。"
+    },
+    {
+      "start": 449.05,
+      "end": 457.42,
+      "en": "This essentially means that we can only pass to this subject via the next method instances, of course, arrays.",
+      "zh": "本質上表示，只能透過 next 方法將課程陣列實例傳給這個 Subject。"
+    },
+    {
+      "start": 457.42,
+      "end": 462.31,
+      "en": "So if we try to pass in, for example, an array of numbers, we would get a compilation error.",
+      "zh": "如果嘗試傳入例如數字陣列，就會得到編譯錯誤。"
+    },
+    {
+      "start": 462.31,
+      "end": 467.02,
+      "en": "Now that we have designed our store service, let's then start implementing it.",
+      "zh": "現在已經設計好 Store 服務，接著開始實作。"
+    },
+    {
+      "start": 467.05,
+      "end": 472.33,
+      "en": "We are going to load some data from the backend and we are going to emit it in this observable.",
+      "zh": "我們會從後端載入資料，再透過這個 Observable 發出。"
+    },
+    {
+      "start": 472.33,
+      "end": 475.12,
+      "en": "This is coming right up in the next lesson.",
+      "zh": "下一堂課馬上開始。"
+    }
+  ]
+}

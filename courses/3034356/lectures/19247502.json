@@ -1,0 +1,325 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19247502",
+  "title": "watermelon drawing",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5c8c5d7254e5f80c07a053373157b32ced9560c3a7c7bd99a29510d6f78fcbd7",
+  "cues": [
+    {
+      "start": 0.48,
+      "end": 1.47,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.47,
+      "end": 3.6,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.69,
+      "end": 9.57,
+      "en": "In this lesson we are going to create this watermelon illustration using HMO and CSX.",
+      "zh": "這一堂使用 HTML 和 CSS 製作西瓜插畫。"
+    },
+    {
+      "start": 9.63,
+      "end": 11.85,
+      "en": "It looks nice and has a flat design.",
+      "zh": "它很好看，採用扁平設計。"
+    },
+    {
+      "start": 11.85,
+      "end": 14.32,
+      "en": "So let's see how we can create it.",
+      "zh": "看看如何製作。"
+    },
+    {
+      "start": 14.34,
+      "end": 21.89,
+      "en": "I will start here in my h t AML by adding a div and give it a class of watermelon.",
+      "zh": "先在 HTML 加入 div，類別設為 watermelon。"
+    },
+    {
+      "start": 21.89,
+      "end": 31.16,
+      "en": "So this will be the watermelon part then inside that I will add 16 spans and these 16 spans will be",
+      "zh": "它會是西瓜本體，再在裡面加入 16 個 span，這些 span"
+    },
+    {
+      "start": 31.16,
+      "end": 40.28,
+      "en": "the black watermelon seeds inside the watermelon.",
+      "zh": "會是西瓜裡的黑色種子。"
+    },
+    {
+      "start": 40.33,
+      "end": 47.2,
+      "en": "All right now I will go to my CSF to style the dish and the spans inside it to give us the shape we want.",
+      "zh": "接著到 CSS，替 div 和裡面的 span 設定樣式，做出需要的形狀。"
+    },
+    {
+      "start": 47.2,
+      "end": 58.12,
+      "en": "I will start by targeting the watermelon div and add with three hundred and twenty pixels one hundred",
+      "zh": "先選取 watermelon，加入 width: 320px、height: 160"
+    },
+    {
+      "start": 58.12,
+      "end": 72.3,
+      "en": "and sixty pixels background color this reddish color then border left twenty pixels solid and this green",
+      "zh": "px，背景用偏紅的顏色，再加入 border-left: 20px solid，使用這個綠"
+    },
+    {
+      "start": 72.3,
+      "end": 78.78,
+      "en": "color and I will do the same for the border bottom and border right.",
+      "zh": "色；下邊框與右邊框也做相同設定。"
+    },
+    {
+      "start": 78.78,
+      "end": 84.11,
+      "en": "So I will copy that paste it and change left to bottom",
+      "zh": "複製後貼上，將 left 改為 bottom。"
+    },
+    {
+      "start": 87.45,
+      "end": 91.27,
+      "en": "paste it again and change it to right this time",
+      "zh": "再貼一次，這次改為 right。"
+    },
+    {
+      "start": 94.88,
+      "end": 95.72,
+      "en": "Oh right.",
+      "zh": "好。"
+    },
+    {
+      "start": 95.8,
+      "end": 101.83,
+      "en": "So now you can see we have the red background and it's surrounded by these green borders from left bottom",
+      "zh": "現在紅色背景的左側、下方"
+    },
+    {
+      "start": 101.92,
+      "end": 110.88,
+      "en": "and right now we need to add some border radius in the bottom left and bottom right corners so that we can get the rounded shape of the watermelon.",
+      "zh": "和右側都有綠色邊框；接著替左下和右下角加入圓角，形成西瓜的圓弧輪廓。"
+    },
+    {
+      "start": 111.19,
+      "end": 116.65,
+      "en": "So I will go back inside the watermelon div and I will add border left radius",
+      "zh": "回到 watermelon，加入 border-bottom-left-radius，"
+    },
+    {
+      "start": 120.14,
+      "end": 121.19,
+      "en": "200 pixels",
+      "zh": "設為 200px，"
+    },
+    {
+      "start": 123.8,
+      "end": 132.12,
+      "en": "and border right radius 200 pixels as well.",
+      "zh": "border-bottom-right-radius 也設為 200px。"
+    },
+    {
+      "start": 132.17,
+      "end": 137.84,
+      "en": "So now you can see the watermelon is now curved from the left bottom and right bottom corners.",
+      "zh": "現在西瓜的左下角和右下角都有圓弧。"
+    },
+    {
+      "start": 138.05,
+      "end": 138.57999999999998,
+      "en": "OK.",
+      "zh": "好。"
+    },
+    {
+      "start": 138.59,
+      "end": 139.78,
+      "en": "Now we're getting closer.",
+      "zh": "已經更接近了。"
+    },
+    {
+      "start": 139.79,
+      "end": 144.91,
+      "en": "We just need to add the black seeds of the watermelon and we will use the spans to do that.",
+      "zh": "只要再加上西瓜的黑色種子，使用 span 製作。"
+    },
+    {
+      "start": 144.95,
+      "end": 159.26,
+      "en": "I will target all the spans and add width 10 pixels height 10 pixels as well and background color this",
+      "zh": "選取所有 span，加入 width: 10px、height: 10px，背景用這個"
+    },
+    {
+      "start": 159.26,
+      "end": 170.61,
+      "en": "gray color then because we want them to be circles we will add border radius 50 percent.",
+      "zh": "灰色，再加上 border-radius: 50%，讓它們變成圓形。"
+    },
+    {
+      "start": 170.63,
+      "end": 172.91,
+      "en": "So now you can see nothing happened.",
+      "zh": "現在可以看到，沒有任何變化。"
+    },
+    {
+      "start": 172.91,
+      "end": 179.71,
+      "en": "The spans didn't appear because they're inline elements and inline elements can't have width or height.",
+      "zh": "span 沒有顯示，因為它是行內元素，而行內元素不能直接設定寬高。"
+    },
+    {
+      "start": 179.75,
+      "end": 184.85,
+      "en": "We need to change them to block elements so that they can take the width and height and appear for us.",
+      "zh": "必須改成區塊元素，才能接受寬高並顯示。"
+    },
+    {
+      "start": 185.27,
+      "end": 192.33,
+      "en": "So I will go back and display block.",
+      "zh": "回去加入 display: block。"
+    },
+    {
+      "start": 192.41,
+      "end": 199.74,
+      "en": "So now you can see the 16 spans appear for us but there's one problem because we set their display property to block.",
+      "zh": "現在 16 個 span 都顯示了，但因為 display 設為 block，會有一個問題。"
+    },
+    {
+      "start": 199.79,
+      "end": 203.89,
+      "en": "We are sitting below each other because that's what block elements will do.",
+      "zh": "它們上下排列，因為區塊元素就是這樣。"
+    },
+    {
+      "start": 203.96,
+      "end": 208.15,
+      "en": "They just sit below each other but we want them to sit next to each other.",
+      "zh": "它們會排在彼此下面，但我們希望並排。"
+    },
+    {
+      "start": 208.34,
+      "end": 215.28,
+      "en": "As long as they have free space and when they have no more space they dropped to the next line and keep doing that.",
+      "zh": "只要有空間就繼續並排，沒有空間才換到下一行。"
+    },
+    {
+      "start": 215.32999999999998,
+      "end": 221.32999999999998,
+      "en": "We can set their display property to inline block instead of block and that will make them have some",
+      "zh": "可以將 display 從 block 改成 inline-block，這樣就同時具有"
+    },
+    {
+      "start": 221.32999999999998,
+      "end": 228.29,
+      "en": "properties of the block elements like width height and background color so they will appear for us and",
+      "zh": "區塊元素的寬高和背景等特性，能顯示出來，"
+    },
+    {
+      "start": 228.29,
+      "end": 234.41,
+      "en": "they will also appear next to each other not below each other so we'll get the best of both worlds.",
+      "zh": "而且會並排，而非上下排列，兼具兩者優點。"
+    },
+    {
+      "start": 234.71,
+      "end": 238.13,
+      "en": "So I'll go back and change block to inline block",
+      "zh": "回去把 block 改成 inline-block。"
+    },
+    {
+      "start": 241.32,
+      "end": 245.42,
+      "en": "and now you can see the seeds are sitting side by side next to each other.",
+      "zh": "現在種子已經並排。"
+    },
+    {
+      "start": 245.43,
+      "end": 251.15,
+      "en": "Now let's just add some margins between them so we can get some space and they will drop to the next line.",
+      "zh": "接著加入外距，讓彼此有空間，並適時換行。"
+    },
+    {
+      "start": 251.58,
+      "end": 259.22,
+      "en": "So I will go back and add margin 20 pixels.",
+      "zh": "加入 margin: 20px。"
+    },
+    {
+      "start": 259.27,
+      "end": 264.72,
+      "en": "So now you can see the seeds of the watermelon are now separated and distributed around the free space.",
+      "zh": "種子現在分開，分布在可用空間中。"
+    },
+    {
+      "start": 265.03,
+      "end": 267.49,
+      "en": "But some of them aren't located properly.",
+      "zh": "不過有些位置不太適合。"
+    },
+    {
+      "start": 267.55,
+      "end": 271.1,
+      "en": "They make the watermelon look ugly so we want to get rid of them.",
+      "zh": "讓西瓜看起來不好看，因此要把它們隱藏。"
+    },
+    {
+      "start": 271.12,
+      "end": 280.29,
+      "en": "They are actually the seventh 12th 13th and 14th spans so let's target them.",
+      "zh": "它們其實是第 7、12、13 和 14 個 span，先選取。"
+    },
+    {
+      "start": 280.29,
+      "end": 283.58,
+      "en": "I will say span in child",
+      "zh": "使用 span:nth-child，"
+    },
+    {
+      "start": 286.23,
+      "end": 288.74,
+      "en": "7 to target the 7th one.",
+      "zh": "指定 7，選取第七個。"
+    },
+    {
+      "start": 288.81,
+      "end": 293.13,
+      "en": "Then I will copy that pasted again three times",
+      "zh": "再複製，貼上三次，"
+    },
+    {
+      "start": 296.53,
+      "end": 299.71,
+      "en": "and I will change the number every time to target the span I want.",
+      "zh": "每次改成需要選取的 span 編號。"
+    },
+    {
+      "start": 299.71,
+      "end": 311.86,
+      "en": "So I will add 12 13 and 14 then inside that I will just add opacity 0",
+      "zh": "也就是 12、13、14，裡面只要加入 opacity: 0。"
+    },
+    {
+      "start": 315.01,
+      "end": 318.94,
+      "en": "and now you can see the seeds that weren't located properly are now hidden.",
+      "zh": "現在位置不合適的種子都隱藏了。"
+    },
+    {
+      "start": 318.94,
+      "end": 326.49,
+      "en": "Leaving the other seeds visible and giving us this nice watermelon drawing it's very nice and was easy to create at the same time.",
+      "zh": "其他種子仍然可見，形成漂亮的西瓜圖案，既好看又容易製作。"
+    }
+  ]
+}

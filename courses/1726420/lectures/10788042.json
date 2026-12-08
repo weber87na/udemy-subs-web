@@ -1,0 +1,301 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10788042",
+  "title": "Building Components with RxJs - Imperative Design",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "862b4dd883da1b2704c2e8518e2f2404f7ad3c53c45abf25b523f88e169e8f12",
+  "cues": [
+    {
+      "start": 3.97,
+      "end": 6.24,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.25,
+      "end": 16.63,
+      "en": "In this lesson, we are going to take the data that we are receiving here from our Http observable, and we are going to display it here on the screen in the course screen.",
+      "zh": "這堂課要將 HTTP Observable 收到的資料，顯示在課程畫面上。"
+    },
+    {
+      "start": 16.66,
+      "end": 24.07,
+      "en": "The goal here is to understand how can we use Rxjs observables to build our components using reactive design?",
+      "zh": "目的是理解如何用 RxJS Observable，以響應式設計建置元件。"
+    },
+    {
+      "start": 24.07,
+      "end": 33.1,
+      "en": "So what we have here is an empty screen where we will be displaying the beginner courses on this tab and the advanced courses on this separate tab.",
+      "zh": "這裡是空白畫面，我們會在這個分頁顯示初階課程，在另一個分頁顯示進階課程。"
+    },
+    {
+      "start": 33.1,
+      "end": 42.01,
+      "en": "So we are going to be needing two different sets of courses that we are going to derive here from this same Http response.",
+      "zh": "因此，我們需要從同一份 HTTP 回應衍生出兩組不同課程。"
+    },
+    {
+      "start": 42.01,
+      "end": 49.24,
+      "en": "This Http response is retrieving us all courses, both beginner advanced and other levels.",
+      "zh": "這個 HTTP 回應取得的是所有課程，包括初階、進階與其他等級。"
+    },
+    {
+      "start": 49.24,
+      "end": 58.93,
+      "en": "So here we are going to see how can we split this data up and pass it to the screen in order to make it a more practical example?",
+      "zh": "接著來看如何拆分資料並傳到畫面上，讓範例更貼近實務。"
+    },
+    {
+      "start": 58.93,
+      "end": 70.43,
+      "en": "In order to do that, the first thing that we're going to do is we are going to take this code which is making the Http call to the backend and we are going to switch it here to the home component.",
+      "zh": "首先，把這段呼叫後端的 HTTP 程式碼移到 Home 元件。"
+    },
+    {
+      "start": 70.43,
+      "end": 74.63,
+      "en": "The home component is the component that contains here, this tab.",
+      "zh": "Home 元件就是包含這個分頁的元件。"
+    },
+    {
+      "start": 74.63,
+      "end": 79.76,
+      "en": "We can confirm that here in our component template.",
+      "zh": "可以從元件範本確認。"
+    },
+    {
+      "start": 79.78999999999999,
+      "end": 84.11,
+      "en": "You can see here that we have the beginners courses and the advanced courses.",
+      "zh": "你可以看到這裡有初階課程與進階課程。"
+    },
+    {
+      "start": 84.11,
+      "end": 90.86,
+      "en": "So here is the right place for calling the backend and retrieving the user data.",
+      "zh": "所以，這裡就是呼叫後端並取得使用者資料的正確位置。"
+    },
+    {
+      "start": 90.89,
+      "end": 93.62,
+      "en": "Let's then start here with the beginners courses.",
+      "zh": "先從初階課程開始。"
+    },
+    {
+      "start": 93.62,
+      "end": 101.21000000000001,
+      "en": "The first thing that we are going to be needing here is the declaration here of a beginners courses array.",
+      "zh": "首先需要宣告一個初階課程陣列。"
+    },
+    {
+      "start": 101.24000000000001,
+      "end": 104.87,
+      "en": "That is going to be an array of the course type.",
+      "zh": "它是 Course 型別的陣列。"
+    },
+    {
+      "start": 104.87,
+      "end": 109.97,
+      "en": "So this variable here is going to contain all our beginner courses.",
+      "zh": "這個變數會包含所有初階課程。"
+    },
+    {
+      "start": 109.97,
+      "end": 115.7,
+      "en": "We are going to take this variable and we're going to apply it here to the beginners tab.",
+      "zh": "我們把這個變數套用到初階分頁。"
+    },
+    {
+      "start": 115.7,
+      "end": 124.25,
+      "en": "So here in our home component, here in the beginners tab, we are going to be applying here this variable and the same goes here.",
+      "zh": "在 Home 元件的初階分頁使用這個變數，另一邊也一樣。"
+    },
+    {
+      "start": 124.25,
+      "end": 131.96,
+      "en": "We are going to have here an advanced courses variable that is also going to be an array of courses.",
+      "zh": "另外會有進階課程變數，同樣是課程陣列。"
+    },
+    {
+      "start": 131.99,
+      "end": 137.51,
+      "en": "Now let's see how we are going to populate these two variables with some content.",
+      "zh": "現在看看如何填入這兩個變數的內容。"
+    },
+    {
+      "start": 137.54,
+      "end": 147.02,
+      "en": "One initial way of trying to do that would be to do it here directly in the success callback of our subscribe method.",
+      "zh": "最初可以嘗試直接在 subscribe 方法的成功回呼中進行。"
+    },
+    {
+      "start": 147.02,
+      "end": 151.85,
+      "en": "Let's try to do that and then see a couple of alternatives and compare them.",
+      "zh": "我們先這樣做，再看看其他做法，並加以比較。"
+    },
+    {
+      "start": 151.85,
+      "end": 158.51,
+      "en": "As you know, here in this success callback, we are receiving all courses, both beginner and advanced.",
+      "zh": "你知道，在成功回呼裡收到的是所有課程，包括初階與進階。"
+    },
+    {
+      "start": 158.51,
+      "end": 165.44,
+      "en": "So what we need to do here is to split this up into two arrays according to the category of the courses.",
+      "zh": "所以需要依照課程分類，把資料拆成兩個陣列。"
+    },
+    {
+      "start": 165.44,
+      "end": 171.95,
+      "en": "For that we are going to take the courses array and we are going to apply here a filter operation.",
+      "zh": "為此，我們會對課程陣列套用 filter 操作。"
+    },
+    {
+      "start": 171.95,
+      "end": 175.37,
+      "en": "So this is not an rxjs filter operation.",
+      "zh": "這不是 RxJS 的 filter 操作。"
+    },
+    {
+      "start": 175.37,
+      "end": 178.94,
+      "en": "We will cover the filter operator later in this course.",
+      "zh": "課程後面才會介紹 filter 運算子。"
+    },
+    {
+      "start": 178.94,
+      "end": 182.57,
+      "en": "This is a plain array filtering operation.",
+      "zh": "這只是一般陣列的篩選操作。"
+    },
+    {
+      "start": 182.57,
+      "end": 189.74,
+      "en": "So we get here a course and we are going to check if the course category is of type beginner.",
+      "zh": "我們取得一門課程，檢查它的分類是否為初階。"
+    },
+    {
+      "start": 189.74,
+      "end": 198.74,
+      "en": "If that's the case, we are going to add this to the beginners course array and the same is going to occur here for the advanced courses.",
+      "zh": "如果是，就把它加入初階課程陣列。進階課程也是同樣做法。"
+    },
+    {
+      "start": 198.74,
+      "end": 200.84,
+      "en": "We are going to obtain it in a similar way.",
+      "zh": "我們會用類似方式取得。"
+    },
+    {
+      "start": 200.84,
+      "end": 204.62,
+      "en": "So let's copy this line and we are going to modify it.",
+      "zh": "先複製這一行，再修改它。"
+    },
+    {
+      "start": 204.65,
+      "end": 214.52,
+      "en": "We are going to assign this to the advanced courses variable and we are going to change here the filtering category to take only the advanced courses.",
+      "zh": "把結果指定給進階課程變數，並把篩選分類改成只取進階課程。"
+    },
+    {
+      "start": 214.52,
+      "end": 218.45,
+      "en": "Let's try this out to see if everything is working correctly.",
+      "zh": "來試試看，確認一切正常。"
+    },
+    {
+      "start": 218.45,
+      "end": 230.39,
+      "en": "So if we now refresh the application, we are going to see that indeed we have here all the courses of category beginner and here on the advanced tab we have the more advanced courses.",
+      "zh": "重新整理應用程式，確實可以看到這裡有所有初階課程，而進階分頁則有較進階的課程。"
+    },
+    {
+      "start": 230.39,
+      "end": 238.52,
+      "en": "So this is working correctly as expected, and this shows that this is one valid way of building our application.",
+      "zh": "這符合預期，表示這是一種有效的應用程式建置方式。"
+    },
+    {
+      "start": 238.52,
+      "end": 245.27,
+      "en": "Let's just simply use the subscribe method and take everything here from our success callback.",
+      "zh": "只要使用 subscribe 方法，在成功回呼裡處理所有事情。"
+    },
+    {
+      "start": 245.27,
+      "end": 248.81,
+      "en": "We take the data and we pass it to our template.",
+      "zh": "取得資料，並把它傳給範本。"
+    },
+    {
+      "start": 248.84,
+      "end": 256.04,
+      "en": "The problem with adding a lot of logic inside the subscribe call is that that will not scale very well in complexity.",
+      "zh": "問題是，在 subscribe 呼叫內加入大量邏輯，很難隨複雜度增加而維護。"
+    },
+    {
+      "start": 256.07,
+      "end": 262.61,
+      "en": "We will very quickly end up in the same situation where we have nested subscribe blocks inside each",
+      "zh": "我們很快就會再度陷入 subscribe 區塊彼此"
+    },
+    {
+      "start": 262.61,
+      "end": 268.4,
+      "en": "other, which is exactly what we were trying to avoid in the first place by using a Rxjs.",
+      "zh": "巢狀嵌套的情況，而這正是一開始使用 RxJS 想避免的事。"
+    },
+    {
+      "start": 268.43,
+      "end": 274.49,
+      "en": "One of the main things that we are trying to avoid by using Rxjs is precisely to avoid callback hell.",
+      "zh": "使用 RxJS 的一個主要目的，正是避免回呼地獄。"
+    },
+    {
+      "start": 274.49,
+      "end": 281.12,
+      "en": "So this means that if we want to use a rxjs as it was meant to be used, we should avoid adding a lot",
+      "zh": "因此，若想按照 RxJS 預期的方式使用它，就應該避免在"
+    },
+    {
+      "start": 281.12,
+      "end": 287.78,
+      "en": "of logic inside our subscribe calls and we should definitely not nest subscribe calls together.",
+      "zh": "subscribe 呼叫裡放入大量邏輯，更應該避免把 subscribe 呼叫巢狀嵌套在一起。"
+    },
+    {
+      "start": 287.78,
+      "end": 292.37,
+      "en": "That is an rxjs Anti-pattern using Rxjs.",
+      "zh": "這是 RxJS 的反模式。像"
+    },
+    {
+      "start": 292.4,
+      "end": 300.46,
+      "en": "As we have seen here on this example, by calling, subscribe and taking the data inside of it is considered an imperative approach.",
+      "zh": "這個範例中，呼叫 subscribe 並在裡面取出資料，被視為命令式的做法，"
+    },
+    {
+      "start": 300.52,
+      "end": 302.53,
+      "en": "For implementing our components.",
+      "zh": "用來實作元件。"
+    },
+    {
+      "start": 302.53,
+      "end": 308.53,
+      "en": "We are now going to provide a different way of implementing this component using reactive design.",
+      "zh": "接著，我們會提供另一種方式，以響應式設計實作這個元件。"
+    }
+  ]
+}

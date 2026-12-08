@@ -1,0 +1,253 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29074490",
+  "title": "Angular Material Loading Indicator",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "396b489ea309ae34c97aa0efb8ef792468d92372e0b1c978e159f1020d0401f5",
+  "cues": [
+    {
+      "start": 3.75,
+      "end": 9.93,
+      "en": "Hello, everyone, and welcome back in this lesson, we're going to show you how to use an angular material",
+      "zh": "各位好，歡迎回來；這一堂介紹如何使用 Angular Material"
+    },
+    {
+      "start": 9.93,
+      "end": 16.56,
+      "en": "loathing indicator in order to display here on the screen awaiting spinning wheel that is going to indicate",
+      "zh": "載入指示器，在畫面上顯示等待中的旋轉圖示，"
+    },
+    {
+      "start": 16.56,
+      "end": 26.85,
+      "en": "to the user that some back end operation is still ongoing, such as in our example, we're going to be loathing from our back in some data that we have displaying underneath the table.",
+      "zh": "告訴使用者某個後端操作還在進行，例如這個範例正在從後端取得下方表格要顯示的資料。"
+    },
+    {
+      "start": 26.94,
+      "end": 34.17,
+      "en": "The angular material component that we're going to be using as little indicator is going to be the mat spinner component.",
+      "zh": "用來顯示載入指示器的 Angular Material 元件是 mat-spinner。"
+    },
+    {
+      "start": 34.38,
+      "end": 38.52,
+      "en": "So let's add it here to our template and see what it looks like.",
+      "zh": "先加入範本，看看它的外觀。"
+    },
+    {
+      "start": 38.64,
+      "end": 45.24,
+      "en": "So here on the heavier of my course component template, I'm going to have here a lower than indicated.",
+      "zh": "我會在 Course 元件範本的上方加入載入指示器。"
+    },
+    {
+      "start": 45.45,
+      "end": 51.09,
+      "en": "Let's at first here a container that is going to contain the loading indicator.",
+      "zh": "先建立用來放載入指示器的容器。"
+    },
+    {
+      "start": 51.27,
+      "end": 53.41,
+      "en": "And let's add here some styling.",
+      "zh": "再加上一些樣式。"
+    },
+    {
+      "start": 53.43,
+      "end": 56.1,
+      "en": "Let's say that this is the spinner container.",
+      "zh": "這裡叫 spinner-container。"
+    },
+    {
+      "start": 56.34,
+      "end": 62.34,
+      "en": "So this is just going to limit the size of the loading indicator and it's going to center it on the screen.",
+      "zh": "它只會限制載入指示器的大小，並將它置中顯示。"
+    },
+    {
+      "start": 62.58,
+      "end": 72.06,
+      "en": "Let's adhere the angular material component that we need, which is the material spinner, before adding the logic that shows and hides the material spinner.",
+      "zh": "加入 mat-spinner 元件；實作顯示與隱藏邏輯之前，"
+    },
+    {
+      "start": 72.09,
+      "end": 74.46000000000001,
+      "en": "Let's go ahead and show how it looks like.",
+      "zh": "先看看它的樣子。"
+    },
+    {
+      "start": 74.67,
+      "end": 86.15,
+      "en": "So if I click here on the core screen, we're going to see here the loading indicator that keeps running all the time, not only when the data is getting loaded, but it remains here on the screen.",
+      "zh": "進入課程畫面，就會看到載入指示器一直旋轉，不只載入資料時顯示，而是持續留在畫面上。"
+    },
+    {
+      "start": 86.16,
+      "end": 92.16,
+      "en": "So let's then go back here to our component and add the logic that we need to show or hide.",
+      "zh": "接著回到元件，加入顯示或隱藏"
+    },
+    {
+      "start": 92.31,
+      "end": 98.78999999999999,
+      "en": "These loathing indicate that we're going to implement this with a simple Boolean flag that we're going to call loading.",
+      "zh": "載入指示器的邏輯；使用一個簡單的布林旗標，叫 loading。"
+    },
+    {
+      "start": 98.91,
+      "end": 103.38,
+      "en": "So this is going to be a Boolean, and let's initialize these to false.",
+      "zh": "將它初始化為 false。"
+    },
+    {
+      "start": 103.53,
+      "end": 111.36,
+      "en": "And because we have here an initialization value we can even remove here the tape and the tape will then getting for the white typescript.",
+      "zh": "因為已經有初始值，甚至可以移除型別註記，交給 TypeScript 推斷。"
+    },
+    {
+      "start": 111.6,
+      "end": 118.62,
+      "en": "So the lower the indicator will only get shown to the user if these Boolean flag is set to true.",
+      "zh": "只有這個布林旗標為 true 時，才會顯示載入指示器。"
+    },
+    {
+      "start": 118.65,
+      "end": 124.38,
+      "en": "Let's apply here the NGF Directive, and let's specify just that.",
+      "zh": "套用 ngIf 指令，指定這個條件。"
+    },
+    {
+      "start": 124.47,
+      "end": 129.42,
+      "en": "Only if this is true will these loading indicate that get displayed to the user.",
+      "zh": "只有它為 true，才會向使用者顯示載入指示器。"
+    },
+    {
+      "start": 129.45,
+      "end": 137.95,
+      "en": "Let's now turn the flag to true or false at the right moments in order to inform the user that the data is getting a low with it.",
+      "zh": "接著在正確時機將旗標設成 true 或 false，告訴使用者資料正在載入。"
+    },
+    {
+      "start": 138.18,
+      "end": 146.01,
+      "en": "So if you remember, we have implemented here the lowest lesson spades method that loads the first page of data from the back end.",
+      "zh": "先前已實作 loadLessonsPage，用來從後端載入第一頁資料。"
+    },
+    {
+      "start": 146.28,
+      "end": 153.09,
+      "en": "So the first thing that we need to do when we had lower the data is to turn the loathing flag to true.",
+      "zh": "開始載入時，第一件事是將 loading 旗標設成 true。"
+    },
+    {
+      "start": 153.42000000000002,
+      "end": 156.93,
+      "en": "This way, the loading indicator is now visible to the user.",
+      "zh": "這樣載入指示器就會顯示。"
+    },
+    {
+      "start": 157.14,
+      "end": 164.76,
+      "en": "Now we are going to trigger here a call to our backend via this observable subscription, and two things",
+      "zh": "接著透過 Observable 訂閱觸發後端呼叫，而這裡有兩種"
+    },
+    {
+      "start": 164.76,
+      "end": 172.64,
+      "en": "can happen here either the code is successful or the call fails independently of the result of the atypical.",
+      "zh": "可能：成功或失敗；不管 HTTP 呼叫的結果如何，"
+    },
+    {
+      "start": 172.65,
+      "end": 182.28,
+      "en": "We want to make sure that we always turn the loathing flag back to false after the request completes independently, if it succeeds or if it fails.",
+      "zh": "都要確保請求結束後將 loading 設回 false，無論成功還是失敗。"
+    },
+    {
+      "start": 182.49,
+      "end": 189.87,
+      "en": "This is to make sure that we don't leave a hanging loathing indicator shown to the user while we know that the request has already failed.",
+      "zh": "這能避免明明知道請求已失敗，卻仍讓載入指示器一直掛在畫面上。"
+    },
+    {
+      "start": 190.05,
+      "end": 195.87,
+      "en": "So in order to make sure that the loading indicator is always set to false, we're going to be using",
+      "zh": "為了確保最後一定會將 loading 設回 false，我們使用"
+    },
+    {
+      "start": 195.87,
+      "end": 203.4,
+      "en": "here the are GS finalize operate that this is going to allow us to introduce here some logic in the",
+      "zh": "RxJS 的 finalize 運算子，在 Observable"
+    },
+    {
+      "start": 203.43,
+      "end": 210.99,
+      "en": "observable Shane that is always going to get executed independently of how the observable gets terminated.",
+      "zh": "鏈中加入一定會執行的邏輯，不受 Observable 結束方式影響。"
+    },
+    {
+      "start": 211.23,
+      "end": 221.43,
+      "en": "As you know, according to the observable lifecycle, there are two ways for the observable to finish its lifecycle either the observable completes or it occurs out.",
+      "zh": "依照 Observable 的生命週期，它可以正常完成，也可以因錯誤而結束。"
+    },
+    {
+      "start": 221.64,
+      "end": 232.53,
+      "en": "In both cases, finalize is going to get cold and we're going to access here the loading flag, and they're going to make sure that we always set it to false no matter what happens.",
+      "zh": "這兩種情況都會呼叫 finalize，我們就在裡面將 loading 設成 false，不管發生什麼都一樣。"
+    },
+    {
+      "start": 232.74,
+      "end": 238.57999999999998,
+      "en": "And with this, we have finished implementing here the logic that controls the value of the loading indicator.",
+      "zh": "如此就完成控制載入指示器的邏輯。"
+    },
+    {
+      "start": 238.59,
+      "end": 243,
+      "en": "As you can see, the finalized operator gives us a very nice hook to handle this.",
+      "zh": "可以看到，finalize 提供了很方便的處理時機。"
+    },
+    {
+      "start": 243.12,
+      "end": 245.01,
+      "en": "Let's then have a look at this in action.",
+      "zh": "現在看看效果。"
+    },
+    {
+      "start": 245.16,
+      "end": 251.22,
+      "en": "We are going to now click on the View Cause page and notice the loading indicator at the beginning of the request.",
+      "zh": "按下 View Course，注意請求開始時出現的載入指示器。"
+    },
+    {
+      "start": 251.43,
+      "end": 258.12,
+      "en": "And then the loading indicator disappears once some data is available to be displayed to the user as expected.",
+      "zh": "有資料可以顯示之後，載入指示器就如預期消失。"
+    },
+    {
+      "start": 258.24,
+      "end": 263.37,
+      "en": "Let's now continue to further build on our angular material data table example.",
+      "zh": "接著繼續擴充 Angular Material 資料表格範例。"
+    },
+    {
+      "start": 263.4,
+      "end": 267.99,
+      "en": "Next, we're going to be adding pagination and sorting to our data table.",
+      "zh": "下一步要替表格加入分頁和排序。"
+    }
+  ]
+}

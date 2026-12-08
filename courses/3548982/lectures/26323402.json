@@ -1,0 +1,337 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323402",
+  "title": "Subject in Action",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d8fd2c315e76dcb0618d6ef40ae13ce963a2669847f815e080f4995818d17234",
+  "cues": [
+    {
+      "start": 1.44,
+      "end": 12.6,
+      "en": "Let's have a timeline at the top, which will represent the actions taken by our code. So, this is not a Subscription of any kind, but just a representation of the time passing by",
+      "zh": "上方時間軸代表程式採取的動作，不是任何訂閱，只表示"
+    },
+    {
+      "start": 12.78,
+      "end": 23.34,
+      "en": "while the code of our app runs. Below, we have the timeline for our Subject on which we'll call the next method and to which we'll subscribe.",
+      "zh": "程式執行時，時間如何經過。下方是 Subject 的時間軸，我們會對它呼叫 next，也會訂閱。"
+    },
+    {
+      "start": 24.2,
+      "end": 32.03,
+      "en": "First, let's say our code calls next(A) on our Subject at some point of time. And the Subject will",
+      "zh": "先假設程式在某個時間對 Subject 呼叫 next(A)，它會"
+    },
+    {
+      "start": 32.03,
+      "end": 36.97,
+      "en": "emit a next notification with value 'A' to all active Subscriptions.",
+      "zh": "向所有有效訂閱發出值為 A 的 next。"
+    },
+    {
+      "start": 37.22,
+      "end": 40.12,
+      "en": "But as there are none, nothing will happen.",
+      "zh": "但因為沒有訂閱，所以沒有任何反應。"
+    },
+    {
+      "start": 41.09,
+      "end": 43.7,
+      "en": "Let's say we add one Subscription.",
+      "zh": "假設加入一個訂閱。"
+    },
+    {
+      "start": 44.54,
+      "end": 53.57,
+      "en": "If our code would call next(B) on the Subject, the next notification will reach our Subscription. And",
+      "zh": "程式對 Subject 呼叫 next(B)，通知就會抵達這個訂閱。接著，"
+    },
+    {
+      "start": 53.57,
+      "end": 62.31,
+      "en": "going further if we would add another Subscription to the same Subject and our code would call next(C) on this Subject,",
+      "zh": "再對同一 Subject 加一個訂閱，呼叫 next(C)，"
+    },
+    {
+      "start": 62.69,
+      "end": 66.4,
+      "en": "this next notification will reach all active Subscriptions.",
+      "zh": "這個 next 會到達所有有效訂閱。"
+    },
+    {
+      "start": 67.22,
+      "end": 76.2,
+      "en": "We can also call 'complete' or 'error' methods on our Subject and this will complete or error all active Subscriptions.",
+      "zh": "也能呼叫 complete 或 error，讓所有有效訂閱完成或以錯誤結束。"
+    },
+    {
+      "start": 76.97,
+      "end": 80.78,
+      "en": "Let's now have a look at how to use a Subject in the code.",
+      "zh": "接著看程式裡如何使用 Subject。"
+    },
+    {
+      "start": 83.95,
+      "end": 89.83,
+      "en": "In this coding section, we'll use a Subject to see how it can be used to multicast values",
+      "zh": "這個實作會用 Subject，觀察它如何把值多播"
+    },
+    {
+      "start": 90.1,
+      "end": 101.28999999999999,
+      "en": "to all active Subscriptions. As you can see, we have an input element to which we'll type in some values, and then we'll multicast them using the 'Emit' button.",
+      "zh": "給所有有效訂閱。可以看到有輸入元素，填入值後，用 Emit 按鈕多播。"
+    },
+    {
+      "start": 102.28999999999999,
+      "end": 114.08,
+      "en": "Of course, we need some Observers which will react to the values we multicast, so we have a 'Subscribe' button below which will add a new Subscription to the Subject each time we click it.",
+      "zh": "當然，需要 Observer 回應，所以底下有 Subscribe 按鈕，每次點擊都新增一個 Subject 訂閱。"
+    },
+    {
+      "start": 114.97999999999999,
+      "end": 117.55,
+      "en": "Let's start by creating our Subject.",
+      "zh": "先建立 Subject。"
+    },
+    {
+      "start": 117.8,
+      "end": 126.68,
+      "en": "I'll create a const 'value$' and use the constructor 'new Subject' which we need to import from",
+      "zh": "建立 const value$，使用 new Subject，需要從"
+    },
+    {
+      "start": 126.95,
+      "end": 127.97,
+      "en": "'rxjs'.",
+      "zh": "rxjs 匯入。"
+    },
+    {
+      "start": 128.72,
+      "end": 134.24,
+      "en": "Let's also provide the type of the emitted values which in our case will be 'string'.",
+      "zh": "也指定發出值的型別，這裡是 string。"
+    },
+    {
+      "start": 136.48,
+      "end": 145.09,
+      "en": "OK, we have our Subject ready. We can use it to multicast values by using the next method on it,",
+      "zh": "Subject 已準備好，可以呼叫 next 多播，"
+    },
+    {
+      "start": 145.3,
+      "end": 149.41,
+      "en": "or we can add new Observers by creating new Subscriptions to it.",
+      "zh": "也能建立新訂閱，加入 Observer。"
+    },
+    {
+      "start": 150.31,
+      "end": 162.79,
+      "en": "Let's start with handling the 'Emit' button and use the 'fromEvent' function and the 'Emit' button's click event.",
+      "zh": "先處理 Emit 按鈕，使用 fromEvent 與按鈕的 click。"
+    },
+    {
+      "start": 163.57,
+      "end": 165.6,
+      "en": "OK, let's subscribe to it.",
+      "zh": "訂閱它。"
+    },
+    {
+      "start": 166.21,
+      "end": 178.48,
+      "en": "And each time we click this button we'll call the value$.next method and emit the input element's value,",
+      "zh": "每次點擊，就呼叫 value$.next，發出輸入元素的值，"
+    },
+    {
+      "start": 178.81,
+      "end": 179.62,
+      "en": "like this.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 183.07,
+      "end": 185.54,
+      "en": "OK, we have the emissions sorted out.",
+      "zh": "發出值的部分完成。"
+    },
+    {
+      "start": 185.86,
+      "end": 188.92,
+      "en": "Let's now provide a way to add new Subscriptions.",
+      "zh": "接著提供新增訂閱的方式。"
+    },
+    {
+      "start": 189.52,
+      "end": 200.71,
+      "en": "Let's use the 'fromEvent' once again and the 'Subscribe' button's click event. And I'll subscribe to it here.",
+      "zh": "再次使用 fromEvent，處理 Subscribe 按鈕 click，並在這裡訂閱。"
+    },
+    {
+      "start": 201.16,
+      "end": 203.77,
+      "en": "And whenever a click happens,",
+      "zh": "每次點擊，"
+    },
+    {
+      "start": 206.14,
+      "end": 219.1,
+      "en": "we'll console log 'New Subscription' and add a new Subscription by calling 'value$.subscribe'.",
+      "zh": "記錄「New Subscription」，再呼叫 value$.subscribe 新增訂閱。"
+    },
+    {
+      "start": 219.55,
+      "end": 224.89,
+      "en": "And for each value we'll console log this value, like this.",
+      "zh": "每個值都記錄，像這樣。"
+    },
+    {
+      "start": 225.76,
+      "end": 228.25,
+      "en": "OK, let's have a look. How it works?",
+      "zh": "看看如何運作。"
+    },
+    {
+      "start": 230.35,
+      "end": 239.68,
+      "en": "So, if I would type in 'A' and click 'Emit', nothing would happen as there are no active Subscriptions to our Subject.",
+      "zh": "輸入 A，按 Emit，沒有反應，因為 Subject 沒有有效訂閱。"
+    },
+    {
+      "start": 240.46,
+      "end": 243.85,
+      "en": "Let's click 'Subscribe' to have one Subscription.",
+      "zh": "按 Subscribe，建立一個。"
+    },
+    {
+      "start": 244.51,
+      "end": 256.13,
+      "en": "Now, if I would type in the value 'B' and multicast it using the 'Emit' button, we can see that it will reach our single Subscription.",
+      "zh": "現在輸入 B，按 Emit 多播，就能看到傳到唯一的訂閱。"
+    },
+    {
+      "start": 256.7,
+      "end": 259.13,
+      "en": "Let's now add another Subscription.",
+      "zh": "再加一個。"
+    },
+    {
+      "start": 259.94,
+      "end": 266.18,
+      "en": "So, right now we have two Subscriptions. And if I would type in value 'C' and click 'Emit',",
+      "zh": "現在有兩個訂閱，輸入 C，按 Emit，"
+    },
+    {
+      "start": 267.46,
+      "end": 273.55,
+      "en": "this value will be once again multicasted, and this time, as we have two Subscriptions, it reached",
+      "zh": "又會多播這個值，因為有兩個訂閱，所以抵達"
+    },
+    {
+      "start": 273.55,
+      "end": 280.21,
+      "en": "both of them. You can have those Subscriptions spread across distant places of your code",
+      "zh": "兩者。這些訂閱可以分散在程式相距很遠的位置，"
+    },
+    {
+      "start": 280.39,
+      "end": 286.57,
+      "en": "and by using Subject you can easily communicate them by multicasting the values and keeping those",
+      "zh": "透過 Subject 多播，可以輕鬆讓它們溝通，保持各個"
+    },
+    {
+      "start": 286.57,
+      "end": 294.99,
+      "en": "parts of code updated. As a bonus, notice that we call the 'next' method on our Subject, over here.",
+      "zh": "部分更新。另外，注意這裡對 Subject 呼叫 next。"
+    },
+    {
+      "start": 295.63,
+      "end": 300.5,
+      "en": "You might also remember that I've said that the Subject itself is also an Observer.",
+      "zh": "你可能記得，我說 Subject 本身也是 Observer。"
+    },
+    {
+      "start": 301.18,
+      "end": 302.8,
+      "en": "Let me show you one trick.",
+      "zh": "示範一個技巧。"
+    },
+    {
+      "start": 303.37,
+      "end": 308.92,
+      "en": "We could use the 'pipe' method over here and map",
+      "zh": "可以在這裡用 pipe，把"
+    },
+    {
+      "start": 310.91,
+      "end": 316.46,
+      "en": "the click event into the input element's",
+      "zh": "click 事件映射成輸入元素的"
+    },
+    {
+      "start": 317.86,
+      "end": 327.52,
+      "en": "value and, instead of providing the handler for the next notifications, we can pass our 'value$' Subject",
+      "zh": "值，不再提供 next 處理函式，而是直接把 value$ Subject"
+    },
+    {
+      "start": 327.79,
+      "end": 338.40999999999997,
+      "en": "directly, like so. So every notification emitted by the Observable above will be multicasted by our 'value$' Observer.",
+      "zh": "傳入，像這樣。上方 Observable 發出的每個通知，都會由 value$ 這個 Observer 多播。"
+    },
+    {
+      "start": 339.4,
+      "end": 350.85,
+      "en": "As a side note, it will also multicast the complete and error notifications which might end all active Subscriptions, so be aware of that when passing the Subject to the subscribe method.",
+      "zh": "順帶一提，complete 與 error 也會被多播，可能結束所有有效訂閱，因此把 Subject 傳給 subscribe 時要留意。"
+    },
+    {
+      "start": 351.55,
+      "end": 355.27,
+      "en": "In our case, we don't expect to have those notifications here.",
+      "zh": "這個例子不預期出現那兩種通知。"
+    },
+    {
+      "start": 356.2,
+      "end": 361.21,
+      "en": "OK, let's have a look whether it indeed works as I've described it.",
+      "zh": "看看是否真如所述。"
+    },
+    {
+      "start": 363.14,
+      "end": 370.73,
+      "en": "If I would type in the value 'A' and click 'Emit', nothing happens as there are no active Subscriptions.",
+      "zh": "輸入 A，按 Emit，沒有反應，因為沒有有效訂閱。"
+    },
+    {
+      "start": 371.33,
+      "end": 378.68,
+      "en": "Let's add two new Subscriptions and type in value 'B' and click 'Emit'.",
+      "zh": "新增兩個訂閱，輸入 B，按 Emit。"
+    },
+    {
+      "start": 379.95,
+      "end": 383.32,
+      "en": "And both of our Subscriptions received this value.",
+      "zh": "兩個訂閱都收到值。"
+    },
+    {
+      "start": 383.91,
+      "end": 390.6,
+      "en": "So, as you can see, the Subject is indeed like an Observer and you can even pass it directly to the subscribe method.",
+      "zh": "因此，Subject 確實像 Observer，甚至能直接傳給 subscribe。"
+    },
+    {
+      "start": 391.81,
+      "end": 396.15999999999997,
+      "en": "Let's now move on and have a look at how the BehaviorSubject works.",
+      "zh": "接著看看 BehaviorSubject。"
+    }
+  ]
+}

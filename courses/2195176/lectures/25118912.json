@@ -1,0 +1,811 @@
+{
+  "courseId": "2195176",
+  "lectureId": "25118912",
+  "title": "Webpack integration",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "83542bc255d1a630870e034a5a192281644670a82208386262de60f8983c5305",
+  "cues": [
+    {
+      "start": 1.94,
+      "end": 12.41,
+      "en": "In this video, we are going to talk about how we can integrate that back into our chrome extension, if you don't know already the Web pages and open source JavaScript module Bandler, but it can also",
+      "zh": "這支影片要談如何把 Webpack 整合進 Chrome 擴充功能。Webpack 是開放原始碼的 JavaScript 模組打包工具，也能，"
+    },
+    {
+      "start": 12.41,
+      "end": 16.7,
+      "en": "transform Fronton assets such as H.M.S. Sears's images and whatever.",
+      "zh": "轉換前端資源，例如 HTML、CSS、圖片等。"
+    },
+    {
+      "start": 16.7,
+      "end": 21.73,
+      "en": "It is also a bunch of other features, such as You Can Minifie or obfuscate your code.",
+      "zh": "另外，也有程式碼壓縮、混淆等功能。"
+    },
+    {
+      "start": 21.74,
+      "end": 28.84,
+      "en": "In the last video, we have ended up with the distribution folder where we converted, compiled the typescript files to our JavaScript files.",
+      "zh": "上一支影片，我們得到 dist 資料夾，把 TypeScript 編譯成 JavaScript，"
+    },
+    {
+      "start": 28.85,
+      "end": 33.05,
+      "en": "But still we cannot publish the distribution folder because we are missing the locale.",
+      "zh": "但仍不能直接發佈 dist，因為缺少 locale，"
+    },
+    {
+      "start": 33.05,
+      "end": 38.3,
+      "en": "So we are missing the images manifest pop up and we need all of this in order to publish our extensions.",
+      "zh": "也缺少圖片、manifest、popup，而這些都是發佈擴充功能所需的。"
+    },
+    {
+      "start": 38.3,
+      "end": 49.21,
+      "en": "So we would like to or for example, copy these files here and basically want to end up with just one script, which we run and will compile that that group files into JavaScript files and everything else.",
+      "zh": "我們希望把這些檔案也複製過來，最後只要執行一個指令，就能編譯 TypeScript，並處理其他所有檔案。"
+    },
+    {
+      "start": 49.22,
+      "end": 58.75,
+      "en": "So in order to integrate that back, we first need to install it so we can write and install that back and Seelie and we save it as a dev dependency.",
+      "zh": "要整合 Webpack，首先得安裝它與 webpack-cli，存成開發相依套件。"
+    },
+    {
+      "start": 58.94,
+      "end": 65,
+      "en": "This will add up interpretive dependencies in the packages and for these to get back in the BEXELL.",
+      "zh": "這會把 webpack 與 webpack-cli 加到 package.json 的 devDependencies。"
+    },
+    {
+      "start": 65.27,
+      "end": 68.69,
+      "en": "The next step, what we need to do is actually create a new file.",
+      "zh": "下一步，建立新檔案，"
+    },
+    {
+      "start": 68.75,
+      "end": 73.76,
+      "en": "I will just collapse this and again, like we did before this config we need to do for Watpac.",
+      "zh": "先把這裡收起來。和前面的 tsconfig 類似，也需要 Webpack 設定，"
+    },
+    {
+      "start": 73.76,
+      "end": 80.53,
+      "en": "So we create new file outside of source folder and this file we call that backordered config that changes.",
+      "zh": "所以，在 src 外建立 webpack.config.js。"
+    },
+    {
+      "start": 80.53999999999999,
+      "end": 85.48,
+      "en": "There's a configuration file for the fatback inside this fellow who wrote the configuration.",
+      "zh": "這是 Webpack 的設定檔，我們在裡面寫設定。"
+    },
+    {
+      "start": 85.58,
+      "end": 92.68,
+      "en": "So we start with module export and the URL configuration, which we write will be inside of this module export.",
+      "zh": "先寫 module.exports，所有設定，都放在 module.exports 裡。"
+    },
+    {
+      "start": 92.81,
+      "end": 100.9,
+      "en": "The two main important things here is the entry point for the that back and also the output point, which we call output.",
+      "zh": "兩個主要部分，是 Webpack 的 entry 進入點，以及 output 輸出。"
+    },
+    {
+      "start": 101.09,
+      "end": 109.8,
+      "en": "The thing is that by default, our idea is to bundle all your code and files and end up with one file, such as index or bundle charges.",
+      "zh": "預設的想法，是把程式碼與檔案全部打包成一個檔，例如 index.js 或 bundle.js，"
+    },
+    {
+      "start": 109.85,
+      "end": 121.52,
+      "en": "But the thing is, we don't really want to end up with just one file because inside of our manifest file, we are specifying that we require these files for the content script and we also require these",
+      "zh": "但我們並不想只剩一個檔案，因為 manifest 指定了內容指令碼需要的檔案，以及背景指令碼需要的，"
+    },
+    {
+      "start": 121.52,
+      "end": 124.94,
+      "en": "files for the background script and they have to be JavaScript files.",
+      "zh": "檔案，而且必須是 JavaScript。"
+    },
+    {
+      "start": 124.94,
+      "end": 134,
+      "en": "In order to do this, we need to specify different entry points such as background, which will stand or evaluate into the background file name.",
+      "zh": "因此，要指定不同 entry，例如 background，最後會用作 background 檔名，"
+    },
+    {
+      "start": 134,
+      "end": 143.46,
+      "en": "And then we need to point to a file where that file basically is located, the typescript version of it, and then inside the output we need to specify file name.",
+      "zh": "再指向對應的 TypeScript 檔案位置。Output 則指定 filename，"
+    },
+    {
+      "start": 143.48,
+      "end": 151.67000000000002,
+      "en": "So in this case, the file name I just pasted here will be the name in the square brackets, which will basically be this one.",
+      "zh": "這裡貼上的 filename，會使用方括號中的 name，也就是這邊的名稱。"
+    },
+    {
+      "start": 151.7,
+      "end": 158.81,
+      "en": "So it will take the file on this path, which we specify, such as, let's say back around the years.",
+      "zh": "它會讀取指定路徑的檔案，例如 background.ts，"
+    },
+    {
+      "start": 158.82,
+      "end": 167.35,
+      "en": "So it take this file path, convert it to JavaScript and it would output it inside where we specify it with the background dodgiest.",
+      "zh": "轉成 JavaScript，再以 background.js，輸出到指定位置。"
+    },
+    {
+      "start": 167.48,
+      "end": 171.05,
+      "en": "So we also need to specify a path where it will be outputted.",
+      "zh": "所以，也得指定輸出 path。"
+    },
+    {
+      "start": 171.09,
+      "end": 176.32999999999998,
+      "en": "This path is a special variable, so we need to require it just above our modules.",
+      "zh": "這裡會用到 path 模組，得在 module.exports 上方 require，"
+    },
+    {
+      "start": 176.32999999999998,
+      "end": 179.57,
+      "en": "We can write cost path, required path and what this does.",
+      "zh": "可以寫 const path = require('path')。這樣做，"
+    },
+    {
+      "start": 179.59,
+      "end": 184.52,
+      "en": "This means that in our directory, which is just right here, we will output this folder.",
+      "zh": "就是在目前這個目錄下，輸出到這個資料夾。"
+    },
+    {
+      "start": 184.71,
+      "end": 196.47,
+      "en": "But the thing is, we don't want to do it for every file and every new file which we will create, such as now background messaging and then point to where that file is content and so on.",
+      "zh": "不過，我們不想為每個檔案，以及之後新增的檔案，都手動設定，例如 background-messaging、content 等，"
+    },
+    {
+      "start": 196.61,
+      "end": 198.26,
+      "en": "So we want to automate it a little bit.",
+      "zh": "所以，想稍微自動化。"
+    },
+    {
+      "start": 198.26,
+      "end": 205.57,
+      "en": "So we need to end up with structure like this, but we will actually write a little JavaScript here so it will be generated for us.",
+      "zh": "最後仍要得到這種結構，但寫一點 JavaScript，自動產生它，"
+    },
+    {
+      "start": 205.57999999999998,
+      "end": 208.46,
+      "en": "So this will be the outcome that we want to optimize it.",
+      "zh": "這就是想自動產生的結果。"
+    },
+    {
+      "start": 208.46,
+      "end": 219.67000000000002,
+      "en": "So I will use Globsyn anyone to search for every typescript file inside nested folders in the source so it will look at the source inside and inside every folder.",
+      "zh": "我會用 glob.sync，搜尋 src 與各層巢狀資料夾中的每個 TypeScript 檔，"
+    },
+    {
+      "start": 219.8,
+      "end": 228.07999999999998,
+      "en": "If there is a typescript file, if there is basically what we want to do is get the name of it and assign it to object property with the path.",
+      "zh": "找到後，就取得名稱，作為物件屬性，對應到它的路徑。"
+    },
+    {
+      "start": 228.07999999999998,
+      "end": 231.64,
+      "en": "And that's basically this JavaScript, which it will do for you.",
+      "zh": "這段 JavaScript，就是替你完成這件事。"
+    },
+    {
+      "start": 231.77,
+      "end": 232.61,
+      "en": "I suggest.",
+      "zh": "我建議，"
+    },
+    {
+      "start": 232.61,
+      "end": 235.69,
+      "en": "Just copy paste it there, you can type it and post the video.",
+      "zh": "先把它複製貼上，也可以暫停影片，自己打，"
+    },
+    {
+      "start": 235.73,
+      "end": 239.32999999999998,
+      "en": "But the point is we'll end up with the structure, which I showed you just before.",
+      "zh": "重點是，最後得到剛才展示的結構。"
+    },
+    {
+      "start": 239.36,
+      "end": 243.37,
+      "en": "So this is a little bit automation here now because we are using cloth.",
+      "zh": "這是一點小自動化。因為用了 glob，"
+    },
+    {
+      "start": 243.38,
+      "end": 252.5,
+      "en": "We also need to require it here and because we don't have it yet, we need to write NPM, install Glob and save it as a dependency.",
+      "zh": "上面也得 require，而且目前還沒安裝，所以執行 npm install glob，存成相依套件。"
+    },
+    {
+      "start": 252.65,
+      "end": 262.16,
+      "en": "Now, in order to test this, we need to go back to packaged Jason the file and now we are not going to run the TSC, but we are going to use the fatback.",
+      "zh": "要測試，回到 package.json，現在不再執行 tsc，而是使用 Webpack，"
+    },
+    {
+      "start": 262.28,
+      "end": 265.19,
+      "en": "So we'll write of that back here just like this.",
+      "zh": "在這裡寫 webpack，"
+    },
+    {
+      "start": 265.19,
+      "end": 272.03,
+      "en": "And the vet tech requires a mod property to be set, which we need to set to enter development or production.",
+      "zh": "Webpack 需要設定 mode，可以是 development 或 production，"
+    },
+    {
+      "start": 272.03,
+      "end": 275.57,
+      "en": "So I will write their test mode equals production.",
+      "zh": "所以，加上 --mode=production。"
+    },
+    {
+      "start": 275.57,
+      "end": 279.51,
+      "en": "So when we write and program build it, it will basically run the.",
+      "zh": "之後，執行 npm run build，就會執行 Webpack。"
+    },
+    {
+      "start": 280.13,
+      "end": 286.54,
+      "en": "So now let's go and delete this folder and let's see what will happen when we run the NPM run build.",
+      "zh": "先刪掉這個輸出資料夾，再看看 npm run build 會發生什麼。"
+    },
+    {
+      "start": 286.55,
+      "end": 292.76,
+      "en": "So if we look at the lock output, we get an error which says module pass fail, unexpected token.",
+      "zh": "看記錄輸出，出現 Module Parse Failed、Unexpected Token，"
+    },
+    {
+      "start": 292.76,
+      "end": 301.37,
+      "en": "And it's basically pointing on this line, which is settings checkbox and it's saying it can recognise something here, which is actually this type.",
+      "zh": "指向 settingCheckbox 這一行，說無法辨識這個部分，也就是型別，"
+    },
+    {
+      "start": 301.48,
+      "end": 308.98,
+      "en": "I think which is only in typescript, so it was trying to parse it, thinking that it's actually JavaScript file, but it didn't know which typescript.",
+      "zh": "這是 TypeScript 才有的語法。它把檔案當成 JavaScript 解析，所以不知道怎麼處理。"
+    },
+    {
+      "start": 309.01,
+      "end": 314.23,
+      "en": "So what we need we need to define a typescript loader to do this right under the output.",
+      "zh": "因此，要定義 TypeScript loader，在 output 下面，"
+    },
+    {
+      "start": 314.23,
+      "end": 320.71,
+      "en": "We've read a module which requires an object inside this module with right rules, which requires an array.",
+      "zh": "寫 module，值是物件，裡面放 rules，接受陣列，"
+    },
+    {
+      "start": 320.83,
+      "end": 327.33,
+      "en": "And inside we are going to write a test and the regex expression, which you can just post and type.",
+      "zh": "再寫 test 與正規表示式，可以暫停影片，照著輸入，"
+    },
+    {
+      "start": 327.34,
+      "end": 329.89,
+      "en": "But this regex expression is checking for DOT.",
+      "zh": "這個正規表示式會檢查 .，"
+    },
+    {
+      "start": 329.89,
+      "end": 338.44,
+      "en": "The I's are dotted the X Files, and then we find these files and say that for these files used a typescript Llodra.",
+      "zh": "ts 或 .tsx 檔，找到後，就指定使用 TypeScript loader。"
+    },
+    {
+      "start": 338.45,
+      "end": 345.58,
+      "en": "So I'll just write you here and comment that all the typescript or doctors and these X Files will be passed through the tabs.",
+      "zh": "我先寫註解：所有 TypeScript，也就是 .ts 與 .tsx 檔，都會通過 Type，"
+    },
+    {
+      "start": 345.85,
+      "end": 348.83,
+      "en": "TypeScript Llodra, we don't have this Llodra yet.",
+      "zh": "Script loader。但目前還沒有這個 loader，"
+    },
+    {
+      "start": 348.85,
+      "end": 354.19,
+      "en": "So what we need to do is we need to enter and install it and again as a dependency.",
+      "zh": "所以，必須安裝，同樣列為開發相依套件，"
+    },
+    {
+      "start": 354.19,
+      "end": 361.42,
+      "en": "So I write NPM install TypeScript Llodra Stosh, save the dev after it has been installed.",
+      "zh": "執行 npm install，安裝這個 TypeScript loader，再加 --save-dev。安裝後，"
+    },
+    {
+      "start": 361.57,
+      "end": 365.45,
+      "en": "Let's try to run the NPM run build again and see what happens.",
+      "zh": "再試 npm run build，看看結果。"
+    },
+    {
+      "start": 365.47,
+      "end": 374.89,
+      "en": "So the build has run successfully that this file has been created and if we go inside we can actually see to the typescript files has been compiled, the JavaScript files.",
+      "zh": "建置成功，dist 已建立。進去看，可以看到 TypeScript 已編譯成 JavaScript。"
+    },
+    {
+      "start": 374.89,
+      "end": 380.58,
+      "en": "So we actually achieved what we already achieved with the typescript, but we are going to achieve much more.",
+      "zh": "所以，已經做到前面 TypeScript 編譯器能做的事，但還能做更多。"
+    },
+    {
+      "start": 380.62,
+      "end": 387.92,
+      "en": "So as I mentioned, we want to end up with the structure like we have here in the source file, but also with other files just right here.",
+      "zh": "如同提過的，我們想保留 src 的結構，也帶上其他這些檔案，"
+    },
+    {
+      "start": 388.06,
+      "end": 392.32,
+      "en": "So the next step is we want to copy the rest of the files inside here.",
+      "zh": "下一步，就是把其餘檔案複製進去。"
+    },
+    {
+      "start": 392.59000000000003,
+      "end": 398.74,
+      "en": "And for that inside of a config, again, we can define a plug in because A has a copy plugin.",
+      "zh": "設定檔中可以使用 plugin，因為有 Copy Plugin，"
+    },
+    {
+      "start": 398.74,
+      "end": 404.47,
+      "en": "So inside the plugins, which is an array, we are going to define a new copy plugin.",
+      "zh": "所以，在 plugins 陣列中，建立新的 CopyPlugin，"
+    },
+    {
+      "start": 404.47,
+      "end": 406.98,
+      "en": "So we'll create a new object here with the properties.",
+      "zh": "也就是新物件，指定相關屬性。"
+    },
+    {
+      "start": 406.99,
+      "end": 415.09000000000003,
+      "en": "We will also need to require this copy plug in at the top so we can define the variable and we can require this copy of back plug in.",
+      "zh": "上方也得 require 這個 Copy Plugin，宣告變數，引入 copy-webpack-plugin，"
+    },
+    {
+      "start": 415.24,
+      "end": 417.13,
+      "en": "Of course, we need to have this installed.",
+      "zh": "當然，得先安裝，"
+    },
+    {
+      "start": 417.14,
+      "end": 424.66,
+      "en": "So we just go to the console and write and install a copy of a plugin and save it as a dependency again.",
+      "zh": "到主控台，執行 npm install copy-webpack-plugin，同樣存成相依套件。"
+    },
+    {
+      "start": 424.87,
+      "end": 428.77,
+      "en": "Now let's scroll down and let's continue the configuration of the copy plugin.",
+      "zh": "往下捲，繼續設定 Copy Plugin。"
+    },
+    {
+      "start": 428.77,
+      "end": 435.22,
+      "en": "So copy plug in takes an object which has Petro's and inside this BitTorrent's, we define an array.",
+      "zh": "它接受一個物件，裡面有 patterns，patterns 是陣列，"
+    },
+    {
+      "start": 435.25,
+      "end": 440.64,
+      "en": "So basically here we define what you want to make copy from where to where and so on.",
+      "zh": "在這裡定義要複製什麼，從哪裡到哪裡等。"
+    },
+    {
+      "start": 440.65,
+      "end": 444.12,
+      "en": "So defining your object inside, I just going to put one pattern.",
+      "zh": "裡面放物件，我只加一個 pattern。"
+    },
+    {
+      "start": 444.22,
+      "end": 448.18,
+      "en": "So I want to copy from basically where we are currently.",
+      "zh": "我要從目前的位置複製，"
+    },
+    {
+      "start": 448.34,
+      "end": 451.38,
+      "en": "We want to copy to our test folder.",
+      "zh": "複製到 dist 資料夾，"
+    },
+    {
+      "start": 451.39,
+      "end": 454.05,
+      "en": "And for this we can just use the path resolver.",
+      "zh": "可以用 path.resolve，"
+    },
+    {
+      "start": 454.09000000000003,
+      "end": 456.48,
+      "en": "So this will copy what we need there.",
+      "zh": "就能把需要的東西複製過去。"
+    },
+    {
+      "start": 456.64,
+      "end": 462.76,
+      "en": "We also need to give you the context to know where is it currently and this context we say path resolve",
+      "zh": "也得提供 context，讓它知道目前位置。我們用 path.resolve，"
+    },
+    {
+      "start": 462.76,
+      "end": 469.48,
+      "en": "a source so it knows it's currently in the source folder and from there basically copy everything to this folder.",
+      "zh": "指向 src，這樣就知道從 src，把檔案複製到 dist。"
+    },
+    {
+      "start": 469.63,
+      "end": 473.57,
+      "en": "The next thing we need to define what to copy and what to not copy.",
+      "zh": "接著，定義哪些要複製，哪些不要。"
+    },
+    {
+      "start": 473.77,
+      "end": 483.31,
+      "en": "So in our case, we want to copy everything except the typescript files because we know we already compiled them and output them as a JavaScript files inside this file.",
+      "zh": "我們要複製全部，但排除 TypeScript 檔，因為它們已經編譯成 JavaScript，放在輸出資料夾了。"
+    },
+    {
+      "start": 483.43,
+      "end": 485.14,
+      "en": "So we've read the options.",
+      "zh": "因此，指定選項，"
+    },
+    {
+      "start": 485.14,
+      "end": 488.83,
+      "en": "And this an object which has been said to ignore property.",
+      "zh": "在選項物件中，設定 ignore 屬性，"
+    },
+    {
+      "start": 488.86,
+      "end": 494.94,
+      "en": "And this takes array and we say all and everywhere, ignore the typescript files.",
+      "zh": "它接受陣列，表示所有位置都忽略 TypeScript 檔，"
+    },
+    {
+      "start": 494.95,
+      "end": 500.37,
+      "en": "So basically these options ignore will be ignoring all typescript files inside our source.",
+      "zh": "這些 ignore 選項，就會排除 src 中的所有 TypeScript 檔。"
+    },
+    {
+      "start": 500.38,
+      "end": 510.39,
+      "en": "And the last thing is we are going to say first through which means when we already have some files here, it will just get overwritten when we run, NPM, run, build.",
+      "zh": "最後，設定 force: true，表示目標已有檔案時，npm run build 會覆寫。"
+    },
+    {
+      "start": 510.4,
+      "end": 511.93,
+      "en": "So let's see what happens now.",
+      "zh": "看看現在的結果，"
+    },
+    {
+      "start": 511.93,
+      "end": 513.46,
+      "en": "If you run, npm run, build.",
+      "zh": "執行 npm run build，"
+    },
+    {
+      "start": 513.58,
+      "end": 517.26,
+      "en": "And now we can see that we actually are getting the structure which we want.",
+      "zh": "就能得到我們想要的結構，"
+    },
+    {
+      "start": 517.27,
+      "end": 519.4,
+      "en": "We have the proper manifest icon.",
+      "zh": "有正確的 manifest、icon，"
+    },
+    {
+      "start": 519.4,
+      "end": 526.12,
+      "en": "We have the locale, exactly how they are defined in the source and all typescript files compared to JavaScript files.",
+      "zh": "也有與 src 相同的 locale 結構，以及從 TypeScript 編譯成 JavaScript 的檔案。"
+    },
+    {
+      "start": 526.13,
+      "end": 533.44,
+      "en": "So we have exactly the structure which we want and we can actually publish this everything inside that this file can see up and that's it.",
+      "zh": "這就是要的結構，可以把 dist 裡的所有內容壓成 ZIP，準備發佈。"
+    },
+    {
+      "start": 533.44,
+      "end": 534.7,
+      "en": "And why this will work?",
+      "zh": "為什麼能運作？"
+    },
+    {
+      "start": 534.7,
+      "end": 542.65,
+      "en": "Well, it will work because inside the manifest, we are still pointing to content such as content, messaging, the chairs and so on for a content script.",
+      "zh": "因為 manifest 中，仍然指向 content-messaging.js 等內容指令碼，"
+    },
+    {
+      "start": 542.65,
+      "end": 545.38,
+      "en": "And same goes for the background script we are pointing to.",
+      "zh": "背景指令碼也一樣，"
+    },
+    {
+      "start": 545.38,
+      "end": 549.37,
+      "en": "Still, JS files do not change it to typescript files in here.",
+      "zh": "仍然指定 .js，不要改成 TypeScript 副檔名。"
+    },
+    {
+      "start": 549.49,
+      "end": 556.78,
+      "en": "The extension now there is one important back which we need to fix, which I noticed that it's occurring when we are using the BAPAK.",
+      "zh": "不過，我注意到，使用 Webpack 時還有個重要錯誤，需要修復。"
+    },
+    {
+      "start": 556.78,
+      "end": 566.98,
+      "en": "So what is happening is that inside our content script we are assigning this function to unload, but we are also doing the same inside the content messaging.",
+      "zh": "內容指令碼中，把函式指定給 onload，而 content-messaging 中也一樣，"
+    },
+    {
+      "start": 566.98,
+      "end": 572.56,
+      "en": "We are assigning this function so this will get overwritten and a Y because in the manifest file we",
+      "zh": "所以，前面的設定會被覆寫。為什麼？因為 manifest 中，"
+    },
+    {
+      "start": 572.56,
+      "end": 580.02,
+      "en": "are specifying that the content runs first, then content messaging and also so they are loaded in this order.",
+      "zh": "指定先載入 content，再載入 content-messaging，它們依這個順序載入，"
+    },
+    {
+      "start": 580.15,
+      "end": 583.33,
+      "en": "So first content is and then control the messaging.",
+      "zh": "因此，先 content.js，再 content-messaging.js。"
+    },
+    {
+      "start": 583.34,
+      "end": 594.07,
+      "en": "Just so what we have to do, instead of reassigning what is more the assigned onload load on the content typescript file, we can just take this out and instead of doing it, onload just drop it.",
+      "zh": "不要在 content-messaging 中重新指定 onload，以免蓋掉 content.ts 的處理函式。先把這段取出，改成，"
+    },
+    {
+      "start": 594.07,
+      "end": 601.09,
+      "en": "For example, inside said timeout timeout X function, which is basically our function and then we can run it after.",
+      "zh": "例如用 setTimeout 包住原本的函式，之後再，"
+    },
+    {
+      "start": 601.35,
+      "end": 607.09,
+      "en": "Three hundred milliseconds, so we will send the message after three hundred milliseconds and this fixes the buck.",
+      "zh": "延遲 300 毫秒執行，也就是 300 毫秒後傳訊息。這是講師用來修復這個問題的方式。"
+    },
+    {
+      "start": 607.26,
+      "end": 616.92,
+      "en": "Remember, every time you make changes now here you have to rebuild your application and then load it inside your Google Chrome or basically the refresh button there.",
+      "zh": "記得，每次改動後，現在都得重新建置，再在 Chrome 中載入或按重新載入。"
+    },
+    {
+      "start": 617.04,
+      "end": 621.03,
+      "en": "So now you can actually load extension from here to this folder.",
+      "zh": "目前，可以直接從這個 dist 資料夾載入擴充功能，"
+    },
+    {
+      "start": 621.18,
+      "end": 628.14,
+      "en": "Let me show you how now we can go into our browser to extensions and take an extension and basically",
+      "zh": "我來示範。到瀏覽器的擴充功能頁面，載入擴充功能，"
+    },
+    {
+      "start": 628.14,
+      "end": 635.59,
+      "en": "go to our code and just point to the list folder where inside of this folder we have all the scripts, so can select folder.",
+      "zh": "指向專案中的 dist，裡面有全部指令碼，再選 Select Folder，"
+    },
+    {
+      "start": 635.61,
+      "end": 637.87,
+      "en": "And now we can see the extension is loaded.",
+      "zh": "就可以看到擴充功能已載入。"
+    },
+    {
+      "start": 637.92,
+      "end": 643.05,
+      "en": "We can try it out by going to YouTube, refresh the page and see that we actually get the button.",
+      "zh": "到 YouTube 重新整理，可以看到按鈕，"
+    },
+    {
+      "start": 643.05,
+      "end": 646.25,
+      "en": "And when we hit it, well, it's already dark, but it will be black.",
+      "zh": "按下後，雖然現在已經是深色，但它會變黑，"
+    },
+    {
+      "start": 646.57,
+      "end": 649.74,
+      "en": "Then it actually gets black and everything works as an expected.",
+      "zh": "確實變黑，所有功能都如預期運作。"
+    },
+    {
+      "start": 649.77,
+      "end": 655.35,
+      "en": "But the thing is that when we inspect element go to console, we can you will see that our control messaging",
+      "zh": "不過，檢查元素，進到主控台，會看到 content-messaging，"
+    },
+    {
+      "start": 655.35,
+      "end": 662.04,
+      "en": "script is working with the control p variety content that we can see all our other scripts.",
+      "zh": "指令碼，以及其他指令碼，"
+    },
+    {
+      "start": 662.19,
+      "end": 668.95,
+      "en": "Then if we click on it, then we see that everything is in one line and it has been modified, which would be pretty hard to debug.",
+      "zh": "點進去，所有程式碼都在同一行，而且被壓縮，很難偵錯。"
+    },
+    {
+      "start": 669.03,
+      "end": 672.09,
+      "en": "So in order to solve this, let's go back to the code.",
+      "zh": "要解決，回到程式碼，"
+    },
+    {
+      "start": 672.3,
+      "end": 677.4,
+      "en": "We fix this by writing optimisation parameter here and inside.",
+      "zh": "加入 optimization 參數，裡面，"
+    },
+    {
+      "start": 677.4,
+      "end": 684.9,
+      "en": "We are going to write Minimize Falls and we write Split Shank's, which is an object, and inside we've read chunks all.",
+      "zh": "設定 minimize: false，以及 splitChunks 物件，裡面設定 chunks: 'all'，"
+    },
+    {
+      "start": 684.91,
+      "end": 689.07,
+      "en": "And this will basically not minimize the code, split checks properly.",
+      "zh": "這樣不會壓縮程式碼，也會依設定分割 chunks。"
+    },
+    {
+      "start": 689.07,
+      "end": 693.92,
+      "en": "And then remember, we have to again rebuild and then refresh your Chrome browser.",
+      "zh": "記得，再次建置，並重新整理 Chrome，"
+    },
+    {
+      "start": 693.96,
+      "end": 698.88,
+      "en": "So after it has been rebuilt, we need to refresh, then go to YouTube, refresh.",
+      "zh": "建置完成後，重新載入，再到 YouTube 重新整理，"
+    },
+    {
+      "start": 698.88,
+      "end": 700.29,
+      "en": "We can see it's still working.",
+      "zh": "可以看到，仍然能正常運作。"
+    },
+    {
+      "start": 700.29,
+      "end": 703.75,
+      "en": "We got to inspect element console, heat control.",
+      "zh": "到 Inspect Element、Console，按 Ctrl，"
+    },
+    {
+      "start": 703.8,
+      "end": 713.14,
+      "en": "We go to content dodgiest and we can actually see that our code is in much more readable format and we can put the breakpoints and everything work as expected.",
+      "zh": "找到 content.js，就能看到程式碼更容易閱讀，也可以設中斷點，依預期偵錯。"
+    },
+    {
+      "start": 713.16,
+      "end": 716.92,
+      "en": "So let's summarize how we integrate back into our project.",
+      "zh": "總結如何把 Webpack 整合進專案。"
+    },
+    {
+      "start": 716.94,
+      "end": 722.21,
+      "en": "First, we need to install all the developer dependencies which are defining the dependencies.",
+      "zh": "首先，安裝所需的開發相依套件，"
+    },
+    {
+      "start": 722.22,
+      "end": 729.3,
+      "en": "Then we had created that back config file inside, which we define the entry points, the output points,",
+      "zh": "再建立 webpack.config.js，定義 entry、output，"
+    },
+    {
+      "start": 729.3,
+      "end": 735.84,
+      "en": "the Llodra that will be required to compile the typescript files the plugin to copy all the files which",
+      "zh": "編譯 TypeScript 所需的 loader，以及複製其他必要檔案的 plugin，"
+    },
+    {
+      "start": 735.84,
+      "end": 741.9,
+      "en": "we need, and then some optimization requirements not to Minifie record because then we want to debug it.",
+      "zh": "還有 optimization 設定，不壓縮程式碼，方便偵錯。"
+    },
+    {
+      "start": 741.9,
+      "end": 748.85,
+      "en": "And then inside the package, adjacent file, we have changed the build script from TSC to attack mode",
+      "zh": "接著，在 package.json，把 build 從 tsc 改成 webpack --mode，"
+    },
+    {
+      "start": 748.86,
+      "end": 756.76,
+      "en": "production and then we end up with the final package which we are able to zip inside of this folder and publish it on the Chrome store.",
+      "zh": "production，最後就會得到能壓成 ZIP、發佈到 Chrome 商店的完整套件。"
+    },
+    {
+      "start": 756.81,
+      "end": 763.13,
+      "en": "So remember, now, whenever we make changes inside the new typescript files, run and run, build script,",
+      "zh": "記得，以後修改 TypeScript 檔，都要再執行 npm run build，"
+    },
+    {
+      "start": 763.14,
+      "end": 769.41,
+      "en": "and then this will output new files and then inside the chrome extensions just hit the refresh.",
+      "zh": "產生新檔，再到 Chrome 擴充功能頁面按重新載入。"
+    },
+    {
+      "start": 769.41,
+      "end": 772.83,
+      "en": "And that's how we integrate the back inside the chrome extension.",
+      "zh": "這就是把 Webpack 整合進 Chrome 擴充功能的方式。"
+    }
+  ]
+}

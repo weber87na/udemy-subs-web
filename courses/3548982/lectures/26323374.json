@@ -1,0 +1,397 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323374",
+  "title": "Flattening Operators - Error Handling - Second Solution",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1d7ad0e9e8b301ac5733f7ea989e6cebf98065112ed03fcced1f6691b876cf2b",
+  "cues": [
+    {
+      "start": 1.47,
+      "end": 11.91,
+      "en": "So, the previous approach indeed hid the error from the output, however, it also emitted a complete notification instead, which still ended the main Subscription",
+      "zh": "先前做法確實對輸出隱藏錯誤，但改發出 complete，仍然結束主訂閱，"
+    },
+    {
+      "start": 11.91,
+      "end": 13.53,
+      "en": "and everything stopped working.",
+      "zh": "全部停止。"
+    },
+    {
+      "start": 14.43,
+      "end": 22.75,
+      "en": "Let's now have a look at how could we change things to hide the error and keep the main, the outer Subscription working further.",
+      "zh": "看看如何改變，隱藏錯誤，又讓主要、外層訂閱繼續。"
+    },
+    {
+      "start": 23.28,
+      "end": 35.22,
+      "en": "So, even after an error gets emitted by the inner Observable, the main/outer Subscription wouldn't stop and would be able to handle further notifications emitted by the source Observable.",
+      "zh": "即使內部 Observable 發出 error，主訂閱仍不停止，可以處理來源後續通知。"
+    },
+    {
+      "start": 36.04,
+      "end": 37.74,
+      "en": "Let's clarify this in a diagram.",
+      "zh": "用圖釐清。"
+    },
+    {
+      "start": 38.58,
+      "end": 42.65,
+      "en": "As previously, we have the timeline for the source Observable at the top.",
+      "zh": "和先前一樣，上方是來源時間軸。"
+    },
+    {
+      "start": 43.17,
+      "end": 49.98,
+      "en": "Then, we have the 'concatMap' operator. And I've moved it up a bit so we have more space to clearly see what happens below.",
+      "zh": "接著是 concatMap，把它往上移一點，留空間看清下方行為。"
+    },
+    {
+      "start": 51.12,
+      "end": 58.44,
+      "en": "Let's start with having the source Observable emit value 'A'. This value will reach the 'concatMap' operator,",
+      "zh": "先讓來源發出 A，抵達 concatMap，"
+    },
+    {
+      "start": 58.62,
+      "end": 70.53,
+      "en": "which will generate a new Observable using the 'getDataObservable' function and subscribe to it. As there was some issue during this Subscription, an error was emitted.",
+      "zh": "透過 getDataObservable 產生新 Observable 並訂閱。這次訂閱中發生問題，發出 error。"
+    },
+    {
+      "start": 71.13,
+      "end": 82.8,
+      "en": "We'd like to somehow convert this error into a complete notification so the inner Subscription ends without passing anything to the outer Subscription and causing it to end.",
+      "zh": "我們想將 error 轉成 complete，讓內部訂閱結束，不傳任何結束通知給外層。"
+    },
+    {
+      "start": 83.83,
+      "end": 94.17,
+      "en": "As we've said previously, if the concatMap's inner Observable would emit a complete notification, it wouldn't be passed to the output by concatMap's logic.",
+      "zh": "先前說過，內部 complete 不會由 concatMap 傳到輸出。"
+    },
+    {
+      "start": 94.78,
+      "end": 102.1,
+      "en": "So, if we would add the same 'catchError' operator configuration as previously, but directly to the inner",
+      "zh": "因此，如果把相同設定的 catchError 直接加到內部"
+    },
+    {
+      "start": 102.1,
+      "end": 111.1,
+      "en": "Observable, we would convert this error to a complete notification at the level of the inner Subscription,",
+      "zh": "Observable，就能在內部訂閱層級，把 error 轉為 complete，"
+    },
+    {
+      "start": 111.28,
+      "end": 116.86,
+      "en": "so the 'concatMap' will see that the inner Subscription completed instead of emitting an error.",
+      "zh": "讓 concatMap 看到的是完成，而不是錯誤。"
+    },
+    {
+      "start": 117.7,
+      "end": 125.2,
+      "en": "By doing so, the main Subscription won't receive any error or complete notifications, so everything will keep on working.",
+      "zh": "如此，主訂閱不收到 error 或 complete，所有流程就持續運作。"
+    },
+    {
+      "start": 126.25,
+      "end": 132.16,
+      "en": "As this may sound complicated, I'll show you how to do this and explain it in more detail in the coding",
+      "zh": "這可能聽起來複雜，稍後實作會展示並詳細"
+    },
+    {
+      "start": 132.16,
+      "end": 138.73,
+      "en": "section in a second, but before that, let's see what would happen further. If the source",
+      "zh": "解釋。之前，先看看接著會如何。假設來源"
+    },
+    {
+      "start": 138.73,
+      "end": 149.41,
+      "en": "Observable would emit a value 'B', the 'concatMap' would generate another Observable using the 'getDataObservable' function and create a new inner Subscription",
+      "zh": "發出 B，concatMap 又用 getDataObservable 產生另一個 Observable，建立新的內部訂閱。"
+    },
+    {
+      "start": 149.44,
+      "end": 154.69,
+      "en": "once again. Let's say that this time it emits a value '5' and completes.",
+      "zh": "假設這次發出 5 並完成。"
+    },
+    {
+      "start": 155.72,
+      "end": 163.07,
+      "en": "As there were no errors, the 'catchError' operator nested here at this level will just reemit this",
+      "zh": "因為沒有 error，巢狀在這個層級的 catchError 只會把"
+    },
+    {
+      "start": 163.37,
+      "end": 171.77,
+      "en": "next and complete notification furter. Now, these notifications will reach the concatMap's logic and the",
+      "zh": "next 與 complete 放行。它們到達 concatMap，"
+    },
+    {
+      "start": 171.77,
+      "end": 180.68,
+      "en": "value '5' will be reemitted, or we can say flattened to the output, and this, of course, won't happen for the complete notification",
+      "zh": "5 會被重新發出，也就是展平到輸出，complete 當然不會，"
+    },
+    {
+      "start": 180.86,
+      "end": 187.55,
+      "en": "as, by design, the Flattening Operators don't pass complete notifications coming from inner Subscriptions.",
+      "zh": "因為展平運算子原本就不會直接放行內部 complete。"
+    },
+    {
+      "start": 188.48,
+      "end": 192.23,
+      "en": "Let's now see how can we achieve this behavior in the coding section.",
+      "zh": "看看實作方式。"
+    },
+    {
+      "start": 195.53,
+      "end": 197.76,
+      "en": "And we're back to our code once more.",
+      "zh": "再回到程式。"
+    },
+    {
+      "start": 198.02,
+      "end": 200.12,
+      "en": "No changes were made here in the meantime.",
+      "zh": "期間沒有修改，"
+    },
+    {
+      "start": 200.24,
+      "end": 202.25,
+      "en": "So it's all as it was a moment ago.",
+      "zh": "一切與剛才一樣。"
+    },
+    {
+      "start": 203.1,
+      "end": 210.45,
+      "en": "As we could see in the diagram, we need to somehow apply this 'catchError' operator directly to the",
+      "zh": "圖中看到，必須以某種方式，直接把 catchError 套用到"
+    },
+    {
+      "start": 210.45,
+      "end": 220.59,
+      "en": "inner Observable over here, so the error is caught and converted into a complete notification before it reaches the concatMap's logic.",
+      "zh": "內部 Observable，讓 error 在到達 concatMap 前被攔截，轉成 complete。"
+    },
+    {
+      "start": 221.49,
+      "end": 228.57,
+      "en": "As we know, 'concatMap' doesn't pass the complete notifications coming from the inner Observables to the output.",
+      "zh": "我們知道，concatMap 不會把內部 complete 傳到輸出。"
+    },
+    {
+      "start": 229.11,
+      "end": 239.1,
+      "en": "So, if we convert the error into a complete notification at the level of the inner Observable, our app will keep on working properly.",
+      "zh": "因此，在內部將 error 轉成 complete，應用程式就能繼續正常工作。"
+    },
+    {
+      "start": 240.12,
+      "end": 249.44,
+      "en": "So to achieve this, we simply need to apply this 'catchError' operator directly to this Ajax Observable here. To do so,",
+      "zh": "為此，只要把 catchError 直接加到這個 AJAX Observable。做法是"
+    },
+    {
+      "start": 249.45,
+      "end": 257.1,
+      "en": "let's use the 'pipe' method on it and move our 'catchError' operator there.",
+      "zh": "對它使用 pipe，把 catchError 移進去。"
+    },
+    {
+      "start": 258.98,
+      "end": 268.07,
+      "en": "Like this. OK, so let's save now to run the code and type in 'food' and click 'Fetch'.",
+      "zh": "像這樣。儲存執行，輸入 food，按 Fetch。"
+    },
+    {
+      "start": 269.23,
+      "end": 270.64,
+      "en": "OK, it works.",
+      "zh": "正常。"
+    },
+    {
+      "start": 270.67,
+      "end": 278.68,
+      "en": "No surprises here. And let's now type in 'incorrect-endpoint' and click 'Fetch' once more.",
+      "zh": "不意外，接著輸入 incorrect-endpoint，再點 Fetch。"
+    },
+    {
+      "start": 280.12,
+      "end": 285.40999999999997,
+      "en": "OK, we don't see any error or complete notification, so it looks promising.",
+      "zh": "沒看到 error 或 complete，很有希望。"
+    },
+    {
+      "start": 285.97,
+      "end": 291.43,
+      "en": "Let's now bring back the value to 'food' and click 'Fetch' once again.",
+      "zh": "改回 food，再點 Fetch。"
+    },
+    {
+      "start": 292.99,
+      "end": 300.82,
+      "en": "OK, it works! So we have successfully handled the error, so it's not ending the main/outer Subscription",
+      "zh": "成功！錯誤已妥善處理，不會結束主要、外層訂閱，"
+    },
+    {
+      "start": 301.06,
+      "end": 312.25,
+      "en": "and our app keeps on working even after the Ajax call failed. To summarize, let's go through what exactly happened here from the perspective of our Observable",
+      "zh": "即使 AJAX 呼叫失敗，應用程式也繼續。總結一下，從 Observable"
+    },
+    {
+      "start": 312.25,
+      "end": 312.58,
+      "en": "stream.",
+      "zh": "串流觀點，看看發生什麼。"
+    },
+    {
+      "start": 313.58,
+      "end": 322.4,
+      "en": "First, we clicked the 'Fetch' button, so the Observable made with the 'fromEvent' emitted a next notification with the click event.",
+      "zh": "首先按 Fetch，fromEvent 建立的 Observable 發出包含 click 的 next。"
+    },
+    {
+      "start": 323.12,
+      "end": 328.57,
+      "en": "Then, we mapped it to the value of the input field, which at that time was 'food'.",
+      "zh": "接著映射為當時輸入框的 food。"
+    },
+    {
+      "start": 329.21,
+      "end": 336.38,
+      "en": "The value 'food' was then mapped into this new Ajax Observable with the 'catchError' operator applied",
+      "zh": "food 再映射成這個套用 catchError 的 AJAX Observable，"
+    },
+    {
+      "start": 336.38,
+      "end": 344.36,
+      "en": "to it, to which 'concatMap' subscribed and when it emitted the response, it was passed to our Observer",
+      "zh": "concatMap 訂閱它，收到回應後，傳給這裡的 Observer。"
+    },
+    {
+      "start": 344.36,
+      "end": 354.67,
+      "en": "over here. As there were no errors emitted by this Ajax Observable, the 'catchError' operator, over here, just passed the notifications through.",
+      "zh": "因為 AJAX 沒有錯誤，catchError 只是放行通知。"
+    },
+    {
+      "start": 355.79,
+      "end": 359,
+      "en": "Then, we clicked the 'Fetch' button once more.",
+      "zh": "接著再按一次 Fetch。"
+    },
+    {
+      "start": 360.38,
+      "end": 367.28,
+      "en": "So, this time, the click event was mapped to the value 'incorrect-endpoint'. And this value was used",
+      "zh": "這次 click 映射為 incorrect-endpoint，用這個值"
+    },
+    {
+      "start": 367.28,
+      "end": 373.18,
+      "en": "to create this new Ajax Observable with the 'catchError' operator applied to it.",
+      "zh": "建立套用 catchError 的新 AJAX Observable。"
+    },
+    {
+      "start": 373.79,
+      "end": 385.52,
+      "en": "Once again, 'concatMap' subscribed to this inner Observable and, as the endpoint we've provided was incorrect, an error was emitted by this Ajax Observable",
+      "zh": "concatMap 再訂閱它，因為端點不正確，AJAX 發出 error，"
+    },
+    {
+      "start": 386.03,
+      "end": 395.94,
+      "en": "and, as we have a 'catchError' operator applied directly to the Ajax Observable, this error reached this 'catchError' operator first.",
+      "zh": "而 catchError 直接套用在 AJAX 上，所以錯誤先到它。"
+    },
+    {
+      "start": 396.59000000000003,
+      "end": 405.35,
+      "en": "So this error was caught and the EMPTY fallback Observable was used, which emitted a complete notification immediately.",
+      "zh": "錯誤被攔截，使用 EMPTY 備援，立即發出 complete。"
+    },
+    {
+      "start": 406.3,
+      "end": 416.52,
+      "en": "Then, this complete notification reached the concatMap's logic over here, which doesn't reemit complete notifications to the output.",
+      "zh": "接著 complete 到 concatMap，而它不把內部 complete 再傳到輸出。"
+    },
+    {
+      "start": 416.92,
+      "end": 426.84,
+      "en": "So nothing was passed and from the perspective of our Observer, over here, nothing happened as the Observer didn't receive any notifications at that exact moment.",
+      "zh": "所以什麼都沒傳出。對 Observer 而言，那一刻沒有收到通知，就像沒發生任何事。"
+    },
+    {
+      "start": 427.21,
+      "end": 433.9,
+      "en": "And thanks to that, our main Subscription kept on working and was ready to handle new incoming values.",
+      "zh": "因此，主訂閱持續運作，準備處理新的值。"
+    },
+    {
+      "start": 434.9,
+      "end": 441.76,
+      "en": "As a side note, right now, when we provide an incorrect endpoint, we have no feedback that it was incorrect.",
+      "zh": "順帶一提，目前輸入錯誤端點，不會得到錯誤回饋。"
+    },
+    {
+      "start": 442.25,
+      "end": 448.37,
+      "en": "If we want to provide some default value in case of an error, instead of using the EMPTY observable,",
+      "zh": "如果想在錯誤時提供預設值，不用 EMPTY，"
+    },
+    {
+      "start": 448.88,
+      "end": 457.52,
+      "en": "we can use, for example, the 'of' function to which we can pass 'Could not",
+      "zh": "可以改用 of，傳入例如「Could not"
+    },
+    {
+      "start": 458.49,
+      "end": 467.15999999999997,
+      "en": "fetch data', for example, or even use the error's payload, like this.",
+      "zh": "fetch data」，甚至也用錯誤資料，像這樣。"
+    },
+    {
+      "start": 469.53,
+      "end": 478.56,
+      "en": "So let's save it now. And if I would pass an 'incorrect-endpoint', like this,",
+      "zh": "儲存，如果傳入 incorrect-endpoint，"
+    },
+    {
+      "start": 481.83,
+      "end": 487.33,
+      "en": "we would see 'Could not fetch data:' with the error details emitted as a next notification.",
+      "zh": "就會看到「Could not fetch data:」與錯誤詳細資料，以 next 發出。"
+    },
+    {
+      "start": 488.07,
+      "end": 494.16,
+      "en": "So in this coding section, we could see how can we apply the 'catchError' operator to the inner Observable,",
+      "zh": "這個實作看到，如何將 catchError 套在內部 Observable，"
+    },
+    {
+      "start": 494.34,
+      "end": 504.73,
+      "en": "so its error notifications would be handled inside and wouldn't reach the flattening operator's logic and our main Subscription. By doing so",
+      "zh": "讓 error 在內部被處理，不抵達展平運算子與主訂閱。如此一來，"
+    },
+    {
+      "start": 504.75,
+      "end": 510.12,
+      "en": "our main/outer Subscription kept working further after an Ajax error.",
+      "zh": "AJAX 出錯後，主要、外層訂閱仍繼續。"
+    }
+  ]
+}

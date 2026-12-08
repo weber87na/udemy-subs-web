@@ -1,0 +1,211 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323380",
+  "title": "Flattening Operators - mergeMap",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "275326b8c69d68f8001a70da80528dca0bbb2ea4dba126808e5208e7c77f7885",
+  "cues": [
+    {
+      "start": 1.45,
+      "end": 6.39,
+      "en": "Let's also cover another popular Flattening Operator, which is 'mergeMap'.",
+      "zh": "也介紹另一個常用展平運算子 mergeMap。"
+    },
+    {
+      "start": 8.13,
+      "end": 15.06,
+      "en": "I left it to be the last one we describe here as it's easier to understand once we learn about the previous ones.",
+      "zh": "留到最後，是因為學完前幾個就更容易理解。"
+    },
+    {
+      "start": 15.81,
+      "end": 21.99,
+      "en": "So, 'mergeMap' allows us to have multiple inner Subscriptions going on at the same time.",
+      "zh": "mergeMap 允許多個內部訂閱同時進行。"
+    },
+    {
+      "start": 22.47,
+      "end": 24.72,
+      "en": "Let me show you what I mean in this diagram.",
+      "zh": "用圖示範。"
+    },
+    {
+      "start": 25.85,
+      "end": 32.33,
+      "en": "So first, the value 'A' gets emitted by the source Observable, which reaches the 'mergeMap' operator.",
+      "zh": "來源先發出 A，抵達 mergeMap，"
+    },
+    {
+      "start": 32.72,
+      "end": 37.04,
+      "en": "And this creates a new Subscription to the inner Observable.",
+      "zh": "建立對內部 Observable 的新訂閱。"
+    },
+    {
+      "start": 37.79,
+      "end": 46.28,
+      "en": "And during the course of this inner Subscription made by 'mergeMap', let's say the source Observable emits one more value 'B'.",
+      "zh": "這個內部訂閱進行中時，假設來源又發出 B。"
+    },
+    {
+      "start": 47.4,
+      "end": 57.08,
+      "en": "At this point, even though we already have one ongoing inner Subscription, 'mergeMap' will create a new concurrent one, like this.",
+      "zh": "即使已有一個內部訂閱在進行，mergeMap 仍建立新的並行訂閱，像這樣。"
+    },
+    {
+      "start": 57.48,
+      "end": 67.74,
+      "en": "And as the time goes on, let's say the first inner Subscription receives a value and completes. This value will, of course, be reemitted to the output.",
+      "zh": "隨時間經過，假設第一個內部訂閱收到值後完成，值當然會傳到輸出。"
+    },
+    {
+      "start": 69.03999999999999,
+      "end": 77.68,
+      "en": "As we wait for the second inner Subscription to receive some values, let's say the source Observable emits another value 'C'.",
+      "zh": "等待第二個內部訂閱收到值時，假設來源又發出 C。"
+    },
+    {
+      "start": 78.62,
+      "end": 85.15,
+      "en": "And this also creates a new Subscription immediately. Let's say that this time the response was quick.",
+      "zh": "同樣立即建立新訂閱，假設這次回應很快，"
+    },
+    {
+      "start": 85.58,
+      "end": 94.33,
+      "en": "So, the value will be reemitted to the output and also, as previously, a complete notification was emitted, which ended this inner Subscription.",
+      "zh": "值傳到輸出，也像先前發出 complete，結束這個內部訂閱。"
+    },
+    {
+      "start": 95.50999999999999,
+      "end": 101.75,
+      "en": "Lastly, let's say the second inner Subscription receives the value, which gets reemitted by our",
+      "zh": "最後，假設第二個內部訂閱收到值，由展平"
+    },
+    {
+      "start": 101.75,
+      "end": 109.58,
+      "en": "Flattening Operator to the output. And also this inner Subscription received a complete notification",
+      "zh": "運算子傳到輸出。這個內部訂閱也收到 complete，"
+    },
+    {
+      "start": 109.58,
+      "end": 114.68,
+      "en": "which ends this Subscription and leaves everything clean without any memory leaks.",
+      "zh": "結束後保持乾淨，沒有記憶體洩漏。"
+    },
+    {
+      "start": 115.89,
+      "end": 123.48,
+      "en": "As you can see, 'mergeMap' emits the values to the output whenever any of the inner Subscriptions receive some value.",
+      "zh": "可見，只要任何內部訂閱收到值，mergeMap 就會輸出。"
+    },
+    {
+      "start": 123.51,
+      "end": 126.15,
+      "en": "That's how other Flattening Operators work as well.",
+      "zh": "其他展平運算子也以這種方式傳出內部值。"
+    },
+    {
+      "start": 126.81,
+      "end": 133.33,
+      "en": "In other words, it flattens all these Subscriptions into the single output we see at the bottom of the screen.",
+      "zh": "換句話說，把所有內部訂閱展平成畫面下方單一輸出。"
+    },
+    {
+      "start": 134.07,
+      "end": 138.17000000000002,
+      "en": "Also, you can see that the order is not handled here in any way.",
+      "zh": "也能看到，這裡不處理順序。"
+    },
+    {
+      "start": 138.3,
+      "end": 141,
+      "en": "Everything is instant and concurrent.",
+      "zh": "一切立即、並行。"
+    },
+    {
+      "start": 141.89,
+      "end": 146.34,
+      "en": "Another important thing to watch out here is to be aware of the possible memory leaks.",
+      "zh": "另一個重點是注意可能的記憶體洩漏。"
+    },
+    {
+      "start": 147.03,
+      "end": 152.39,
+      "en": "Notice that all of the inner Subscriptions in this diagram had a complete notification emitted at the end.",
+      "zh": "圖中所有內部訂閱，最後都發出 complete。"
+    },
+    {
+      "start": 153.34,
+      "end": 159.7,
+      "en": "This is important to remember, to make sure that the inner Observables complete at some point. In the",
+      "zh": "務必記得確保內部 Observable 在某個時候完成。使用"
+    },
+    {
+      "start": 159.7,
+      "end": 167.85,
+      "en": "case of 'mergeMap' is the easiest to cause big memory leaks when we forget to make sure that the inner Observables complete.",
+      "zh": "mergeMap 時，如果忘記，就最容易造成大量記憶體洩漏。"
+    },
+    {
+      "start": 168.67000000000002,
+      "end": 176.1,
+      "en": "This is because each value emitted by the source Observable causes a new concurrent inner Subscription to happen.",
+      "zh": "因為來源每個值都產生新的並行內部訂閱。"
+    },
+    {
+      "start": 177.09,
+      "end": 183.99,
+      "en": "So if we would have a thousand values emitted by the source at the same time, a thousand concurrent",
+      "zh": "如果來源同時發出一千個值，就建立一千個並行"
+    },
+    {
+      "start": 183.99,
+      "end": 190.8,
+      "en": "inner Subscriptions will be made. And if we wouldn't make sure that they complete at some point, over",
+      "zh": "內部訂閱。如果不確保它們會完成，隨著"
+    },
+    {
+      "start": 190.8,
+      "end": 201.57,
+      "en": "time, as more and more values get emitted by the source, this number of inner Subscriptions would keep on increasing, keep on growing, and we might have lots of memory leaks.",
+      "zh": "來源繼續發出值，內部訂閱數量就持續成長，可能有大量記憶體洩漏。"
+    },
+    {
+      "start": 202.82,
+      "end": 213.76,
+      "en": "Also, if you'd like to use it for sending HTTP requests, keep in mind that the order can also get all mixed up, both on our side and the side of the server.",
+      "zh": "如果用它發送 HTTP，記得本地與伺服器的順序都可能打亂。"
+    },
+    {
+      "start": 214.28,
+      "end": 218.3,
+      "en": "We don't know in what order will those requests reach the server.",
+      "zh": "不知道請求以什麼順序到伺服器，"
+    },
+    {
+      "start": 218.75,
+      "end": 224.96,
+      "en": "And also the responses can come in an unpredictable order, as we can see in the diagram.",
+      "zh": "回應也可能以圖中那樣不可預測的順序抵達。"
+    },
+    {
+      "start": 225.56,
+      "end": 231.28,
+      "en": "So the responses might reach our Observer in other order than we initialize them.",
+      "zh": "因此，Observer 收到回應的順序，可能和啟動順序不同。"
+    },
+    {
+      "start": 232.32999999999998,
+      "end": 236.74,
+      "en": "Let's now see as side by side comparison of these Flattening Operators.",
+      "zh": "接著並排比較這些展平運算子。"
+    }
+  ]
+}

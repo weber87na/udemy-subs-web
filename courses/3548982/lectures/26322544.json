@@ -1,0 +1,559 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322544",
+  "title": "filter",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c967adf2e157db2fc2aecc49d2a3df865a009edf4173e9e8cf0031903f17ffda",
+  "cues": [
+    {
+      "start": 1.47,
+      "end": 10.02,
+      "en": "Let's start with the 'filter' operator. It's an RxJS counterpart of the 'filter' known from JavaScript arrays.",
+      "zh": "先從 filter 開始，它是 JavaScript 陣列 filter 在 RxJS 中的對應。"
+    },
+    {
+      "start": 10.56,
+      "end": 19.55,
+      "en": "If a value gets emitted by the source, this operator will either pass it through to the output or not, based on the condition we provide to it.",
+      "zh": "來源發出值時，運算子會根據提供的條件，決定是否傳到輸出。"
+    },
+    {
+      "start": 20.16,
+      "end": 22.13,
+      "en": "Let's picture this in a diagram.",
+      "zh": "用圖看看。"
+    },
+    {
+      "start": 22.77,
+      "end": 32.97,
+      "en": "Imagine we have an Observable which underneath connects to some news channel, a news feed, which emits some posts every now and then.",
+      "zh": "假設 Observable 在底層連接新聞頻道或動態消息，不時發出貼文。"
+    },
+    {
+      "start": 34.19,
+      "end": 38.49,
+      "en": "The news might be of two kinds, business or sports news.",
+      "zh": "新聞有兩種：商業與體育。"
+    },
+    {
+      "start": 38.72,
+      "end": 44.66,
+      "en": "Let's say the business news will be marked as orange marbles and sports news as pink ones.",
+      "zh": "商業新聞用橘色彈珠，體育新聞用粉紅色。"
+    },
+    {
+      "start": 45.52,
+      "end": 52.13,
+      "en": "OK, let's say we subscribe to such news emitting Observable so it starts emitting those news items.",
+      "zh": "訂閱這個 Observable，讓它開始發出新聞。"
+    },
+    {
+      "start": 52.81,
+      "end": 62.8,
+      "en": "So, at first we receive a business related news post. Then, sports and then another business news,",
+      "zh": "首先收到商業新聞，再來體育，然後另一則商業新聞，"
+    },
+    {
+      "start": 62.81,
+      "end": 65.11,
+      "en": "and one more sports news.",
+      "zh": "再一則體育新聞。"
+    },
+    {
+      "start": 65.26,
+      "end": 68.86,
+      "en": "And finally, an item from business category.",
+      "zh": "最後是商業類別。"
+    },
+    {
+      "start": 70.25,
+      "end": 76.64,
+      "en": "Now, let's say we would like to filter the news in a way that we receive the sports news only. So,",
+      "zh": "假設想篩選，只收到體育新聞，"
+    },
+    {
+      "start": 76.64,
+      "end": 82.96000000000001,
+      "en": "let's add one more timeline on which we'll present the output, which we'd like to have.",
+      "zh": "再加一條時間軸，顯示想要的輸出。"
+    },
+    {
+      "start": 83.78,
+      "end": 95.41,
+      "en": "We're interested in the sports news only, which are represented by the pink marbles, so we would like to receive the values 'B' and 'D'. How can we achieve this?",
+      "zh": "只對粉紅彈珠代表的體育新聞有興趣，所以想收到 B 與 D。如何做到？"
+    },
+    {
+      "start": 96.14,
+      "end": 103.06,
+      "en": "As you might have guessed, we need to place something in between our Observer and the source.",
+      "zh": "你可能猜到，需要在 Observer 與來源之間放某種東西。"
+    },
+    {
+      "start": 103.82,
+      "end": 107.97,
+      "en": "And, as you might have also guessed, it will be the 'filter' operator.",
+      "zh": "也可能猜到，那就是 filter 運算子。"
+    },
+    {
+      "start": 108.65,
+      "end": 112.97,
+      "en": "Let's now see how the 'filter' operator affects the notifications.",
+      "zh": "看看 filter 如何影響通知。"
+    },
+    {
+      "start": 116.13,
+      "end": 121.84,
+      "en": "In this diagram, I'll present how the 'filter' operator affects each notification type.",
+      "zh": "這張圖會呈現它對各種通知的影響。"
+    },
+    {
+      "start": 122.49,
+      "end": 126.39,
+      "en": "I'll do the same for every operator we cover in this section.",
+      "zh": "本章每個運算子都會這樣說明。"
+    },
+    {
+      "start": 127.51,
+      "end": 135.85,
+      "en": "So, let's start with the next notifications. For each emitted value 'filter' can act in two ways.",
+      "zh": "先看 next。對每個值，filter 有兩種行為。"
+    },
+    {
+      "start": 136.51,
+      "end": 146.82999999999998,
+      "en": "It can either pass the value further if it meets the condition provided by us to the 'filter' operator, and if it doesn't, the value won't be remitted further.",
+      "zh": "符合我們提供的條件就放行，不符合就不再傳出。"
+    },
+    {
+      "start": 147.94,
+      "end": 156.16,
+      "en": "The 'filter' operator affects the next notifications only, so the error will always be reemitted further",
+      "zh": "filter 只影響 next，因此 error 一定會原封不動"
+    },
+    {
+      "start": 156.16,
+      "end": 160.63,
+      "en": "unchanged. And the same will happen for the complete notification.",
+      "zh": "傳到輸出，complete 也一樣，"
+    },
+    {
+      "start": 160.93,
+      "end": 163.12,
+      "en": "It will also be passed through.",
+      "zh": "直接放行。"
+    },
+    {
+      "start": 163.96,
+      "end": 167.56,
+      "en": "With that, let's go back to our news feed example.",
+      "zh": "回到新聞動態的例子。"
+    },
+    {
+      "start": 170.64,
+      "end": 178.07,
+      "en": "In this section, I'll present the marble diagrams a bit differently so we can easily see the notifications",
+      "zh": "本章會稍微改變彈珠圖的呈現，方便看清"
+    },
+    {
+      "start": 178.07999999999998,
+      "end": 189.42,
+      "en": "emitted by the source Observable, and as they reach the operator, and finally, we'll see what notifications reach the output, which might be what our Observer would receive.",
+      "zh": "來源發出的通知、抵達運算子的狀態，以及最後輸出、也就是 Observer 可能收到的通知。"
+    },
+    {
+      "start": 190.55,
+      "end": 198.44,
+      "en": "We have the news feed Observable, which will be our source of emissions. And let's say we've applied",
+      "zh": "有個新聞 Observable 作為來源，假設套用"
+    },
+    {
+      "start": 198.44,
+      "end": 205.91,
+      "en": "a 'filter' operator which will reemit the values to the output only if the category is set to sports.",
+      "zh": "filter，只有 category 是 sports 才傳出。"
+    },
+    {
+      "start": 206.96,
+      "end": 217.1,
+      "en": "First, we subscribe to the Observable created by applying the 'filter' operator. And the operator will then underneath subscribe to the source Observable.",
+      "zh": "首先，訂閱套用 filter 後的新 Observable，運算子底層再訂閱來源。"
+    },
+    {
+      "start": 218.14,
+      "end": 226.3,
+      "en": "Let's also add a timeline below, which will present what notifications will be emitted by the operator's",
+      "zh": "下方再加時間軸，呈現運算子"
+    },
+    {
+      "start": 226.3,
+      "end": 231.29,
+      "en": "output Observable, which might be what our Observer will receive.",
+      "zh": "輸出 Observable 發出的通知，也就是 Observer 可能收到的內容。"
+    },
+    {
+      "start": 232.27,
+      "end": 237.47,
+      "en": "Let's now say the first news item comes, which is the business news.",
+      "zh": "假設第一則新聞抵達，是商業新聞。"
+    },
+    {
+      "start": 238.06,
+      "end": 245.62,
+      "en": "It will first reach the logic of the 'filter' operator. As it doesn't meet the condition provided it won't",
+      "zh": "先抵達 filter 邏輯，因為不符合條件，不會"
+    },
+    {
+      "start": 245.62,
+      "end": 252.61,
+      "en": "be reemitted, won't be passed through, by the 'filter' operator, which means it won't reach the output.",
+      "zh": "被重新發出或放行，也就不會到達輸出。"
+    },
+    {
+      "start": 253.63,
+      "end": 261.52,
+      "en": "Let's say the second news is a sports news, so it will also reach the 'filter' operator's logic first.",
+      "zh": "第二則是體育新聞，也先抵達 filter。"
+    },
+    {
+      "start": 261.91,
+      "end": 267.49,
+      "en": "And as the condition is met this time, the item will be reemitted to the output.",
+      "zh": "這次符合條件，因此傳到輸出。"
+    },
+    {
+      "start": 268.39,
+      "end": 275.92,
+      "en": "And it will go on like this, the business news won't be passed and sports news will.",
+      "zh": "之後都如此，商業新聞不傳出，體育新聞會。"
+    },
+    {
+      "start": 277.54,
+      "end": 284.35,
+      "en": "Like this. Let's now see how can we accomplish this by actually coding a scenario like this.",
+      "zh": "像這樣。接著實際寫程式達成。"
+    },
+    {
+      "start": 287.47,
+      "end": 294.19,
+      "en": "In this coding part, we'll simulate an Observable connecting to some news feed and emitting some news posts.",
+      "zh": "這個實作會模擬連接新聞動態並發出貼文的 Observable。"
+    },
+    {
+      "start": 294.79,
+      "end": 305.35,
+      "en": "This news feed will emit two types of items: business and sports news. We'll subscribe to this Observable and, most importantly, we'll use the 'filter'",
+      "zh": "它會發出商業與體育兩種新聞。我們會訂閱，更重要的是使用 filter"
+    },
+    {
+      "start": 305.35,
+      "end": 309.81,
+      "en": "operator to pass through only the news from the category we're interested in.",
+      "zh": "只放行有興趣的類別。"
+    },
+    {
+      "start": 310.78,
+      "end": 316.15,
+      "en": "OK, let's start with a little bit of TypeScript here. Let's define the model of the news item.",
+      "zh": "先寫一點 TypeScript，定義新聞項目的模型。"
+    },
+    {
+      "start": 316.84,
+      "end": 323.92,
+      "en": "We'll use the 'interface' keyword for that and define the 'NewsItem' type here",
+      "zh": "使用 interface 關鍵字，定義 NewsItem 型別，"
+    },
+    {
+      "start": 324.16,
+      "end": 333.57,
+      "en": "in the curly braces. First, we'll have the category, which can be either business or sports.",
+      "zh": "放在大括號內。首先是 category，可能為 business 或 sports。"
+    },
+    {
+      "start": 333.97,
+      "end": 336.58,
+      "en": "We'll use a string union for this, like so.",
+      "zh": "使用字串聯集，像這樣。"
+    },
+    {
+      "start": 337.42,
+      "end": 342.28,
+      "en": "And secondly, we'll have the content, which will be of type 'string'.",
+      "zh": "其次是 content，型別為 string。"
+    },
+    {
+      "start": 343.90999999999997,
+      "end": 350.21,
+      "en": "OK, we have our model defined. Let's define our Observable now. So, let's create an Observable which",
+      "zh": "模型已定義，接著建立 Observable，"
+    },
+    {
+      "start": 350.21,
+      "end": 360.59,
+      "en": "will simulate the incoming news posts. I'll add a const 'newsFeed$' here and create new Observable. Let's",
+      "zh": "模擬新聞抵達。加入 const newsFeed$，建立新 Observable，並"
+    },
+    {
+      "start": 360.59,
+      "end": 361.64,
+      "en": "import it.",
+      "zh": "匯入。"
+    },
+    {
+      "start": 362.68,
+      "end": 366.67,
+      "en": "...and which will the values of type 'NewsItem'.",
+      "zh": "它會發出 NewsItem 型別的值。"
+    },
+    {
+      "start": 367.98,
+      "end": 372.78,
+      "en": "OK, let's now provide the logic simulating the incoming items.",
+      "zh": "提供模擬新聞抵達的邏輯。"
+    },
+    {
+      "start": 374.21,
+      "end": 383.11,
+      "en": "I'll use 'setTimeout' to make the items come at various points of time. Let's spread into two lines for better readability.",
+      "zh": "使用 setTimeout，讓項目在不同時間出現，拆成兩行方便閱讀。"
+    },
+    {
+      "start": 383.63,
+      "end": 394.09000000000003,
+      "en": "So the first item emitted by using the subscriber.next method will have category business,",
+      "zh": "第一個用 subscriber.next 發出的項目，category 是 business，"
+    },
+    {
+      "start": 395.15999999999997,
+      "end": 405.72,
+      "en": "and content 'A', and it will be emitted after one second. OK, I'll copy that four more times and",
+      "zh": "content 是 A，一秒後發出。再複製四次，"
+    },
+    {
+      "start": 406.05,
+      "end": 408.11,
+      "en": "adjust the other emissions.",
+      "zh": "調整其他通知。"
+    },
+    {
+      "start": 408.6,
+      "end": 416.46,
+      "en": "So the second emission will have category sports, content 'B', and will be emitted after three seconds.",
+      "zh": "第二個 category 是 sports，content 是 B，三秒後發出。"
+    },
+    {
+      "start": 417.09000000000003,
+      "end": 423.06,
+      "en": "The third category business, content 'C', and will be emitted after four seconds.",
+      "zh": "第三個是 business，content 是 C，四秒後發出。"
+    },
+    {
+      "start": 423.84,
+      "end": 430.73,
+      "en": "Fourth item will have category sports, content 'D', emitted after six seconds.",
+      "zh": "第四個是 sports，content 是 D，六秒後發出。"
+    },
+    {
+      "start": 431.07,
+      "end": 438.93,
+      "en": "And lastly, let's emit an item from category business with content 'E' after seven seconds.",
+      "zh": "最後，七秒後發出 business，content 是 E。"
+    },
+    {
+      "start": 440.28,
+      "end": 450.15,
+      "en": "OK, before we filter anything, let's see what we have here. Let's use our 'newsFeed$' Observable and subscribe to it.",
+      "zh": "篩選之前先看看現況，使用 newsFeed$，訂閱它。"
+    },
+    {
+      "start": 452.01,
+      "end": 460.47,
+      "en": "So for each item we'll run the console log method with the item provided.",
+      "zh": "每個項目都傳給 console.log。"
+    },
+    {
+      "start": 461.22,
+      "end": 463.35,
+      "en": "OK, I'll run the code.",
+      "zh": "執行程式。"
+    },
+    {
+      "start": 467.01,
+      "end": 472.92,
+      "en": "And we can see our simulation of a news feed and the news items coming at various points of time.",
+      "zh": "看到模擬新聞動態，在不同時間點出現新聞。"
+    },
+    {
+      "start": 474.2,
+      "end": 481.56,
+      "en": "OK, so we can see that our Observer receives and console logs all the objects emitted by the source.",
+      "zh": "Observer 收到並記錄了來源發出的所有物件。"
+    },
+    {
+      "start": 482.17,
+      "end": 485.7,
+      "en": "Let's now say that we are interested in the sports news only.",
+      "zh": "假設只想接收體育新聞。"
+    },
+    {
+      "start": 486.74,
+      "end": 495.5,
+      "en": "So we could add an 'if' statement over here in the Observer, but actually RxJS has some nicer tools for that.",
+      "zh": "可以在 Observer 裡加 if，但 RxJS 有更好的工具。"
+    },
+    {
+      "start": 496.29,
+      "end": 503.58,
+      "en": "So we can add a 'filter' operator to our 'newsFeed$' Observable, and this will create a new Observable",
+      "zh": "可以對 newsFeed$ 加上 filter，建立新的 Observable，"
+    },
+    {
+      "start": 503.61,
+      "end": 514.29,
+      "en": "with that filter applied. To do so, we simply use the 'pipe' method available on every Observable, including",
+      "zh": "套用篩選。做法是使用每個 Observable 都有的 pipe，包含"
+    },
+    {
+      "start": 514.29,
+      "end": 516.9,
+      "en": "our 'newsFeed$' Observable we use here.",
+      "zh": "這裡的 newsFeed$。"
+    },
+    {
+      "start": 517.85,
+      "end": 526.22,
+      "en": "So the 'pipe' method allows us to provide the Pipeable Operators we want to apply here and it will connect",
+      "zh": "pipe 讓我們傳入想套用的可串接運算子，並把"
+    },
+    {
+      "start": 526.22,
+      "end": 537.02,
+      "en": "all these operators together and return the final output Observable with all these operators applied in the provided order so we can subscribe to it over here.",
+      "zh": "它們依提供順序連接，傳回最終輸出 Observable，供這裡訂閱。"
+    },
+    {
+      "start": 538.15,
+      "end": 546.81,
+      "en": "So, we'll use a single 'filter' operator here. We need to import it from RxJS like this.",
+      "zh": "這裡只用一個 filter，需要像這樣從 RxJS 匯入。"
+    },
+    {
+      "start": 548.21,
+      "end": 556.73,
+      "en": "And as an argument, we pass a callback which will be used to determine whether this value should be passed through or not.",
+      "zh": "傳入回呼作為引數，判斷是否該放行。"
+    },
+    {
+      "start": 556.76,
+      "end": 567.23,
+      "en": "So for each item, we'll take the item's category property and check whether it's equal to 'Sports'.",
+      "zh": "對每個項目，檢查 category 是否等於 sports。"
+    },
+    {
+      "start": 568.68,
+      "end": 572.85,
+      "en": "OK, so let's now see how this works. I'll save now.",
+      "zh": "儲存看看。"
+    },
+    {
+      "start": 578.06,
+      "end": 586.76,
+      "en": "And we can see that we don't have any business news items. Only the sports news reached our Observer. Exactly as we wanted.",
+      "zh": "現在沒有商業新聞，只有體育新聞抵達 Observer，完全符合預期。"
+    },
+    {
+      "start": 587.48,
+      "end": 593.9,
+      "en": "Now, before we move on, let's have a look at one more thing. The 'filter' operator that we've applied here,",
+      "zh": "繼續之前，再看一件事。這裡的 filter，"
+    },
+    {
+      "start": 595.66,
+      "end": 600.85,
+      "en": "and actually and the other Pipeable Operator, takes what it has above as that input.",
+      "zh": "其實與其他可串接運算子一樣，接受上方內容作為輸入，"
+    },
+    {
+      "start": 601.91,
+      "end": 613.87,
+      "en": "Which in our case is the 'newsFeed$' Observable and creates a new Observable with the logic extended with the operator's features. So, it's valid to do something like this.",
+      "zh": "這裡是 newsFeed$，再建立加入運算子功能的新 Observable。因此，以下寫法也有效。"
+    },
+    {
+      "start": 614.42,
+      "end": 624.41,
+      "en": "We can create a const over here, let's call it 'sportsNewsFeed$'. And use the 'newsFeed$', and apply",
+      "zh": "建立 const，稱為 sportsNewsFeed$，使用 newsFeed$，並透過"
+    },
+    {
+      "start": 624.41,
+      "end": 632.84,
+      "en": "the filter here by using the 'pipe' method, and by adding this filter over here.",
+      "zh": "pipe 在這裡套用 filter。"
+    },
+    {
+      "start": 634.48,
+      "end": 642.58,
+      "en": "So now we can use this sports news feed if we're interested in the sports news only.",
+      "zh": "只對體育新聞有興趣時，就可以使用它。"
+    },
+    {
+      "start": 642.73,
+      "end": 644.53,
+      "en": "So we can do something like this.",
+      "zh": "因此能像這樣做。"
+    },
+    {
+      "start": 646.56,
+      "end": 647.79,
+      "en": "Let me save this.",
+      "zh": "儲存。"
+    },
+    {
+      "start": 652.53,
+      "end": 664.43,
+      "en": "It works the same. And, we are still able to use the original news feed if we are interested in the feed including all news items. So, let's change it.",
+      "zh": "結果相同，而且如果想要所有新聞，仍能使用原始動態消息。來切換看看。"
+    },
+    {
+      "start": 672.94,
+      "end": 679.96,
+      "en": "So, in this coding section, we've learned how can we use a Pipeable Operator to create a new Observable",
+      "zh": "這個實作學會用可串接運算子，建立新 Observable，"
+    },
+    {
+      "start": 679.96,
+      "end": 689.01,
+      "en": "which extends the logic of an already existing one. We have used the 'filter' operator to create a new feed including the sports news only.",
+      "zh": "擴充既有 Observable 的邏輯，透過 filter 產生只含體育新聞的新串流。"
+    },
+    {
+      "start": 689.56,
+      "end": 695.37,
+      "en": "And we also saw that applying operator doesn't affect the original source Observable.",
+      "zh": "也看到，套用運算子不影響原始來源。"
+    },
+    {
+      "start": 695.62,
+      "end": 707.23,
+      "en": "We are still able to use it in its original form in our code. Applying the operator will just create a new Observable with some additional logic on top",
+      "zh": "仍能使用它原本的形式。套用運算子只是建立新的 Observable，在原始"
+    },
+    {
+      "start": 707.23,
+      "end": 708.85,
+      "en": "of the original Observable.",
+      "zh": "Observable 上加入額外邏輯。"
+    },
+    {
+      "start": 709.8,
+      "end": 712.5,
+      "en": "Let's now have a look at the 'map' operator.",
+      "zh": "接著看看 map。"
+    }
+  ]
+}

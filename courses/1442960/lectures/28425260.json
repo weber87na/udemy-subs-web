@@ -1,0 +1,313 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28425260",
+  "title": "What is Angular Material?",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "741cd9699084c55b4a6bb1430c3577d62e90b70e0863c2feeb20a552eb2434b9",
+  "cues": [
+    {
+      "start": 3.87,
+      "end": 5.97,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.21,
+      "end": 12.06,
+      "en": "In these new lessons, we're going to give you a quick introduction to material design to the angular material library.",
+      "zh": "這堂快速介紹 Material Design 與 Angular Material 函式庫。"
+    },
+    {
+      "start": 12.24,
+      "end": 15.54,
+      "en": "And we're going to see the library in action in our application.",
+      "zh": "也會在應用程式看到它的效果。"
+    },
+    {
+      "start": 15.57,
+      "end": 20.4,
+      "en": "We're going to talk about how to add angular material to an existing angular project.",
+      "zh": "會談如何加入現有 Angular 專案。"
+    },
+    {
+      "start": 20.61,
+      "end": 22.02,
+      "en": "So what are these exactly?",
+      "zh": "這些究竟是什麼？"
+    },
+    {
+      "start": 22.03,
+      "end": 27.24,
+      "en": "Material design material design is not an angular specific technology.",
+      "zh": "Material Design 不是 Angular 專用技術。"
+    },
+    {
+      "start": 27.42,
+      "end": 28.44,
+      "en": "Instead of material.",
+      "zh": "相反地，Material"
+    },
+    {
+      "start": 28.44,
+      "end": 39.07,
+      "en": "Design is the design specification from Google that defines how a user interface should look and feel if you have an Android phone.",
+      "zh": "Design 是 Google 的設計規範，定義介面的外觀與操作感受。如果有 Android 手機，"
+    },
+    {
+      "start": 39.09,
+      "end": 48.3,
+      "en": "Many of the user interfaces that you interact with follow the material design specifications, so these design elements should be familiar to you.",
+      "zh": "很多介面都遵循 Material Design，所以這些元素應該很熟悉。"
+    },
+    {
+      "start": 48.42,
+      "end": 53.85,
+      "en": "If you head over here to material detail, slash design and you click here on components.",
+      "zh": "到 material.io/design，點 Components。"
+    },
+    {
+      "start": 54.06,
+      "end": 58.35,
+      "en": "You're going to see here a lot of the elements of material design.",
+      "zh": "會看到許多 Material Design 元素。"
+    },
+    {
+      "start": 58.35,
+      "end": 64.35,
+      "en": "So you can see here these buttons that overlay here, some of the elements of the screen.",
+      "zh": "例如這些浮在畫面元素上方的按鈕。"
+    },
+    {
+      "start": 64.53,
+      "end": 66.75,
+      "en": "You can see the material design icons.",
+      "zh": "也有 Material Design 圖示。"
+    },
+    {
+      "start": 66.75,
+      "end": 70.65,
+      "en": "These are very typical icons that we see everywhere on the internet.",
+      "zh": "這些圖示在網路上到處可見。"
+    },
+    {
+      "start": 70.65,
+      "end": 74.19,
+      "en": "You can see here the different type of buttons that we have available.",
+      "zh": "能看到不同類型的按鈕。"
+    },
+    {
+      "start": 74.22,
+      "end": 85.89,
+      "en": "We can also see here some of the other typical elements of material design, such as, for example, the use of drop shadows to make certain elements pop out of the screen, such as, for example, this",
+      "zh": "也能看到其他典型元素，例如利用陰影讓某些內容更突出，像這張"
+    },
+    {
+      "start": 85.89,
+      "end": 86.73,
+      "en": "card here.",
+      "zh": "卡片。"
+    },
+    {
+      "start": 86.94,
+      "end": 95.91,
+      "en": "It's a very typical UI design pattern that we're going to be using throughout the course to highlight some of the elements using these cards that we see here.",
+      "zh": "這是很常見的 UI 設計模式，課程會用卡片凸顯某些元素。"
+    },
+    {
+      "start": 96.18,
+      "end": 102.66,
+      "en": "You can see here all sorts of components we have here, the specification for a calendar, for the use",
+      "zh": "有各種元件，包括月曆的規範、對話框"
+    },
+    {
+      "start": 102.66,
+      "end": 110.72999999999999,
+      "en": "of dialogs and all sorts of widgets and user interface elements that we need to build just about any application.",
+      "zh": "以及建立應用程式所需的各式控制項與介面元素。"
+    },
+    {
+      "start": 110.82,
+      "end": 114.99000000000001,
+      "en": "So the material design specification is just a specification.",
+      "zh": "所以 Material Design 只是一份規範。"
+    },
+    {
+      "start": 115.22999999999999,
+      "end": 118.56,
+      "en": "This is not an implementation of these widgets.",
+      "zh": "不是這些控制項的實作。"
+    },
+    {
+      "start": 118.8,
+      "end": 129.35,
+      "en": "The material design specifications simply defines how these widgets should look and how they should be used and combined together to build great looking user interfaces.",
+      "zh": "只定義應有的外觀，以及如何使用、組合，建立好看的介面。"
+    },
+    {
+      "start": 129.39,
+      "end": 135.83,
+      "en": "We can see here also some other typical elements of material design, such as this type of text field.",
+      "zh": "也能看到文字欄位這類典型元素。"
+    },
+    {
+      "start": 135.86,
+      "end": 147.69,
+      "en": "So as we can see the label, the placeholder of the field is here inside the field, and whenever we edit the field, this label gets minimized and put here on top of the field.",
+      "zh": "標籤或提示文字位於欄位內，編輯時就縮小，移到欄位上方。"
+    },
+    {
+      "start": 147.9,
+      "end": 152.94,
+      "en": "So this makes these forms very easy to build for mobile user interfaces.",
+      "zh": "讓行動介面的表單很容易建立。"
+    },
+    {
+      "start": 153.12,
+      "end": 162,
+      "en": "So the whole idea of material design is to make it easy to build a user interface that is going to look great both on mobile and on desktop.",
+      "zh": "Material Design 的想法，就是容易建立在行動與桌面都好看的介面。"
+    },
+    {
+      "start": 162.21,
+      "end": 170.56,
+      "en": "As we can see, material design is a very detailed specification for what a great looking, responsive user interface should look like.",
+      "zh": "所以這是很詳細的規範，說明好看、響應式的介面應該如何呈現，"
+    },
+    {
+      "start": 170.57999999999998,
+      "end": 173.04,
+      "en": "Compatible with mobile and desktop.",
+      "zh": "同時適用行動與桌面。"
+    },
+    {
+      "start": 173.25,
+      "end": 178.47,
+      "en": "Now, besides the specification, we need an implementation of this specification.",
+      "zh": "但除了規範，也需要實作。"
+    },
+    {
+      "start": 178.59,
+      "end": 185.37,
+      "en": "So an implementation could be an Android widget library, or it could be a web based user interface",
+      "zh": "可能是 Android 控制項函式庫，也可能是網頁介面"
+    },
+    {
+      "start": 185.37,
+      "end": 191.34,
+      "en": "library that could be based, for example, on React or, you probably guessed it, on Angular.",
+      "zh": "函式庫，例如基於 React，或你大概猜到的 Angular。"
+    },
+    {
+      "start": 191.73,
+      "end": 201.84,
+      "en": "So what the angular team did was to take here the material design specification and implement a widget library based on angular called angular material.",
+      "zh": "Angular 團隊根據 Material Design，用 Angular 實作了控制項函式庫，叫 Angular Material。"
+    },
+    {
+      "start": 201.93,
+      "end": 205.56,
+      "en": "So angular material is a user interface library.",
+      "zh": "所以 Angular Material 是使用者介面函式庫。"
+    },
+    {
+      "start": 205.59,
+      "end": 216.85,
+      "en": "It contains all sorts of widgets we can see here all of the widgets that are available that implement the material design specifications so these components are rarely tested.",
+      "zh": "包含各種實作 Material Design 的控制項。這裡字幕接著形容這些元件很少經過測試。"
+    },
+    {
+      "start": 216.93,
+      "end": 220.89,
+      "en": "They look great and they are ready to be used on your application.",
+      "zh": "它們外觀良好，已準備好讓應用程式使用。"
+    },
+    {
+      "start": 221.13,
+      "end": 231.06,
+      "en": "The main goal of the Angular Material Library is to allow developers that are not specialists on web design to build the great looking interfaces.",
+      "zh": "主要目標是讓不專精網頁設計的開發者，也能建立好看的介面。"
+    },
+    {
+      "start": 231.18,
+      "end": 237.12,
+      "en": "Simply by taking some of the principles of material design, by taking these are ready to go widgets",
+      "zh": "採用部分 Material Design 原則，使用現成控制項，"
+    },
+    {
+      "start": 237.27,
+      "end": 243.36,
+      "en": "and by using them directly in our application, making it look professional from the get go.",
+      "zh": "直接放進應用程式，從一開始就有專業外觀。"
+    },
+    {
+      "start": 243.39,
+      "end": 253.95,
+      "en": "So the Angular Material Library contains a set of predefined themes, such as this one that we are seeing here that can be used to style our application.",
+      "zh": "Angular Material 有多個預設主題，例如目前這個，用來設定應用程式樣式。"
+    },
+    {
+      "start": 254.13,
+      "end": 260.1,
+      "en": "The English Material Library contains all sorts of components from the simplest ones, such as, for",
+      "zh": "包含各種元件，從簡單的"
+    },
+    {
+      "start": 260.1,
+      "end": 266.85,
+      "en": "example, buttons to the most advanced ones, such as data tables, tree components and much more.",
+      "zh": "按鈕，到資料表格、樹狀元件等進階功能。"
+    },
+    {
+      "start": 267.09,
+      "end": 271.83,
+      "en": "In this course, we are going to be covering a very large series of angular material components.",
+      "zh": "本課會介紹大量 Angular Material 元件。"
+    },
+    {
+      "start": 271.83,
+      "end": 274.69,
+      "en": "We're going to focus on the components that we're going to be using.",
+      "zh": "聚焦那些幾乎"
+    },
+    {
+      "start": 274.71,
+      "end": 285.78,
+      "en": "Almost all of the time for any application that you build, we are also going to be covering some of the most advanced components that you can use, such as, for example, drag and drop the tree component",
+      "zh": "每個應用程式都常用的元件，也會介紹進階功能，例如拖放、樹狀元件，"
+    },
+    {
+      "start": 285.78,
+      "end": 288,
+      "en": "and also virtual scrolling.",
+      "zh": "以及虛擬捲動。"
+    },
+    {
+      "start": 288.3,
+      "end": 299.90999999999997,
+      "en": "You will learn how to build custom angular themes in order to give your application a unique look and feel, and you will also learn some UI design principles that will help you decide when to use.",
+      "zh": "你會學到如何建立自訂主題，讓應用程式外觀獨特，也會學 UI 設計原則，幫助判斷何時使用"
+    },
+    {
+      "start": 300.1,
+      "end": 308.44,
+      "en": "Each component and weigh in different situations, and with this, we now have a good understanding of what the angular material library is.",
+      "zh": "各個元件，以及不同情況的理由。現在應該已經了解 Angular Material 是什麼。"
+    },
+    {
+      "start": 308.47,
+      "end": 312.4,
+      "en": "So let's go ahead and let's add it to our application and let's run in.",
+      "zh": "接著把它加入應用程式，執行"
+    },
+    {
+      "start": 312.4,
+      "end": 314.08,
+      "en": "Hello world example.",
+      "zh": "Hello World 範例。"
+    }
+  ]
+}

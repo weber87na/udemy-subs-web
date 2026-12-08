@@ -1,0 +1,109 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322526",
+  "title": "Module Summary",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "528eb7882ce60a7ced206ba5af9cb766d9b66dd4597a2b5c7164188c9eac1535",
+  "cues": [
+    {
+      "start": 1.51,
+      "end": 12.88,
+      "en": "In this part, we've learned about Creation Functions, also called Creation Operators, which allow us to easily create new Observables without the need of using the 'new Observable' constructor and providing",
+      "zh": "這部分學習了建立函式，也稱建立運算子，讓我們輕鬆建立 Observable，不必每次使用 new Observable，並提供"
+    },
+    {
+      "start": 12.88,
+      "end": 23.35,
+      "en": "the whole logic every time we'd like to create an Observable. Actually, in real life situations, thanks to the Creation Functions we've learned here and the tons of other ones which are available in RxJS,",
+      "zh": "完整邏輯。實務上，有了這裡介紹的函式，以及 RxJS 中大量其他函式，"
+    },
+    {
+      "start": 23.62,
+      "end": 29.19,
+      "en": "it's very rare that you will need to write your own Observables using the 'new Observable' constructor.",
+      "zh": "很少需要透過 new Observable 自行撰寫。"
+    },
+    {
+      "start": 29.62,
+      "end": 34.64,
+      "en": "Most often there already is some Creation Function which does exactly what you need.",
+      "zh": "通常已經有正好符合需求的建立函式。"
+    },
+    {
+      "start": 35.26,
+      "end": 37.66,
+      "en": "Let's now summarize what we've learned in this module.",
+      "zh": "整理本章所學。"
+    },
+    {
+      "start": 38.47,
+      "end": 46.22,
+      "en": "The Creation Functions allow us to avoid using the 'new Observable' constructor and providing the whole logic every time we'd like to create a new one.",
+      "zh": "建立函式讓我們不必每次建立 Observable，都使用 new Observable 並提供完整邏輯。"
+    },
+    {
+      "start": 46.78,
+      "end": 58.34,
+      "en": "So, if you would like to have an Observable like we see on the screen right now, instead of writing a lot of code like this, we can use the 'of' or 'from' creation functions to achieve this result.",
+      "zh": "例如，想要畫面上這種 Observable，不必寫這麼多程式碼，只要用 of 或 from 就能達成。"
+    },
+    {
+      "start": 59.2,
+      "end": 67.56,
+      "en": "Moving on, we've learned how to convert a Promise into an Observable, how to create an Observable which would connect to an external event source.",
+      "zh": "也學會把 Promise 轉成 Observable，建立連接外部事件來源的 Observable。"
+    },
+    {
+      "start": 67.93,
+      "end": 73.13,
+      "en": "We saw how we can easily create a time-based Observable which would use 'timer' or 'interval' functions.",
+      "zh": "看到如何透過 timer 或 interval，輕鬆建立時間相關的 Observable。"
+    },
+    {
+      "start": 73.69,
+      "end": 78.64,
+      "en": "We also saw Creation Functions which accept other Observables as their sources.",
+      "zh": "也看到接受其他 Observable 作為來源的建立函式。"
+    },
+    {
+      "start": 79.03,
+      "end": 84.03999999999999,
+      "en": "'forkJoin' allowed us to wait for all the Observables to complete before our emitting",
+      "zh": "forkJoin 讓我們等待所有 Observable 完成後，才發出"
+    },
+    {
+      "start": 84.03999999999999,
+      "end": 94.99000000000001,
+      "en": "the values. And finally, the 'combineLatest' function kept emitting the latest known set of values each time any of the provided input Observables emitted something new.",
+      "zh": "值。最後，combineLatest 會在任何輸入發出新值時，持續發出最新的已知值集合。"
+    },
+    {
+      "start": 96.13,
+      "end": 102.1,
+      "en": "This was interesting, but actually that's just the beginning. It will get really exciting in the next",
+      "zh": "這很有趣，不過只是開始。下一章會更精彩，"
+    },
+    {
+      "start": 102.1,
+      "end": 109.63,
+      "en": "section where we will learn about probably the most powerful part of RxJS, namely, the Pipeable",
+      "zh": "要學的是 RxJS 可能最強大的部分，也就是可串接"
+    },
+    {
+      "start": 109.63,
+      "end": 115.38,
+      "en": "Operators. They allow us to transform the emitted notifications in countless ways.",
+      "zh": "運算子。它們讓我們以無數種方式轉換發出的通知。"
+    },
+    {
+      "start": 115.72,
+      "end": 117.49000000000001,
+      "en": "See you in the next section.",
+      "zh": "下一章見。"
+    }
+  ]
+}

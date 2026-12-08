@@ -1,0 +1,157 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521748",
+  "title": "Project Setup",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "647c3646f23903c343a9fa276c55daa4bbf6cc6c5b7257c2d7faa0b84a3fb12f",
+  "cues": [
+    {
+      "start": 6.68,
+      "end": 12.48,
+      "en": "So let's start setting up our project. For this, you need to have installed the Node.js",
+      "zh": "先來設定專案。你需要先安裝 Node.js，"
+    },
+    {
+      "start": 12.68,
+      "end": 19.05,
+      "en": "You can just head to Nodejs.org and get the current version. After the installation is done,",
+      "zh": "可以到 nodejs.org，取得當時的目前版本。安裝完成後，"
+    },
+    {
+      "start": 19.13,
+      "end": 30.62,
+      "en": "it will also install the NPM package manager which we'll be using in this course. For the IDE I'll be using Visual Studio Code which you can also download on the website code.visualstudio",
+      "zh": "也會有這門課要用的 npm 套件管理員。IDE 則使用 Visual Studio Code，也能到 code.visualstudio，"
+    },
+    {
+      "start": 30.62,
+      "end": 32.33,
+      "en": ".com It's for free.",
+      "zh": ".com 免費下載。"
+    },
+    {
+      "start": 32.33,
+      "end": 38.93,
+      "en": "So after we have installed it, we can just get the console and initialize the project.",
+      "zh": "安裝好之後，就可以開啟主控台，初始化專案。"
+    },
+    {
+      "start": 38.93,
+      "end": 43.65,
+      "en": "Let's head to the terminal and write \"npm init\".",
+      "zh": "到終端機，輸入 npm init，"
+    },
+    {
+      "start": 43.73,
+      "end": 45.29,
+      "en": "This will initialize the project.",
+      "zh": "這會初始化專案。"
+    },
+    {
+      "start": 45.59,
+      "end": 54.47,
+      "en": "So the package name we can write chrome extension. Alright, we have to use the dash, chrome-extension.",
+      "zh": "Package Name 可以叫 Chrome Extension，對，要用連字號，所以是 chrome-extension。"
+    },
+    {
+      "start": 54.68,
+      "end": 59.57,
+      "en": "The version 1.0, description, you can just skip through this.",
+      "zh": "Version 先用 1.0，Description 等內容可以先跳過。"
+    },
+    {
+      "start": 59.6,
+      "end": 60.29,
+      "en": "Is this ok?",
+      "zh": "這樣可以嗎？"
+    },
+    {
+      "start": 60.32,
+      "end": 68.69,
+      "en": "Yes it is. Now, we have initialized the package.json file. Package.json File just contains some",
+      "zh": "可以。現在，package.json 已初始化。這個檔案只包含一些，"
+    },
+    {
+      "start": 68.9,
+      "end": 74.3,
+      "en": "meta information about our project, but this is not related to the Chrome extension.",
+      "zh": "專案中繼資訊，本身與 Chrome 擴充功能設定無關。"
+    },
+    {
+      "start": 74.3,
+      "end": 79.94,
+      "en": "We'll just use this file to install any dependencies which will help us building the project.",
+      "zh": "我們會用它安裝協助建置專案的相依套件。"
+    },
+    {
+      "start": 79.94,
+      "end": 87.74,
+      "en": "So the first dependency is, we want intelli sense (autocompletion) for the Google Chrome API. We can do that by installing",
+      "zh": "第一個需求，是替 Google Chrome API 提供 IntelliSense，也就是自動完成。做法是安裝，"
+    },
+    {
+      "start": 87.74,
+      "end": 91.97,
+      "en": "an NPM type, which is:",
+      "zh": "一個 npm 型別套件，"
+    },
+    {
+      "start": 91.98,
+      "end": 102.78999999999999,
+      "en": "\"@types/chrome\" and this will install our types for the project. As you can see, types chrome have been",
+      "zh": "叫 @types/chrome，會替專案加入型別定義。可以看到，@types/chrome，"
+    },
+    {
+      "start": 102.78999999999999,
+      "end": 108.19,
+      "en": "added to the dependencies and we can also see that the log file has been created.",
+      "zh": "已加入相依套件，而且也建立了鎖定檔，"
+    },
+    {
+      "start": 108.72999999999999,
+      "end": 110.11,
+      "en": "We can just ignore it for now.",
+      "zh": "目前先不用管它。"
+    },
+    {
+      "start": 110.11,
+      "end": 117.4,
+      "en": "And also the node modules which contains the packages . The next step is to go to the chrome extensions",
+      "zh": "另外，也有存放套件的 node_modules。下一步，到 Chrome 擴充功能頁面，"
+    },
+    {
+      "start": 117.85,
+      "end": 124.94,
+      "en": "which is located under \"chrome://extensions\" and we can see our extensions here.",
+      "zh": "位址是 chrome://extensions，在這裡能看到擴充功能。"
+    },
+    {
+      "start": 125.05,
+      "end": 127.66,
+      "en": "We have to turn on the developer mode.",
+      "zh": "必須開啟 Developer Mode，開發人員模式，"
+    },
+    {
+      "start": 127.66,
+      "end": 134.62,
+      "en": "So we will be able to load our extensions and debug them inside the chrome and also get the real time",
+      "zh": "才能載入自己的擴充功能，在 Chrome 中偵錯，並即時，"
+    },
+    {
+      "start": 134.62,
+      "end": 144.87,
+      "en": "feedback. For the project we'll just require a small knowledge of JavaScript and also JQuery and other than that you should be pretty much good to go.",
+      "zh": "看到結果。這個專案只需要少量 JavaScript 與 jQuery 基礎，其他就差不多準備好了。"
+    },
+    {
+      "start": 144.88,
+      "end": 153.82,
+      "en": "This was the set up the project and I hope you could follow along and then we can just get started and create some chrome extension. So let's do that.",
+      "zh": "這就是專案設定，希望你能跟上。接著，開始建立 Chrome 擴充功能吧。"
+    }
+  ]
+}

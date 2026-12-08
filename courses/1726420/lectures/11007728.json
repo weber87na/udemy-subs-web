@@ -1,0 +1,427 @@
+{
+  "courseId": "1726420",
+  "lectureId": "11007728",
+  "title": "The withLatestFrom RxJs Operator - Detailed Explanation",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ee5bb6578efc50307c854431f2e65771d5ab6618fbd9470eba3c1b3121006359",
+  "cues": [
+    {
+      "start": 4,
+      "end": 6.51,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.52,
+      "end": 12.83,
+      "en": "In this lesson, we are going to present a new rxjs operator the with latest from operator.",
+      "zh": "這堂課要介紹新的 RxJS 運算子：withLatestFrom。"
+    },
+    {
+      "start": 12.85,
+      "end": 19.36,
+      "en": "This operator is especially useful when dealing with long running observables such as, for example.",
+      "zh": "這個運算子特別適合處理長時間執行的 Observable，例如"
+    },
+    {
+      "start": 19.36,
+      "end": 22.75,
+      "en": "The course is observable in our store.",
+      "zh": "Store 中的 courses Observable。"
+    },
+    {
+      "start": 22.78,
+      "end": 27.64,
+      "en": "Let's give a concrete example where with latest from will come in handy.",
+      "zh": "舉個具體例子，看看 withLatestFrom 何時有用。"
+    },
+    {
+      "start": 27.67,
+      "end": 34.09,
+      "en": "Let's say that for example, we are doing here a backend request and we are calling here the lowest lessons method.",
+      "zh": "假設這裡發出後端請求，呼叫 loadLessons 方法。"
+    },
+    {
+      "start": 34.12,
+      "end": 39.66,
+      "en": "This method is going to trigger here a request and it's going to get us back an observable.",
+      "zh": "這個方法會觸發請求，並傳回 Observable。"
+    },
+    {
+      "start": 39.67,
+      "end": 44.83,
+      "en": "This observable is going to emit its first value which contains a lesson array.",
+      "zh": "這個 Observable 發出的第一個值會包含課堂陣列。"
+    },
+    {
+      "start": 44.86,
+      "end": 54.97,
+      "en": "Now let's say that we would like to take the output of this observable and somehow combine it with the result here of the course observable.",
+      "zh": "假設想取得它的輸出，並與 course Observable 的結果組合。"
+    },
+    {
+      "start": 54.97,
+      "end": 63.02,
+      "en": "So we would like to have here a method that gets only triggered after we get a result back here from lower lessons.",
+      "zh": "也就是希望有個方法，只有收到 loadLessons 的結果後才觸發。"
+    },
+    {
+      "start": 63.02,
+      "end": 67.76,
+      "en": "But we would like to apply some logic that also uses the course.",
+      "zh": "但又想套用同時會使用到課程資料的邏輯。"
+    },
+    {
+      "start": 67.76,
+      "end": 78.28999999999999,
+      "en": "So this means that here in our subscribe method we would need not only the lessons itself, which is what we get here as the result of calling lowered lessons.",
+      "zh": "因此，在 subscribe 方法裡，不只需要 lessons，也就是 loadLessons 呼叫的結果，"
+    },
+    {
+      "start": 78.28999999999999,
+      "end": 82.7,
+      "en": "But we would also need here access to the course variable.",
+      "zh": "也需要能取得 course 變數。"
+    },
+    {
+      "start": 82.73,
+      "end": 87.55,
+      "en": "The problem is that in this component we don't have a course variable defined.",
+      "zh": "問題是，這個元件沒有定義 course 變數。"
+    },
+    {
+      "start": 87.56,
+      "end": 94.55,
+      "en": "We only have a course observable variable, which is a long running observable as we saw before.",
+      "zh": "只有 course Observable 變數，而且如先前所見，它是長時間執行的 Observable。"
+    },
+    {
+      "start": 94.58,
+      "end": 101.06,
+      "en": "This observable here is derived from the store courses observable that we have declared here.",
+      "zh": "它衍生自這裡宣告的 Store courses Observable。"
+    },
+    {
+      "start": 101.06,
+      "end": 108.97999999999999,
+      "en": "And this observable here never completes One way that we would have to implement this would be to manually",
+      "zh": "這個 Observable 永遠不會完成。一種做法是手動"
+    },
+    {
+      "start": 108.97999999999999,
+      "end": 114.62,
+      "en": "subscribe here to this course observable and extract the data emitted by it.",
+      "zh": "訂閱 course Observable，取出它發出的資料。"
+    },
+    {
+      "start": 114.62,
+      "end": 121.85,
+      "en": "So we would take the course observable, we would subscribe to it, we would receive back here the course",
+      "zh": "也就是取得 course Observable，訂閱它，收到 course，"
+    },
+    {
+      "start": 122.02,
+      "end": 129.85,
+      "en": "and we would assign it here to a course variable that we would add right next here to this course observable.",
+      "zh": "再指定給 course 變數，把它加在 course Observable 旁邊。"
+    },
+    {
+      "start": 129.85,
+      "end": 131.47,
+      "en": "So we would do something like this.",
+      "zh": "像這樣做。"
+    },
+    {
+      "start": 131.47,
+      "end": 136.06,
+      "en": "We would define here an extra variable of type course.",
+      "zh": "再定義一個 Course 型別的變數。"
+    },
+    {
+      "start": 136.06,
+      "end": 139.6,
+      "en": "So as you can see, this is really not very convenient.",
+      "zh": "如你所見，這其實不太方便。"
+    },
+    {
+      "start": 139.63,
+      "end": 148.21,
+      "en": "We are adding here an extra subscription and we are sort of duplicating here this declaration of data for our component.",
+      "zh": "我們新增了額外訂閱，而且有點重複宣告元件的資料。"
+    },
+    {
+      "start": 148.24,
+      "end": 153.1,
+      "en": "We are declaring here both a course and the observable of the course.",
+      "zh": "同時宣告 course 與 course 的 Observable。"
+    },
+    {
+      "start": 153.1,
+      "end": 160.93,
+      "en": "We would prefer to keep our components using a more reactive design where we are not doing all these manual subscriptions.",
+      "zh": "我們希望元件保持較響應式的設計，不要做這些手動訂閱。"
+    },
+    {
+      "start": 160.93,
+      "end": 168.64,
+      "en": "So one better way of obtaining the course data would be to use the with latest from operator.",
+      "zh": "因此，更好的取得課程資料方式，是使用 withLatestFrom。"
+    },
+    {
+      "start": 168.67000000000002,
+      "end": 177.4,
+      "en": "This operator allows to combine multiple observables together long running or not by taking the latest",
+      "zh": "這個運算子可以組合多個 Observable，不論是否長時間執行，取出各個 Observable"
+    },
+    {
+      "start": 177.4,
+      "end": 187.49,
+      "en": "value emitted from each observable and providing that to the next operator in the chain or to the subscribe method as a tuple value.",
+      "zh": "最近發出的值，以 tuple 傳給鏈中的下一個運算子，或 subscribe 方法。"
+    },
+    {
+      "start": 187.49,
+      "end": 198.59,
+      "en": "So we will be emitting here a tuple that will contain as the first value, the lessons array and as the second value the course.",
+      "zh": "這裡會發出 tuple，第一個值是課堂陣列，第二個是課程。"
+    },
+    {
+      "start": 198.59,
+      "end": 203.2,
+      "en": "So the two values emitted by these two observables.",
+      "zh": "也就是這兩個 Observable 發出的值。"
+    },
+    {
+      "start": 203.21,
+      "end": 210.14,
+      "en": "To better understand how the with latest from operator works, let's have a look here at its marble diagram.",
+      "zh": "為了更理解 withLatestFrom，看看它的彈珠圖。"
+    },
+    {
+      "start": 210.14,
+      "end": 217.4,
+      "en": "So we have here a couple of streams of values that are being combined using the with latest from operator.",
+      "zh": "這裡有幾個數值串流，使用 withLatestFrom 組合。"
+    },
+    {
+      "start": 217.43,
+      "end": 221.66,
+      "en": "The first stream that we have here is the source observable.",
+      "zh": "第一個串流是來源 Observable。"
+    },
+    {
+      "start": 221.66,
+      "end": 226.91,
+      "en": "This is the observable that is getting combined with several other observables.",
+      "zh": "它會與其他幾個 Observable 組合。"
+    },
+    {
+      "start": 226.91,
+      "end": 231.68,
+      "en": "So in this case, we are only combining it with this second observable.",
+      "zh": "這個例子只與第二個 Observable 組合。"
+    },
+    {
+      "start": 231.68,
+      "end": 234.95,
+      "en": "So let's see how we the latest from works.",
+      "zh": "看看 withLatestFrom 如何運作。"
+    },
+    {
+      "start": 234.95,
+      "end": 236.51,
+      "en": "Let's start here at the beginning.",
+      "zh": "從最初開始。"
+    },
+    {
+      "start": 236.51,
+      "end": 241.55,
+      "en": "We have here the source observable that emitted its first value, the a value.",
+      "zh": "來源 Observable 發出第一個值 A。"
+    },
+    {
+      "start": 241.55,
+      "end": 252.34,
+      "en": "Now the goal of with latest from is to emit the same value as the source but emit it together with the latest value of this observable here.",
+      "zh": "withLatestFrom 的目標，是發出與來源相同的值，同時附上另一個 Observable 最近發出的值。"
+    },
+    {
+      "start": 252.34,
+      "end": 257.59,
+      "en": "Notice that when the value a was emitted, we did not get anything in the output.",
+      "zh": "注意，A 發出時，輸出沒有任何內容。"
+    },
+    {
+      "start": 257.59,
+      "end": 262.78,
+      "en": "And that is because the second observable has not yet emitted any value.",
+      "zh": "因為第二個 Observable 還沒有發出值。"
+    },
+    {
+      "start": 262.78,
+      "end": 270.13,
+      "en": "Now the timeline is going to continue and our second observable is going to emit its first value.",
+      "zh": "隨時間繼續，第二個 Observable 發出第一個值。"
+    },
+    {
+      "start": 270.13,
+      "end": 281.65,
+      "en": "So with the latest from is going to capture this value and it's going to remember it, this is the latest value that was emitted so far by this particular observable.",
+      "zh": "withLatestFrom 會擷取並記住它，因為它是這個 Observable 到目前為止最近發出的值。"
+    },
+    {
+      "start": 281.65,
+      "end": 289.42,
+      "en": "Now, when the source observable emits again, then we are going to emit here a combined output that",
+      "zh": "接著來源 Observable 再次發出值，就會發出組合輸出，"
+    },
+    {
+      "start": 289.42,
+      "end": 298.03,
+      "en": "combines the current value of the source observable B with the latest value from this other observable.",
+      "zh": "將來源目前的值 B，與另一個 Observable 最近的值組合。"
+    },
+    {
+      "start": 298.03,
+      "end": 300.61,
+      "en": "So in this case one notice that now.",
+      "zh": "這裡就是 1。接著注意，"
+    },
+    {
+      "start": 300.97,
+      "end": 306.07,
+      "en": "If the second observable continues to emit values two, three and four.",
+      "zh": "如果第二個 Observable 持續發出 2、3、4，"
+    },
+    {
+      "start": 306.07,
+      "end": 316.93,
+      "en": "While the source observable did not emit anything with the latest from is going to take notice that this value, the latest value is evolving over time.",
+      "zh": "但來源 Observable 沒有發出任何值，withLatestFrom 仍會記下最新值隨時間變化。"
+    },
+    {
+      "start": 316.93,
+      "end": 324.16,
+      "en": "So the latest value emitted by this observable is no longer one, but it becomes two, three and four.",
+      "zh": "因此，這個 Observable 的最新值不再是 1，而是變成 2、3、4。"
+    },
+    {
+      "start": 324.16,
+      "end": 330.61,
+      "en": "Now, when the source observable emits again another value we're going to have here in the output,",
+      "zh": "現在來源 Observable 又發出新值，輸出就會是"
+    },
+    {
+      "start": 330.61,
+      "end": 340.6,
+      "en": "the latest value here of the source observable C combined with the latest value emitted by this other observable four.",
+      "zh": "來源最新的值 C，搭配另一個 Observable 最新發出的值 4。"
+    },
+    {
+      "start": 340.6,
+      "end": 343.23,
+      "en": "So we have here the output C four.",
+      "zh": "所以，這裡輸出 C、4。"
+    },
+    {
+      "start": 343.24,
+      "end": 355.09000000000003,
+      "en": "So as we can see with latest from is all about combining the current value of an observable with the latest value emitted by one or more other observables.",
+      "zh": "可見 withLatestFrom 的重點，是將某個 Observable 目前的值，與其他一個或多個 Observable 最近發出的值組合。"
+    },
+    {
+      "start": 355.09000000000003,
+      "end": 359.53,
+      "en": "So let's have a look here in our program how this would help us out.",
+      "zh": "回到程式，看看它如何幫忙。"
+    },
+    {
+      "start": 359.56,
+      "end": 371.21,
+      "en": "We are getting here the lessons value that is the result from calling lowered lessons and we are combining it here with the latest value emitted by the course observable.",
+      "zh": "我們取得 loadLessons 呼叫的 lessons 值，並與 course Observable 最近發出的值組合。"
+    },
+    {
+      "start": 371.21,
+      "end": 378.02,
+      "en": "So this means that what we are going to get here in our subscribe method is no longer only the lessons.",
+      "zh": "因此，subscribe 方法收到的不再只有 lessons。"
+    },
+    {
+      "start": 378.02,
+      "end": 384.41,
+      "en": "Instead, we are going to get here a tuple type that is going to combine the lessons, which is the",
+      "zh": "而是 tuple 型別，組合 lessons，也就是"
+    },
+    {
+      "start": 384.41,
+      "end": 391.94,
+      "en": "value emitted by the first observable with the course, which is the value emitted by the second observable.",
+      "zh": "第一個 Observable 發出的值，以及 course，也就是第二個 Observable 發出的值。"
+    },
+    {
+      "start": 391.94,
+      "end": 398.18,
+      "en": "Let's now log these two values to the console to see if this is indeed working as expected.",
+      "zh": "現在將兩個值記錄到主控台，確認是否如預期運作。"
+    },
+    {
+      "start": 398.18,
+      "end": 400.19,
+      "en": "Let's now have a look at this in action.",
+      "zh": "看看實際情形。"
+    },
+    {
+      "start": 400.19,
+      "end": 404.27,
+      "en": "We are going to open the console and we're going to reload our application.",
+      "zh": "開啟主控台，重新載入應用程式。"
+    },
+    {
+      "start": 404.27,
+      "end": 411.08,
+      "en": "So as we can see, we are going to get here in the console both the lessons array containing the output",
+      "zh": "可以看到，主控台收到課堂陣列，也就是"
+    },
+    {
+      "start": 411.08,
+      "end": 421.61,
+      "en": "of lowered lessons, but we will also have here available in the console the course, which is the latest value emitted by the course observable as expected.",
+      "zh": "loadLessons 的輸出，同時也有 course，正是 course Observable 最近發出的值，符合預期。"
+    },
+    {
+      "start": 421.61,
+      "end": 433.52,
+      "en": "And with this, we have covered a couple of operators that are commonly needed whenever we are using the store pattern, either by implementing it ourselves, using behavior subject or if using a third",
+      "zh": "至此，我們介紹了使用 Store 模式時常用的幾個運算子，不論是自行透過 BehaviorSubject 實作，還是使用第三"
+    },
+    {
+      "start": 433.52,
+      "end": 435.95,
+      "en": "party library such as R.",
+      "zh": "方函式庫；原字幕在這裡只留下名稱「R」。"
+    },
+    {
+      "start": 436.43,
+      "end": 439.07,
+      "en": "And with this, we have reached the end of the course.",
+      "zh": "到這裡，課程也接近尾聲了。"
+    },
+    {
+      "start": 439.07,
+      "end": 446.57,
+      "en": "Congratulations for completing the Rxjs in practice course in the next lesson, which will be the conclusion",
+      "zh": "恭喜完成 RxJS 實務課程。下一堂是總結，"
+    },
+    {
+      "start": 446.57,
+      "end": 453.40999999999997,
+      "en": "lesson, we are going to summarize everything that we have learned throughout the course and highlight some key takeaways.",
+      "zh": "我們會整理整門課學到的內容，並強調幾個重點。"
+    }
+  ]
+}

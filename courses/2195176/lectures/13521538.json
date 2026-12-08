@@ -1,0 +1,67 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521538",
+  "title": "Course structure",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7f30c95668a8349472e050ca53c6964e9d892fc7bd4245998d6883401c798b59",
+  "cues": [
+    {
+      "start": 6.7,
+      "end": 8.53,
+      "en": "Hello and welcome to the course.",
+      "zh": "你好，歡迎來到這門課。"
+    },
+    {
+      "start": 8.53,
+      "end": 17.78,
+      "en": "My name is Thomas and I will be guiding you through this an adventure. For this course there is no need to have any previous experience with the google chrome extensions.",
+      "zh": "我是 Thomas，會帶你展開這趟學習旅程。這門課不需要任何 Google Chrome 擴充功能開發經驗。"
+    },
+    {
+      "start": 17.89,
+      "end": 19.83,
+      "en": "We'll go from the beginning.",
+      "zh": "我們會從頭開始，"
+    },
+    {
+      "start": 19.93,
+      "end": 26.74,
+      "en": "We'll start from scratch and move from an idea to actually a real example and publishing it on the Google Chrome Store.",
+      "zh": "從零起步，從構想做到實際範例，最後發佈到 Google Chrome 商店。"
+    },
+    {
+      "start": 26.8,
+      "end": 35.98,
+      "en": "If you are the type of the person who likes to code along, then we'll also set up the project where you can code with me and then go back to it, at any time.",
+      "zh": "如果你喜歡邊看邊寫，我們也會準備專案，讓你跟著實作，之後隨時可以回頭查看。"
+    },
+    {
+      "start": 35.99,
+      "end": 41.53,
+      "en": "The videos are structured into the modules and modules are independent.",
+      "zh": "影片分成多個模組，而且各模組彼此獨立，"
+    },
+    {
+      "start": 41.56,
+      "end": 47.44,
+      "en": "That means you can always come back to the specific module or video, check the video or module and do it again.",
+      "zh": "所以，隨時能回到某個模組或影片，重新看一次、再做一次。"
+    },
+    {
+      "start": 47.5,
+      "end": 54.29,
+      "en": "If you have any questions during the course, just send me an email and I will try to answer it, as soon as possible.",
+      "zh": "課程中有問題，可以寄信給我，我會盡快回答。"
+    },
+    {
+      "start": 54.31,
+      "end": 58.36,
+      "en": "Other than that, I hope you are as excited as me and let's get started.",
+      "zh": "希望你和我一樣期待，那就開始吧。"
+    }
+  ]
+}

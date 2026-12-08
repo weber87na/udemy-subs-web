@@ -1,0 +1,379 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10798736",
+  "title": "Sharing HTTP Responses with the shareReplay Operator",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "97c827f1c3e6ea21e38223e126e1cbd435726839b906831e6dfea235a7ea396e",
+  "cues": [
+    {
+      "start": 3.7,
+      "end": 5.67,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.68,
+      "end": 9.04,
+      "en": "In this lesson, we are going to introduce the share replay.",
+      "zh": "這堂課要介紹 shareReplay"
+    },
+    {
+      "start": 9.04,
+      "end": 9.79,
+      "en": "Operator.",
+      "zh": "運算子。"
+    },
+    {
+      "start": 9.79,
+      "end": 17.29,
+      "en": "This operator is very commonly used when we are doing Http requests using a Rxjs because it solves a",
+      "zh": "使用 RxJS 發出 HTTP 請求時，這個運算子非常常用，因為它解決了"
+    },
+    {
+      "start": 17.29,
+      "end": 24.91,
+      "en": "very common problem that we will face while building reactive applications to understand better the problem that this operator solves.",
+      "zh": "建置響應式應用程式時很常碰到的問題。為了更理解它解決什麼問題，"
+    },
+    {
+      "start": 24.91,
+      "end": 26.83,
+      "en": "Let's go back to our program.",
+      "zh": "我們回到程式。"
+    },
+    {
+      "start": 26.83,
+      "end": 33.19,
+      "en": "In the last lesson we have written, our first reactive program we have here this component that is",
+      "zh": "上一堂課寫出了第一個響應式程式，這個元件"
+    },
+    {
+      "start": 33.19,
+      "end": 41.02,
+      "en": "defining here a couple of observables and passing them here to the template where they will be subscribed using the async pipe.",
+      "zh": "定義了幾個 Observable，並傳給範本，再透過 async pipe 訂閱。"
+    },
+    {
+      "start": 41.05,
+      "end": 45.58,
+      "en": "This works great and it's a very declarative way of defining our program.",
+      "zh": "這樣運作良好，而且是非常宣告式的程式定義方式。"
+    },
+    {
+      "start": 45.58,
+      "end": 49.12,
+      "en": "But there is only one problem To better visualize the problem.",
+      "zh": "不過有一個問題。為了更清楚看見問題，"
+    },
+    {
+      "start": 49.12,
+      "end": 54.61,
+      "en": "Let's now switch to a larger window and head over here to the network tab of Chrome.",
+      "zh": "我們切換到較大的視窗，開啟 Chrome 的 Network 分頁。"
+    },
+    {
+      "start": 54.61,
+      "end": 59.68,
+      "en": "We are going to reload the application, which is going to trigger the backend call.",
+      "zh": "重新載入應用程式，這會觸發後端呼叫。"
+    },
+    {
+      "start": 59.68,
+      "end": 65.66,
+      "en": "So as you can see, we not only have one backend call, but we actually have two.",
+      "zh": "如你所見，這裡不是只有一個後端呼叫，而是兩個。"
+    },
+    {
+      "start": 65.69,
+      "end": 75.08,
+      "en": "So we have here two duplicate backend calls hitting here, slash API slash courses and this is giving us back the exact same data.",
+      "zh": "這裡有兩個重複的後端呼叫，都存取 /api/courses，並傳回完全相同的資料。"
+    },
+    {
+      "start": 75.08,
+      "end": 76.58,
+      "en": "So what's going on here?",
+      "zh": "這是怎麼回事？"
+    },
+    {
+      "start": 76.58,
+      "end": 78.71000000000001,
+      "en": "Let's go back to our program.",
+      "zh": "回到程式。"
+    },
+    {
+      "start": 78.71000000000001,
+      "end": 86.99,
+      "en": "Our program defines two observables, and these observables are each subscribed to using the async pipe.",
+      "zh": "程式定義了兩個 Observable，而且各自都透過 async pipe 訂閱。"
+    },
+    {
+      "start": 86.99,
+      "end": 96.89,
+      "en": "So what we have here are two different subscriptions to two different observables that both are derived from the same Http observable.",
+      "zh": "因此，我們對兩個不同的 Observable 分別建立訂閱，而它們都衍生自同一個 HTTP Observable。"
+    },
+    {
+      "start": 96.89,
+      "end": 102.65,
+      "en": "The problem is that each subscription that we are doing one to the beginner's courses and the other",
+      "zh": "問題是，這兩次訂閱，一個訂閱初階課程，另一個"
+    },
+    {
+      "start": 102.65,
+      "end": 110.09,
+      "en": "to the advanced courses is going to trigger the execution of a separate Http request because each subscription",
+      "zh": "訂閱進階課程，每次都會各自觸發一個 HTTP 請求。因為每次訂閱"
+    },
+    {
+      "start": 110.09,
+      "end": 119.42,
+      "en": "is taking over the blueprint of the stream that we have here, the observable, and it's using it to instantiate a concrete stream of values.",
+      "zh": "都會拿這個串流的藍圖，也就是 Observable，建立一個具體的數值串流實例。"
+    },
+    {
+      "start": 119.42,
+      "end": 122.57,
+      "en": "So that is why we have two Http requests.",
+      "zh": "所以才會有兩個 HTTP 請求。"
+    },
+    {
+      "start": 122.57,
+      "end": 132.44,
+      "en": "If, for example, we add here a third subscription, then we should see three occurrences of the Http request in the network log.",
+      "zh": "例如，如果再加第三個訂閱，網路記錄裡應該就會看到三次 HTTP 請求。"
+    },
+    {
+      "start": 132.44,
+      "end": 137.84,
+      "en": "Let's confirm this and make sure that our understanding of what is going on is correct.",
+      "zh": "我們來確認，確保對現況的理解正確。"
+    },
+    {
+      "start": 137.84,
+      "end": 140.42000000000002,
+      "en": "So we have now just reloaded the application.",
+      "zh": "現在已經重新載入應用程式。"
+    },
+    {
+      "start": 140.42000000000002,
+      "end": 152.18,
+      "en": "So if we now switch to this larger window, which is also being reloaded, we can see that we now have here three occurrences of our Http requests, one per subscription.",
+      "zh": "切到這個也已重新載入的大視窗，就能看到現在有三次 HTTP 請求，每個訂閱各一次。"
+    },
+    {
+      "start": 152.18,
+      "end": 153.2,
+      "en": "As expected.",
+      "zh": "符合預期。"
+    },
+    {
+      "start": 153.2,
+      "end": 155.15,
+      "en": "This is of course, problematic.",
+      "zh": "這當然有問題。"
+    },
+    {
+      "start": 155.15,
+      "end": 163.16,
+      "en": "We don't want our application to do multiple Http requests to fetch the exact same data again and again from the backend.",
+      "zh": "我們不希望應用程式發出多個 HTTP 請求，反覆從後端取得完全相同的資料。"
+    },
+    {
+      "start": 163.16,
+      "end": 166.34,
+      "en": "So how can we solve this problem for solving this problem?",
+      "zh": "要如何解決？為了解決這個問題，"
+    },
+    {
+      "start": 166.34,
+      "end": 171.41,
+      "en": "We are going to be using a new rxjs operator called Share Replay.",
+      "zh": "我們會使用名為 shareReplay 的新 RxJS 運算子。"
+    },
+    {
+      "start": 171.44,
+      "end": 174.82999999999998,
+      "en": "Let's see it in action and talk about how it works.",
+      "zh": "來看看實際用法，並討論它究竟"
+    },
+    {
+      "start": 174.82999999999998,
+      "end": 175.43,
+      "en": "Exactly.",
+      "zh": "如何運作。"
+    },
+    {
+      "start": 175.43,
+      "end": 182.08,
+      "en": "So what we want to do here is we want to take this observable here, which is the Http observable,",
+      "zh": "我們想取得這個 HTTP Observable，"
+    },
+    {
+      "start": 182.08,
+      "end": 190.36,
+      "en": "and we want to somehow share the execution of this particular stream across multiple subscribers.",
+      "zh": "並以某種方式，讓多個訂閱者共享這個特定串流的執行。"
+    },
+    {
+      "start": 190.36,
+      "end": 198.76,
+      "en": "So we want to avoid the default observable behavior, which is to create a complete new stream by subscription.",
+      "zh": "我們想避免預設的 Observable 行為，也就是每次訂閱都建立全新的串流。"
+    },
+    {
+      "start": 198.76,
+      "end": 208.27,
+      "en": "Instead, we want this stream to be executed only once and then the result of that stream, we want it to be replaced to each new subscriber.",
+      "zh": "相反地，希望串流只執行一次，然後把該串流的結果重播給每個新的訂閱者。"
+    },
+    {
+      "start": 208.27,
+      "end": 214.99,
+      "en": "So in order to obtain that behavior, we are going to pipe here a new operator called Share Replay.",
+      "zh": "要得到這個行為，我們就透過 pipe 加入新的 shareReplay 運算子。"
+    },
+    {
+      "start": 214.99,
+      "end": 222.13,
+      "en": "Like the name implies, this operator is going to make sure that our Http response is going to be passed",
+      "zh": "顧名思義，這個運算子會確保 HTTP 回應能傳給"
+    },
+    {
+      "start": 222.16,
+      "end": 232.9,
+      "en": "on to each new subscription instead of executing again, the same Http request to confirm that this is indeed working as we would expect.",
+      "zh": "每個新的訂閱，而不是再次執行相同的 HTTP 請求。為了確認這確實符合預期，"
+    },
+    {
+      "start": 232.9,
+      "end": 236.56,
+      "en": "Let's add here some logging to this Http execution.",
+      "zh": "我們替這次 HTTP 執行加入一些記錄訊息。"
+    },
+    {
+      "start": 236.56,
+      "end": 247.07,
+      "en": "Let's log here to the console that the Http request was executed and in order to do that, we are going to introduce here a new operator, which is called Tap.",
+      "zh": "在主控台記錄 HTTP 請求已執行。為此，再介紹另一個名為 tap 的運算子。"
+    },
+    {
+      "start": 247.1,
+      "end": 253.1,
+      "en": "Tap is an operator that is meant to be used to produce side effects in our observable chain.",
+      "zh": "tap 運算子的用途，是在 Observable 鏈中產生副作用。"
+    },
+    {
+      "start": 253.1,
+      "end": 260.09,
+      "en": "So whenever we want to update something outside of the observable chain, such as, for example, updating",
+      "zh": "也就是當我們想更新 Observable 鏈以外的東西，例如更新"
+    },
+    {
+      "start": 260.09,
+      "end": 266.21,
+      "en": "here a variable at the level of the component or in this case to issue a logging statement.",
+      "zh": "元件層級的某個變數，或像這個例子一樣輸出記錄訊息。"
+    },
+    {
+      "start": 266.21,
+      "end": 269.03,
+      "en": "So we are going to use this to log to the console.",
+      "zh": "所以我們會用它在主控台輸出"
+    },
+    {
+      "start": 269.03,
+      "end": 272.93,
+      "en": "The following message http request executed.",
+      "zh": "「HTTP request executed」這則訊息。"
+    },
+    {
+      "start": 272.93,
+      "end": 278.12,
+      "en": "So let's now reload our application and see the new behavior that we have here.",
+      "zh": "現在重新載入應用程式，看看新的行為。"
+    },
+    {
+      "start": 278.12,
+      "end": 287.57,
+      "en": "So just like we were expecting this time around, we only have here one network call to slash API slash courses.",
+      "zh": "如同預期，這次只對 /api/courses 發出了一次網路呼叫。"
+    },
+    {
+      "start": 287.57,
+      "end": 296.75,
+      "en": "And if we head over here to the console, we're going to see that we only have here one logging statement, http request executed as expected.",
+      "zh": "開啟主控台，也只會看到一則「HTTP request executed」記錄，符合預期。"
+    },
+    {
+      "start": 296.75,
+      "end": 300.56,
+      "en": "So we can indeed see in this case this execution.",
+      "zh": "因此可以確定，這裡"
+    },
+    {
+      "start": 300.61,
+      "end": 305.35,
+      "en": "Here of this observable is being shared across multiple subscribers.",
+      "zh": "這個 Observable 的執行是由多個訂閱者共享的。"
+    },
+    {
+      "start": 305.35,
+      "end": 312.91,
+      "en": "If we now add here again a third subscription by calling, subscribe to the courses observable, we",
+      "zh": "現在如果再次對 courses Observable 呼叫 subscribe，加入第三個訂閱，"
+    },
+    {
+      "start": 312.91,
+      "end": 318.88,
+      "en": "are going to see that we still only have here one single Http request.",
+      "zh": "仍然只會有一個 HTTP 請求。"
+    },
+    {
+      "start": 318.88,
+      "end": 324.85,
+      "en": "So now the application is reloading and we can see here in the console and in the network tab that we",
+      "zh": "應用程式正在重新載入，我們從主控台與 Network 分頁可以看到，"
+    },
+    {
+      "start": 324.85,
+      "end": 330.94,
+      "en": "still only have one Http request, which is exactly the behavior that we are looking for.",
+      "zh": "仍然只有一個 HTTP 請求，這正是我們想要的行為。"
+    },
+    {
+      "start": 330.94,
+      "end": 342.31,
+      "en": "So as you can see, the share replay operator is absolutely essential in order to handle our Http requests as our rxjs streams.",
+      "zh": "如你所見，以 RxJS 串流處理 HTTP 請求時，shareReplay 運算子非常重要。"
+    },
+    {
+      "start": 342.34000000000003,
+      "end": 348.25,
+      "en": "Now that we have introduced the share replay operator, we have here a good starting point for starting",
+      "zh": "介紹完 shareReplay 後，我們已經有良好的起點，可以開始"
+    },
+    {
+      "start": 348.28,
+      "end": 355.27,
+      "en": "to cover more complex Http scenarios such as combining multiple requests, performing them in parallel,",
+      "zh": "講解更複雜的 HTTP 情境，例如組合多個請求、平行執行請求，"
+    },
+    {
+      "start": 355.27,
+      "end": 362.72,
+      "en": "and many more common operators, all of them with their own rxjs operator And with this we have covered",
+      "zh": "以及更多常見操作。這些都有各自的 RxJS 運算子。到這裡，我們已經介紹完"
+    },
+    {
+      "start": 362.72,
+      "end": 367.94,
+      "en": "the share replay operator, which is very commonly needed for handling Http requests.",
+      "zh": "處理 HTTP 請求時非常常用的 shareReplay 運算子。"
+    }
+  ]
+}

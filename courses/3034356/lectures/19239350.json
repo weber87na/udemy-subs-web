@@ -1,0 +1,1153 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19239350",
+  "title": "batman",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2ed60969e6f6949594cdf270f0ccb53fa7d2a64d8cd49896c6e08a62c9d045a9",
+  "cues": [
+    {
+      "start": 0.61,
+      "end": 1.63,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.63,
+      "end": 4,
+      "en": "Welcome to this new lesson in the cause.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 4,
+      "end": 9.9,
+      "en": "In this lesson we will learn how to draw the Batman logo using only h t AML and C Ss.",
+      "zh": "這一堂學習只用 HTML 和 CSS 畫出蝙蝠俠標誌。"
+    },
+    {
+      "start": 9.94,
+      "end": 12.26,
+      "en": "So let's get to it.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 12.31,
+      "end": 21.33,
+      "en": "I will start here in my h t demo by adding a div and giving it a class of oval.",
+      "zh": "先在 HTML 加入 div，類別設為 oval。"
+    },
+    {
+      "start": 21.34,
+      "end": 25.59,
+      "en": "This will be the outer yellow oval that contains the logo inside it.",
+      "zh": "它會是最外面的黃色橢圓，標誌放在裡面。"
+    },
+    {
+      "start": 25.6,
+      "end": 34.23,
+      "en": "Then inside it I will add another div and give it a class of logo and this will be the class that contains",
+      "zh": "再在裡面加入 div，類別設為 logo，作為"
+    },
+    {
+      "start": 34.32,
+      "end": 41.46,
+      "en": "all of the logo pieces that we will create inside that we will add the divs that we will use to create our logo.",
+      "zh": "所有標誌零件的容器；裡面會再加入製作標誌需要的 div。"
+    },
+    {
+      "start": 41.46,
+      "end": 51.09,
+      "en": "We will use 9 divs to created 6 of them will be ovals two will be squares and one will be another shape that we will use to create the ears of the logo.",
+      "zh": "共使用九個 div，其中六個是橢圓，兩個是正方形，另一個形狀則用來製作耳朵。"
+    },
+    {
+      "start": 51.09,
+      "end": 54.3,
+      "en": "We will learn how to use all of them in order to finish the logo.",
+      "zh": "我們會學習運用這些元素完成標誌。"
+    },
+    {
+      "start": 54.3,
+      "end": 56.63,
+      "en": "But first let's add them here.",
+      "zh": "先把它們加進來。"
+    },
+    {
+      "start": 56.67,
+      "end": 64.48,
+      "en": "I will add a new div and give it a class of 0 1 meaning this will be the first oval.",
+      "zh": "新增 div，類別設為 o1，表示第一個橢圓。"
+    },
+    {
+      "start": 64.48,
+      "end": 69.59,
+      "en": "Then I will copy that div and paste it again 5 times.",
+      "zh": "複製這個 div，再貼上五次。"
+    },
+    {
+      "start": 72.05,
+      "end": 74.06,
+      "en": "And I will change the number for each time",
+      "zh": "每次都改成不同的編號。"
+    },
+    {
+      "start": 79.72,
+      "end": 80.51,
+      "en": "OK.",
+      "zh": "好。"
+    },
+    {
+      "start": 80.59,
+      "end": 85.42,
+      "en": "So those 6 divs will be the ovals that we will use in creating our logo.",
+      "zh": "這六個 div 就是製作標誌需要的橢圓。"
+    },
+    {
+      "start": 85.42,
+      "end": 95.11,
+      "en": "Then below that I will add two divs that will be squares so I will add the first div and give it a class of s q 1",
+      "zh": "接著在下面加入兩個正方形 div，第一個類別設為 sq1。"
+    },
+    {
+      "start": 98.18,
+      "end": 109.19,
+      "en": "then the second div and give it a class of as Q to then finally we want to add the div that will be",
+      "zh": "第二個 div 的類別設為 sq2；最後還要加上"
+    },
+    {
+      "start": 109.19,
+      "end": 112.53,
+      "en": "used to create the logo or the mask ears.",
+      "zh": "製作標誌或面罩耳朵的 div。"
+    },
+    {
+      "start": 112.58,
+      "end": 119.14,
+      "en": "So I will added div and we'll give it a class of ears.",
+      "zh": "因此再加入 div，類別設為 ears。"
+    },
+    {
+      "start": 119.17,
+      "end": 122.87,
+      "en": "Right now we have all the pieces ready and our HDMI out.",
+      "zh": "現在 HTML 裡的所有零件都準備好了。"
+    },
+    {
+      "start": 123.04,
+      "end": 127.33,
+      "en": "Let's go to our CSX to see how we can use them to create our logo.",
+      "zh": "到 CSS 看看如何用它們製作標誌。"
+    },
+    {
+      "start": 127.33,
+      "end": 132.15,
+      "en": "First of all we will start with the easy part which is the outer yellow oval.",
+      "zh": "先從最簡單的外層黃色橢圓開始。"
+    },
+    {
+      "start": 132.25,
+      "end": 139.21,
+      "en": "I will target the div with the class of oval and I will set a width and height value for it.",
+      "zh": "選取 oval 這個 div，設定寬高。"
+    },
+    {
+      "start": 139.27,
+      "end": 140.85,
+      "en": "I will add width.",
+      "zh": "加入 width，"
+    },
+    {
+      "start": 141.1,
+      "end": 151.25,
+      "en": "Two hundred and thirty pixels and height one hundred and thirty pixels then background color this yellow",
+      "zh": "設為 230px，height 設為 130px，background-color 使用這個黃"
+    },
+    {
+      "start": 151.25,
+      "end": 152.4,
+      "en": "color.",
+      "zh": "色。"
+    },
+    {
+      "start": 152.54,
+      "end": 162.21,
+      "en": "Then I will add border radius 50 percent and finally position relative.",
+      "zh": "再加上 border-radius: 50%，最後 position: relative。"
+    },
+    {
+      "start": 165.19,
+      "end": 173.69,
+      "en": "And now you can see we have our yellow oval shape and we get this oval shape because we set the border radius value to 50 percent.",
+      "zh": "現在有了黃色橢圓；因為 border-radius 設為 50%，才會形成這個形狀。"
+    },
+    {
+      "start": 173.72,
+      "end": 181.76,
+      "en": "This value would give us a circle if the width and height were equal but because the width is bigger than the height here it's giving us this oval shape.",
+      "zh": "如果寬高相同，50% 會形成圓形，但這裡寬度大於高度，所以形成橢圓。"
+    },
+    {
+      "start": 181.76,
+      "end": 183.53,
+      "en": "Let me show you what I mean.",
+      "zh": "示範一下。"
+    },
+    {
+      "start": 183.71,
+      "end": 188.57,
+      "en": "If I go back and make the height equal to the width it would give us a circle right.",
+      "zh": "如果回去將高度設成與寬度相同，就會變圓形，對吧？"
+    },
+    {
+      "start": 188.6,
+      "end": 191.84,
+      "en": "So if I change the hype here to two hundred and thirty pixels",
+      "zh": "把高度改成 230px，"
+    },
+    {
+      "start": 194.93,
+      "end": 197.15,
+      "en": "you can see it's now a circle.",
+      "zh": "現在就變成圓形。"
+    },
+    {
+      "start": 197.15,
+      "end": 206.24,
+      "en": "And of course if the height is bigger than the width it will give us an oval which is bigger along its y axis than along its x axis.",
+      "zh": "當然，如果高度大於寬度，就會形成 y 軸方向比 x 軸長的橢圓。"
+    },
+    {
+      "start": 206.24,
+      "end": 209.54,
+      "en": "Anyway let's change that height back to one hundred and thirty pixels",
+      "zh": "先把高度改回 130px。"
+    },
+    {
+      "start": 212.35,
+      "end": 212.89,
+      "en": "all right.",
+      "zh": "好。"
+    },
+    {
+      "start": 213.25,
+      "end": 216.46,
+      "en": "Now we want to work on the logo inside this yellow background.",
+      "zh": "接著處理黃色背景內的標誌。"
+    },
+    {
+      "start": 216.91,
+      "end": 224.47,
+      "en": "If we take a look at our demo and if we think a little about how we can create the shape we can do this pretty easily.",
+      "zh": "看看示範，稍微想一下，其實很容易做出這個形狀。"
+    },
+    {
+      "start": 224.47,
+      "end": 226.59,
+      "en": "The idea is very simple.",
+      "zh": "想法非常簡單。"
+    },
+    {
+      "start": 226.69,
+      "end": 231.53,
+      "en": "We will create another smaller black oval inside the yellow one.",
+      "zh": "在黃色橢圓裡，建立另一個較小的黑色橢圓。"
+    },
+    {
+      "start": 231.7,
+      "end": 238,
+      "en": "Then we will create the other smaller yellow shapes that will cover specific parts of the black oval.",
+      "zh": "再建立較小的黃色形狀，蓋住黑色橢圓的特定部位。"
+    },
+    {
+      "start": 238,
+      "end": 245.19,
+      "en": "And since their color will be yellow the same as the outer oval then it will appear as if we drew the black logo but we didn't.",
+      "zh": "因為它們和外層橢圓同樣是黃色，看起來就像直接畫出了黑色標誌，但其實不是。"
+    },
+    {
+      "start": 245.38,
+      "end": 254.41,
+      "en": "We just created an oval shape and a lot of other shapes and covered specific parts of this black oval and make it look like the Batman logo.",
+      "zh": "我們只是建立橢圓和許多其他形狀，遮住黑色橢圓的一部分，讓它看起來像蝙蝠俠標誌。"
+    },
+    {
+      "start": 254.41,
+      "end": 255.61,
+      "en": "To demonstrate this better.",
+      "zh": "為了說明得更清楚，"
+    },
+    {
+      "start": 255.64,
+      "end": 257.54,
+      "en": "Let's take a look at another demo.",
+      "zh": "看看另一個示範。"
+    },
+    {
+      "start": 257.56,
+      "end": 258.94,
+      "en": "Here we go.",
+      "zh": "就是這個。"
+    },
+    {
+      "start": 258.94,
+      "end": 267.01,
+      "en": "I just change the colors of all the parts from yellow to these different colors to help you better understand how we'll create this logo.",
+      "zh": "我把所有零件從黃色換成不同顏色，方便理解標誌的製作方式。"
+    },
+    {
+      "start": 267.13,
+      "end": 277.99,
+      "en": "So if we look at these shapes you can clearly see that the four shapes at the bottom are just for ovals that are positioned and rotated in a way that will cover the black background and give it the shape",
+      "zh": "可以清楚看到，底下四個形狀只是四個橢圓，透過定位和旋轉，遮住黑色背景，形成"
+    },
+    {
+      "start": 277.99,
+      "end": 280.59000000000003,
+      "en": "of the logo along the bottom.",
+      "zh": "標誌下緣的輪廓。"
+    },
+    {
+      "start": 280.62,
+      "end": 292.47,
+      "en": "Also on the top left and top right corners of the logo there is a circle that will give us this rounded shape and a square above it because we want this part that shapes the ears to be straight and sharp",
+      "zh": "左上和右上各有圓形，做出圓弧輪廓，上面再放正方形，因為耳朵旁邊這部分需要是筆直銳利的邊緣，"
+    },
+    {
+      "start": 293.37,
+      "end": 296.37,
+      "en": "so we'll add this little square in this position.",
+      "zh": "所以在這個位置加入小正方形。"
+    },
+    {
+      "start": 296.37,
+      "end": 299.02,
+      "en": "And we also have the ears of the mask.",
+      "zh": "另外還有面罩的耳朵。"
+    },
+    {
+      "start": 299.07,
+      "end": 300.9,
+      "en": "We'll see how to create those.",
+      "zh": "稍後看看如何製作。"
+    },
+    {
+      "start": 300.99,
+      "end": 306.68,
+      "en": "So what I want you to understand is that it's all about visualizing the idea.",
+      "zh": "希望你理解，重點就是先在腦中拆解畫面。"
+    },
+    {
+      "start": 306.75,
+      "end": 311.2,
+      "en": "I looked at the Batman logo image and tried to think of how to create it.",
+      "zh": "我看著蝙蝠俠標誌，試著思考怎麼做出來。"
+    },
+    {
+      "start": 311.25,
+      "end": 317.58,
+      "en": "I got this idea and then the size and positioning of these shapes comes from some trial and error in the browser.",
+      "zh": "想到這個方法後，再到瀏覽器反覆測試形狀的大小與位置。"
+    },
+    {
+      "start": 317.58,
+      "end": 322.44,
+      "en": "All right let's get back to the Yellow Oval and let's go and target the black oval.",
+      "zh": "好，回到黃色橢圓，接著選取黑色橢圓。"
+    },
+    {
+      "start": 322.44,
+      "end": 324.39,
+      "en": "That is actually the logo.",
+      "zh": "它其實就是 logo。"
+    },
+    {
+      "start": 324.39,
+      "end": 330.36,
+      "en": "I will target the div with the class of logo and inside it.",
+      "zh": "選取 logo 這個 div，在裡面"
+    },
+    {
+      "start": 330.38,
+      "end": 338.96,
+      "en": "I will add position absolute width 212 pixels",
+      "zh": "加入 position: absolute，width: 212px，"
+    },
+    {
+      "start": 342.61,
+      "end": 346.34000000000003,
+      "en": "112 pixels background color",
+      "zh": "height: 112px，background-color 設為黑色，"
+    },
+    {
+      "start": 350.88,
+      "end": 355.32,
+      "en": "and border radius 50 percent",
+      "zh": "以及 border-radius: 50%。"
+    },
+    {
+      "start": 359.1,
+      "end": 362.85,
+      "en": "so now you can see the black oval sits on top of the yellow one.",
+      "zh": "現在黑色橢圓蓋在黃色橢圓上。"
+    },
+    {
+      "start": 362.88,
+      "end": 371.19,
+      "en": "Now let's position it to make it sit in the center of the yellow and I will go back inside the outer yellow oval and I will add.",
+      "zh": "接著讓它位於黃色橢圓中央；回到外層黃色橢圓，加入"
+    },
+    {
+      "start": 371.19,
+      "end": 384.94,
+      "en": "Display flex justify content center and a line items center.",
+      "zh": "display: flex、justify-content: center 和 align-items: center。"
+    },
+    {
+      "start": 384.96,
+      "end": 390.42,
+      "en": "So now you can see it's centered horizontally and vertically inside the yellow oval.",
+      "zh": "現在它就在黃色橢圓中水平與垂直置中。"
+    },
+    {
+      "start": 390.42,
+      "end": 394.61,
+      "en": "This is a very handy way of centering elements using flex box.",
+      "zh": "這是用 Flexbox 將元素置中的方便方式。"
+    },
+    {
+      "start": 394.62,
+      "end": 399.45,
+      "en": "You can also just center it by positioning it using the top and left properties.",
+      "zh": "也可以只透過 top 和 left 定位來置中。"
+    },
+    {
+      "start": 399.45,
+      "end": 405.54,
+      "en": "So because its height is one hundred and twelve pixels smaller than the outer oval by 18 pixels you",
+      "zh": "因為內層高度是 112px，比外層少 18px，"
+    },
+    {
+      "start": 405.54,
+      "end": 414.06,
+      "en": "can just set its top property tonight which will push it to the bottom by nine pixels and leave a space of nine pixels above and below it.",
+      "zh": "所以將 top 設為 9px，就會往下移 9px，上下各留 9px 空間。"
+    },
+    {
+      "start": 414.06,
+      "end": 417,
+      "en": "This in turn will center it vertically.",
+      "zh": "這樣就能垂直置中。"
+    },
+    {
+      "start": 417.12,
+      "end": 421.62,
+      "en": "You can then also do the same using the left property to center it horizontally.",
+      "zh": "接著也能用 left 做同樣處理，達到水平置中。"
+    },
+    {
+      "start": 421.62,
+      "end": 423.61,
+      "en": "Either way will work fine.",
+      "zh": "兩種方式都能正常運作。"
+    },
+    {
+      "start": 423.93,
+      "end": 424.72,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 424.86,
+      "end": 430.58,
+      "en": "Now that we have the black oval inside the yellow one we're ready to work on the shapes inside it.",
+      "zh": "黃色橢圓裡有了黑色橢圓，接著就能製作裡面的形狀。"
+    },
+    {
+      "start": 430.71,
+      "end": 439.65,
+      "en": "If we take another quick look at the multicolored demo you can see that the four parts that create the bottom of the logo are all rotated ovals.",
+      "zh": "再快速看看多色示範，底下這四塊都是旋轉過的橢圓。"
+    },
+    {
+      "start": 439.65,
+      "end": 440.89,
+      "en": "Can you see them.",
+      "zh": "看得到嗎？"
+    },
+    {
+      "start": 441.03,
+      "end": 441.97,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 442.02,
+      "end": 451.66,
+      "en": "Let's go back and create them I will target the div with the Class of 0 1 which is the first oval and",
+      "zh": "回去製作；先選取第一個橢圓，也就是 o1，"
+    },
+    {
+      "start": 451.66,
+      "end": 470.31,
+      "en": "I will add position absolute background color blue for now with 33 pixels 70 pixels border radius 50",
+      "zh": "加入 position: absolute，目前背景先用藍色，寬度 33px，高度 70px，border-radius: 50"
+    },
+    {
+      "start": 470.31,
+      "end": 474.15,
+      "en": "percent.",
+      "zh": "%。"
+    },
+    {
+      "start": 474.17,
+      "end": 480.18,
+      "en": "So now you can see we have the blue oval and it's positioned in the top left corner of the black oval.",
+      "zh": "現在有一個藍色橢圓，位於黑色橢圓左上角。"
+    },
+    {
+      "start": 480.2,
+      "end": 484.99,
+      "en": "So let's just change its position to make it cover up the black oval the way we want.",
+      "zh": "改變位置，讓它遮住黑色橢圓需要遮住的部分。"
+    },
+    {
+      "start": 485,
+      "end": 495.54,
+      "en": "I will go back and add top 67 pixels left 44 pixels.",
+      "zh": "加入 top: 67px、left: 44px。"
+    },
+    {
+      "start": 495.55,
+      "end": 501.25,
+      "en": "Now you can see the blue background is set here in this new position at the bottom of the black oval.",
+      "zh": "現在藍色背景位於黑色橢圓底下的這個新位置。"
+    },
+    {
+      "start": 501.25,
+      "end": 505.49,
+      "en": "Now we need to rotate it a little to the left or counterclockwise.",
+      "zh": "接著向左，也就是逆時針，稍微旋轉。"
+    },
+    {
+      "start": 505.54,
+      "end": 511.66,
+      "en": "So I will go back and add transform rotate minus 41 degrees",
+      "zh": "回去加入 transform: rotate(-41deg)。"
+    },
+    {
+      "start": 514.27,
+      "end": 515.2,
+      "en": "all right.",
+      "zh": "好。"
+    },
+    {
+      "start": 515.2,
+      "end": 516.76,
+      "en": "We've got it rotated to the left.",
+      "zh": "現在它向左旋轉了。"
+    },
+    {
+      "start": 516.76,
+      "end": 525.16,
+      "en": "And as I told you earlier I tried different values for positioning and rotating these shapes until I came to a result that looked like the logo.",
+      "zh": "如前面所說，我試過不同的定位和旋轉值，直到結果看起來像標誌。"
+    },
+    {
+      "start": 525.16,
+      "end": 527.62,
+      "en": "So I'm just adding those results here.",
+      "zh": "這裡只是把測試後的結果加進來。"
+    },
+    {
+      "start": 527.83,
+      "end": 528.63,
+      "en": "Seems good.",
+      "zh": "看起來很好。"
+    },
+    {
+      "start": 528.76,
+      "end": 536.2,
+      "en": "Now if you notice you can see the blue background is extending below the black oval which we don't want.",
+      "zh": "不過，藍色背景超出了黑色橢圓下方，這不是我們要的。"
+    },
+    {
+      "start": 536.23,
+      "end": 543.97,
+      "en": "So in order to get rid of that I will go back inside the Oval selector and I will add overflow hidden",
+      "zh": "要移除超出部分，回到 oval 選擇器，加上 overflow: hidden。"
+    },
+    {
+      "start": 547.04,
+      "end": 547.84,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 547.85,
+      "end": 555.1,
+      "en": "Now let's change the color of the blue oval to yellow so that it will blend in with the yellow oval and form the first shape of our logo.",
+      "zh": "接著把藍色橢圓改成黃色，讓它與黃色背景融合，形成標誌的第一個部分。"
+    },
+    {
+      "start": 555.11,
+      "end": 560.19,
+      "en": "So I will go right here and change this blue color through our yellow color",
+      "zh": "將這個藍色改成黃色。"
+    },
+    {
+      "start": 563.08,
+      "end": 565.67,
+      "en": "and you can see it's now looking much nicer.",
+      "zh": "現在看起來漂亮多了。"
+    },
+    {
+      "start": 565.69,
+      "end": 566.41,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 566.41,
+      "end": 570.67,
+      "en": "Now that we've created the one on the left side let's create the one on the right side.",
+      "zh": "左邊做好後，接著做右邊。"
+    },
+    {
+      "start": 570.7,
+      "end": 583.38,
+      "en": "I will copy all of this paste it again and change 0 1 2 0 2 and because we want it on the right side.",
+      "zh": "複製全部內容，再貼上，把 o1 改成 o2；因為要放在右邊，"
+    },
+    {
+      "start": 583.41,
+      "end": 585.15,
+      "en": "I will change left to right",
+      "zh": "將 left 改成 right。"
+    },
+    {
+      "start": 590.99,
+      "end": 591.82,
+      "en": "awesome.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 591.83,
+      "end": 595.55,
+      "en": "So here it is on the right side but it's rotated to the left.",
+      "zh": "現在它在右邊，但仍向左旋轉。"
+    },
+    {
+      "start": 595.55,
+      "end": 597.98,
+      "en": "We want to rotate it to the right.",
+      "zh": "我們希望它向右旋轉。"
+    },
+    {
+      "start": 597.98,
+      "end": 607.05,
+      "en": "So I will go back and remove this minus to make it 41 degrees instead of minus 41 and now it's rotated",
+      "zh": "所以移除負號，從 -41 度改成 41 度，現在就向右，"
+    },
+    {
+      "start": 607.05,
+      "end": 609.6,
+      "en": "to the right or clockwise.",
+      "zh": "也就是順時針旋轉。"
+    },
+    {
+      "start": 609.6,
+      "end": 610.5,
+      "en": "Awesome.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 610.5,
+      "end": 613.47,
+      "en": "Now we have the other two ovals left at the bottom.",
+      "zh": "底下還剩另外兩個橢圓。"
+    },
+    {
+      "start": 613.5,
+      "end": 614.77,
+      "en": "Let's create them.",
+      "zh": "接著製作。"
+    },
+    {
+      "start": 614.82,
+      "end": 617.28,
+      "en": "I will go here and target the third Oval",
+      "zh": "選取第三個橢圓。"
+    },
+    {
+      "start": 621.59,
+      "end": 625.1,
+      "en": "and I will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 628.16,
+      "end": 629.33,
+      "en": "38 pixels",
+      "zh": "寬度設為 38px，"
+    },
+    {
+      "start": 632.67,
+      "end": 645.02,
+      "en": "70 pixels background green for now and border radius 50 percent",
+      "zh": "高度 70px，背景暫時用綠色，border-radius: 50%。"
+    },
+    {
+      "start": 648.76,
+      "end": 653.74,
+      "en": "again you can see the green oval is set in the top right corner of the black one.",
+      "zh": "現在綠色橢圓位於黑色橢圓右上角。"
+    },
+    {
+      "start": 653.77,
+      "end": 656.04,
+      "en": "So let's go back to position it.",
+      "zh": "回去調整位置。"
+    },
+    {
+      "start": 656.08,
+      "end": 659.79,
+      "en": "I will add top 73 pixels",
+      "zh": "加入 top: 73px，"
+    },
+    {
+      "start": 663.22,
+      "end": 664.68,
+      "en": "68 pixels.",
+      "zh": "left: 68px。"
+    },
+    {
+      "start": 664.78,
+      "end": 666.57,
+      "en": "And also let's rotate it.",
+      "zh": "也要旋轉一下。"
+    },
+    {
+      "start": 666.61,
+      "end": 674.49,
+      "en": "I will add transform rotate and we will rotate it by minus 15 degrees this time",
+      "zh": "加入 transform: rotate，這次旋轉 -15 度。"
+    },
+    {
+      "start": 678.13,
+      "end": 680.65,
+      "en": "so it's now positioned next to the first oval.",
+      "zh": "現在它位於第一個橢圓旁邊。"
+    },
+    {
+      "start": 680.65,
+      "end": 682.34,
+      "en": "As you can see now.",
+      "zh": "就像目前看到的樣子。"
+    },
+    {
+      "start": 682.34,
+      "end": 683.01,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 683.05,
+      "end": 685.07,
+      "en": "Now let's change its color to yellow.",
+      "zh": "接著把顏色改成黃色。"
+    },
+    {
+      "start": 685.09,
+      "end": 688.09,
+      "en": "I will go back and change this green color to yellow",
+      "zh": "回去把綠色換成黃色。"
+    },
+    {
+      "start": 691.69,
+      "end": 692.78,
+      "en": "awesome.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 692.8,
+      "end": 695.93,
+      "en": "Now let's create the other one to finish the bottom of the logo.",
+      "zh": "再建立另一個，完成標誌底部。"
+    },
+    {
+      "start": 695.95,
+      "end": 697.95,
+      "en": "I will copy all of this.",
+      "zh": "複製全部內容，"
+    },
+    {
+      "start": 698.28,
+      "end": 708.25,
+      "en": "Paste it again and target the fourth Oval and I will change left to right and remove the minus",
+      "zh": "再貼上，選取第四個橢圓，將 left 改成 right，並移除旋轉角度的負號。"
+    },
+    {
+      "start": 712.64,
+      "end": 713.59,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 713.6,
+      "end": 718.59,
+      "en": "So now you can see the bottom part of the logo is finished and looking exactly the way we want.",
+      "zh": "標誌底部已經完成，正是想要的樣子。"
+    },
+    {
+      "start": 718.7,
+      "end": 720.26,
+      "en": "Now we need to work on the top part.",
+      "zh": "接下來處理上半部。"
+    },
+    {
+      "start": 720.89,
+      "end": 723.14,
+      "en": "Let's take another look at our demo.",
+      "zh": "再看看示範。"
+    },
+    {
+      "start": 723.17,
+      "end": 727.3,
+      "en": "You can see here in the top right corner there is an orange oval.",
+      "zh": "右上角這裡有橘色橢圓。"
+    },
+    {
+      "start": 727.31,
+      "end": 732.94,
+      "en": "That makes the rounded part and a square on top of it to make this straight edges of the ears.",
+      "zh": "用來形成圓弧，上面再放正方形，做出耳朵筆直的邊緣。"
+    },
+    {
+      "start": 732.95,
+      "end": 735.46,
+      "en": "So let's go back and create those.",
+      "zh": "回去製作。"
+    },
+    {
+      "start": 735.5,
+      "end": 738.29,
+      "en": "I will go right here and target the fifth Oval",
+      "zh": "選取第五個橢圓，"
+    },
+    {
+      "start": 742.58,
+      "end": 750.03,
+      "en": "and I will add position absolute width 37 pixels",
+      "zh": "加入 position: absolute，width: 37px，"
+    },
+    {
+      "start": 753.6,
+      "end": 765.38,
+      "en": "40 pixels border radius 50 percent and background color our yellow color",
+      "zh": "height: 40px，border-radius: 50%，background-color 使用黃色。"
+    },
+    {
+      "start": 768.63,
+      "end": 772.41,
+      "en": "so here is the yellow oval that appears in the top left corner.",
+      "zh": "這個黃色橢圓會出現在左上角。"
+    },
+    {
+      "start": 772.41,
+      "end": 776.22,
+      "en": "Let's go back and position it properly in the place we want.",
+      "zh": "回去將它定位到需要的位置。"
+    },
+    {
+      "start": 776.22,
+      "end": 784.2,
+      "en": "I will go back and add top zero and left 57 pixels.",
+      "zh": "加入 top: 0 和 left: 57px。"
+    },
+    {
+      "start": 784.2,
+      "end": 788.49,
+      "en": "So it will move to the right by 57 pixels.",
+      "zh": "這會讓它向右移 57px。"
+    },
+    {
+      "start": 788.6,
+      "end": 789.53,
+      "en": "Great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 789.53,
+      "end": 795.64,
+      "en": "Now let's create the square that will sit on top of it and make the edge appear as a straight line.",
+      "zh": "接著建立上方的正方形，讓邊緣呈現直線。"
+    },
+    {
+      "start": 795.68,
+      "end": 799.07,
+      "en": "I will target the div with the class of s. 2 1",
+      "zh": "選取 sq1 這個 div，"
+    },
+    {
+      "start": 803.28,
+      "end": 806.61,
+      "en": "and I will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 809.92,
+      "end": 817.16,
+      "en": "20 pixels width 20 pixels background color green",
+      "zh": "高度 20px、寬度 20px，背景先用綠色，"
+    },
+    {
+      "start": 821.93,
+      "end": 826.01,
+      "en": "zero and left seventy four pixels",
+      "zh": "top: 0、left: 74px。"
+    },
+    {
+      "start": 829.05,
+      "end": 836.59,
+      "en": "so here you can see the green background is covering up the black oval and making the edge a straight line instead of a circular one.",
+      "zh": "現在綠色背景遮住了黑色橢圓，讓邊緣變成直線，而不是圓弧。"
+    },
+    {
+      "start": 836.59,
+      "end": 838.09,
+      "en": "OK to finish.",
+      "zh": "要完成它，"
+    },
+    {
+      "start": 838.17,
+      "end": 846.4,
+      "en": "Let's just change its color to yellow.",
+      "zh": "只要將顏色改成黃色。"
+    },
+    {
+      "start": 846.57,
+      "end": 847.34,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 847.39,
+      "end": 849.88,
+      "en": "Now let's do the same thing for the right side.",
+      "zh": "右邊也做相同處理。"
+    },
+    {
+      "start": 849.91,
+      "end": 852.04,
+      "en": "I will copy these two blocks of code",
+      "zh": "複製這兩個程式碼區塊，"
+    },
+    {
+      "start": 856.27,
+      "end": 866.76,
+      "en": "paste them again and target the sixth oval and just change left to right then I will target the second",
+      "zh": "再貼上，選取第六個橢圓，只要將 left 改成 right；接著選取第二個"
+    },
+    {
+      "start": 866.76,
+      "end": 869.97,
+      "en": "square and also change left to right",
+      "zh": "正方形，同樣將 left 改成 right。"
+    },
+    {
+      "start": 873.96,
+      "end": 874.91,
+      "en": "and just like that.",
+      "zh": "就這樣，"
+    },
+    {
+      "start": 874.95,
+      "end": 880.55,
+      "en": "We now have those two shapes on the top of the logo and we're getting really close to the final result.",
+      "zh": "標誌上方的兩個形狀完成了，已經很接近最終結果。"
+    },
+    {
+      "start": 880.56,
+      "end": 883.07,
+      "en": "The only thing left is the ears of the mask.",
+      "zh": "只剩下面罩的耳朵。"
+    },
+    {
+      "start": 883.08,
+      "end": 886.22,
+      "en": "Let's take a look at our demo and see how they were created.",
+      "zh": "看看示範，了解它們如何製作。"
+    },
+    {
+      "start": 886.23,
+      "end": 890.92,
+      "en": "You can see that the shape we have on the right here is the shape that forms the ears.",
+      "zh": "右邊這個形狀，就是用來形成耳朵的。"
+    },
+    {
+      "start": 890.94,
+      "end": 893.49,
+      "en": "We have two black triangles which are the ears.",
+      "zh": "有兩個黑色三角形，代表耳朵。"
+    },
+    {
+      "start": 893.67,
+      "end": 900.58,
+      "en": "And between them we have this yellow background that will blend in with the outer yellow oval and give us the final shape of the year.",
+      "zh": "中間的黃色背景會與外層黃色橢圓融合，形成耳朵的最終形狀。"
+    },
+    {
+      "start": 900.6,
+      "end": 903.38,
+      "en": "So let's go back and see how we can create that.",
+      "zh": "回去看看如何做。"
+    },
+    {
+      "start": 903.51,
+      "end": 908.49,
+      "en": "I will go to my HD now and I will add a div with the class of test",
+      "zh": "到 HTML 加入 div，類別設成 test。"
+    },
+    {
+      "start": 913.1,
+      "end": 924.72,
+      "en": "then I will go to my C Ss so if I target this div with a class of test and add Border bottom 20 pixels",
+      "zh": "接著到 CSS，選取 test 這個 div，加入 border-bottom: 20px"
+    },
+    {
+      "start": 925.26,
+      "end": 929.98,
+      "en": "solid green then.",
+      "zh": "solid green。"
+    },
+    {
+      "start": 929.99,
+      "end": 937.07,
+      "en": "If I do the same for all three of the outer sides and that a border of 20 pixels each time they change the colors",
+      "zh": "其餘三邊也一樣，每邊都是 20px，並使用不同顏色。"
+    },
+    {
+      "start": 961.59,
+      "end": 971.56,
+      "en": "you can see we end up with the four borders and they're represented by four triangles because we didn't add any width or height to the element with the class of test.",
+      "zh": "最後會有四條邊框，呈現四個三角形，因為 test 這個元素沒有設定寬高。"
+    },
+    {
+      "start": 971.94,
+      "end": 973.94,
+      "en": "We just added the four borders.",
+      "zh": "只有這四條邊框。"
+    },
+    {
+      "start": 974.04,
+      "end": 983.35,
+      "en": "So if I go back and add a width of 40 pixels for example now the top and bottom borders aren't triangles",
+      "zh": "如果回去加入例如 40px 的寬度，上下邊框就不再是三角形，"
+    },
+    {
+      "start": 983.35,
+      "end": 987.54,
+      "en": "anymore they're width increased and they became equilateral trapezoid.",
+      "zh": "它們會變寬，成為等腰梯形。"
+    },
+    {
+      "start": 987.88,
+      "end": 990.04,
+      "en": "So I will go ahead and remove the top.",
+      "zh": "接著移除上"
+    },
+    {
+      "start": 990.04,
+      "end": 990.52,
+      "en": "Border",
+      "zh": "邊框。"
+    },
+    {
+      "start": 995,
+      "end": 998,
+      "en": "then I will increase the bottom border to 40 pixels",
+      "zh": "把下邊框增加到 40px。"
+    },
+    {
+      "start": 1001.35,
+      "end": 1006.9,
+      "en": "and finally I will rotate the div along its x axis by 180 degrees.",
+      "zh": "最後沿 x 軸旋轉 div 180 度。"
+    },
+    {
+      "start": 1006.96,
+      "end": 1008.82,
+      "en": "In other words I will flip it vertically",
+      "zh": "也就是垂直翻轉。"
+    },
+    {
+      "start": 1012.84,
+      "end": 1015.55,
+      "en": "and this gives us the shape we want for the year.",
+      "zh": "這就得到耳朵需要的形狀。"
+    },
+    {
+      "start": 1015.66,
+      "end": 1020.49,
+      "en": "So let's do that and position it properly for the div with the class of ears.",
+      "zh": "接著在 ears 這個 div 實作，並正確定位。"
+    },
+    {
+      "start": 1020.55,
+      "end": 1021.93,
+      "en": "I will go right here.",
+      "zh": "到這裡，"
+    },
+    {
+      "start": 1022.68,
+      "end": 1029.28,
+      "en": "And target to do with the class of ears and I will add position absolute",
+      "zh": "選取 ears，加入 position: absolute，"
+    },
+    {
+      "start": 1032.91,
+      "end": 1058.51,
+      "en": "zero left ninety five pixels border bottom 12 pixels solid green border left six pixels solid red border",
+      "zh": "設定 top: 0、left: 95px、border-bottom: 12px solid green、border-left: 6px solid red，還有 border-right，"
+    },
+    {
+      "start": 1058.57,
+      "end": 1081.37,
+      "en": "right six pixels solid red as well width eleven pixels and finally transform rotate 180 degrees.",
+      "zh": "border-right 也設為 6px solid red，width: 11px，最後 transform: rotate(180deg)。"
+    },
+    {
+      "start": 1081.59,
+      "end": 1088.64,
+      "en": "So now we have the red ears with the green background and they're sitting in this position thanks to the left value we added to them.",
+      "zh": "現在有紅色耳朵和綠色背景，因為剛設定的 left，所以位於這個位置。"
+    },
+    {
+      "start": 1088.64,
+      "end": 1093.23,
+      "en": "Now let's just change the colors to make the logo look exactly the way we want.",
+      "zh": "接著改變顏色，讓標誌呈現想要的樣子。"
+    },
+    {
+      "start": 1093.26,
+      "end": 1098.63,
+      "en": "I will go back and change the color of the left and right borders to black so those become the ears",
+      "zh": "回去把左右邊框改成黑色，形成耳朵，"
+    },
+    {
+      "start": 1102.51,
+      "end": 1113.3,
+      "en": "and I will also change the color of the border bottom to yellow to make it blend in with the yellow background I will also remove this test code because we don't need it anymore",
+      "zh": "再將下邊框改成黃色，與黃色背景融合；也移除不再需要的 test 測試程式碼。"
+    },
+    {
+      "start": 1116.96,
+      "end": 1123.59,
+      "en": "and now you can see our Batman logo is looking exactly the way we want which of course is very nice.",
+      "zh": "現在蝙蝠俠標誌正是我們想要的樣子，當然也很好看。"
+    }
+  ]
+}

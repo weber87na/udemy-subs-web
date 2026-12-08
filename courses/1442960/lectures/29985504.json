@@ -1,0 +1,385 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29985504",
+  "title": "Introduction To Responsive Design With Angular Material",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c8da3fc204b1e6fa2fcad0bd3e5c2ff6be9393ebe62ed852c5fa5f7d3e01fe2c",
+  "cues": [
+    {
+      "start": 3.48,
+      "end": 10.56,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to talk about responsive design with angular material.",
+      "zh": "各位好，歡迎回來；這一堂談如何使用 Angular Material 製作響應式設計。"
+    },
+    {
+      "start": 10.65,
+      "end": 16.92,
+      "en": "So we are going to be taking the home component of our application that we see here displayed on the screen.",
+      "zh": "我們會使用畫面上應用程式的 Home 元件。"
+    },
+    {
+      "start": 17.04,
+      "end": 22.8,
+      "en": "And we're going to use it to add the responsive features to better explain what we are about to do.",
+      "zh": "替它加上響應式功能；為了說明要做什麼，"
+    },
+    {
+      "start": 22.83,
+      "end": 30.39,
+      "en": "Let's switch here to a larger window so we can see here the same screen that we saw before the home screen of our application.",
+      "zh": "切換到較大的視窗，可以看到同樣的首頁。"
+    },
+    {
+      "start": 30.66,
+      "end": 36.99,
+      "en": "And we are here in a way that type of screen where there is more space here to the left and to the right.",
+      "zh": "目前這種寬螢幕在左右兩邊還有很多空間。"
+    },
+    {
+      "start": 37.29,
+      "end": 43.65,
+      "en": "This type of layout is looked, for example, for mobile in portrait mode, where we only have here",
+      "zh": "這種版面很適合直向的行動裝置，只有"
+    },
+    {
+      "start": 43.65,
+      "end": 54.18,
+      "en": "a single column of cards, but in larger screens, we would like to have here a degree of cards with, for example, free columns if space allows it.",
+      "zh": "單欄卡片；但在大螢幕上，如果空間允許，希望能用網格排列，例如三欄。"
+    },
+    {
+      "start": 54.45,
+      "end": 63.54,
+      "en": "Then if there is not enough space for free columns, we would like to see two columns of cards side by side and only as a last resort.",
+      "zh": "如果不夠放三欄，就顯示並排的兩欄卡片；只有最後，"
+    },
+    {
+      "start": 63.75,
+      "end": 70.28999999999999,
+      "en": "If there is only space for one column of cards, then we want to display that we use it instead.",
+      "zh": "空間真的只夠一欄時，才改成單欄顯示。"
+    },
+    {
+      "start": 70.41,
+      "end": 73.35,
+      "en": "So let's have a look here at the developer tools.",
+      "zh": "先看看開發人員工具。"
+    },
+    {
+      "start": 73.35,
+      "end": 78,
+      "en": "If you right click anywhere on the screen and you click here on the Inspect option.",
+      "zh": "在畫面任意位置按右鍵，再選 Inspect，"
+    },
+    {
+      "start": 78.3,
+      "end": 80.91,
+      "en": "You're going to open the dev tools now.",
+      "zh": "就能開啟開發人員工具。"
+    },
+    {
+      "start": 80.94,
+      "end": 88.71000000000001,
+      "en": "We can safely ignore here the other options we have available, and we're going to click here on the device toolbar.",
+      "zh": "先忽略其他選項，點擊裝置工具列。"
+    },
+    {
+      "start": 89.1,
+      "end": 98.88,
+      "en": "This is going to put here the dev tools on a special mode where the viewport is going to be adapted here to the content of this dropdown.",
+      "zh": "這會切換到特殊模式，讓檢視區依照下拉選單選擇的裝置調整。"
+    },
+    {
+      "start": 98.91,
+      "end": 109.14,
+      "en": "For example, if we want to simulate what our application looks like, for example, on a night bud, we can select here, the app and the screen here automatically adapts.",
+      "zh": "例如要模擬應用程式在 iPad 上的樣子，可以選 iPad，畫面就會自動適應。"
+    },
+    {
+      "start": 109.38,
+      "end": 116.67,
+      "en": "We can see that the appellee's here in portrait mode, but you can also see what this looks like in landscape mode.",
+      "zh": "目前 iPad 是直向模式，也可以看看橫向模式。"
+    },
+    {
+      "start": 116.85,
+      "end": 127.98,
+      "en": "For example, in the particular case of the app, but it would be great to have here the space for two columns of cards in landscape mode, but not in portrait mode.",
+      "zh": "以 iPad 為例，橫向時如果能顯示兩欄卡片就很好，直向則不需要。"
+    },
+    {
+      "start": 128.16,
+      "end": 133.71,
+      "en": "You can also switch this to mobile mode choosing, for example, the iPhone X, for example.",
+      "zh": "也能切換到手機，例如 iPhone X。"
+    },
+    {
+      "start": 134.01,
+      "end": 142.14,
+      "en": "And now we have here the iPhone X in portrait mode, we can see that there is only place for one column of cards.",
+      "zh": "現在是直向 iPhone X，可以看到只有一欄卡片的空間。"
+    },
+    {
+      "start": 142.2,
+      "end": 148.71,
+      "en": "This is ideal for this mobile format, but if we put this here on landscape mode, we can see that we",
+      "zh": "這很適合目前的手機格式；改成橫向之後，"
+    },
+    {
+      "start": 148.71,
+      "end": 157.07999999999998,
+      "en": "have here a little bit more space, although not really enough to show two full columns of cards to the user.",
+      "zh": "空間稍微增加，但還不夠完整顯示兩欄卡片。"
+    },
+    {
+      "start": 157.11,
+      "end": 163.5,
+      "en": "So as we can see, depending on the device where we are, we have different requirements and we would",
+      "zh": "因此，不同裝置會有不同需求，我們希望"
+    },
+    {
+      "start": 163.5,
+      "end": 170.73,
+      "en": "like to use the space that we have available better in a different way in order to show more content to the user.",
+      "zh": "用更合適的方式利用可用空間，向使用者顯示更多內容。"
+    },
+    {
+      "start": 170.94,
+      "end": 178.11,
+      "en": "Now all of these that I have been mentioning so far can be achieved using plain CIUSSS responsive media queries.",
+      "zh": "剛才提到的這些，都可以透過一般 CSS 響應式媒體查詢達成。"
+    },
+    {
+      "start": 178.47,
+      "end": 181.89,
+      "en": "Let's have a look at what these special CIUSSS queries look like.",
+      "zh": "看看這種特殊 CSS 查詢的樣子。"
+    },
+    {
+      "start": 182.01,
+      "end": 183.45,
+      "en": "So this is a standard browser.",
+      "zh": "這是標準瀏覽器"
+    },
+    {
+      "start": 183.45,
+      "end": 192.15,
+      "en": "Functionality that allows us to define success is only going to be applicable in certain form factors and other features.",
+      "zh": "功能，可以定義只在特定裝置尺寸或其他條件成立時套用的 CSS。"
+    },
+    {
+      "start": 192.48,
+      "end": 204.3,
+      "en": "For example, if we want to add some cases to our screen for the situations where the browser window is 600 pixels or smaller, we can do that with the CIUSSS media query.",
+      "zh": "例如瀏覽器視窗寬度為 600px 以下時，要套用某些 CSS，就能使用媒體查詢。"
+    },
+    {
+      "start": 204.45,
+      "end": 211.11,
+      "en": "Here is a media query that that gets screens that have a max width of 600 pixels.",
+      "zh": "這個媒體查詢會選取最大寬度為 600px 的畫面。"
+    },
+    {
+      "start": 211.32,
+      "end": 217.86,
+      "en": "For those type of screens and those type of screens, only these body assess class here is going to",
+      "zh": "只有這類畫面才會"
+    },
+    {
+      "start": 218.01,
+      "end": 223.35,
+      "en": "get a slave, and the color of the body is going to be light blue.",
+      "zh": "套用這裡的 body 樣式，將背景色設為淺藍色。"
+    },
+    {
+      "start": 223.35,
+      "end": 229.98,
+      "en": "In screens that don't match the CIUSSS media query, then DC excess will not be present.",
+      "zh": "不符合媒體查詢的畫面，就不會有這段 CSS。"
+    },
+    {
+      "start": 230.31,
+      "end": 242.16,
+      "en": "This is standard browser functionality, and this can be used to style our angular material screens just as it can be used to style any other type of screen as we can imagine.",
+      "zh": "這是標準瀏覽器功能，可以替 Angular Material 畫面設定樣式，也適用其他畫面。"
+    },
+    {
+      "start": 242.16,
+      "end": 250.14,
+      "en": "Writing sucess media queries, especially if we are supporting multiple different types of devices, can become a bit of a maintenance nightmare.",
+      "zh": "但如果要支援多種裝置，撰寫 CSS 媒體查詢可能變成維護上的惡夢。"
+    },
+    {
+      "start": 250.44,
+      "end": 260.31,
+      "en": "So we are going to show you how to make your angular material screens responsive without having to write your own CIUSSS media queries under the hood.",
+      "zh": "因此會示範如何不用自行撰寫媒體查詢，也能讓 Angular Material 畫面具有響應式行為；底層"
+    },
+    {
+      "start": 260.34,
+      "end": 262.29,
+      "en": "We will be using media queries.",
+      "zh": "仍然會使用媒體查詢。"
+    },
+    {
+      "start": 262.29,
+      "end": 267.84,
+      "en": "Of course, it's the only way to make a screen responsive, and that's what angular material uses internally.",
+      "zh": "講師表示這是讓畫面響應式的方式，也是 Angular Material 內部採用的方法。"
+    },
+    {
+      "start": 268.05,
+      "end": 271.71,
+      "en": "But we won't have to write the media queries ourselves.",
+      "zh": "但我們不必自己寫媒體查詢。"
+    },
+    {
+      "start": 272.07,
+      "end": 277.74,
+      "en": "This is hard to get right, especially if you are supporting different types of devices.",
+      "zh": "這件事不容易做對，尤其是需要支援多種裝置時。"
+    },
+    {
+      "start": 277.98,
+      "end": 280.65,
+      "en": "These dimensions are not standard.",
+      "zh": "這些尺寸並非固定標準。"
+    },
+    {
+      "start": 280.86,
+      "end": 289.26,
+      "en": "They change over time, so we want as much as possible to avoid having to write our own CIUSSS media queries.",
+      "zh": "它們會隨時間改變，所以我們盡量避免自行撰寫 CSS 媒體查詢。"
+    },
+    {
+      "start": 289.5,
+      "end": 299.15999999999997,
+      "en": "One of the key layout elements of the angular material library that we're are going to be using to make our screens responsive is going to be the automatically the least component.",
+      "zh": "用來讓畫面響應式的重要 Angular Material 版面元件之一，是 mat-grid-list。"
+    },
+    {
+      "start": 299.31,
+      "end": 299.7,
+      "en": "So this.",
+      "zh": "它是一種"
+    },
+    {
+      "start": 299.81,
+      "end": 307.55,
+      "en": "That Two-Dimensional list that arranges cells into a grid based layout, we can see here an example",
+      "zh": "以網格排列儲存格的二維清單；這裡可以看到"
+    },
+    {
+      "start": 307.55,
+      "end": 317.78,
+      "en": "of a basic grid with two columns and two rows available, so we can style this as we want, we can style the number of columns that we want to use.",
+      "zh": "兩欄兩列的基本網格範例，可以自訂樣式，也能設定欄數。"
+    },
+    {
+      "start": 317.93,
+      "end": 324.59,
+      "en": "We can still here this space between the cells, etc. There are many different styling options, so",
+      "zh": "還能設定儲存格間距等等，樣式選項很多；"
+    },
+    {
+      "start": 324.59,
+      "end": 330.05,
+      "en": "this is one of the main components that are going to be using to make our screens responsive.",
+      "zh": "所以它會是製作響應式畫面的主要元件之一。"
+    },
+    {
+      "start": 330.2,
+      "end": 332.48,
+      "en": "Let's have a look at this component in action.",
+      "zh": "來看看實際用法。"
+    },
+    {
+      "start": 332.51,
+      "end": 339.83,
+      "en": "We're going to switch gears to our cold window and here we are, going to go to the course of the list component.",
+      "zh": "切換到程式碼，打開 CoursesCardList 元件。"
+    },
+    {
+      "start": 340.1,
+      "end": 345.81,
+      "en": "So this is the component that contains here a list of cards that we see here on the screen.",
+      "zh": "它包含畫面上看到的卡片清單。"
+    },
+    {
+      "start": 345.83,
+      "end": 354.02,
+      "en": "So in our home component, if you remember, we're going to have here in the template two instances, of course, this catalyst.",
+      "zh": "還記得 Home 元件的範本裡，有兩個 CoursesCardList 實例。"
+    },
+    {
+      "start": 354.02,
+      "end": 358.22,
+      "en": "So the component corresponds to what we see here on the screen, the home component.",
+      "zh": "Home 元件就是畫面上看到的這個首頁。"
+    },
+    {
+      "start": 358.55,
+      "end": 364.91,
+      "en": "The first course catalyst that you see here is the beginners courses that we see here as we scroll down",
+      "zh": "第一個 CoursesCardList 對應捲動時看到的入門課程。"
+    },
+    {
+      "start": 365.18,
+      "end": 372.08,
+      "en": "in the second course, catalyst instance corresponds to the advanced courses here on the advanced them.",
+      "zh": "第二個實例則對應 Advanced 頁籤的進階課程。"
+    },
+    {
+      "start": 372.26,
+      "end": 378.59,
+      "en": "So we're going to be modifying the current version of the Courses card at least component in order to",
+      "zh": "我們會修改目前的 CoursesCardList，"
+    },
+    {
+      "start": 378.68,
+      "end": 385.97,
+      "en": "use the material list and support different numbers of columns, depending on the screen size.",
+      "zh": "使用 Material 網格清單，根據螢幕尺寸支援不同欄數。"
+    },
+    {
+      "start": 386.18,
+      "end": 395.12,
+      "en": "Let's then refactor here the course catalyst component into using the material agreed last least component internally in order to make it responsive.",
+      "zh": "現在就重構 CoursesCardList，在內部使用 mat-grid-list，讓它成為響應式元件。"
+    },
+    {
+      "start": 395.33,
+      "end": 398.18,
+      "en": "Besides, the use of the material agree the least component.",
+      "zh": "除了 Material 網格清單，"
+    },
+    {
+      "start": 398.18,
+      "end": 408.65,
+      "en": "We are also going to be covering other responsive techniques that allow us to write responsive screens in angular material without writing our own media queries.",
+      "zh": "也會介紹其他響應式技巧，讓我們不必自行撰寫媒體查詢。"
+    },
+    {
+      "start": 408.92,
+      "end": 417.3,
+      "en": "Among other things, we're going to show how to make responsive dialogs using angular material with a minimum of custom courses.",
+      "zh": "其中會示範如何只用少量自訂 CSS，製作響應式 Material 對話框。"
+    },
+    {
+      "start": 417.32,
+      "end": 421.19,
+      "en": "So let's then get started using the material agreed last component.",
+      "zh": "接著從 mat-grid-list 開始。"
+    },
+    {
+      "start": 421.4,
+      "end": 424.1,
+      "en": "This is coming right up in our next lesson.",
+      "zh": "下一堂就會介紹。"
+    }
+  ]
+}

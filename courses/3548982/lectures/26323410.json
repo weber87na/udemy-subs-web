@@ -1,0 +1,553 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323410",
+  "title": "BehaviorSubject in Action",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a467b51405bebd20505af2fd2ac6e5e16908b61c31f1b4fd481d77a8a692c06e",
+  "cues": [
+    {
+      "start": 1.65,
+      "end": 13.44,
+      "en": "Let's see how the BehaviorSubject works. The timeline at the top represents our code, which will call the methods on our BehaviorSubject with the updated score of the match.",
+      "zh": "看看 BehaviorSubject 如何運作。上方時間軸是程式，會對 BehaviorSubject 呼叫方法，傳入更新比分。"
+    },
+    {
+      "start": 13.71,
+      "end": 19.68,
+      "en": "So, once again, it's not a Subscription or an Observable of any kind, it's just our code running.",
+      "zh": "同樣，不是 Subscription 或 Observable，只是程式執行。"
+    },
+    {
+      "start": 20.71,
+      "end": 30.05,
+      "en": "The second timeline represents our BehaviorSubject. So, we'll make it multicast the updated score to all active Subscriptions.",
+      "zh": "第二條代表 BehaviorSubject，會把更新比分多播給所有有效訂閱。"
+    },
+    {
+      "start": 30.85,
+      "end": 42.61,
+      "en": "The first difference from a regular Subject is that in case of the BehaviorSubject we need to provide some initial value. Let it be zero-zero in our case.",
+      "zh": "第一個與一般 Subject 的差異，是 BehaviorSubject 必須提供初始值，這裡是 0 比 0。"
+    },
+    {
+      "start": 43.69,
+      "end": 52.65,
+      "en": "Let's now add a new Subscription to this BehaviorSubject. And the new Subscription will be instantly notified with the memorised value.",
+      "zh": "現在新增訂閱，它立即收到記住的值。"
+    },
+    {
+      "start": 52.8,
+      "end": 64.47,
+      "en": "So it will receive a next notification with the score zero to zero, so the Observer for this Subscription will instantly have some data to react to, for example, to present",
+      "zh": "也就是包含 0 比 0 的 next，Observer 立刻有資料可回應，例如"
+    },
+    {
+      "start": 64.47,
+      "end": 74.35,
+      "en": "it to the user. After some time, let's say there was a goal and our code called 'next' on our BehaviorSubject with the updated score.",
+      "zh": "呈現給使用者。過一段時間進球，程式呼叫 next，傳入更新比分。"
+    },
+    {
+      "start": 75.12,
+      "end": 81.05,
+      "en": "This value was then multicasted to all active Subscriptions, of which at this stage we have one.",
+      "zh": "這個值多播給所有有效訂閱，目前有一個。"
+    },
+    {
+      "start": 81.72,
+      "end": 86.85,
+      "en": "So the Observer for this Subscription was able to react to this update.",
+      "zh": "所以，這個 Observer 能回應更新。"
+    },
+    {
+      "start": 87.89,
+      "end": 99.44,
+      "en": "After some more time, let's say another Subscription was added. And it also received an initial notification with the latest value emitted by the BehaviorSubject.",
+      "zh": "再過一段時間，新增另一個訂閱，也立即收到 BehaviorSubject 最近值的初始通知。"
+    },
+    {
+      "start": 100.3,
+      "end": 107.95,
+      "en": "This time, it was the one to zero score. So, our second Observer also had some initial data to react to.",
+      "zh": "這次是 1 比 0，第二個 Observer 也有初始資料可回應。"
+    },
+    {
+      "start": 109.03,
+      "end": 116.92,
+      "en": "After even more time, let's say there was another goal and our code called the 'next' method on the BehaviorSubject",
+      "zh": "再過一段時間又進球，程式對 BehaviorSubject 呼叫 next，"
+    },
+    {
+      "start": 116.92,
+      "end": 125.23,
+      "en": "with the updated score. And the BehaviorSubject multicasted this value to all active Subscriptions.",
+      "zh": "傳入更新比分，BehaviorSubject 向所有有效訂閱多播。"
+    },
+    {
+      "start": 126.12,
+      "end": 137.19,
+      "en": "Summarizing, the BehaviorSubject works like a regular Subject, but introduces an initial value, and thanks to that, it can be used to store the value of the state.",
+      "zh": "總結，BehaviorSubject 像一般 Subject，但加入初始值，因此能儲存狀態值。"
+    },
+    {
+      "start": 138.15,
+      "end": 142.17000000000002,
+      "en": "Let's now have a look at how can we use the BehaviorSubject in the code.",
+      "zh": "接著看程式裡如何使用。"
+    },
+    {
+      "start": 145.34,
+      "end": 151.07999999999998,
+      "en": "In this section, we'll see the difference between a regular Subject and the BehaviorSubject.",
+      "zh": "本節會比較一般 Subject 與 BehaviorSubject，"
+    },
+    {
+      "start": 151.85,
+      "end": 157.46,
+      "en": "Also, we'll see a few tricks how can we use the BehaviorSubject in a few interesting cases.",
+      "zh": "也會看幾種有趣情況下的使用技巧。"
+    },
+    {
+      "start": 158.24,
+      "end": 160.66,
+      "en": "As you can see, I've prepared some elements.",
+      "zh": "可以看到，已準備幾個元素。"
+    },
+    {
+      "start": 160.91,
+      "end": 168.27,
+      "en": "We have a navigation bar above in which we'll display our login state - true or false, depending on the current state.",
+      "zh": "上方導覽列會顯示登入狀態，依目前狀態為 true 或 false。"
+    },
+    {
+      "start": 168.71,
+      "end": 172.1,
+      "en": "And next, we have the 'Login' and 'Logout' buttons.",
+      "zh": "接著有 Login 與 Logout 按鈕。"
+    },
+    {
+      "start": 172.25,
+      "end": 178.13,
+      "en": "And as you might have predicted, the 'Login' button will change the 'logged in' state to true, and",
+      "zh": "你可能猜到，Login 會把登入狀態改為 true，"
+    },
+    {
+      "start": 178.13,
+      "end": 185.04,
+      "en": "the other will set it to false. Also, we'll make a single button appear depending on the state.",
+      "zh": "另一個改成 false。也會根據狀態只顯示一個按鈕。"
+    },
+    {
+      "start": 185.42,
+      "end": 190.56,
+      "en": "So if we are logged in the 'Logout' button will be presented and vice versa.",
+      "zh": "已登入時顯示 Logout，反之亦然。"
+    },
+    {
+      "start": 191.42,
+      "end": 197.63,
+      "en": "Finally, we'll make this 'Print state' button, print the current login state to the console.",
+      "zh": "最後，按 Print state 時，將目前登入狀態印到主控台。"
+    },
+    {
+      "start": 198.96,
+      "end": 208.38,
+      "en": "Let's start by trying to use a regular Subject for this case. So, let's define a const 'isLoggedIn$'",
+      "zh": "先試一般 Subject，定義 const isLoggedIn$，"
+    },
+    {
+      "start": 208.38,
+      "end": 217.27,
+      "en": "which will be a new Subject emitting boolean values, like this.",
+      "zh": "建立發出布林值的 Subject，像這樣。"
+    },
+    {
+      "start": 218.36,
+      "end": 227.28,
+      "en": "Now, let's make our buttons emit the login state changes. Let's use the 'fromEvent' function",
+      "zh": "讓按鈕發出登入狀態變更。使用 fromEvent，"
+    },
+    {
+      "start": 227.3,
+      "end": 236.66,
+      "en": "and the 'Login' button's click event and we'll subscribe to it. And whenever a click",
+      "zh": "監聽 Login 的 click 並訂閱，每次 click"
+    },
+    {
+      "start": 238.2,
+      "end": 246.09,
+      "en": "event happens, we'll make our 'isLoggedIn$' Subject emit a next notification with value 'true'.",
+      "zh": "都讓 isLoggedIn$ Subject 發出 true 的 next。"
+    },
+    {
+      "start": 247.32,
+      "end": 251.72,
+      "en": "Let's copy this once, and for the 'Logout' button,",
+      "zh": "複製一次，對 Logout，"
+    },
+    {
+      "start": 254.17,
+      "end": 259.12,
+      "en": "we'll make the 'isLoggedIn$' Subject emit 'false'.",
+      "zh": "讓 isLoggedIn$ 發出 false。"
+    },
+    {
+      "start": 261.12,
+      "end": 263.14,
+      "en": "OK, we have our buttons connected.",
+      "zh": "按鈕連好了。"
+    },
+    {
+      "start": 263.28,
+      "end": 266.76,
+      "en": "Let's now display the login state in the navigation bar.",
+      "zh": "接著在導覽列顯示登入狀態。"
+    },
+    {
+      "start": 267.45,
+      "end": 273.35,
+      "en": "To do so, we need to use the 'isLoggedIn$' Subject and subscribe to it.",
+      "zh": "使用 isLoggedIn$ Subject，訂閱。"
+    },
+    {
+      "start": 274.53,
+      "end": 288.27,
+      "en": "So, each time it emits a new 'isLoggedIn' state, we'll update the loggedInSpan's inner text with",
+      "zh": "每次發出新的 isLoggedIn 狀態，就更新 loggedInSpan 的 innerText，"
+    },
+    {
+      "start": 288.45,
+      "end": 293.43,
+      "en": "'isLoggedIn' boolean converted to string, like so.",
+      "zh": "把 isLoggedIn 布林值轉成字串，像這樣。"
+    },
+    {
+      "start": 294.79,
+      "end": 297.7,
+      "en": "Let's now see what we've managed to accomplish so far.",
+      "zh": "看看目前做到什麼。"
+    },
+    {
+      "start": 297.76,
+      "end": 299.74,
+      "en": "I'll save to run the code.",
+      "zh": "儲存執行。"
+    },
+    {
+      "start": 301.3,
+      "end": 310.99,
+      "en": "And if I would click 'Login', we can see that our navigation bar was updated to 'true'. If I click 'Logout', it gets changed to 'false'.",
+      "zh": "按 Login，導覽列變成 true；按 Logout，變成 false。"
+    },
+    {
+      "start": 311.2,
+      "end": 311.67,
+      "en": "Great!",
+      "zh": "很好！"
+    },
+    {
+      "start": 312.91,
+      "end": 319.72,
+      "en": "Let's now make a single 'Login' or 'Logout' button appear depending on the state, instead",
+      "zh": "接著根據狀態，只顯示 Login 或 Logout，"
+    },
+    {
+      "start": 319.72,
+      "end": 329.07,
+      "en": "of showing both buttons all the time. So, we could add the code showing and hiding buttons in this navigation bar Subscription.",
+      "zh": "不再同時顯示。可以在這個導覽列訂閱中加入顯示、隱藏按鈕的程式。"
+    },
+    {
+      "start": 329.38,
+      "end": 337.15,
+      "en": "However, to show you the power of the Subject, let's say that this navigation bar is a separate",
+      "zh": "但為了展示 Subject 的能力，假設導覽列是獨立"
+    },
+    {
+      "start": 337.15,
+      "end": 347.35,
+      "en": "component placed in a different place in our code than our 'Login' and 'Logout' buttons, so we need to handle the buttons' logic separately.",
+      "zh": "元件，位於與登入、登出按鈕不同的程式位置，因此要分開處理按鈕邏輯。"
+    },
+    {
+      "start": 348.1,
+      "end": 359.92,
+      "en": "So, let's use our 'isLoggedIn$' Subject once again, and subscribe to it. And we'll use the 'isLoggedIn'",
+      "zh": "再次使用 isLoggedIn$ 訂閱，利用 isLoggedIn"
+    },
+    {
+      "start": 359.92,
+      "end": 362.5,
+      "en": "boolean to set the",
+      "zh": "布林值，設定"
+    },
+    {
+      "start": 363.91,
+      "end": 377.91,
+      "en": "'Logout' button's style display to 'isLoggedIn', question mark, 'block' if true and 'none' if false.",
+      "zh": "Logout 按鈕的 style.display，以 isLoggedIn 作條件，true 用 block，false 用 none。"
+    },
+    {
+      "start": 378.31,
+      "end": 389.5,
+      "en": "So the 'Logout' button will be presented if 'isLoggedIn' is true and hidden otherwise. Let's now copy this and adjust the logic for the 'Login' button",
+      "zh": "因此，isLoggedIn 為 true 時顯示 Logout，否則隱藏。複製並調整 Login 邏輯，"
+    },
+    {
+      "start": 392.25,
+      "end": 394.32,
+      "en": "to be the opposite.",
+      "zh": "反過來即可。"
+    },
+    {
+      "start": 395.99,
+      "end": 405.44,
+      "en": "OK, let's run the code and have a look. If I click the 'Login' button, we can see that the 'Login' button disappears and the 'Logout' button is left.",
+      "zh": "執行看看。按 Login，Login 消失，只剩 Logout。"
+    },
+    {
+      "start": 406.01,
+      "end": 412.79,
+      "en": "If I click the 'Logout' button, it is the other way round. So we can say that it works.",
+      "zh": "按 Logout 則相反，因此可以說正常運作。"
+    },
+    {
+      "start": 413.31,
+      "end": 417.74,
+      "en": "However, there is one issue. If I refresh the app,",
+      "zh": "但有個問題，重新整理後，"
+    },
+    {
+      "start": 419.14,
+      "end": 428.09,
+      "en": "we can see both buttons and we don't see the current login state in the navigation bar. That's due to the nature of the regular Subject.",
+      "zh": "兩個按鈕都顯示，導覽列也沒有目前登入狀態，這是一般 Subject 的特性。"
+    },
+    {
+      "start": 428.56,
+      "end": 435.58,
+      "en": "It's good for multicasting some value or some event, but it doesn't have the memory to keep the latest",
+      "zh": "它適合多播值或事件，但沒有記憶能力來保留最近"
+    },
+    {
+      "start": 435.58,
+      "end": 443.49,
+      "en": "emitted state or the initial value. In our example, the BehaviorSubject would be a better match to what we want to achieve.",
+      "zh": "發出的狀態或初始值。這個例子用 BehaviorSubject 更符合需求。"
+    },
+    {
+      "start": 444.16,
+      "end": 454.21,
+      "en": "So let's use it then instead of the regular Subject. BehaviorSubject can also be imported from 'rxjs', just as a",
+      "zh": "所以改用它，BehaviorSubject 同樣可以從 rxjs 匯入，和一般"
+    },
+    {
+      "start": 454.21,
+      "end": 455.68,
+      "en": "regular Subject was.",
+      "zh": "Subject 一樣。"
+    },
+    {
+      "start": 457.11,
+      "end": 462.36,
+      "en": "As you can see, after we've changed to the BehaviorSubject, we have some typing issue here.",
+      "zh": "可以看到，改用 BehaviorSubject 後，有型別問題。"
+    },
+    {
+      "start": 463.43,
+      "end": 469.57,
+      "en": "This is because the BehaviorSubject has a memory and we need to provide the initial value to its memory.",
+      "zh": "因為它有記憶能力，需要提供記憶體的初始值。"
+    },
+    {
+      "start": 470.06,
+      "end": 476.12,
+      "en": "So, this will be our initial login state, so let's start with 'false'.",
+      "zh": "這是初始登入狀態，先用 false。"
+    },
+    {
+      "start": 477.44,
+      "end": 481.39,
+      "en": "OK, we should have the issue of initial state covered now.",
+      "zh": "現在應該解決初始狀態問題了。"
+    },
+    {
+      "start": 481.4,
+      "end": 482.96,
+      "en": "So, let's save to see.",
+      "zh": "儲存看看。"
+    },
+    {
+      "start": 484.95,
+      "end": 492.02,
+      "en": "And right now, thanks to using the BehaviorSubject, when we subscribe, we instantly get some initial value.",
+      "zh": "透過 BehaviorSubject，一訂閱就立即收到初始值。"
+    },
+    {
+      "start": 492.05,
+      "end": 501.09,
+      "en": "So everything is as it should be from the moment the app starts. The navigation bar is updated and the buttons' visibility is also correct.",
+      "zh": "所以從啟動那刻，一切就正確，導覽列更新，按鈕顯示也正確。"
+    },
+    {
+      "start": 501.45,
+      "end": 502.01,
+      "en": "Awesome!",
+      "zh": "很棒！"
+    },
+    {
+      "start": 503.19,
+      "end": 512.25,
+      "en": "Moving on, the last thing we wanted to achieve in this coding section is to print the state to the console when we click on this 'Print state' button.",
+      "zh": "接著，這個實作最後想做到的，是按 Print state 時把狀態記錄到主控台。"
+    },
+    {
+      "start": 513.18,
+      "end": 525.81,
+      "en": "So, let's start by using the 'fromEvent' function and the printStateButton's click",
+      "zh": "先使用 fromEvent，監聽 printStateButton 的 click"
+    },
+    {
+      "start": 525.81,
+      "end": 526.26,
+      "en": "event.",
+      "zh": "事件。"
+    },
+    {
+      "start": 527.35,
+      "end": 529.63,
+      "en": "So, when we subscribe to it,",
+      "zh": "訂閱後，"
+    },
+    {
+      "start": 532.99,
+      "end": 544.19,
+      "en": "we'd like to console log 'User is logged in:' and print the 'is logged in' state, over here.",
+      "zh": "想記錄「User is logged in:」，接著印出登入狀態。"
+    },
+    {
+      "start": 544.66,
+      "end": 547,
+      "en": "So how can we get this value here?",
+      "zh": "如何取得這個值？"
+    },
+    {
+      "start": 547.9,
+      "end": 555.04,
+      "en": "We can do it in a couple of ways. The simplest is to use the 'value' property exposed by the BehaviorSubject.",
+      "zh": "有幾種方式，最簡單是 BehaviorSubject 公開的 value 屬性。"
+    },
+    {
+      "start": 555.04,
+      "end": 567.79,
+      "en": "In the console log, we can simply write 'isLoggedin$.value' and it will use the latest",
+      "zh": "console.log 裡可以直接寫 isLoggedIn$.value，就會使用當時"
+    },
+    {
+      "start": 567.79,
+      "end": 571.41,
+      "en": "value stored by our BehaviorSubject at that time.",
+      "zh": "BehaviorSubject 儲存的最新值。"
+    },
+    {
+      "start": 571.93,
+      "end": 583.48,
+      "en": "So let's see this. As I click the 'Print state' button and change the login state and click once again, you can see that the correct value is printed to the screen.",
+      "zh": "來看看。按 Print state，變更登入狀態，再按一次，就能看到正確值印出。"
+    },
+    {
+      "start": 584.91,
+      "end": 593.98,
+      "en": "Another way of achieving this in a more reactive way is to use the 'pipe' method on the 'fromEvent' Observable",
+      "zh": "更響應式的方式，是對 fromEvent Observable 用 pipe，"
+    },
+    {
+      "start": 594.25,
+      "end": 601.87,
+      "en": "and to add the 'withLatestFrom' operator imported from 'rxjs/operators'.",
+      "zh": "加上從 rxjs/operators 匯入的 withLatestFrom。"
+    },
+    {
+      "start": 602.59,
+      "end": 609.12,
+      "en": "And let's pass our 'isLoggedIn$' BehaviorSubject.",
+      "zh": "傳入 isLoggedIn$ BehaviorSubject。"
+    },
+    {
+      "start": 609.85,
+      "end": 618.9,
+      "en": "So what it does is whenever a click event is emitted, the 'withLatestFrom' operator will take the latest",
+      "zh": "它的作用是，每次 click 發出，withLatestFrom 取出 BehaviorSubject 最近的"
+    },
+    {
+      "start": 618.92,
+      "end": 623.57,
+      "en": "value from the BehaviorSubject and create an array with that value added.",
+      "zh": "值，建立加入這個值的陣列。"
+    },
+    {
+      "start": 624.16,
+      "end": 632.44,
+      "en": "So in the handler for the next notifications, we would have an array of the click event and the",
+      "zh": "因此，next 處理函式收到的是陣列，包含 click 事件與"
+    },
+    {
+      "start": 632.59,
+      "end": 639.52,
+      "en": "'isLoggedIn' boolean, which we can use in the console log, like this.",
+      "zh": "isLoggedIn 布林值，可以用在記錄裡，像這樣。"
+    },
+    {
+      "start": 640.9,
+      "end": 651.22,
+      "en": "By the way, using 'withLatestFrom' is a very common way of selecting various pieces of the state when using NgRx in Angular projects.",
+      "zh": "順帶一提，在 Angular 專案用 NgRx 時，withLatestFrom 是選取各種狀態部分的常見方式。"
+    },
+    {
+      "start": 652.06,
+      "end": 653.8,
+      "en": "Coming back to our project.",
+      "zh": "回到專案，"
+    },
+    {
+      "start": 653.96,
+      "end": 656.08,
+      "en": "Let's save and have a look.",
+      "zh": "儲存看看。"
+    },
+    {
+      "start": 657.81,
+      "end": 662.47,
+      "en": "And we can see that the outcome is the same.",
+      "zh": "結果相同。"
+    },
+    {
+      "start": 663.42,
+      "end": 667.29,
+      "en": "So in this coding part, we saw how the BehaviorSubject works.",
+      "zh": "這個實作看到 BehaviorSubject 如何運作。"
+    },
+    {
+      "start": 667.8,
+      "end": 674.59,
+      "en": "We've used it to store the login state and update all parts of our app whenever this state changed.",
+      "zh": "用它儲存登入狀態，狀態變更時更新所有相關部分。"
+    },
+    {
+      "start": 675.18,
+      "end": 680.22,
+      "en": "We could also see the shortcomings of a regular Subject when used to store the state.",
+      "zh": "也看到用一般 Subject 儲存狀態的不足。"
+    },
+    {
+      "start": 680.88,
+      "end": 687.51,
+      "en": "And finally, we saw two ways in which we can get the latest value stored in the BehaviorSubject's memory.",
+      "zh": "最後看到兩種取得 BehaviorSubject 記憶體最新值的方式。"
+    }
+  ]
+}

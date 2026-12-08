@@ -1,0 +1,175 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322276",
+  "title": "Marbles - Next, Error, Complete",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "76171408e93736374deaadfcc0ff223f503de3051de4bf765674f934ffb0f2d0",
+  "cues": [
+    {
+      "start": 1.47,
+      "end": 3.84,
+      "en": "How does a marble diagram look like?",
+      "zh": "彈珠圖長什麼樣子？"
+    },
+    {
+      "start": 4.44,
+      "end": 11.34,
+      "en": "Let's start with a simple timeline. It represents the passing time after we subscribe to an Observable.",
+      "zh": "先從簡單的時間軸開始，代表訂閱 Observable 之後經過的時間。"
+    },
+    {
+      "start": 11.91,
+      "end": 23.19,
+      "en": "And, as long as the Subscription is active, we might expect some emissions to happen and we are able to picture them on this timeline. If we would have an Observable which never emits anything,",
+      "zh": "只要訂閱有效，就可能發出通知，我們可以把它畫在時間軸上。如果某個 Observable 永遠不發出任何內容，"
+    },
+    {
+      "start": 23.67,
+      "end": 30.24,
+      "en": "this is exactly how the marble diagram for such Observable would look like - just the timeline and nothing else.",
+      "zh": "它的彈珠圖就會長這樣，只有時間軸，沒有其他東西。"
+    },
+    {
+      "start": 31.66,
+      "end": 37.27,
+      "en": "Now, let's say we have a scenario in which the Observable emits some value A after some time.",
+      "zh": "假設現在的情境是 Observable 在一段時間後發出 A。"
+    },
+    {
+      "start": 38.36,
+      "end": 47.42,
+      "en": "Then some more time passes and it emits a value B. And even later, it emits a value C. Thanks to this marble",
+      "zh": "又過一段時間，發出 B，再晚一些發出 C。透過這個彈珠"
+    },
+    {
+      "start": 47.42,
+      "end": 50.47,
+      "en": "diagram, we can easily present such scenario.",
+      "zh": "圖，就能輕鬆呈現這種情境。"
+    },
+    {
+      "start": 50.78,
+      "end": 55.94,
+      "en": "And those three marbles represent three next notifications with some values.",
+      "zh": "三顆彈珠代表三個攜帶值的 next 通知。"
+    },
+    {
+      "start": 56.3,
+      "end": 62.6,
+      "en": "And we can easily see the order and approximate time at which each one of them was emitted.",
+      "zh": "可以輕易看出各個值發出的順序與大約時間。"
+    },
+    {
+      "start": 63.73,
+      "end": 70.81,
+      "en": "The Observable might emit any number of next notifications. So, we can have an Observable which never",
+      "zh": "Observable 可以發出任意數量的 next 通知。因此，可以有永遠"
+    },
+    {
+      "start": 70.81,
+      "end": 79.61,
+      "en": "emits any values, any next notifications and, on the other hand, we can have an Observable which emits thousands of next notifications.",
+      "zh": "不發出任何值、任何 next 通知的 Observable，也可以有發出數千個 next 通知的 Observable。"
+    },
+    {
+      "start": 80.38,
+      "end": 84.89,
+      "en": "OK, we now know how the next notifications look like on a marble diagram.",
+      "zh": "現在知道 next 通知在彈珠圖中的樣貌了。"
+    },
+    {
+      "start": 85.27,
+      "end": 88.63,
+      "en": "We have two more notification types, so let's see them.",
+      "zh": "還有兩種通知，接著看看。"
+    },
+    {
+      "start": 90.14,
+      "end": 99.05,
+      "en": "If we would like to signal that the Observable's data source has finished and there are no more values to be emitted, we would use the complete notification.",
+      "zh": "如果想表示 Observable 的資料來源已結束，不再有值要發出，就使用 complete 通知。"
+    },
+    {
+      "start": 100.78,
+      "end": 111.28,
+      "en": "After a complete notification gets emitted, it means that the Observable has finished its work, will not emit any more values, and the Subscription will end automatically.",
+      "zh": "發出 complete 代表 Observable 已完成工作，不再發出值，訂閱也會自動結束。"
+    },
+    {
+      "start": 111.72999999999999,
+      "end": 115.33,
+      "en": "So, the complete notification can be emitted only once.",
+      "zh": "因此，complete 通知只能發出一次。"
+    },
+    {
+      "start": 116.08,
+      "end": 119.71000000000001,
+      "en": "Of course, there might be some Observables which never complete.",
+      "zh": "當然，有些 Observable 可能永遠不完成。"
+    },
+    {
+      "start": 120.04,
+      "end": 128.65,
+      "en": "For example, an Observable with some infinite interval counter inside would keep on counting and emitting values until we unsubscribe.",
+      "zh": "例如，內含無限 interval 計數器的 Observable，會持續計數、發出值，直到取消訂閱。"
+    },
+    {
+      "start": 129.49,
+      "end": 138.99,
+      "en": "Contrary to the next notifications, which had some value assigned to each one of them, the complete notification doesn't carry any value with it.",
+      "zh": "與每個通知都帶有值的 next 不同，complete 通知不攜帶值。"
+    },
+    {
+      "start": 141.22,
+      "end": 147.25,
+      "en": "The last notification type in the world of Observables is the error notification.",
+      "zh": "Observable 世界裡最後一種通知是 error。"
+    },
+    {
+      "start": 148.62,
+      "end": 157.41,
+      "en": "Whenever something unexpected happens or the Observable wants to signal that its data source failed, the error notification is emitted.",
+      "zh": "發生非預期情況，或 Observable 想表示資料來源失敗時，就會發出 error 通知。"
+    },
+    {
+      "start": 158.27,
+      "end": 162.59,
+      "en": "The error notification behaves in a similar way to the complete notification.",
+      "zh": "error 的行為與 complete 類似。"
+    },
+    {
+      "start": 162.8,
+      "end": 169.55,
+      "en": "It also ends the Subscription, so there can be one error emission at most, and is always going to be the last one.",
+      "zh": "它也會結束訂閱，所以最多只能發出一次，而且一定是最後一個通知。"
+    },
+    {
+      "start": 170.06,
+      "end": 178.67000000000002,
+      "en": "The difference is that the error notification can carry a payload, so it's possible to pass some value describing the error.",
+      "zh": "差別是 error 可以攜帶資料，因此能傳入描述錯誤的值。"
+    },
+    {
+      "start": 178.94,
+      "end": 182.61,
+      "en": "And that can be a standard JavaScript error object, for example.",
+      "zh": "例如標準的 JavaScript Error 物件。"
+    },
+    {
+      "start": 183.29,
+      "end": 191.72,
+      "en": "In fact, if some unhandled JavaScript error would happen inside of the Observable, it would be automatically emitted as an error notification.",
+      "zh": "事實上，Observable 內如果發生未處理的 JavaScript 錯誤，也會自動作為 error 通知發出。"
+    },
+    {
+      "start": 193.06,
+      "end": 196.26,
+      "en": "OK, let's now put all of this together.",
+      "zh": "接著把這些概念組合起來。"
+    }
+  ]
+}

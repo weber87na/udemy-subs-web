@@ -1,0 +1,373 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30405044",
+  "title": "Angular Material Responsive Dialogs",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1c76a02060078eb01c207bd4543bd001e2aac75578ae280f5f71c06b27d63048",
+  "cues": [
+    {
+      "start": 3.75,
+      "end": 10.8,
+      "en": "Hello, everyone, and welcome back in this last lesson of the section on responsive design with singular material.",
+      "zh": "各位好，歡迎回來；這是 Angular Material 響應式設計部分的最後一堂。"
+    },
+    {
+      "start": 10.95,
+      "end": 14.37,
+      "en": "We're going to learn how to make dialogues responsive.",
+      "zh": "我們要學習讓對話框支援響應式設計。"
+    },
+    {
+      "start": 14.76,
+      "end": 19.53,
+      "en": "So let's have a look at an example of available here in our running application.",
+      "zh": "先看看執行中應用程式的對話框範例。"
+    },
+    {
+      "start": 19.65,
+      "end": 22.59,
+      "en": "If I click here on Edit Course, here is our dialogue.",
+      "zh": "按下 Edit Course，就會開啟對話框。"
+    },
+    {
+      "start": 22.77,
+      "end": 29.04,
+      "en": "The problem with dialogue elements is that they don't tend to work very well in smaller screen sizes.",
+      "zh": "對話框的問題是，在小尺寸螢幕上通常不太好用。"
+    },
+    {
+      "start": 29.37,
+      "end": 36.03,
+      "en": "For example, if we use here the dev tools and we switch here to mobile mode, let's choose here, for",
+      "zh": "例如透過開發人員工具切到行動裝置模式，選擇"
+    },
+    {
+      "start": 36.03,
+      "end": 44.7,
+      "en": "example, a phone where we see that the dialog will show up in a very small size on the phone, ideally on the phone.",
+      "zh": "一款手機，會看到對話框顯示得很小；理想上，在"
+    },
+    {
+      "start": 44.7,
+      "end": 51.15,
+      "en": "Like this one, we would like the dialogue when opened to occupy here the full screen.",
+      "zh": "這種手機上開啟對話框時，希望它占滿整個畫面。"
+    },
+    {
+      "start": 51.66,
+      "end": 61.14,
+      "en": "This would give the user a much better user experience, and it would make the dialogue much more usable in even the phone in portrait mode.",
+      "zh": "這能提供更好的使用體驗，即使手機直向時也更容易操作。"
+    },
+    {
+      "start": 61.62,
+      "end": 64.41,
+      "en": "So let's talk about how we are going to achieve that.",
+      "zh": "來看看如何達成。"
+    },
+    {
+      "start": 64.62,
+      "end": 70.56,
+      "en": "So for that, we're going to have to write a media query this time around that stretches the dialogue",
+      "zh": "這次必須撰寫媒體查詢，讓對話框"
+    },
+    {
+      "start": 70.56,
+      "end": 76.66,
+      "en": "to occupy the full screen only in certain screen sizes in order to be able to write that media query.",
+      "zh": "只在特定尺寸拉伸為全螢幕；要寫這個查詢，"
+    },
+    {
+      "start": 76.68,
+      "end": 80.61,
+      "en": "We need to be able to still hear the container of the dialogue.",
+      "zh": "就必須能設定對話框容器的樣式。"
+    },
+    {
+      "start": 80.78999999999999,
+      "end": 87.66,
+      "en": "We can do that very easily with angular material by adding a custom CIUSSS class here to the dialogue container.",
+      "zh": "Angular Material 可以很容易替對話框容器加入自訂 CSS 類別。"
+    },
+    {
+      "start": 87.9,
+      "end": 91.65,
+      "en": "We can do that at the moment when the dialogue is being opened.",
+      "zh": "在開啟對話框時設定即可。"
+    },
+    {
+      "start": 91.89,
+      "end": 97.38,
+      "en": "So here in our course dialogue component, we have written here an open ended course.",
+      "zh": "CourseDialog 元件裡，我們已經建立 openEditCourseDialog"
+    },
+    {
+      "start": 97.38,
+      "end": 102.96000000000001,
+      "en": "They look function that will get cold whenever the dialogue needs to be opened anywhere in the application.",
+      "zh": "函式，應用程式任何地方需要開啟對話框都會呼叫它。"
+    },
+    {
+      "start": 103.17,
+      "end": 106.56,
+      "en": "And here is the configuration that we passed to the dialogue.",
+      "zh": "這裡是傳給對話框的設定。"
+    },
+    {
+      "start": 106.62,
+      "end": 112.53,
+      "en": "Among this configuration, we have here a couple of useful properties for this particular use case.",
+      "zh": "其中有幾個屬性，很適合目前的需求。"
+    },
+    {
+      "start": 112.71000000000001,
+      "end": 115.56,
+      "en": "For example, we have here the Bendall class.",
+      "zh": "例如 panelClass。"
+    },
+    {
+      "start": 115.8,
+      "end": 123.39,
+      "en": "So this is a custom CIUSSS class that can be added here to the dialogue panel, allowing us to easily style it.",
+      "zh": "它能替對話框面板加入自訂 CSS 類別，方便設定樣式。"
+    },
+    {
+      "start": 123.66,
+      "end": 127.37,
+      "en": "So let's call this CIUSSS class simply modal panel.",
+      "zh": "這個類別就叫 modal-panel。"
+    },
+    {
+      "start": 127.38,
+      "end": 136.86,
+      "en": "You can give it any name that you need, and you also have some other related properties here, such as, for example, the backdrop class if you need to.",
+      "zh": "名稱可以自行決定，另外還有 backdropClass 等相關屬性，需要時也能使用。"
+    },
+    {
+      "start": 136.86,
+      "end": 141,
+      "en": "If you would like to customize the backdrop of this great part here.",
+      "zh": "如果想自訂開啟對話框時，後面這一片灰色"
+    },
+    {
+      "start": 141.06,
+      "end": 152.28,
+      "en": "When the dialogue is open, you can also do that with a custom CIUSSS class by applying heat, for example, a class name like, for example, backdrop model panel.",
+      "zh": "背景，也能套用自訂 CSS 類別，例如 backdrop-modal-panel。"
+    },
+    {
+      "start": 152.49,
+      "end": 158.22,
+      "en": "In our particular case, we are only going to be using here the model panel CIUSSS class.",
+      "zh": "這個範例只會使用 modal-panel 類別。"
+    },
+    {
+      "start": 158.46,
+      "end": 166.98,
+      "en": "And with this panel class in place, we can write our media query that stretches dialogues in certain screen sizes for your convenience.",
+      "zh": "有了 panelClass，就能寫媒體查詢，在特定尺寸拉伸對話框；為了方便，"
+    },
+    {
+      "start": 167.01,
+      "end": 169.71,
+      "en": "This has already been done here in this course.",
+      "zh": "課程已經準備好了。"
+    },
+    {
+      "start": 169.86,
+      "end": 178.14,
+      "en": "So if you remember here in our project, we have here a mix ins file containing some useful CIUSSS mix ins.",
+      "zh": "還記得專案有 mixins 檔案，包含幾個實用的 CSS mixin。"
+    },
+    {
+      "start": 178.44,
+      "end": 183.93,
+      "en": "One of these mix ins we have already used in our application, it's the drag and drop mix in.",
+      "zh": "其中 drag-and-drop mixin 已經用過。"
+    },
+    {
+      "start": 184.17,
+      "end": 194.01,
+      "en": "But now we have here another one, responsive dialogs and inside it we have here a media query that targets phones in portrait mode.",
+      "zh": "這裡還有 responsive-dialogs，裡面有一個針對手機直向的媒體查詢。"
+    },
+    {
+      "start": 194.22,
+      "end": 203.34,
+      "en": "And here we are using our custom Seuss's Class Model panel to stretch the content here of the dialog to the whole screen.",
+      "zh": "透過自訂的 modal-panel 類別，將對話框內容拉伸到全螢幕。"
+    },
+    {
+      "start": 203.88,
+      "end": 209.73,
+      "en": "Notice the use of the important in these cases, so usually we try to avoid it.",
+      "zh": "注意這裡使用了 !important，通常我們會盡量避免。"
+    },
+    {
+      "start": 209.73,
+      "end": 218.46,
+      "en": "But in this case, it has no downside associated to it, and it makes our cases a lot easier to write and to understand how it works.",
+      "zh": "但講師認為，這個情境沒有相應的缺點，而且能讓 CSS 更容易撰寫及理解。"
+    },
+    {
+      "start": 218.76,
+      "end": 229.05,
+      "en": "Now, all we have to do is to include these sets mixing in our global application styles, and then these sources will be applied to our whole application.",
+      "zh": "接著只要在應用程式全域樣式引入這個 Sass mixin，就會套用到整個應用程式。"
+    },
+    {
+      "start": 229.05,
+      "end": 231.9,
+      "en": "So to all that, they logs in our application.",
+      "zh": "也就是所有的對話框。"
+    },
+    {
+      "start": 232.2,
+      "end": 236.62,
+      "en": "This way, you won't have to apply this mixing to each dialogue separately.",
+      "zh": "這樣就不用替每個對話框分別加入 mixin。"
+    },
+    {
+      "start": 236.64,
+      "end": 237.85,
+      "en": "So how do we do this?",
+      "zh": "該怎麼做？"
+    },
+    {
+      "start": 237.87,
+      "end": 241.8,
+      "en": "We are going to hear to our styles, says style sheet.",
+      "zh": "打開 styles.scss 樣式表。"
+    },
+    {
+      "start": 241.92,
+      "end": 247.96,
+      "en": "And here, before the import to angular material, we are going to apply our mixing.",
+      "zh": "在匯入 Angular Material 之前套用 mixin。"
+    },
+    {
+      "start": 247.98,
+      "end": 254.46,
+      "en": "So we are going to use here, assess import and we are going to import here the mix ins file.",
+      "zh": "使用 Sass 的 @import 匯入 mixins 檔案。"
+    },
+    {
+      "start": 254.58,
+      "end": 256.38,
+      "en": "So we are just importing the file.",
+      "zh": "這只是匯入檔案。"
+    },
+    {
+      "start": 256.38,
+      "end": 258.81,
+      "en": "We are not yet including the thesis.",
+      "zh": "還沒有真正引入 CSS。"
+    },
+    {
+      "start": 259.02,
+      "end": 267.52,
+      "en": "For that, we need to include the key word and here we are going to be, including the responsive dialogs mix in this way.",
+      "zh": "要使用 @include，指定 responsive-dialogs mixin。"
+    },
+    {
+      "start": 267.54,
+      "end": 278.13,
+      "en": "We managed to apply this style globally to our whole application in only one place to make sure that you don't get any completion ever while running this code.",
+      "zh": "如此只要在一個位置，就能把樣式全域套用到整個應用程式；為了避免編譯錯誤，"
+    },
+    {
+      "start": 278.31,
+      "end": 287.01,
+      "en": "You need to take this import and we're going to move it down here below the use keyword, so we are going to add it here instead.",
+      "zh": "將這個匯入移到 @use 關鍵字下方，改放在這裡。"
+    },
+    {
+      "start": 287.19,
+      "end": 291.09000000000003,
+      "en": "And with this, our thesis is going to get applied to our application.",
+      "zh": "這樣 CSS 就會套用到應用程式。"
+    },
+    {
+      "start": 291.24,
+      "end": 294.93,
+      "en": "Let's now have a look at what our they logos look in the larger screen.",
+      "zh": "現在切換到較大的視窗，看看對話框。"
+    },
+    {
+      "start": 295.26,
+      "end": 299.88,
+      "en": "So here we are, opening the dev tools and we have selected here a.",
+      "zh": "開啟開發人員工具，選取一款"
+    },
+    {
+      "start": 300.02,
+      "end": 311.15,
+      "en": "Phone now, let's go ahead and let's click on edit course, and as we can see, the dialog is stretched out and it's using the whole page as expected.",
+      "zh": "手機；按下 Edit Course，就會看到對話框如預期拉伸，占滿整個頁面。"
+    },
+    {
+      "start": 311.21,
+      "end": 317.51,
+      "en": "So this is going to give the user a much more natural user experience if the user wants to interact with the form.",
+      "zh": "這會帶來更自然的使用體驗，使用者操作表單時，"
+    },
+    {
+      "start": 317.72,
+      "end": 319.61,
+      "en": "There is a lot of space to do so.",
+      "zh": "有更多可用空間。"
+    },
+    {
+      "start": 319.61,
+      "end": 327.32,
+      "en": "We are using the full real estate of the screen and if you click on close, we go back to the previous screen as expected.",
+      "zh": "我們利用了整個螢幕，按下 Close 就會如預期回到原畫面。"
+    },
+    {
+      "start": 327.59,
+      "end": 332.93,
+      "en": "As you can see, this gives to the user a very user friendly and natural experience, and this means",
+      "zh": "這種體驗很自然，也很友善，表示"
+    },
+    {
+      "start": 332.93,
+      "end": 341.54,
+      "en": "that you don't have to adapt your user interface and write the completely different UI for a phone then from a desktop.",
+      "zh": "不需要為手機和桌面分別撰寫完全不同的介面。"
+    },
+    {
+      "start": 341.87,
+      "end": 345.77,
+      "en": "Dialogs are also available on mobile devices as well.",
+      "zh": "對話框在行動裝置上也能使用。"
+    },
+    {
+      "start": 346.01,
+      "end": 350.96,
+      "en": "And with this, we have completed our section on responsive design with angular material.",
+      "zh": "到這裡，就完成 Angular Material 響應式設計的介紹。"
+    },
+    {
+      "start": 351.23,
+      "end": 359.03,
+      "en": "Next up, we're going to cover one of the most complex components of angular material, the angular material three component.",
+      "zh": "接下來介紹 Angular Material 最複雜的元件之一：樹狀元件。"
+    },
+    {
+      "start": 359.18,
+      "end": 364.19,
+      "en": "We're going to be covering two types of trees, nested trees and flat trees.",
+      "zh": "會涵蓋巢狀樹與平面樹兩種類型。"
+    },
+    {
+      "start": 364.4,
+      "end": 367.16,
+      "en": "This is coming right up in our next section.",
+      "zh": "下一個部分就會開始。"
+    }
+  ]
+}

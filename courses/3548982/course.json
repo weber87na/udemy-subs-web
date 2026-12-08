@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:3548982:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "3548982",
+    "slug": "rxjs-and-observables",
+    "title": "RxJS 7 and Observables: Introduction",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 69,
+    "articles": 5,
+    "cues": 2694
+  },
+  "lectures": [
+    {
+      "lectureId": "22602050",
+      "title": "Course Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/22602050.json",
+      "sha256": "f4a99e48f03426c09d9b94cb45ab29b77727a48be1d46f9de0fead7d3e71e2df",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "26322124",
+      "title": "RxJS Overview",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/26322124.json",
+      "sha256": "1419a281b4d8f4ce91d12ee612e6c7f08c3ed65a2146cb9a9a58d696ef4b27d8",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "26322128",
+      "title": "Quick Start",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/26322128.json",
+      "sha256": "b72e0dab52c1c3906fcb17a201957af839ef861c9e4a5a49eb9789b6ba0aadd1",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "29022888",
+      "title": "Optional: Using your own IDE",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "26322134",
+      "title": "Course Plan",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/26322134.json",
+      "sha256": "185ea856df10ef9c0cb6b9716631915f4a2359515bab96eff2cc2f90944c779d",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "26322142",
+      "title": "Learning Tips",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/26322142.json",
+      "sha256": "437df579404103e6705f1af11ebfa424f473724e8ede1ca228902cc5457e918f",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "26322192",
+      "title": "Module Introduction",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322192.json",
+      "sha256": "e73825878d45caec3a2b2e403342caf06605cdd2105687b96f2349e538220eb5",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "26322218",
+      "title": "Array vs Stream",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322218.json",
+      "sha256": "d5b7926d31470b07c7a2216035be442354ca38c75e808054d110d001d909023e",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "26322226",
+      "title": "Observable, Subscription, Observer - Key Elements",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322226.json",
+      "sha256": "52d4dfa1065597c23703b6ad762d57f0398b120bf045de2b2c29b1e406d71c26",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "26322236",
+      "title": "Warm-up Observable - Observable, Observer, Subscription",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322236.json",
+      "sha256": "89f031719f4c39648c76658d53a7bcfaf1cee7c5d9d67e364e298e37979967f9",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "26322240",
+      "title": "Warm-up Observable - Multiple Subscriptions",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322240.json",
+      "sha256": "2c511ebb074dc472a125f1ad8f9b92ce69419d7797aebe49473558c6418d4838",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "26322270",
+      "title": "Marbles Introduction",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322270.json",
+      "sha256": "82999d4f171626f2349d7c09d52b6c0bc857826a1b7423d1f80a7a2225432ce1",
+      "cueCount": 3
+    },
+    {
+      "lectureId": "26322276",
+      "title": "Marbles - Next, Error, Complete",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322276.json",
+      "sha256": "ba5d9c27701475f4d9472fd9b3e326dee4636c0d711134da2154a6b1e936445e",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "26322284",
+      "title": "Marbles - Notification Types Summary",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322284.json",
+      "sha256": "935a0ec7615133260c26e63cb5d115555f45862005b86323d112cff70c4debeb",
+      "cueCount": 6
+    },
+    {
+      "lectureId": "26322290",
+      "title": "Marbles - Incorrect Scenarios",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322290.json",
+      "sha256": "d8a4ee5ef6b64e7256c384c5c5e1bde5a10af2dde1e09874fc8495298ab170e8",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "26322294",
+      "title": "Marbles - Appearance",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322294.json",
+      "sha256": "14dc8eb0722c48e494be918a2f71ba3f5ebcac4fc860fc2d174d3e6636668504",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "26322302",
+      "title": "Marbles - Game",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322302.json",
+      "sha256": "133ed0ac63822ea2b1a94a60eea369d31adf66d1d5153a7049cd5f77bf5cb4e1",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "26322308",
+      "title": "Marbles - Docs",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322308.json",
+      "sha256": "9421cc3ec793de00d6ed0296a7889b88642ba64543cef750adcdcadf5365b636",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "26322312",
+      "title": "Module Summary",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/26322312.json",
+      "sha256": "617fa811a278f1b87eeee750d39727bac3775b9a2ae95b6f34add6213d42a48d",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "26322334",
+      "title": "Module Introduction",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322334.json",
+      "sha256": "9423b2c117ebc277dd060b2924f0878196a28b887912704b25c033dd43ddf61d",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "26322344",
+      "title": "Subscription Lifecycle",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322344.json",
+      "sha256": "553fc8887988f6a6369ec834a613a2a85d3c62a20df7686d1d609dc442368191",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "26322356",
+      "title": "Execution Timing - Empty Observable",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322356.json",
+      "sha256": "aa62c4794ddfc4e20727b1ab70ba7497d2c3d9b5ed415d984f5b56108847f9d1",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "26322366",
+      "title": "Synchronous Emission - Next Notification",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322366.json",
+      "sha256": "4246e12f920b78b90267fb6a198ea134006ba4ac32d626fa0342a0cdd9dfec7a",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "26322372",
+      "title": "Asynchronous Emission - More Next Notifications",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322372.json",
+      "sha256": "f4351ad15431602c7d37b563a9decbe4c7445d88691f5cfbdd9396d5d5da4775",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "26322386",
+      "title": "Teardown - Complete Notification",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322386.json",
+      "sha256": "b62e7b655414eae04d9d6f602fcb28b96af624b1e6f8ebdb0534e956661cae01",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "26322400",
+      "title": "Error Notification",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322400.json",
+      "sha256": "e696641a9058bab3eb745db11990a0cce27850b887e1f18ed78b035b315635ef",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "26322408",
+      "title": "Full Observer",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322408.json",
+      "sha256": "35bfecfbe290add0fbb798added0f039b59470e70e23cea28c2b56ff118cb17c",
+      "cueCount": 2
+    },
+    {
+      "lectureId": "26322420",
+      "title": "Order",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322420.json",
+      "sha256": "52604dbd80675eba827109daaf13877658bafd0121145e667be9f26b6f3d3505",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "26322430",
+      "title": "Cancellation - Unsubscribe",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322430.json",
+      "sha256": "c0c62340a43a6465c7000e3152962f3cdeee08b0c041f49eda7dd28e081104d4",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "26322442",
+      "title": "Module Summary",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/26322442.json",
+      "sha256": "7f456e2b0064ea491c1967269f5550f29e4482d00490241bc31bfe608874fce5",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "26322456",
+      "title": "Module Introduction",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/26322456.json",
+      "sha256": "e1a95b9cc27d74faabdd87ee5290ce72a584346cfc39e4f818303a663c956828",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "40533347",
+      "title": "Important note about the API and ajax() creation function",
+      "section": 4,
+      "status": "article"
+    },
+    {
+      "lectureId": "26322458",
+      "title": "Cold Observable",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/26322458.json",
+      "sha256": "af5df7f74f3498f49611d15ce0b8fd13790347a94ba5901ab4bfdcd35108f7e4",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "26322462",
+      "title": "Hot Observable",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/26322462.json",
+      "sha256": "084d7274ec236e7b9ca77a47231ec375392561fff2289ba99c08bdb550b7cd0c",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "26322466",
+      "title": "Hot vs Cold - Comparison",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/26322466.json",
+      "sha256": "d55ead3c5016c20ce615e97100d4d6e8bd3b70c28866602fe29a551265fa4d48",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "26322470",
+      "title": "Module Summary",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/26322470.json",
+      "sha256": "55c9088ae29b7961acc2ea4d7c1e0e0265baa4bd813793d067cd7ca325cf91ee",
+      "cueCount": 4
+    },
+    {
+      "lectureId": "26322480",
+      "title": "Module Introduction",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322480.json",
+      "sha256": "983ae064231f29a7cef6e901f7f4111122e0b27e935e9178190b18a04003c095",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "26322486",
+      "title": "of - How Creation Functions work",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322486.json",
+      "sha256": "845e81ae354648b082ed141173589c44bc7f9d70938258c2c9a2075a384ae3bd",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "26322490",
+      "title": "from",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322490.json",
+      "sha256": "4cb58848db3475fb4683083ec6170535feb1f3f66382cf9a100e89ba90ccb3b8",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "26322496",
+      "title": "fromEvent",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322496.json",
+      "sha256": "b8bcfe0918c7e8715d7f8c41c3a7d94b445412a3a11651347892411fa2e1b836",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "26322508",
+      "title": "timer",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322508.json",
+      "sha256": "ea02ff9749aaa08172f37de1c3cb2bd14bc9c1fe9ddf168416a67a99e0d47389",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "26322512",
+      "title": "interval",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322512.json",
+      "sha256": "c4d408715e14f81ef366411c6ead18de8ec206e23737a55d39b631be2decd37d",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "26322514",
+      "title": "forkJoin - Handle multiple HTTP calls",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322514.json",
+      "sha256": "c2a87f09002ff1ac0b76c0935ea4724e9fd12df96d63150f0ab5d706bef54ecf",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "26322520",
+      "title": "forkJoin - Error Scenario",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322520.json",
+      "sha256": "7f863b7a508172e57ee0541beb9ebd30bb9f43e29933258c329489b6868e933c",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "26322524",
+      "title": "combineLatest - Reacting to multiple input changes",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322524.json",
+      "sha256": "d47491ea60a30d1ae9fc25cc30232bd632738acb4954849a5c1d912f9c792e3c",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "26322526",
+      "title": "Module Summary",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/26322526.json",
+      "sha256": "5dc854bf7ac19bf45e6165b547cb6e7f7c4fab2387695fe9d7a8486af0b59947",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "26322536",
+      "title": "Module Introduction",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26322536.json",
+      "sha256": "a5acd29b0c79aa1642b042913bc38f0a799ddc581d08d3d1f3430b6610aad99b",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "26322540",
+      "title": "Operator Stacking",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26322540.json",
+      "sha256": "6b4e1d738979a042c9231b0c2c5be4ddf27271cedd6708f19a045f1eb87421ee",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "37750652",
+      "title": "Importing Operators",
+      "section": 6,
+      "status": "article"
+    },
+    {
+      "lectureId": "26322544",
+      "title": "filter",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26322544.json",
+      "sha256": "391ba7b9cb04b2f8be6b0abcbf4809ee70108d3e37995b9dcab2ef8ff7f271b9",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "26322548",
+      "title": "map",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26322548.json",
+      "sha256": "ba63bf6fe7787e3b286a79f1d8da4a35c3eed616b1f6baedf9a8ef73fc392300",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "26322550",
+      "title": "tap",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26322550.json",
+      "sha256": "5ee9757bfb46cbda304f6f0ea2883ef105e711fbd143b5d3ef588910be9be09e",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "28652844",
+      "title": "Learn More: tap",
+      "section": 6,
+      "status": "article"
+    },
+    {
+      "lectureId": "26322566",
+      "title": "debounceTime",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26322566.json",
+      "sha256": "c3a3028ba3c1994f9929cda5061c6265ff7a57ec6b5990e00828d3929777f9c8",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "26323358",
+      "title": "catchError",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323358.json",
+      "sha256": "7697c2afa112be3744ae60206ec031d7f6e4cdd5234dc85f5709928453a8510b",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "26323364",
+      "title": "Flattening Operators",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323364.json",
+      "sha256": "dab11aef7056d0f44255e801ebbd75ff0d9da3f82b6f5f42f59a47189b5443c8",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "26323368",
+      "title": "Flattening Operators - Static Example",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323368.json",
+      "sha256": "4dc1961f0ff2c1686effe657d6bdf15ef6d4da6f7e943fd392df4a94084d0362",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "26323370",
+      "title": "Flattening Operators - Dynamic HTTP Request",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323370.json",
+      "sha256": "e77f6beb73c3b4f1e4393a97e833a79f09e1f47aa454f1f826ead55fa0e20bd2",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "26323372",
+      "title": "Flattening Operators - Error Handling - First Solution",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323372.json",
+      "sha256": "151dc375e679eeae194c84688ec94d56b6ef1ae3a2affc8470d480fca4e1937b",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "26323374",
+      "title": "Flattening Operators - Error Handling - Second Solution",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323374.json",
+      "sha256": "0e1f429968a03c6b40e8aa6b7325da3a2ee16ed3f3950e8838cc7c745698c9ae",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "26323376",
+      "title": "Flattening Operators - Concurrency - concatMap",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323376.json",
+      "sha256": "278bb89f04b95adde20220a32be6830cb0e86249ba74eb86d1f441a3818442bb",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "26323378",
+      "title": "Flattening Operators - switchMap",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323378.json",
+      "sha256": "3674065ac6f1fbe6113c453ae617ba8243c5147fb1d6728b2f431da62499a654",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "26323380",
+      "title": "Flattening Operators - mergeMap",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323380.json",
+      "sha256": "1b767a28d09ea760d8e56046c4b381f695f89844c38f3a2baf7f39b457b15f82",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "26323384",
+      "title": "Flattening Operators - Side by Side Comparison",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323384.json",
+      "sha256": "90b70cbfbabe700a3fe92b8802a8511add03fc30ec9c97a7236a20f6043d0267",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "26323386",
+      "title": "Module Summary",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/26323386.json",
+      "sha256": "13b83c7899db3f302d4f9faf944a5c5b48986b42f723e495b61040f873081823",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "26323394",
+      "title": "Module Introduction",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/26323394.json",
+      "sha256": "8268a10813eccb518dea1b9078cd62e0e00b48c6888d2a07c961399efa9bc1f5",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "26323396",
+      "title": "Multicasting",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/26323396.json",
+      "sha256": "bbb39444b5009002c1eef693985000a3f90bb084b73782e9016eea65b0e2e9be",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "26323400",
+      "title": "Subject vs Observable vs Observer",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/26323400.json",
+      "sha256": "68e90ebdfda46ab52111a271a2b9be717616519ff020dc2b4c409ebadefac96d",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "26323402",
+      "title": "Subject in Action",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/26323402.json",
+      "sha256": "4de4d9eba5e055f8c25ad9f893ab7737ac78e36bb02f9498adb1f74e5a34f5e5",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "26323406",
+      "title": "BehaviorSubject - Concept",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/26323406.json",
+      "sha256": "7c6966468ca94ce44d495b02cfb49c41fe0230edcba2b4c9ba287fe32ca3cb03",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "26323410",
+      "title": "BehaviorSubject in Action",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/26323410.json",
+      "sha256": "d0d72c22bad67287a2c66b2e35736814ac96bdc7a74538481adac1310cb1cb7e",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "26323412",
+      "title": "Module Summary",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/26323412.json",
+      "sha256": "f35a229927113cef6632f30ea1c4ea89613e88b9b23a7a26fb514712b8d1ddb0",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "26323416",
+      "title": "Course Summary",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/26323416.json",
+      "sha256": "e7febf91ba94f551d59618134ee3af3ae42638ddf87d67f7ceb673b9c56cacf3",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "28759562",
+      "title": "Congratulations & Further Steps",
+      "section": 8,
+      "status": "article"
+    }
+  ]
+}

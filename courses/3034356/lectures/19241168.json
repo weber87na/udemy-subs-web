@@ -1,0 +1,379 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19241168",
+  "title": "gear",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3243ca9f24416596bf28c17b3299cfc05ba4cec996994f2739fb375ceb962c07",
+  "cues": [
+    {
+      "start": 0.49,
+      "end": 1.48,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.48,
+      "end": 3.56,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.65,
+      "end": 8.67,
+      "en": "In this lesson we're going to create this nice gear drawing using HDMI out and CSX.",
+      "zh": "這一堂使用 HTML 和 CSS 製作漂亮的齒輪圖案。"
+    },
+    {
+      "start": 8.71,
+      "end": 11.65,
+      "en": "So let's dive right in and see how we can do that.",
+      "zh": "直接開始，看看如何做。"
+    },
+    {
+      "start": 11.65,
+      "end": 21.58,
+      "en": "I will start right here in my HDMI out by adding a div and give it a class of gear then inside that",
+      "zh": "先在 HTML 加入 div，類別設為 gear，再在裡面"
+    },
+    {
+      "start": 21.7,
+      "end": 25.12,
+      "en": "I will add three divs and give them a class of bar.",
+      "zh": "加入三個 div，類別都設為 bar。"
+    },
+    {
+      "start": 25.21,
+      "end": 27.34,
+      "en": "These bars will become the teeth of the year",
+      "zh": "這三個長條會形成齒輪的齒。"
+    },
+    {
+      "start": 32.36,
+      "end": 37.86,
+      "en": "then I will add another div and give it a class of gear.",
+      "zh": "再加入另一個 div，類別設為 gear-inner，"
+    },
+    {
+      "start": 37.9,
+      "end": 38.23,
+      "en": "Enter",
+      "zh": "用來製作齒輪內圈。"
+    },
+    {
+      "start": 41.74,
+      "end": 44.85,
+      "en": "then I will go to my CSX to style those Divs.",
+      "zh": "接著到 CSS 設定這些 div。"
+    },
+    {
+      "start": 44.86,
+      "end": 50.44,
+      "en": "I will start by targeting the div with the class of gear and inside it.",
+      "zh": "先選取 gear，在裡面"
+    },
+    {
+      "start": 50.45,
+      "end": 58,
+      "en": "I will add width one hundred and ten pixels.",
+      "zh": "加入 width: 110px。"
+    },
+    {
+      "start": 58.18,
+      "end": 69.16,
+      "en": "One hundred and ten pixels as well then background color this green color and finally border radius",
+      "zh": "height 也是 110px，背景使用這個綠色，最後 border-radius:"
+    },
+    {
+      "start": 70.92,
+      "end": 74.22,
+      "en": "50 percent.",
+      "zh": "50%。"
+    },
+    {
+      "start": 74.24,
+      "end": 80.55,
+      "en": "So now you can see we just have a green circle sitting on the page since we set the border radius to 50 percent.",
+      "zh": "現在頁面上只有一個綠色圓形，因為 border-radius 設為 50%。"
+    },
+    {
+      "start": 80.72,
+      "end": 85.16,
+      "en": "Then I will go back to my C Ss and target the div with the class of gear.",
+      "zh": "再回到 CSS，選取 gear-inner，"
+    },
+    {
+      "start": 85.22,
+      "end": 91.98,
+      "en": "Inner and I will add width 55 pixels",
+      "zh": "也就是內圈，加入 width: 55px，"
+    },
+    {
+      "start": 94.99000000000001,
+      "end": 98.59,
+      "en": "55 pixels as well background color",
+      "zh": "height 也是 55px，再設定背景，"
+    },
+    {
+      "start": 102.19,
+      "end": 107.1,
+      "en": "border radius 50 percent.",
+      "zh": "border-radius: 50%。"
+    },
+    {
+      "start": 107.14,
+      "end": 114.8,
+      "en": "So now you can see there's a white circle sitting on the top left corner of the green circle because we didn't specify any position for it.",
+      "zh": "現在綠色圓形左上角有個白色圓形，因為還沒有指定位置。"
+    },
+    {
+      "start": 114.88,
+      "end": 116.71000000000001,
+      "en": "So it's sitting in the top left corner.",
+      "zh": "所以它會在左上角。"
+    },
+    {
+      "start": 117.1,
+      "end": 120.49,
+      "en": "So let's go back and center it inside the green circle.",
+      "zh": "回去將它置中於綠色圓形。"
+    },
+    {
+      "start": 120.7,
+      "end": 126.6,
+      "en": "I will go inside the gear enter div and I will add position absolute",
+      "zh": "在 gear-inner 裡加入 position: absolute，"
+    },
+    {
+      "start": 129.47,
+      "end": 136.52,
+      "en": "50 percent and left 50 percent.",
+      "zh": "top: 50%、left: 50%。"
+    },
+    {
+      "start": 136.54,
+      "end": 147.34,
+      "en": "Now you can see that the white circle has been shifted toward the bottom and to the left by 50 percent so that its width and height start at 50 percent in order to center it properly.",
+      "zh": "現在圓形的起點移到 50% 的位置；字幕這裡口述為向下、向左移動。要正確置中，"
+    },
+    {
+      "start": 147.34,
+      "end": 153.4,
+      "en": "We need to shift it back towards the top and to the left by half of its width so I will go back to its",
+      "zh": "還要向上和向左移回自身尺寸的一半；回到"
+    },
+    {
+      "start": 153.4,
+      "end": 164.31,
+      "en": "selector and I will add transform translate minus 50 percent to sifted back to the left on the x axis",
+      "zh": "選擇器，加入 transform: translate(-50%, -50%)，第一個值讓它沿 x 軸向左移回，"
+    },
+    {
+      "start": 164.7,
+      "end": 171.65,
+      "en": "and minus 50 percent to shifted back toward the top by 50 percent and now you can see the white circle",
+      "zh": "第二個 -50% 讓它向上移回一半高度；現在白色圓形"
+    },
+    {
+      "start": 171.65,
+      "end": 178.39,
+      "en": "is perfectly centered inside the green one and it gives us this ring shape because the background of the page is white as well.",
+      "zh": "完全置中於綠色圓形，因為頁面背景也是白色，所以形成圓環。"
+    },
+    {
+      "start": 179.4,
+      "end": 184.27,
+      "en": "OK now it's time to work on the three bars that will become the teeth of the year.",
+      "zh": "接著處理三個長條，讓它們形成齒輪的齒。"
+    },
+    {
+      "start": 184.41,
+      "end": 194.25,
+      "en": "I will target them by selecting the divs that have the class of bar and I will add width one hundred",
+      "zh": "選取 bar 這些 div，加入 width: 170"
+    },
+    {
+      "start": 194.25,
+      "end": 195.42,
+      "en": "and seventy pixels",
+      "zh": "px，"
+    },
+    {
+      "start": 199.57,
+      "end": 213.95,
+      "en": "40 pixels background color our green color and border radius just seven pixels.",
+      "zh": "height: 40px，背景使用綠色，border-radius 只需 7px。"
+    },
+    {
+      "start": 213.97,
+      "end": 219.17000000000002,
+      "en": "So now you can see that we have the Three Bar sitting on top of each other and they look a little weird.",
+      "zh": "現在這三個長條疊在一起，外觀看起來有點奇怪。"
+    },
+    {
+      "start": 219.22,
+      "end": 224.96,
+      "en": "You see they are starting from the top left corner of the green circle and they have a bigger width.",
+      "zh": "它們從綠色圓形左上角開始，而且寬度比較大，"
+    },
+    {
+      "start": 225.01,
+      "end": 226.85,
+      "en": "So they are going beyond its border.",
+      "zh": "所以超出了圓形邊界。"
+    },
+    {
+      "start": 226.9,
+      "end": 232.52,
+      "en": "So what we will do is we will center all of them using the same method we did with the white circle.",
+      "zh": "接著使用白色圓形相同的方式，將它們全部置中。"
+    },
+    {
+      "start": 232.6,
+      "end": 238.39,
+      "en": "Then we will rotate two of them one by 60 degrees and another by minus 60 degrees.",
+      "zh": "再旋轉其中兩個，一個 60 度，另一個 -60 度。"
+    },
+    {
+      "start": 238.39,
+      "end": 241.57,
+      "en": "So we will have the teeth of the gear looking the way we want.",
+      "zh": "這樣就會得到想要的齒輪齒。"
+    },
+    {
+      "start": 241.57,
+      "end": 244.11,
+      "en": "So let's first center all three of them.",
+      "zh": "先將三個長條全部置中。"
+    },
+    {
+      "start": 244.15,
+      "end": 248.32,
+      "en": "I'll go back here and add top 50 percent",
+      "zh": "回去加入 top: 50%，"
+    },
+    {
+      "start": 252.45,
+      "end": 265.18,
+      "en": "50 percent and transform translate minus 50 percent and minus 50 percent.",
+      "zh": "left: 50%，以及 transform: translate(-50%, -50%)。"
+    },
+    {
+      "start": 265.21,
+      "end": 276.26,
+      "en": "So now you can see the three bars are sitting on top of each other so they appear as one bar and they are actually underneath the white circle because the white circle comes after them in our each team",
+      "zh": "現在三個長條疊在一起，看起來像一個，而且位於白色圓形下面，因為 HTML 裡白色圓形出現在它們"
+    },
+    {
+      "start": 276.27,
+      "end": 276.68,
+      "en": "out.",
+      "zh": "之後。"
+    },
+    {
+      "start": 276.79,
+      "end": 280.32,
+      "en": "So the white circle gets layered on top of the bars.",
+      "zh": "所以白色圓形會蓋在長條上面。"
+    },
+    {
+      "start": 280.36,
+      "end": 281.05,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 281.08,
+      "end": 284.1,
+      "en": "Now we just need to rotate two of our three bars.",
+      "zh": "接著只要旋轉三個長條中的兩個。"
+    },
+    {
+      "start": 284.11,
+      "end": 298.15999999999997,
+      "en": "I will go back to my C Ss target the second bar by adding bar and child to then inside that I will add",
+      "zh": "回到 CSS，使用 .bar:nth-child(2) 選取第二個長條，再加入"
+    },
+    {
+      "start": 298.22,
+      "end": 308.58,
+      "en": "transform translate minus 50 percent and minus 50 percent so that the bar will still be centered if",
+      "zh": "transform: translate(-50%, -50%)，保持置中；如果"
+    },
+    {
+      "start": 308.58,
+      "end": 312.21,
+      "en": "we don't add this code the bar will go back to the top left corner again.",
+      "zh": "沒有這段，它就會回到左上角。"
+    },
+    {
+      "start": 312.78,
+      "end": 318.45,
+      "en": "Every time we add a transform property to our elements we need to check the transform properties we",
+      "zh": "每次替元素加入 transform，都要檢查之前"
+    },
+    {
+      "start": 318.45,
+      "end": 329.82,
+      "en": "added to them earlier and add them in the new declaration of the transform property because if we don't everything we added before will be reset once we add a new transform.",
+      "zh": "是否已有 transform，並將原本內容一起寫進新宣告，否則新 transform 會重設之前的設定。"
+    },
+    {
+      "start": 329.82,
+      "end": 332.71,
+      "en": "That's just how the transform property works.",
+      "zh": "transform 屬性就是這樣運作。"
+    },
+    {
+      "start": 332.75,
+      "end": 333.25,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 333.33,
+      "end": 343.96,
+      "en": "Now after that I will add rotate 60 degrees and here you can see the second bar is now rotated by 60",
+      "zh": "接著加上 rotate(60deg)，就會看到第二個長條旋轉了 60"
+    },
+    {
+      "start": 343.96,
+      "end": 344.56,
+      "en": "degrees.",
+      "zh": "度。"
+    },
+    {
+      "start": 344.71,
+      "end": 347,
+      "en": "And now we can see two bars.",
+      "zh": "現在能看到兩個長條。"
+    },
+    {
+      "start": 347.08,
+      "end": 348.93,
+      "en": "Let's go back and rotate the third one.",
+      "zh": "回去旋轉第三個。"
+    },
+    {
+      "start": 349.33,
+      "end": 360.06,
+      "en": "I will copy this paste it again and change two to three to target the third bar then 60 degrees to minus",
+      "zh": "複製後貼上，把 2 改成 3，選取第三個長條，再把 60 度改為 -"
+    },
+    {
+      "start": 360.12,
+      "end": 363.49,
+      "en": "60 degrees and here we go.",
+      "zh": "60 度，就是這樣。"
+    },
+    {
+      "start": 363.52,
+      "end": 370.27,
+      "en": "We now have the three bars and our sixth gear teeth our gear is finished and it looks exactly the way we want.",
+      "zh": "現在有三個長條、六個齒，齒輪完成了，外觀正是我們想要的。"
+    }
+  ]
+}

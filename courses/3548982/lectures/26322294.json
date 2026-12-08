@@ -1,0 +1,67 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322294",
+  "title": "Marbles - Appearance",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b1dc5741f00fe5fb133b77a965d6268440e83e5dc855474700030dc23a6bf82f",
+  "cues": [
+    {
+      "start": 1.46,
+      "end": 9.57,
+      "en": "Before we move forward - just one more thing to note. The marble diagrams are often an approximate representation of the actual situation.",
+      "zh": "繼續之前，再注意一件事：彈珠圖通常只是實際情況的大略表示。"
+    },
+    {
+      "start": 10.13,
+      "end": 18.32,
+      "en": "So in this case, the emitted values are most often not A or B, but some JavaScript objects, and the letters are used to make it more readable.",
+      "zh": "因此，發出的值往往不是 A 或 B，而是 JavaScript 物件，用字母是為了容易閱讀。"
+    },
+    {
+      "start": 19.37,
+      "end": 28.26,
+      "en": "Sometimes numbers are used when the behavior of an operator is presented and using actual numbers better shows the logic of the operator.",
+      "zh": "有時介紹運算子的行為會用數字，因為實際數字更容易顯示邏輯。"
+    },
+    {
+      "start": 28.73,
+      "end": 32.39,
+      "en": "In fact, we'll also use this approach a few times in this course.",
+      "zh": "這門課也會幾次使用這種做法。"
+    },
+    {
+      "start": 33.68,
+      "end": 42.89,
+      "en": "Different colors might be used to differentiate the emitted values, and sometimes different colors are just used for nicer look and better readability.",
+      "zh": "不同顏色可能用來區分值，有時只是為了美觀與可讀性。"
+    },
+    {
+      "start": 44.03,
+      "end": 52.94,
+      "en": "And lastly, the marbles can also be presented in an ASCII form. This is often used to provide an expected behavior when writing unit tests.",
+      "zh": "最後，彈珠也能以 ASCII 形式表示，撰寫單元測試時，常用來描述預期行為。"
+    },
+    {
+      "start": 53.75,
+      "end": 59.88,
+      "en": "As you can see, the marble diagrams can have different forms, so don't expect them to look exactly the same.",
+      "zh": "可見，彈珠圖有不同形式，不必期待長得完全一樣。"
+    },
+    {
+      "start": 60.47,
+      "end": 67.01,
+      "en": "They're very often adapted to the needs of a particular scenario, especially in the more complicated cases.",
+      "zh": "它們經常會配合特定情境調整，尤其是較複雜的情況。"
+    },
+    {
+      "start": 67.98,
+      "end": 73.41,
+      "en": "OK, we now know how the marble diagrams look like. Let's now play a game!",
+      "zh": "現在知道彈珠圖的樣貌了，來玩個遊戲！"
+    }
+  ]
+}

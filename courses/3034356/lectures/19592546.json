@@ -1,0 +1,691 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19592546",
+  "title": "donut drawing",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b00086d50aa5d3037f1d92cc64000f495d5a97e7d9d91d38edeed0fb06147d35",
+  "cues": [
+    {
+      "start": 0.45,
+      "end": 1.89,
+      "en": "Donut.",
+      "zh": "甜甜圈。"
+    },
+    {
+      "start": 1.89,
+      "end": 2.76,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 2.76,
+      "end": 4.2,
+      "en": "Welcome to this new lesson.",
+      "zh": "歡迎來到新的一堂。"
+    },
+    {
+      "start": 4.2,
+      "end": 9.88,
+      "en": "In the course in this lesson we are going to learn how to create this nice donut drawing.",
+      "zh": "這一堂學習製作漂亮的甜甜圈圖案。"
+    },
+    {
+      "start": 10.05,
+      "end": 12.5,
+      "en": "You can see it looks very nice and cute.",
+      "zh": "它看起來很漂亮可愛。"
+    },
+    {
+      "start": 12.54,
+      "end": 24.18,
+      "en": "It consists of a big pink circle which is the doughnut body and a smaller circle at the center with the background color is similar to the background color of the body and a simple smiley face at the",
+      "zh": "由代表本體的粉紅大圓，以及中央和頁面背景同色的小圓組成；甜甜圈上方還有簡單的"
+    },
+    {
+      "start": 24.18,
+      "end": 25.4,
+      "en": "top of the doughnut.",
+      "zh": "笑臉。"
+    },
+    {
+      "start": 25.41,
+      "end": 30.67,
+      "en": "And finally a simple highlight here to make the drawing look a little bit better.",
+      "zh": "最後這裡有一點反光，讓圖案更好看。"
+    },
+    {
+      "start": 30.69,
+      "end": 37.24,
+      "en": "You might also have noticed that the pink background consists of two tones of the pink color a dark tone and a lighter one.",
+      "zh": "你可能也注意到，粉紅背景包含深淺兩種粉紅色。"
+    },
+    {
+      "start": 37.32,
+      "end": 40.75,
+      "en": "And this gives it a 3D effect and makes it look better.",
+      "zh": "這能帶出立體感，讓外觀更好。"
+    },
+    {
+      "start": 40.8,
+      "end": 42.61,
+      "en": "We will see how to create all of that.",
+      "zh": "接著會介紹如何製作全部內容。"
+    },
+    {
+      "start": 42.81,
+      "end": 44.54,
+      "en": "So let's get started.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 44.58,
+      "end": 54.25,
+      "en": "I will start here in my ECMO by adding a div and giving it a class of donut then inside it.",
+      "zh": "先在 HTML 加入 div，類別設為 donut，裡面"
+    },
+    {
+      "start": 54.25,
+      "end": 58.15,
+      "en": "We will add three classes one for the donut body itself.",
+      "zh": "加入三個部分，其中一個是甜甜圈本體。"
+    },
+    {
+      "start": 58.15,
+      "end": 61.75,
+      "en": "The second for the smiley face and the third for the highlight.",
+      "zh": "第二個是笑臉，第三個是反光。"
+    },
+    {
+      "start": 61.9,
+      "end": 64.66,
+      "en": "So I will add this.",
+      "zh": "先加入 div，"
+    },
+    {
+      "start": 64.83,
+      "end": 66.72,
+      "en": "Give it a class of donut body",
+      "zh": "類別設為 donut-body。"
+    },
+    {
+      "start": 70.92,
+      "end": 76.52,
+      "en": "and below that I will add another div with a class of face.",
+      "zh": "下面再加入另一個 div，類別設為 face。"
+    },
+    {
+      "start": 76.56,
+      "end": 86.18,
+      "en": "So this will be the smiley face then the final div with the class of highlight.",
+      "zh": "它是笑臉；最後的 div 類別設為 highlight。"
+    },
+    {
+      "start": 86.18,
+      "end": 89.86,
+      "en": "Now let's go to our CSF to start creating our drawing.",
+      "zh": "接著到 CSS 開始畫圖。"
+    },
+    {
+      "start": 89.9,
+      "end": 99.15,
+      "en": "I will target the container div that has the class of donut and I will set its position property to relative.",
+      "zh": "選取 donut 容器，position 設為 relative。"
+    },
+    {
+      "start": 99.15,
+      "end": 107.41,
+      "en": "Then I will set its width to two hundred pixels and its height to 200 pixels as well.",
+      "zh": "width 設為 200px，height 也設為 200px。"
+    },
+    {
+      "start": 107.41,
+      "end": 111.25,
+      "en": "Then below that I will target the div with the class of donut body",
+      "zh": "下面選取 donut-body，"
+    },
+    {
+      "start": 114.41,
+      "end": 128.85,
+      "en": "and I will bad position absolute width 100 percent and height one hundred as well then background color",
+      "zh": "加入 position: absolute，width 和 height 都是 100%，background-color 使用"
+    },
+    {
+      "start": 130.53,
+      "end": 140.75,
+      "en": "this dark pink color and border two pixels solid and this dark gray color",
+      "zh": "這個深粉紅色，border 設為 2px solid，使用深灰色。"
+    },
+    {
+      "start": 144.71,
+      "end": 155.93,
+      "en": "so here you can see we just have a pink square with the border around it before making it a circle let's add the lighter background that makes it look more realistic we will use that before pseudo element",
+      "zh": "現在有個周圍帶邊框的粉紅正方形；變成圓形之前，先加入較淺背景，增加真實感，使用 ::before"
+    },
+    {
+      "start": 155.93,
+      "end": 163.14,
+      "en": "to add this light pink background I will say donut body colon before",
+      "zh": "製作淺粉紅背景；加入 .donut-body::before，"
+    },
+    {
+      "start": 166.42000000000002,
+      "end": 173.89,
+      "en": "and I will add content empty strings position absolute",
+      "zh": "content 設成空字串，position: absolute。"
+    },
+    {
+      "start": 176.88,
+      "end": 185.92,
+      "en": "ninety three percent of the dark pink background width and height ninety three percent as well then",
+      "zh": "寬度是深粉紅背景的 93%，高度也是 93%，再將"
+    },
+    {
+      "start": 185.92,
+      "end": 194.65,
+      "en": "background color the light pink color so here you can see the light pink background now sits on the",
+      "zh": "background-color 設為淺粉紅；現在淺粉紅背景位於深色背景的"
+    },
+    {
+      "start": 194.65,
+      "end": 202.5,
+      "en": "top left corner of the dark one and it has ninety three percent of its width and height so let's position it the way we want.",
+      "zh": "左上角，寬高都是它的 93%，接著正確定位。"
+    },
+    {
+      "start": 202.63,
+      "end": 211.11,
+      "en": "I will go back and add top three pixels and right three pixels",
+      "zh": "回去加入 top: 3px、right: 3px。"
+    },
+    {
+      "start": 214.47,
+      "end": 218.25,
+      "en": "then finally in order to make it a circle I will add border radius",
+      "zh": "最後為了做成圓形，加入 border-radius，"
+    },
+    {
+      "start": 221.11,
+      "end": 221.92000000000002,
+      "en": "50 percent",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 224.82999999999998,
+      "end": 230.52,
+      "en": "and now the light background is positioned a little towards the right and it's been rounded like a circle.",
+      "zh": "現在淺色背景略偏右，而且變成圓形。"
+    },
+    {
+      "start": 230.59,
+      "end": 234.74,
+      "en": "So let's also quickly go back to the outer square and make it a circle.",
+      "zh": "接著也快速將外層正方形變成圓形。"
+    },
+    {
+      "start": 234.76,
+      "end": 239.82999999999998,
+      "en": "I will go right here and add border radius 50 percent",
+      "zh": "加入 border-radius: 50%。"
+    },
+    {
+      "start": 243.23,
+      "end": 244.12,
+      "en": "nice.",
+      "zh": "很好。"
+    },
+    {
+      "start": 244.16,
+      "end": 248.96,
+      "en": "Let's now create the inner circle that has the same color as the body background.",
+      "zh": "接著做中央的小圓，使用與 body 背景相同的顏色。"
+    },
+    {
+      "start": 248.96,
+      "end": 252.41,
+      "en": "We will use the after pseudo element to create it.",
+      "zh": "使用 ::after 偽元素。"
+    },
+    {
+      "start": 252.41,
+      "end": 255.35,
+      "en": "So I will go right here and say donut body",
+      "zh": "到 donut-body 的 ::after，"
+    },
+    {
+      "start": 262.73,
+      "end": 270.57,
+      "en": "and I will add content empty strings position absolute",
+      "zh": "加入 content: 空字串、position: absolute，"
+    },
+    {
+      "start": 274.01,
+      "end": 274.85,
+      "en": "30 percent",
+      "zh": "寬度 30%，"
+    },
+    {
+      "start": 279.13,
+      "end": 280.9,
+      "en": "30 percent as well.",
+      "zh": "高度也設為 30%。"
+    },
+    {
+      "start": 281.83,
+      "end": 287.53,
+      "en": "Background color the same yellow color as the body background.",
+      "zh": "背景使用和 body 相同的黃色。"
+    },
+    {
+      "start": 287.53,
+      "end": 294.48,
+      "en": "Border to pixels solid dark gray",
+      "zh": "border 設為 2px solid 深灰色。"
+    },
+    {
+      "start": 299,
+      "end": 306.91,
+      "en": "and finally border radius 50 percent.",
+      "zh": "最後 border-radius: 50%。"
+    },
+    {
+      "start": 306.93,
+      "end": 312.96,
+      "en": "So now you can see we have this yellow circles sitting in the top left corner of the donut body.",
+      "zh": "現在黃色圓形位於甜甜圈本體左上角。"
+    },
+    {
+      "start": 312.96,
+      "end": 315.27,
+      "en": "Let's go back and center it really quick.",
+      "zh": "快速回去將它置中。"
+    },
+    {
+      "start": 315.27,
+      "end": 318.74,
+      "en": "I will add left 50 percent",
+      "zh": "加入 left: 50%，"
+    },
+    {
+      "start": 321.9,
+      "end": 337.18,
+      "en": "50 percent as well and transform translate minus 50 percent and minus 50 percent and here it is the",
+      "zh": "top 也是 50%，再加入 transform: translate(-50%, -50%)，就完成了。"
+    },
+    {
+      "start": 337.18,
+      "end": 340.65999999999997,
+      "en": "circle is now centered and looking exactly the way we want.",
+      "zh": "圓形已經置中，外觀符合預期。"
+    },
+    {
+      "start": 340.78,
+      "end": 344.62,
+      "en": "Now let's work on a smiley face that's on the top of the doughnut.",
+      "zh": "接著做甜甜圈上方的笑臉。"
+    },
+    {
+      "start": 344.68,
+      "end": 354.47,
+      "en": "I will target the div with the class of face and I will set its width to 32 pixels and its height to",
+      "zh": "選取 face，將 width 設為 32px，height 設為"
+    },
+    {
+      "start": 354.47,
+      "end": 360.82,
+      "en": "16 pixels then I will add position absolute.",
+      "zh": "16px，再加入 position: absolute。"
+    },
+    {
+      "start": 361.25,
+      "end": 362.74,
+      "en": "Then we will add some borders.",
+      "zh": "接著加上邊框。"
+    },
+    {
+      "start": 362.75,
+      "end": 371.33,
+      "en": "So I will add border three pixels solid and our dark gray color.",
+      "zh": "border 設為 3px solid，使用深灰色。"
+    },
+    {
+      "start": 371.38,
+      "end": 372.73,
+      "en": "I don't want a top border.",
+      "zh": "我不要上邊框。"
+    },
+    {
+      "start": 372.75,
+      "end": 376.3,
+      "en": "I just want borders at the left right and bottom.",
+      "zh": "只要左、右和下邊框。"
+    },
+    {
+      "start": 376.3,
+      "end": 386.58,
+      "en": "So I will remove the top importer by adding border top zero so you can see here we have this shape on",
+      "zh": "所以用 border-top: 0 移除上邊框；現在左上角"
+    },
+    {
+      "start": 386.58,
+      "end": 388.01,
+      "en": "the top left corner.",
+      "zh": "有這個形狀。"
+    },
+    {
+      "start": 388.08,
+      "end": 390.6,
+      "en": "It's a rectangle with no background color.",
+      "zh": "它是沒有背景色的長方形。"
+    },
+    {
+      "start": 390.6,
+      "end": 393.45,
+      "en": "And it has borders around it except on the top side.",
+      "zh": "除了上方，周圍都有邊框。"
+    },
+    {
+      "start": 393.54,
+      "end": 396.13,
+      "en": "And this will be the mouth of our smiley face.",
+      "zh": "這會是笑臉的嘴巴。"
+    },
+    {
+      "start": 396.15,
+      "end": 401.67,
+      "en": "We just need to position it right and add some border radius to make it look the way we want.",
+      "zh": "只要正確定位，再加上圓角，就能做出想要的樣子。"
+    },
+    {
+      "start": 401.67,
+      "end": 404.59000000000003,
+      "en": "So I will go back to my C Ss to do that.",
+      "zh": "回到 CSS 處理。"
+    },
+    {
+      "start": 404.7,
+      "end": 405.34000000000003,
+      "en": "I will add.",
+      "zh": "加入"
+    },
+    {
+      "start": 405.34000000000003,
+      "end": 407.88,
+      "en": "Border bottom left radius",
+      "zh": "border-bottom-left-radius，"
+    },
+    {
+      "start": 410.65999999999997,
+      "end": 420.29,
+      "en": "one hundred pixels and border bottom right radius one hundred pixels as well then to position it.",
+      "zh": "設為 100px，border-bottom-right-radius 也設為 100px；再為了定位，"
+    },
+    {
+      "start": 420.29,
+      "end": 428.32,
+      "en": "I will add top forty four pixels and left eighty four pixels",
+      "zh": "加入 top: 44px 和 left: 84px。"
+    },
+    {
+      "start": 432.16,
+      "end": 432.79,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 432.82,
+      "end": 438.19,
+      "en": "So now you can see the mouth is looking and positioned exactly the way we want.",
+      "zh": "嘴巴的外觀與位置，都已符合預期。"
+    },
+    {
+      "start": 438.22,
+      "end": 441.36,
+      "en": "Now it's time to create the eyes of the smiley face.",
+      "zh": "接著做笑臉的眼睛。"
+    },
+    {
+      "start": 441.37,
+      "end": 447.16,
+      "en": "Actually they're just two tiny circles and we will use the before pseudo element to create them.",
+      "zh": "其實只是兩個小圓形，會使用 ::before 製作。"
+    },
+    {
+      "start": 447.31,
+      "end": 452.39,
+      "en": "I will go right here and say face colon before",
+      "zh": "加入 .face::before，"
+    },
+    {
+      "start": 455.45,
+      "end": 463.74,
+      "en": "and I will add content empty strings with eight pixels",
+      "zh": "content 設為空字串，width: 8px，"
+    },
+    {
+      "start": 467.89,
+      "end": 477.15,
+      "en": "eight pixels as well background color this dark gray color and to make it a circle we will add border",
+      "zh": "height 也是 8px，背景深灰色，再用 border-"
+    },
+    {
+      "start": 477.15,
+      "end": 484.68,
+      "en": "radius 50 percent and finally to position it the way we want.",
+      "zh": "radius: 50% 變成圓形；最後正確定位。"
+    },
+    {
+      "start": 484.69,
+      "end": 487.15,
+      "en": "We will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 490.31,
+      "end": 496.43,
+      "en": "minus 20 pixels and left minus 16 pixels",
+      "zh": "top: -20px、left: -16px。"
+    },
+    {
+      "start": 500.1,
+      "end": 507.64,
+      "en": "so here you can see we have this tiny circle right here that represents the left eye and we're getting closer to the final smiley face.",
+      "zh": "現在這個小圓形就是左眼，更接近完成的笑臉了。"
+    },
+    {
+      "start": 507.69,
+      "end": 509.75,
+      "en": "We just need to add the second eye.",
+      "zh": "只要再加入第二隻眼睛。"
+    },
+    {
+      "start": 510.33,
+      "end": 513.84,
+      "en": "We can do that easily using the box shadow property.",
+      "zh": "可以很容易用 box-shadow 製作。"
+    },
+    {
+      "start": 513.84,
+      "end": 522.38,
+      "en": "So I will go back to the selector that creates this eye and I will add box shadow 48 pixels.",
+      "zh": "回到製作左眼的選擇器，加入 box-shadow: 48px。"
+    },
+    {
+      "start": 522.49,
+      "end": 526.77,
+      "en": "And this is the horizontal distance between the element and its shadow.",
+      "zh": "它代表元素與陰影的水平距離。"
+    },
+    {
+      "start": 526.87,
+      "end": 531.05,
+      "en": "So we want a distance of 48 pixels between the left and right eye.",
+      "zh": "所以左右眼相隔 48px。"
+    },
+    {
+      "start": 531.55,
+      "end": 536.6,
+      "en": "Then zero because we want the two eyes to be in the same horizontal line.",
+      "zh": "再加入 0，因為希望兩眼位於相同水平線。"
+    },
+    {
+      "start": 536.62,
+      "end": 541.37,
+      "en": "Notice that the second value is the vertical distance between the element and its shadow.",
+      "zh": "注意第二個值是元素與陰影的垂直距離。"
+    },
+    {
+      "start": 541.39,
+      "end": 551.74,
+      "en": "So we set it to zero because there is no vertical distance between them just horizontal and we don't want the second eye to be blurry so I won't add any values.",
+      "zh": "設為 0，因為只有水平距離，沒有垂直距離；也不想讓右眼模糊，所以不加入其他模糊值。"
+    },
+    {
+      "start": 551.86,
+      "end": 557.23,
+      "en": "I will just add the color of the shadow which is of course our dark gray.",
+      "zh": "只加入陰影顏色，當然是深灰色。"
+    },
+    {
+      "start": 557.32,
+      "end": 566.21,
+      "en": "So now you can see the second eye is now located 48 pixels away from the first one and the smiley face is looking exactly the way we want.",
+      "zh": "現在第二隻眼睛距離第一隻 48px，笑臉已經符合預期。"
+    },
+    {
+      "start": 566.32,
+      "end": 566.97,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 567.1,
+      "end": 570.04,
+      "en": "Now the only thing left is the highlight.",
+      "zh": "最後只剩反光。"
+    },
+    {
+      "start": 570.04,
+      "end": 571.59,
+      "en": "Let's do that really quick.",
+      "zh": "快速製作。"
+    },
+    {
+      "start": 571.6,
+      "end": 574.42,
+      "en": "I will target the div with the class of highlight",
+      "zh": "選取 highlight，"
+    },
+    {
+      "start": 579.11,
+      "end": 582.63,
+      "en": "I will add width 40 pixels",
+      "zh": "加入 width: 40px，"
+    },
+    {
+      "start": 585.43,
+      "end": 593.31,
+      "en": "40 pixels as well border eight pixels solid",
+      "zh": "height 也是 40px，border: 8px solid。"
+    },
+    {
+      "start": 599.39,
+      "end": 600.47,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 600.5,
+      "end": 606.29,
+      "en": "So here you can see we just have a transparent background with a white border around it.",
+      "zh": "現在有透明背景，周圍帶白色邊框。"
+    },
+    {
+      "start": 606.5,
+      "end": 609.61,
+      "en": "But we just want borders on the bottom and left sides.",
+      "zh": "但只希望保留左邊與下邊框。"
+    },
+    {
+      "start": 609.62,
+      "end": 612.32,
+      "en": "We don't want them on the top or right.",
+      "zh": "不需要上邊與右邊。"
+    },
+    {
+      "start": 612.32,
+      "end": 619.49,
+      "en": "So I will go back here and add Border top zero border right.",
+      "zh": "因此加入 border-top: 0，border-right"
+    },
+    {
+      "start": 621.06,
+      "end": 622.52,
+      "en": "Zero as well.",
+      "zh": "也設為 0。"
+    },
+    {
+      "start": 624.86,
+      "end": 631.7,
+      "en": "Then in order to position it in the position we want I will add position absolute",
+      "zh": "再加入 position: absolute，放到想要的位置，"
+    },
+    {
+      "start": 635.24,
+      "end": 644.63,
+      "en": "50 pixels and top one hundred five pixels.",
+      "zh": "一個定位值是 50px，top 是 105px。"
+    },
+    {
+      "start": 644.68,
+      "end": 649,
+      "en": "Now it just has two borders on the left and the bottom.",
+      "zh": "現在只剩左邊與下邊兩條邊框。"
+    },
+    {
+      "start": 649,
+      "end": 653.85,
+      "en": "And to get the highlights shape we will add some border radius around the bottom left corner.",
+      "zh": "要得到反光形狀，就替左下角加上圓角。"
+    },
+    {
+      "start": 653.92,
+      "end": 654.76,
+      "en": "So I will add.",
+      "zh": "加入"
+    },
+    {
+      "start": 654.76,
+      "end": 659.95,
+      "en": "Border bottom left radius 50 pixels",
+      "zh": "border-bottom-left-radius: 50px。"
+    },
+    {
+      "start": 663.54,
+      "end": 673.9,
+      "en": "and we want the highlight to be a little transparent so I will add opacity zero point five and just",
+      "zh": "還希望反光稍微透明，所以加入 opacity: 0.5，"
+    },
+    {
+      "start": 673.9,
+      "end": 674.44,
+      "en": "like that.",
+      "zh": "就這樣，"
+    },
+    {
+      "start": 674.44,
+      "end": 676.38,
+      "en": "The highlight is now looking perfect.",
+      "zh": "反光看起來很完美。"
+    },
+    {
+      "start": 676.48,
+      "end": 680.23,
+      "en": "And by doing that we have finished this cute donut drawing.",
+      "zh": "如此就完成這個可愛的甜甜圈圖案。"
+    }
+  ]
+}

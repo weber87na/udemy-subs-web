@@ -1,0 +1,631 @@
+{
+  "courseId": "3034356",
+  "lectureId": "21806384",
+  "title": "LG logo",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4a190b2772578976d9208fb131eeff8d5ecabc15ea49dcb358d57e44dee9f08c",
+  "cues": [
+    {
+      "start": 0.33,
+      "end": 3.48,
+      "en": "Hello, everyone, welcome to this new lesson in the course.",
+      "zh": "各位好，歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.78,
+      "end": 8.31,
+      "en": "In this lesson, we will learn how to create this LG logo.",
+      "zh": "這一堂學習製作 LG 標誌。"
+    },
+    {
+      "start": 8.64,
+      "end": 17.67,
+      "en": "You can see the logo has a red background and it consists of the letter L and the letter G around it with a small circle between them.",
+      "zh": "標誌有紅色背景，包含字母 L、外圍的 G，以及兩者之間的小圓形。"
+    },
+    {
+      "start": 18.03,
+      "end": 24.42,
+      "en": "You can see the letter G consists of two lines, one curved line and another horizontal one.",
+      "zh": "G 由兩條線組成，一條弧線與一條水平線。"
+    },
+    {
+      "start": 24.78,
+      "end": 27.75,
+      "en": "The letter L consists of two lines as well.",
+      "zh": "L 同樣由兩條線組成。"
+    },
+    {
+      "start": 27.93,
+      "end": 30.69,
+      "en": "One is vertical and the other is horizontal.",
+      "zh": "一條垂直，另一條水平。"
+    },
+    {
+      "start": 31.05,
+      "end": 36.86,
+      "en": "So let's see how we can put these lines or parts together in order to create this logo.",
+      "zh": "看看如何將這些線條或部分組合成標誌。"
+    },
+    {
+      "start": 37.2,
+      "end": 38.55,
+      "en": "Let's start doing that.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 38.94,
+      "end": 42.75,
+      "en": "I will go here in my HTML and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 44.23,
+      "end": 45.94,
+      "en": "Give it a class of logo.",
+      "zh": "類別設為 logo。"
+    },
+    {
+      "start": 48.38,
+      "end": 56.57,
+      "en": "So this will be the red background that contains all the parts of the logo, then inside it I will add another div.",
+      "zh": "它是包含所有標誌部分的紅色背景，再在裡面加入 div，"
+    },
+    {
+      "start": 57.59,
+      "end": 59.75,
+      "en": "Give it a class of line one.",
+      "zh": "類別設為 line1。"
+    },
+    {
+      "start": 61.15,
+      "end": 66.25,
+      "en": "This will be the curved line in the letter G, then below it, I will add another one.",
+      "zh": "它會是 G 的弧線，下面再加入另一個，"
+    },
+    {
+      "start": 69.12,
+      "end": 71.01,
+      "en": "With the class of line to.",
+      "zh": "類別設為 line2。"
+    },
+    {
+      "start": 73.2,
+      "end": 79.86,
+      "en": "And this will be the horizontal part of the letter G, then below that I will add a third div.",
+      "zh": "這是 G 的水平部分，下面再加入第三個 div，"
+    },
+    {
+      "start": 81.03999999999999,
+      "end": 82.87,
+      "en": "Give it a class of circle.",
+      "zh": "類別設為 circle。"
+    },
+    {
+      "start": 84.77,
+      "end": 86.03,
+      "en": "Then another Divx.",
+      "zh": "接著另一個 div，"
+    },
+    {
+      "start": 88.59,
+      "end": 90.51,
+      "en": "With the class of line three.",
+      "zh": "類別設為 line3。"
+    },
+    {
+      "start": 93.22999999999999,
+      "end": 94.64,
+      "en": "And a final day of.",
+      "zh": "最後一個 div，"
+    },
+    {
+      "start": 96.09,
+      "end": 97.95,
+      "en": "With the class of line for.",
+      "zh": "類別設為 line4。"
+    },
+    {
+      "start": 99.99000000000001,
+      "end": 105.36,
+      "en": "So line three and line four are the two parts that create the L letter.",
+      "zh": "line3 和 line4 就是組成 L 的兩部分。"
+    },
+    {
+      "start": 106.35,
+      "end": 110.53,
+      "en": "All right, I will go to my success to start creating our logo.",
+      "zh": "接著到 CSS 開始製作標誌。"
+    },
+    {
+      "start": 110.78999999999999,
+      "end": 117.33,
+      "en": "We will first start by creating the red background, so I will target the div with the class of logo.",
+      "zh": "先製作紅色背景，選取 logo。"
+    },
+    {
+      "start": 119.67,
+      "end": 121.32,
+      "en": "Then I will add with.",
+      "zh": "加入 width，"
+    },
+    {
+      "start": 122.92,
+      "end": 124.36,
+      "en": "500 pixels.",
+      "zh": "設為 500px。"
+    },
+    {
+      "start": 127.74,
+      "end": 130.92,
+      "en": "500 pixels, background color.",
+      "zh": "height 也是 500px，再加入 background-color，"
+    },
+    {
+      "start": 132.23,
+      "end": 137.69,
+      "en": "Our red color then, since it's a circle, I will add border radius.",
+      "zh": "使用紅色；因為要做成圓形，加入 border-radius，"
+    },
+    {
+      "start": 139.02,
+      "end": 139.95,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 140.98,
+      "end": 143.14,
+      "en": "Then finally, position.",
+      "zh": "最後加入 position。"
+    },
+    {
+      "start": 148.68,
+      "end": 152.49,
+      "en": "And now you can see we have a red circle sitting in the browser.",
+      "zh": "現在瀏覽器裡有一個紅色圓形。"
+    },
+    {
+      "start": 153.47,
+      "end": 155.7,
+      "en": "Let's start working on the letter G.",
+      "zh": "接著製作字母 G。"
+    },
+    {
+      "start": 156.07999999999998,
+      "end": 163.04,
+      "en": "First, we will create the curved part, which has a class of line one, so I will target this class.",
+      "zh": "先做弧線部分，它的類別是 line1，先選取。"
+    },
+    {
+      "start": 165.62,
+      "end": 167,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 171.98,
+      "end": 173.21,
+      "en": "Four hundred pixels.",
+      "zh": "寬度 400px，"
+    },
+    {
+      "start": 176.84,
+      "end": 178.04,
+      "en": "Four hundred pixels.",
+      "zh": "高度 400px。"
+    },
+    {
+      "start": 179.17000000000002,
+      "end": 182.92,
+      "en": "Then we will add a temporary green background color.",
+      "zh": "再暫時使用綠色背景。"
+    },
+    {
+      "start": 188.09,
+      "end": 198.38,
+      "en": "And now you can see we have a green background that is sitting in the top left corner of the logo div, so let's go back and center it horizontally and vertically.",
+      "zh": "現在綠色背景位於 logo 左上角，回去讓它水平與垂直置中。"
+    },
+    {
+      "start": 198.65,
+      "end": 200.99,
+      "en": "I will go back here and add top.",
+      "zh": "加入 top，"
+    },
+    {
+      "start": 203.18,
+      "end": 204.17000000000002,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 207.65,
+      "end": 208.64,
+      "en": "Fifty percent.",
+      "zh": "另一個定位值也是 50%。"
+    },
+    {
+      "start": 210.05,
+      "end": 211.55,
+      "en": "And transform.",
+      "zh": "再加入 transform: translate，"
+    },
+    {
+      "start": 215.52,
+      "end": 219.32999999999998,
+      "en": "Negative 50 percent and negative 50 percent.",
+      "zh": "設定 -50%、-50%。"
+    },
+    {
+      "start": 220.28,
+      "end": 226.22,
+      "en": "And because it's a curved line, we will add border radius, 50 percent.",
+      "zh": "因為是弧線，加入 border-radius: 50%。"
+    },
+    {
+      "start": 229.67000000000002,
+      "end": 238.45,
+      "en": "And now you can see we have a green circle that is centered inside the red one and will add a border to it to create the curved line.",
+      "zh": "現在綠色圓形置中於紅色圓形，再加上邊框來形成弧線。"
+    },
+    {
+      "start": 238.67000000000002,
+      "end": 241.73,
+      "en": "So let's go back here and add border.",
+      "zh": "回去加入 border，"
+    },
+    {
+      "start": 243.55,
+      "end": 246.16,
+      "en": "Twenty pixels solid.",
+      "zh": "設為 20px solid。"
+    },
+    {
+      "start": 250.68,
+      "end": 261.69,
+      "en": "And you can see we now have a white border around the green circle, but our curve isn't a full circle, so we should have only three borders, not four.",
+      "zh": "現在綠色圓形周圍有白色邊框，但弧線不是完整圓形，只需要三邊，不是四邊。"
+    },
+    {
+      "start": 261.9,
+      "end": 265.56,
+      "en": "So I will go back here and add border right color.",
+      "zh": "所以回去加入 border-right-color。"
+    },
+    {
+      "start": 273.31,
+      "end": 277.55,
+      "en": "And now you can see the color of the right border becomes invisible.",
+      "zh": "現在右邊框的顏色變成透明。"
+    },
+    {
+      "start": 277.84000000000003,
+      "end": 283.96,
+      "en": "All right, now we don't want this green background anymore, so I will go back and remove it.",
+      "zh": "接著不需要綠色背景了，回去移除。"
+    },
+    {
+      "start": 286.02,
+      "end": 295.83,
+      "en": "And we also want to rotate the white border so that it looks like the letter G part in our logo, so I will go here and add rotate.",
+      "zh": "也要旋轉白色邊框，讓它像標誌中 G 的部分，所以加入 rotate，"
+    },
+    {
+      "start": 298.17,
+      "end": 300.21,
+      "en": "Negative, 45 degrees.",
+      "zh": "設為 -45 度。"
+    },
+    {
+      "start": 303.79,
+      "end": 310,
+      "en": "And just like that, you can see we now created the curved part of the letter G in the logo.",
+      "zh": "就這樣，G 的弧線部分完成了。"
+    },
+    {
+      "start": 310.81,
+      "end": 317.71,
+      "en": "Now let's create the horizontal part, which has the class of line, too, so we will target it.",
+      "zh": "接著做水平部分，也就是 line2，先選取。"
+    },
+    {
+      "start": 318.92,
+      "end": 321.23,
+      "en": "And then I will add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 322.87,
+      "end": 323.74,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 326.5,
+      "end": 328.42,
+      "en": "One hundred and fifty pixels.",
+      "zh": "寬度 150px。"
+    },
+    {
+      "start": 332.52,
+      "end": 333.54,
+      "en": "Twenty pixels.",
+      "zh": "高度 20px。"
+    },
+    {
+      "start": 342.15,
+      "end": 348.46,
+      "en": "So now you can see we have this horizontal white line sitting in the top left corner of the red circle.",
+      "zh": "現在紅色圓形左上角有一條白色水平線。"
+    },
+    {
+      "start": 348.81,
+      "end": 351.18,
+      "en": "So let's go back and position it properly.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 351.39,
+      "end": 353.34000000000003,
+      "en": "I will go here and add top.",
+      "zh": "加入 top，"
+    },
+    {
+      "start": 354.73,
+      "end": 355.81,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 359.79,
+      "end": 360.81,
+      "en": "30 pixels.",
+      "zh": "另一個定位值是 30px。"
+    },
+    {
+      "start": 362.2,
+      "end": 363.37,
+      "en": "And transform.",
+      "zh": "再加入 transform，"
+    },
+    {
+      "start": 365.33,
+      "end": 366.62,
+      "en": "Translate why?",
+      "zh": "使用 translateY，"
+    },
+    {
+      "start": 367.83,
+      "end": 369.42,
+      "en": "Negative 50 percent.",
+      "zh": "值為 -50%。"
+    },
+    {
+      "start": 371.64,
+      "end": 378.52,
+      "en": "And now you can see this line is positioned properly and along with the curved line, they form the letter G.",
+      "zh": "現在這條線已正確定位，與弧線一起形成 G。"
+    },
+    {
+      "start": 379.11,
+      "end": 381.72,
+      "en": "All right, now let's create the circle.",
+      "zh": "接著製作圓形。"
+    },
+    {
+      "start": 381.91,
+      "end": 385.86,
+      "en": "I will go here and target the div with the class of circle.",
+      "zh": "選取 circle，"
+    },
+    {
+      "start": 387.61,
+      "end": 391.24,
+      "en": "Then I will add with 50 pixels.",
+      "zh": "加入 width: 50px。"
+    },
+    {
+      "start": 394.84000000000003,
+      "end": 397.75,
+      "en": "Fifty pixels, background, color.",
+      "zh": "height: 50px，再設定背景色。"
+    },
+    {
+      "start": 402.95,
+      "end": 404.6,
+      "en": "And border radius.",
+      "zh": "加入 border-radius，"
+    },
+    {
+      "start": 405.97,
+      "end": 406.9,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 410.46,
+      "end": 420.29,
+      "en": "So now you can see we have a white circle that sits in the top left corner of the red background, so let's go back to position it in the correct place.",
+      "zh": "現在白色圓形位於紅色背景左上角，回去放到正確位置。"
+    },
+    {
+      "start": 420.75,
+      "end": 422.22,
+      "en": "I will add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 427.72,
+      "end": 429.43,
+      "en": "One hundred and twenty pixels.",
+      "zh": "這裡的定位值是 120px，"
+    },
+    {
+      "start": 432.98,
+      "end": 434.69,
+      "en": "130 pixels.",
+      "zh": "以及 130px。"
+    },
+    {
+      "start": 438.77,
+      "end": 443.12,
+      "en": "And just like that, the circle is now positioned in the place we want it to be.",
+      "zh": "小圓形現在就在需要的位置。"
+    },
+    {
+      "start": 443.93,
+      "end": 449.93,
+      "en": "All right, let's now create the letter L. We will create the first part, which is the vertical one.",
+      "zh": "接著製作 L，先做垂直部分。"
+    },
+    {
+      "start": 450.2,
+      "end": 452.4,
+      "en": "It has the class of line three.",
+      "zh": "它的類別是 line3。"
+    },
+    {
+      "start": 452.42,
+      "end": 454.15999999999997,
+      "en": "So I will target that.",
+      "zh": "選取它，"
+    },
+    {
+      "start": 458.22,
+      "end": 459.6,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 461.37,
+      "end": 462.15,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 464.7,
+      "end": 465.78,
+      "en": "Twenty pixels.",
+      "zh": "寬度 20px。"
+    },
+    {
+      "start": 468.87,
+      "end": 470.76,
+      "en": "Two hundred and fifty pixels.",
+      "zh": "高度 250px。"
+    },
+    {
+      "start": 472.3,
+      "end": 473.71,
+      "en": "And background color.",
+      "zh": "再設定背景色。"
+    },
+    {
+      "start": 479.15999999999997,
+      "end": 487.43,
+      "en": "So now you can see we have a vertical line sitting in the top left corner of the circle, so let's quickly position it in the center.",
+      "zh": "現在圓形左上角有一條垂直線，快速把它移到中央。"
+    },
+    {
+      "start": 487.71,
+      "end": 490.38,
+      "en": "I will go back here and add top.",
+      "zh": "回去加入 top，"
+    },
+    {
+      "start": 491.95,
+      "end": 492.88,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 496.51,
+      "end": 497.95,
+      "en": "Fifty percent as well.",
+      "zh": "另一個定位值也是 50%。"
+    },
+    {
+      "start": 499.35,
+      "end": 500.52,
+      "en": "Then transform.",
+      "zh": "再加入 transform: translate，"
+    },
+    {
+      "start": 504.59,
+      "end": 508.49,
+      "en": "Negative 50 percent and negative 50 percent.",
+      "zh": "設定 -50%、-50%。"
+    },
+    {
+      "start": 511.25,
+      "end": 515.72,
+      "en": "And you can see it's now positioned properly in the center of the red circle.",
+      "zh": "現在它已經正確置中於紅色圓形。"
+    },
+    {
+      "start": 516.53,
+      "end": 523.67,
+      "en": "All right, let's create the final horizontal part that is attached to the vertical part to create the L letter.",
+      "zh": "接著做最後一條水平線，接到垂直線，形成 L。"
+    },
+    {
+      "start": 524.06,
+      "end": 527.63,
+      "en": "I will target the div with the class of line for.",
+      "zh": "選取 line4，"
+    },
+    {
+      "start": 529.53,
+      "end": 531.33,
+      "en": "And I will add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 537.96,
+      "end": 539.28,
+      "en": "Seventy pixels.",
+      "zh": "寬度 70px，"
+    },
+    {
+      "start": 543,
+      "end": 544.05,
+      "en": "Twenty pixels.",
+      "zh": "高度 20px。"
+    },
+    {
+      "start": 553.09,
+      "end": 556.69,
+      "en": "And let's also position it, I will add top.",
+      "zh": "再定位，加入 top，"
+    },
+    {
+      "start": 558.13,
+      "end": 560.29,
+      "en": "Three hundred and seventy pixels.",
+      "zh": "設為 370px。"
+    },
+    {
+      "start": 564.94,
+      "end": 566.86,
+      "en": "Two hundred and forty pixels.",
+      "zh": "另一個定位值是 240px。"
+    },
+    {
+      "start": 570.43,
+      "end": 578.5,
+      "en": "And as you can see, we now have a horizontal part attached to the vertical one, and they both create the letter L..",
+      "zh": "現在水平部分連到垂直部分，一起形成字母 L。"
+    },
+    {
+      "start": 578.68,
+      "end": 582.52,
+      "en": "And by doing that, we have now finished our LG logo.",
+      "zh": "這樣就完成 LG 標誌。"
+    }
+  ]
+}

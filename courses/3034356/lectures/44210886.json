@@ -1,0 +1,451 @@
+{
+  "courseId": "3034356",
+  "lectureId": "44210886",
+  "title": "vampire part 2",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "de448ea41165ae3def765bea6f2339dc7fbb1a6a0854abdb51a3d15393690631",
+  "cues": [
+    {
+      "start": 0.66,
+      "end": 6.33,
+      "en": "Okay everyone, in this lesson we will continue with our vampire by working on the clothes.",
+      "zh": "各位，這一堂繼續製作吸血鬼的衣服。"
+    },
+    {
+      "start": 6.72,
+      "end": 9,
+      "en": "We will start on the black collar here.",
+      "zh": "先做這裡的黑色領子。"
+    },
+    {
+      "start": 9,
+      "end": 13.71,
+      "en": "So I will go to my HTML and below the head div I will add a new div.",
+      "zh": "到 HTML，在 head 下面新增 div，"
+    },
+    {
+      "start": 14.88,
+      "end": 16.65,
+      "en": "Give it a class of collar.",
+      "zh": "類別設為 collar。"
+    },
+    {
+      "start": 16.68,
+      "end": 20.73,
+      "en": "Then I'll go to my CSS and target that collar div.",
+      "zh": "到 CSS 選取 collar。"
+    },
+    {
+      "start": 23.6,
+      "end": 25.28,
+      "en": "Then I'll add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 26.24,
+      "end": 30.2,
+      "en": "Absolute background color black.",
+      "zh": "設為 absolute，背景黑色。"
+    },
+    {
+      "start": 30.7,
+      "end": 31.99,
+      "en": "Then height.",
+      "zh": "再加入 height，"
+    },
+    {
+      "start": 32.32,
+      "end": 36.76,
+      "en": "40% of the vampire div height and width.",
+      "zh": "設為 vampire 高度的 40%，width"
+    },
+    {
+      "start": 37.35,
+      "end": 41.34,
+      "en": "100% of the vampire div width.",
+      "zh": "設為 vampire 寬度的 100%。"
+    },
+    {
+      "start": 41.79,
+      "end": 46.14,
+      "en": "And as you can see, we have this black background at the top.",
+      "zh": "現在頂端有這塊黑色背景。"
+    },
+    {
+      "start": 46.14,
+      "end": 47.52,
+      "en": "Let's change its position.",
+      "zh": "接著改變位置。"
+    },
+    {
+      "start": 47.52,
+      "end": 56.34,
+      "en": "I will add top 65% and now you can see it's covering up the head in order to make the head appear in front of it.",
+      "zh": "加入 top: 65%，它會蓋住頭部；要讓頭部出現在前方，"
+    },
+    {
+      "start": 56.34,
+      "end": 62.34,
+      "en": "We will go up here inside the head div and add z index three.",
+      "zh": "到上面的 head 加入 z-index: 3。"
+    },
+    {
+      "start": 63.42,
+      "end": 64.05,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 64.05,
+      "end": 69.3,
+      "en": "To get the trapezoid shape we want, we will use the Clippy website again.",
+      "zh": "要做成梯形，再次使用 Clippy。"
+    },
+    {
+      "start": 70.05,
+      "end": 76.2,
+      "en": "Then I'll choose the trapezoid shape and move the dots in order to get the exact shape we want.",
+      "zh": "選擇梯形，移動控制點，得到需要的形狀。"
+    },
+    {
+      "start": 78.77,
+      "end": 80.6,
+      "en": "Then I'll copy the code.",
+      "zh": "複製程式碼，"
+    },
+    {
+      "start": 81.77,
+      "end": 84.02,
+      "en": "Go back and paste it here.",
+      "zh": "回來貼上。"
+    },
+    {
+      "start": 84.41,
+      "end": 89.33,
+      "en": "And as you can see, the black background has changed to this trapezoid shape.",
+      "zh": "黑色背景就會變成梯形。"
+    },
+    {
+      "start": 89.57,
+      "end": 90.38,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 90.38,
+      "end": 93.83,
+      "en": "Now let's create the white cape that you can see here.",
+      "zh": "接著做這裡看到的白色披風。"
+    },
+    {
+      "start": 93.86,
+      "end": 96.97999999999999,
+      "en": "I will go back to my HTML and add a new div.",
+      "zh": "回到 HTML 新增 div，"
+    },
+    {
+      "start": 99.89,
+      "end": 101.66,
+      "en": "With the class of Cape.",
+      "zh": "類別設為 cape。"
+    },
+    {
+      "start": 102.33,
+      "end": 106.17,
+      "en": "Then I'll go back to our CSS and target that class.",
+      "zh": "回到 CSS 選取它。"
+    },
+    {
+      "start": 108.53,
+      "end": 111.86,
+      "en": "Then I'll add position absolute.",
+      "zh": "加入 position: absolute。"
+    },
+    {
+      "start": 112.44,
+      "end": 113.34,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 114.24000000000001,
+      "end": 115.53,
+      "en": "60%.",
+      "zh": "設為 60%。"
+    },
+    {
+      "start": 116.66,
+      "end": 117.44,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 118.15,
+      "end": 119.47,
+      "en": "30%.",
+      "zh": "設為 30%。"
+    },
+    {
+      "start": 120.08,
+      "end": 121.22,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 121.74,
+      "end": 122.82,
+      "en": "White.",
+      "zh": "使用 white。"
+    },
+    {
+      "start": 123.12,
+      "end": 126.9,
+      "en": "Then to position it at the bottom I will add bottom.",
+      "zh": "為了放在底下，加入 bottom，"
+    },
+    {
+      "start": 127.7,
+      "end": 128.57,
+      "en": "Zero.",
+      "zh": "設為 0。"
+    },
+    {
+      "start": 128.9,
+      "end": 135.02,
+      "en": "Then to get some curves at the top left and top right corners, I will add border radius.",
+      "zh": "為了讓左上和右上角有圓弧，加入 border-radius。"
+    },
+    {
+      "start": 135.99,
+      "end": 138.6,
+      "en": "50% at the top left corner.",
+      "zh": "左上角為 50%。"
+    },
+    {
+      "start": 139.05,
+      "end": 141.45,
+      "en": "50% at the top right corner.",
+      "zh": "右上角也是 50%。"
+    },
+    {
+      "start": 141.87,
+      "end": 146.37,
+      "en": "And then zero and zero at the bottom left and bottom right corners.",
+      "zh": "左下與右下則都是 0。"
+    },
+    {
+      "start": 146.76,
+      "end": 150.42000000000002,
+      "en": "As you can see, we have these curves that represent the shoulders.",
+      "zh": "現在這些圓弧就像肩膀。"
+    },
+    {
+      "start": 150.92000000000002,
+      "end": 152.9,
+      "en": "Finally, let's create the bow.",
+      "zh": "最後製作領結部分。"
+    },
+    {
+      "start": 152.93,
+      "end": 155.96,
+      "en": "It will be a black one with three red buttons.",
+      "zh": "它是黑色，上面有三個紅色鈕扣。"
+    },
+    {
+      "start": 155.96,
+      "end": 158.75,
+      "en": "I will go to our HTML and add a new div.",
+      "zh": "到 HTML 新增 div，"
+    },
+    {
+      "start": 160.51,
+      "end": 162.16,
+      "en": "With the class of bow.",
+      "zh": "類別設為 bow。"
+    },
+    {
+      "start": 162.94,
+      "end": 165.49,
+      "en": "Then inside it I will add another div.",
+      "zh": "裡面再加入 div，"
+    },
+    {
+      "start": 166.81,
+      "end": 168.76,
+      "en": "With the class of button.",
+      "zh": "類別設為 button。"
+    },
+    {
+      "start": 169.12,
+      "end": 173.2,
+      "en": "Then I'll duplicate that div two times to have three buttons.",
+      "zh": "複製兩次，就有三個鈕扣。"
+    },
+    {
+      "start": 173.71,
+      "end": 177.28,
+      "en": "Let's go to our CSS to style the bow and the buttons.",
+      "zh": "到 CSS 設定 bow 與鈕扣樣式。"
+    },
+    {
+      "start": 177.28,
+      "end": 180.85,
+      "en": "I will target the bow div, then add position.",
+      "zh": "選取 bow，再加入 position，"
+    },
+    {
+      "start": 181.67,
+      "end": 182.87,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 183.19,
+      "end": 184,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 184.52,
+      "end": 186.8,
+      "en": "170 pixels.",
+      "zh": "設為 170px。"
+    },
+    {
+      "start": 186.92,
+      "end": 187.76,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 188.44,
+      "end": 190,
+      "en": "100 pixels.",
+      "zh": "設為 100px。"
+    },
+    {
+      "start": 190.51,
+      "end": 191.59,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 192.26,
+      "end": 192.92,
+      "en": "Black.",
+      "zh": "使用 black。"
+    },
+    {
+      "start": 193.77,
+      "end": 201.32999999999998,
+      "en": "As you can see, we have this black background at the top and to position it at the bottom I will add bottom zero.",
+      "zh": "現在黑色背景在上方，加入 bottom: 0，把它放到底下。"
+    },
+    {
+      "start": 202.02,
+      "end": 205.59,
+      "en": "And now we have it exactly in the place where we want.",
+      "zh": "位置就正確了。"
+    },
+    {
+      "start": 205.62,
+      "end": 206.37,
+      "en": "Great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 206.4,
+      "end": 208.56,
+      "en": "Now let's target the button divs.",
+      "zh": "接著選取 button。"
+    },
+    {
+      "start": 210.89,
+      "end": 215.72,
+      "en": "Then add width 15 pixels height.",
+      "zh": "加入 width: 15px，height"
+    },
+    {
+      "start": 216.4,
+      "end": 217.96,
+      "en": "15 pixels.",
+      "zh": "也是 15px。"
+    },
+    {
+      "start": 218.5,
+      "end": 219.49,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 221.06,
+      "end": 222.44,
+      "en": "This red color.",
+      "zh": "使用紅色。"
+    },
+    {
+      "start": 223.76,
+      "end": 227.48,
+      "en": "Then border radius 50%.",
+      "zh": "再加入 border-radius: 50%。"
+    },
+    {
+      "start": 227.87,
+      "end": 232.43,
+      "en": "As you can see, we have these three dots here in the top left corner of the bow.",
+      "zh": "現在 bow 左上角有三個圓點。"
+    },
+    {
+      "start": 232.43,
+      "end": 237.47,
+      "en": "In order to position them below each other I will go here and add display.",
+      "zh": "要讓它們逐一往下排列，在容器加入 display: flex。"
+    },
+    {
+      "start": 239.36,
+      "end": 240.92,
+      "en": "Flex direction.",
+      "zh": "再加入 flex-direction，"
+    },
+    {
+      "start": 242.11,
+      "end": 245.23,
+      "en": "Column to position them in a column.",
+      "zh": "設為 column，排成一欄。"
+    },
+    {
+      "start": 247.55,
+      "end": 248.96,
+      "en": "Bass around.",
+      "zh": "再使用 justify-content: space-around。"
+    },
+    {
+      "start": 249.72,
+      "end": 255.36,
+      "en": "Then to center them horizontally I will add a line items center.",
+      "zh": "最後加入 align-items: center，讓它們水平置中。"
+    },
+    {
+      "start": 255.87,
+      "end": 257.22,
+      "en": "And with that everyone.",
+      "zh": "各位，這樣"
+    },
+    {
+      "start": 257.22,
+      "end": 259.41,
+      "en": "We have finished creating this project.",
+      "zh": "就完成了這個作品。"
+    },
+    {
+      "start": 259.41,
+      "end": 264.24,
+      "en": "I hope you liked it and learned a lot from it, and I will see you in the next one.",
+      "zh": "希望你喜歡，而且學到許多，我們下一堂見。"
+    }
+  ]
+}

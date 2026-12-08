@@ -1,0 +1,133 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322400",
+  "title": "Error Notification",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cfcfe77c5e9df343035bd70fa9d5ddde54ed3ff5c915a870976e65c4116267c5",
+  "cues": [
+    {
+      "start": 1.56,
+      "end": 10.65,
+      "en": "As we've already covered the next and complete notifications, let's try to use the last notification type - the error notification.",
+      "zh": "介紹完 next 與 complete 通知，現在試最後一種，也就是 error。"
+    },
+    {
+      "start": 14.17,
+      "end": 16.93,
+      "en": "OK, we are back to the place where we were a moment ago.",
+      "zh": "回到剛才的位置。"
+    },
+    {
+      "start": 17.59,
+      "end": 23.56,
+      "en": "I'll remove the emission of the complete notification, as it's not the part of this exercise.",
+      "zh": "移除 complete 通知的發出，因為不是這個練習的內容。"
+    },
+    {
+      "start": 25.12,
+      "end": 31.48,
+      "en": "OK, the task here is to emit the error notification four seconds after the Subscription starts and",
+      "zh": "任務是在訂閱開始四秒後發出 error，"
+    },
+    {
+      "start": 31.48,
+      "end": 38.74,
+      "en": "also handle it in the Observer passed to the subscribe method. Pause here to try to do this on your own.",
+      "zh": "並在傳給 subscribe 的 Observer 裡處理。可以暫停自己試試。"
+    },
+    {
+      "start": 41.91,
+      "end": 42.75,
+      "en": "How did it go?",
+      "zh": "做得如何？"
+    },
+    {
+      "start": 43.41,
+      "end": 45.08,
+      "en": "Let's now solve this together.",
+      "zh": "現在一起解決。"
+    },
+    {
+      "start": 46.09,
+      "end": 57.61,
+      "en": "We need to modify our Observable to emit the error four seconds after subscribing, so let's do this over here by using 'setTimeout' and calling",
+      "zh": "需要修改 Observable，在訂閱四秒後發出錯誤，因此這裡使用 setTimeout，呼叫"
+    },
+    {
+      "start": 57.61,
+      "end": 62.6,
+      "en": "the subscriber's error method.",
+      "zh": "subscriber 的 error 方法。"
+    },
+    {
+      "start": 63.68,
+      "end": 70.18,
+      "en": "And we can provide any type as the error's payload, it can be a string, some object or a JavaScript error",
+      "zh": "error 的資料可以是任何型別，可以是字串、物件，或 JavaScript Error"
+    },
+    {
+      "start": 70.22,
+      "end": 75.92,
+      "en": "object. Let's create a new JavaScript error object.",
+      "zh": "物件。這裡建立新的 JavaScript Error 物件。"
+    },
+    {
+      "start": 79.09,
+      "end": 86.05,
+      "en": "And let's execute this four seconds after subscribing.",
+      "zh": "並在訂閱四秒後執行。"
+    },
+    {
+      "start": 86.95,
+      "end": 92.41,
+      "en": "OK, now let's extend our Observer object to handle error notification.",
+      "zh": "接著擴充 Observer，處理 error 通知。"
+    },
+    {
+      "start": 92.8,
+      "end": 99.49000000000001,
+      "en": "Once again, we are doing this to familiarize ourselves with the mechanisms of notifications,",
+      "zh": "再次說明，目的是熟悉通知的機制，"
+    },
+    {
+      "start": 100.72999999999999,
+      "end": 110.45,
+      "en": "so we'll simply console log the error. And, as we've passed the JavaScript error object when emitting",
+      "zh": "所以只將錯誤記錄到主控台。因為發出 error 時傳入的是 JavaScript Error 物件，"
+    },
+    {
+      "start": 110.45,
+      "end": 116.9,
+      "en": "the error notification, we'll just console log the message, the error message.",
+      "zh": "所以只記錄它的 message，也就是錯誤訊息。"
+    },
+    {
+      "start": 117.14,
+      "end": 120.07,
+      "en": "OK, let's run the code right now.",
+      "zh": "現在執行程式。"
+    },
+    {
+      "start": 128.31,
+      "end": 136.24,
+      "en": "We can see that the error was emitted by our Observable and handled successfully by our Observer's error handler.",
+      "zh": "可以看到 Observable 發出 error，並由 Observer 的 error 處理函式成功處理。"
+    },
+    {
+      "start": 136.68,
+      "end": 140.85,
+      "en": "We also saw that the Teardown logic was run in this case as well.",
+      "zh": "也看到這個情況同樣會執行 Teardown。"
+    },
+    {
+      "start": 141.54,
+      "end": 145.59,
+      "en": "Now, let's move on and try experimenting with the order of emissions.",
+      "zh": "接著繼續，試著改變發出通知的順序。"
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19245306",
+  "title": "instagram logo",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0b3bd51410d1cd50853009d9b81e7c6f136d751c49a594b2c0301a799a36e659",
+  "cues": [
+    {
+      "start": 0.48,
+      "end": 1.38,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.38,
+      "end": 3.3,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.3,
+      "end": 10.22,
+      "en": "In this lesson we are going to learn how to create an Instagram logo using HDMI out and CSX.",
+      "zh": "這一堂學習用 HTML 和 CSS 製作 Instagram 標誌。"
+    },
+    {
+      "start": 10.29,
+      "end": 11.67,
+      "en": "Here is the finished logo.",
+      "zh": "這就是完成的標誌，"
+    },
+    {
+      "start": 11.67,
+      "end": 12.67,
+      "en": "We're going to create.",
+      "zh": "也是接下來要製作的內容。"
+    },
+    {
+      "start": 12.72,
+      "end": 16.83,
+      "en": "So when we look at it we can see it consists of four parts.",
+      "zh": "看看它，可以分成四部分。"
+    },
+    {
+      "start": 16.98,
+      "end": 21.11,
+      "en": "First the background which is a square with some border radius on the corners.",
+      "zh": "首先是背景，一個四角帶圓角的正方形。"
+    },
+    {
+      "start": 21.18,
+      "end": 26.32,
+      "en": "Then inside it we have another smaller square this time with a transparent background.",
+      "zh": "裡面還有另一個較小的正方形，這次背景透明，"
+    },
+    {
+      "start": 26.4,
+      "end": 28.81,
+      "en": "And it has four white borders around it.",
+      "zh": "周圍是四條白色邊框。"
+    },
+    {
+      "start": 28.89,
+      "end": 34.8,
+      "en": "Then inside that is a small circle with this transparent background and white borders as well.",
+      "zh": "再裡面是一個小圓形，同樣是透明背景與白色邊框。"
+    },
+    {
+      "start": 34.8,
+      "end": 39.45,
+      "en": "Then finally this little circle over here between the circle and the square.",
+      "zh": "最後是這裡位於圓形與正方形之間的小圓點。"
+    },
+    {
+      "start": 39.45,
+      "end": 41.3,
+      "en": "All right let's start creating that.",
+      "zh": "接著開始製作。"
+    },
+    {
+      "start": 41.79,
+      "end": 48.1,
+      "en": "I will start here in my h t email by adding a div and giving it a class of Logo.",
+      "zh": "先在 HTML 加入 div，類別設為 logo。"
+    },
+    {
+      "start": 48.43,
+      "end": 51.25,
+      "en": "So this will be the colorful background.",
+      "zh": "它會是彩色背景。"
+    },
+    {
+      "start": 51.25,
+      "end": 54.68,
+      "en": "Then inside it I will add another div.",
+      "zh": "再在裡面加入 div，"
+    },
+    {
+      "start": 54.82,
+      "end": 56.32,
+      "en": "Give it a class of square",
+      "zh": "類別設為 square。"
+    },
+    {
+      "start": 59.67,
+      "end": 65.74,
+      "en": "and inside this square Div I will add another one with the class of circle.",
+      "zh": "接著在 square 裡加入另一個 div，類別設為 circle-big，"
+    },
+    {
+      "start": 65.74,
+      "end": 66.16,
+      "en": "Big",
+      "zh": "也就是大圓形。"
+    },
+    {
+      "start": 70.68,
+      "end": 71.35,
+      "en": "and below it.",
+      "zh": "在它下面，"
+    },
+    {
+      "start": 71.37,
+      "end": 78.39,
+      "en": "I will add our final div with the class of circle small.",
+      "zh": "再加入最後一個 div，類別設為 circle-small。"
+    },
+    {
+      "start": 78.46000000000001,
+      "end": 78.94,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 78.97,
+      "end": 84.53,
+      "en": "So now that we have everything in place I will go to my C to start working on these Divs.",
+      "zh": "所有元素都準備好了，到 CSS 處理這些 div。"
+    },
+    {
+      "start": 84.7,
+      "end": 94.2,
+      "en": "I will target the first div with the class of logo and I will set its height to 200 pixels and its width",
+      "zh": "先選取第一個 logo，height 設為 200px，width"
+    },
+    {
+      "start": 94.22999999999999,
+      "end": 98.58,
+      "en": "to 200 pixels as well because we want it to be square.",
+      "zh": "也設為 200px，因為要做成正方形。"
+    },
+    {
+      "start": 98.58,
+      "end": 108.91,
+      "en": "Of course then I will add border radius 60 pixels and finally I will add background",
+      "zh": "再加入 border-radius: 60px，最後加入 background，"
+    },
+    {
+      "start": 111.35,
+      "end": 112.42,
+      "en": "radial gradient",
+      "zh": "使用 radial-gradient，"
+    },
+    {
+      "start": 120.41,
+      "end": 121.49,
+      "en": "and I will add this value.",
+      "zh": "並傳入這組值。"
+    },
+    {
+      "start": 121.52,
+      "end": 124.49,
+      "en": "So this becomes the gradient color of the Instagram logo",
+      "zh": "這會形成 Instagram 標誌的漸層背景。"
+    },
+    {
+      "start": 127.41,
+      "end": 127.86,
+      "en": "all right.",
+      "zh": "好。"
+    },
+    {
+      "start": 127.91,
+      "end": 133.4,
+      "en": "So here you can see we have our background on the page with some curves on the corners.",
+      "zh": "現在頁面上有背景，而且四角帶有圓弧。"
+    },
+    {
+      "start": 133.4,
+      "end": 135.44,
+      "en": "Now let's work on the inner parts.",
+      "zh": "接著處理內部。"
+    },
+    {
+      "start": 135.45,
+      "end": 147.82999999999998,
+      "en": "I will target the div with the class of Square and I will add width 140 pixels and height 140 pixels",
+      "zh": "選取 square，加入 width: 140px，height: 140px，"
+    },
+    {
+      "start": 147.82999999999998,
+      "end": 153.13,
+      "en": "as well then background color transparent",
+      "zh": "背景設為 transparent，"
+    },
+    {
+      "start": 156.39,
+      "end": 158.29,
+      "en": "because we don't want any background color.",
+      "zh": "因為不需要背景色。"
+    },
+    {
+      "start": 158.34,
+      "end": 159.84,
+      "en": "We just want borders.",
+      "zh": "只要邊框。"
+    },
+    {
+      "start": 159.99,
+      "end": 173.38,
+      "en": "So I will add Border 12 pixels solid white and in order to have some curves I will add border radius",
+      "zh": "加入 border: 12px solid white，為了產生圓角，再加上 border-radius，"
+    },
+    {
+      "start": 175.62,
+      "end": 184.87,
+      "en": "forty five pixels and finally position relative.",
+      "zh": "設為 45px，最後 position: relative。"
+    },
+    {
+      "start": 184.89,
+      "end": 189.99,
+      "en": "So now you can see we have our square and it's sitting in the top left corner of our background.",
+      "zh": "現在正方形位於背景左上角。"
+    },
+    {
+      "start": 189.99,
+      "end": 193.2,
+      "en": "So let's go and center it quickly using flex box.",
+      "zh": "快速用 Flexbox 將它置中。"
+    },
+    {
+      "start": 193.2,
+      "end": 198,
+      "en": "I will go back to its container which has a class of logo and I will add display",
+      "zh": "回到類別為 logo 的容器，加入 display: flex，"
+    },
+    {
+      "start": 201.82,
+      "end": 207.34,
+      "en": "justified content center and line items.",
+      "zh": "justify-content: center，以及 align-items:"
+    },
+    {
+      "start": 209.18,
+      "end": 210.36,
+      "en": "Center as well.",
+      "zh": "center。"
+    },
+    {
+      "start": 213.35,
+      "end": 220.07,
+      "en": "So now you can see the rounded square is now center inside the background horizontally and vertically.",
+      "zh": "現在圓角正方形已經在背景中水平與垂直置中。"
+    },
+    {
+      "start": 220.07,
+      "end": 220.63,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 220.7,
+      "end": 222.39,
+      "en": "Let's create the inner circle.",
+      "zh": "接著做裡面的圓形。"
+    },
+    {
+      "start": 222.41,
+      "end": 225.32,
+      "en": "I will target the div with the class of circle big",
+      "zh": "選取 circle-big，"
+    },
+    {
+      "start": 230.27,
+      "end": 238.59,
+      "en": "and I will add height 60 pixels width 60 pixels as well.",
+      "zh": "加入 height: 60px，width 也設為 60px。"
+    },
+    {
+      "start": 239,
+      "end": 250.51,
+      "en": "Then background color transparent and border 12 pixels solid",
+      "zh": "背景透明，border 設為 12px solid，"
+    },
+    {
+      "start": 254.94,
+      "end": 256.95,
+      "en": "and finally to make it a circle.",
+      "zh": "最後為了形成圓形，"
+    },
+    {
+      "start": 256.95,
+      "end": 265.17,
+      "en": "We will add border radius 50 percent.",
+      "zh": "加入 border-radius: 50%。"
+    },
+    {
+      "start": 265.25,
+      "end": 265.85,
+      "en": "Amazing.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 265.85,
+      "end": 267.69,
+      "en": "So now we have our circle.",
+      "zh": "現在有圓形了。"
+    },
+    {
+      "start": 267.8,
+      "end": 271.16,
+      "en": "But it's also located in the top left corner of its container.",
+      "zh": "不過它同樣在容器左上角。"
+    },
+    {
+      "start": 271.16,
+      "end": 272.8,
+      "en": "So let's center it quickly.",
+      "zh": "快速置中。"
+    },
+    {
+      "start": 272.84000000000003,
+      "end": 274.25,
+      "en": "I will go back here.",
+      "zh": "回到這裡，"
+    },
+    {
+      "start": 274.90999999999997,
+      "end": 275.9,
+      "en": "Copy this code",
+      "zh": "複製這段程式碼，"
+    },
+    {
+      "start": 279.52,
+      "end": 285.95,
+      "en": "and paste it inside the container of the circle which is the rounded square awesome.",
+      "zh": "貼到圓形的容器，也就是圓角正方形裡，很好。"
+    },
+    {
+      "start": 285.95,
+      "end": 287.93,
+      "en": "So now we're almost finished.",
+      "zh": "現在幾乎完成。"
+    },
+    {
+      "start": 287.93,
+      "end": 293.86,
+      "en": "The only thing we have left is the little circle that's in the top right corner between the square and the circle.",
+      "zh": "只剩正方形與大圓形之間、右上角的小圓點。"
+    },
+    {
+      "start": 293.93,
+      "end": 298.25,
+      "en": "If you remember we gave it a class of circles small so let's target that class",
+      "zh": "記得它的類別是 circle-small，先選取它。"
+    },
+    {
+      "start": 303.62,
+      "end": 304.6,
+      "en": "then inside it.",
+      "zh": "然後在裡面"
+    },
+    {
+      "start": 304.67,
+      "end": 314.73,
+      "en": "Add height 15 pixels width 15 pixels as well then background color.",
+      "zh": "加入 height: 15px、width: 15px，再設定背景色。"
+    },
+    {
+      "start": 319.54,
+      "end": 320.53,
+      "en": "Border radius",
+      "zh": "加入 border-radius，"
+    },
+    {
+      "start": 323.41,
+      "end": 331.11,
+      "en": "50 percent and finally in order to position it we will add position absolute",
+      "zh": "設為 50%；最後為了定位，加上 position: absolute，"
+    },
+    {
+      "start": 334.62,
+      "end": 343.39,
+      "en": "15 pixels and write 15 pixels.",
+      "zh": "top: 15px 和 right: 15px。"
+    },
+    {
+      "start": 343.56,
+      "end": 350.01,
+      "en": "It will be positioned relative to the square div because that's a div that has the position value of relative.",
+      "zh": "它會相對於 square 定位，因為 square 的 position 是 relative。"
+    },
+    {
+      "start": 350.07,
+      "end": 353.32,
+      "en": "So here's the little circle we want and that's it everybody.",
+      "zh": "這就是想要的小圓點，各位，就完成了。"
+    },
+    {
+      "start": 353.34000000000003,
+      "end": 359.88,
+      "en": "We now learned how to create the Instagram logo very easily using only HCM L and C Ss.",
+      "zh": "現在已經學會只用 HTML 和 CSS，輕鬆製作 Instagram 標誌。"
+    },
+    {
+      "start": 359.90999999999997,
+      "end": 364.32,
+      "en": "I hope you like this lesson and found it very useful and I will see you in the next one.",
+      "zh": "希望你喜歡這一堂，而且覺得實用，我們下一堂見。"
+    }
+  ]
+}

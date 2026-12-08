@@ -1,0 +1,415 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10999602",
+  "title": "The Store Pattern - Loading Initial Data, Selector Methods, Consuming Data",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2ea1965760fddabede87b064e3997cbdf0695edf4af16969fd5524a6086bef07",
+  "cues": [
+    {
+      "start": 3.73,
+      "end": 5.95,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.98,
+      "end": 9.85,
+      "en": "In this lesson, we are going to continue the implementation of our store.",
+      "zh": "這堂課繼續實作 Store。"
+    },
+    {
+      "start": 9.88,
+      "end": 13.54,
+      "en": "We are going to start by filling our store with some data.",
+      "zh": "先為 Store 填入一些資料。"
+    },
+    {
+      "start": 13.57,
+      "end": 17.47,
+      "en": "This is going to be done at application startup time.",
+      "zh": "這會在應用程式啟動時進行。"
+    },
+    {
+      "start": 17.47,
+      "end": 26.47,
+      "en": "When we start the application, we are going to call an initialization method in our store that is going to then do a request to the backend.",
+      "zh": "啟動應用程式時，我們會呼叫 Store 的初始化方法，再由它向後端發出請求。"
+    },
+    {
+      "start": 26.47,
+      "end": 36.46,
+      "en": "Doing an Http request similar to this one, fetch the data from the backend and then emit it to the rest of the application using here the courses observable.",
+      "zh": "透過類似這裡的 HTTP 請求取得資料，再用 courses Observable 發給應用程式其他部分。"
+    },
+    {
+      "start": 36.46,
+      "end": 43.99,
+      "en": "So in order to trigger the initialization logic of the store, we are going to be using our application root component.",
+      "zh": "為了觸發 Store 的初始化邏輯，我們會使用應用程式的根元件。"
+    },
+    {
+      "start": 43.99,
+      "end": 45.37,
+      "en": "In the root component.",
+      "zh": "在根元件中，"
+    },
+    {
+      "start": 45.37,
+      "end": 52.21,
+      "en": "We are going to inject here our store and then we are going to call an initialization operation on the store.",
+      "zh": "注入 Store，再呼叫 Store 的初始化操作。"
+    },
+    {
+      "start": 52.21,
+      "end": 62.49,
+      "en": "Let's then implement here the Oninit interface and by implementing the Ngoninit method, we are going to be able to call the store.",
+      "zh": "因此，實作 OnInit 介面，並在 ngOnInit 方法裡呼叫 Store。"
+    },
+    {
+      "start": 62.51,
+      "end": 65.03,
+      "en": "Let's create here a new value in the store.",
+      "zh": "我們在 Store 裡建立新的成員。"
+    },
+    {
+      "start": 65.03,
+      "end": 67.7,
+      "en": "We are going to call it the init method.",
+      "zh": "稱為 init 方法。"
+    },
+    {
+      "start": 67.7,
+      "end": 77.9,
+      "en": "This method is only going to be called once at application startup time and the goal is that this method then calls the backend and fetches the list of courses.",
+      "zh": "這個方法只在應用程式啟動時呼叫一次，目的是呼叫後端並取得課程清單。"
+    },
+    {
+      "start": 77.9,
+      "end": 86.48,
+      "en": "So we are going to take this http observable that we were defining here at the level of the component and we are going to remove it from the home component.",
+      "zh": "因此，把先前在元件層級定義的 HTTP Observable 從 Home 元件移除。"
+    },
+    {
+      "start": 86.51,
+      "end": 92.21000000000001,
+      "en": "The home component will no longer contact the backend directly using Http observables.",
+      "zh": "Home 元件不再直接透過 HTTP Observable 聯絡後端。"
+    },
+    {
+      "start": 92.21000000000001,
+      "end": 97.97,
+      "en": "Instead, the home component is going to get all the data that it needs from the store.",
+      "zh": "而是從 Store 取得所有需要的資料。"
+    },
+    {
+      "start": 98,
+      "end": 101.39,
+      "en": "On the other hand, it's the store that needs to call the backend.",
+      "zh": "另一方面，需要呼叫後端的是 Store。"
+    },
+    {
+      "start": 101.39,
+      "end": 103.16,
+      "en": "So let's paste in here.",
+      "zh": "我們把這個"
+    },
+    {
+      "start": 103.16,
+      "end": 105.17,
+      "en": "Our Http observable.",
+      "zh": "HTTP Observable 貼進來。"
+    },
+    {
+      "start": 105.17,
+      "end": 112.82,
+      "en": "We are calling here the slash API slash courses endpoint and we are receiving here an observable we",
+      "zh": "這裡呼叫 /api/courses 端點，取得 Observable。為了"
+    },
+    {
+      "start": 112.82,
+      "end": 120.62,
+      "en": "can for the purposes of demonstrating the store implementation remove here this retry logic and we also",
+      "zh": "示範 Store 實作，可以移除重試邏輯，另外"
+    },
+    {
+      "start": 120.65,
+      "end": 129.92,
+      "en": "won't be needing here share replay because this observable that we are defining here will not be shared outside of the init method.",
+      "zh": "也不需要 shareReplay，因為這裡定義的 Observable 不會分享至 init 方法之外。"
+    },
+    {
+      "start": 129.92,
+      "end": 141.8,
+      "en": "Let's then subscribe to this observable and take the output which contains the payload that we are receiving from the server and emit it here in our courses observable.",
+      "zh": "接著訂閱這個 Observable，取得包含伺服器資料的輸出，並透過 courses Observable 發出。"
+    },
+    {
+      "start": 141.8,
+      "end": 144.82999999999998,
+      "en": "Let's start by subscribing to this observable.",
+      "zh": "首先訂閱這個 Observable。"
+    },
+    {
+      "start": 144.82999999999998,
+      "end": 149.39,
+      "en": "Otherwise nothing is going to happen inside the subscription method.",
+      "zh": "否則什麼事都不會發生。在訂閱方法內，"
+    },
+    {
+      "start": 149.39,
+      "end": 157.52,
+      "en": "We are going to receive the array of courses from the backend and we are going to emit that array here using the courses observable.",
+      "zh": "會收到後端的課程陣列，再透過 courses Observable 發出這個陣列。"
+    },
+    {
+      "start": 157.52,
+      "end": 165.82999999999998,
+      "en": "We are going to do that using the subject we are going to call subject dot next and we are going to pass in the list of courses.",
+      "zh": "做法是使用 Subject，呼叫 subject.next，傳入課程清單。"
+    },
+    {
+      "start": 165.86,
+      "end": 172.04,
+      "en": "The home component can then consume the content of the store by subscribing to the courses array.",
+      "zh": "Home 元件就能透過訂閱課程陣列來使用 Store 的內容。"
+    },
+    {
+      "start": 172.07,
+      "end": 181.82,
+      "en": "So we could, for example, define here a courses observable local variable that corresponds to the observable provided by the store.",
+      "zh": "例如，可以定義本地的 courses Observable 變數，對應 Store 提供的 Observable。"
+    },
+    {
+      "start": 181.82,
+      "end": 189.86,
+      "en": "We would then apply here a filtering operation and fetch the beginner courses and the advanced courses directly from the store.",
+      "zh": "然後套用篩選操作，直接從 Store 取得初階與進階課程。"
+    },
+    {
+      "start": 189.89,
+      "end": 200.27,
+      "en": "This logic that we have here that selects the beginner and the advanced courses is something that maybe other parts of the application other than the home component might also want to do.",
+      "zh": "這段選出初階與進階課程的邏輯，可能不只 Home 元件，其他部分也會想用。"
+    },
+    {
+      "start": 200.27,
+      "end": 207.2,
+      "en": "So let's take this and we're going to refactor this into the store by creating a selector method we",
+      "zh": "因此，我們透過建立選取方法，把它重構進 Store。"
+    },
+    {
+      "start": 207.2,
+      "end": 213.59,
+      "en": "are going to create here in the store a new method that we are going to call select beginner courses.",
+      "zh": "在 Store 新增方法，稱為 selectBeginnerCourses。"
+    },
+    {
+      "start": 213.59,
+      "end": 222.56,
+      "en": "This is going to return us an observable that gives us only the beginner courses and filters out any other course category.",
+      "zh": "它會傳回只提供初階課程的 Observable，排除其他分類。"
+    },
+    {
+      "start": 222.56,
+      "end": 225.07999999999998,
+      "en": "Let's create here this method here.",
+      "zh": "來建立這個方法。"
+    },
+    {
+      "start": 225.07999999999998,
+      "end": 231.5,
+      "en": "This method is going to contain the logic that we have just removed from the home component.",
+      "zh": "它會包含剛從 Home 元件移除的邏輯。"
+    },
+    {
+      "start": 231.5,
+      "end": 238.55,
+      "en": "So we are going to access here the courses observable available here in the store and we are going to apply here.",
+      "zh": "取得 Store 裡的 courses Observable，並套用"
+    },
+    {
+      "start": 238.55,
+      "end": 240.26,
+      "en": "The filter operation.",
+      "zh": "篩選操作。"
+    },
+    {
+      "start": 240.29,
+      "end": 243.86,
+      "en": "The logic that we have here is a filtering per course category.",
+      "zh": "這裡的邏輯是依課程分類篩選。"
+    },
+    {
+      "start": 243.86,
+      "end": 250.19,
+      "en": "So this is a very common operation that again, other parts of the application might be interested in performing.",
+      "zh": "這是很常見的操作，應用程式其他部分也可能需要。"
+    },
+    {
+      "start": 250.19,
+      "end": 253.22,
+      "en": "So we are going to create here an extra method.",
+      "zh": "因此，再建立一個方法。"
+    },
+    {
+      "start": 253.25,
+      "end": 255.86,
+      "en": "We're going to call it filter by category.",
+      "zh": "稱為 filterByCategory。"
+    },
+    {
+      "start": 255.86,
+      "end": 261.44,
+      "en": "We are going to give to this method an input parameter, which is going to be the category that we are",
+      "zh": "加入輸入參數，也就是要"
+    },
+    {
+      "start": 261.44,
+      "end": 269.27,
+      "en": "filtering on and we are going in the body of this method to filter out based on this category that we",
+      "zh": "篩選的分類，並在方法主體裡根據這個"
+    },
+    {
+      "start": 269.27,
+      "end": 276.05,
+      "en": "have here, We are going to then use this method to implement the select beginner courses.",
+      "zh": "分類進行篩選。接著用這個方法實作 selectBeginnerCourses。"
+    },
+    {
+      "start": 276.17,
+      "end": 286.58,
+      "en": "In order to do so, we are going to return here a call to this dot filter by category and we are going to pass in here the beginner category.",
+      "zh": "做法是傳回 this.filterByCategory 的呼叫結果，並傳入初階分類。"
+    },
+    {
+      "start": 286.58,
+      "end": 291.38,
+      "en": "So this is our first selector method that is implemented.",
+      "zh": "這樣就實作了第一個選取方法。"
+    },
+    {
+      "start": 291.38,
+      "end": 299.63,
+      "en": "Using this method, we can very easily now define an extra selector called select Advanced Courses.",
+      "zh": "利用它，就能很容易再定義名為 selectAdvancedCourses 的選取方法。"
+    },
+    {
+      "start": 299.65999999999997,
+      "end": 300.47,
+      "en": "This select.",
+      "zh": "這個選取"
+    },
+    {
+      "start": 300.5,
+      "end": 302.69,
+      "en": "There is going to be very similar to this one.",
+      "zh": "方法和前一個非常相似。"
+    },
+    {
+      "start": 302.69,
+      "end": 306.41,
+      "en": "We just need to change here the filtered category.",
+      "zh": "只需更改篩選分類。"
+    },
+    {
+      "start": 306.44,
+      "end": 311.09,
+      "en": "We can now use this method here in the home component.",
+      "zh": "現在可以在 Home 元件使用這個方法。"
+    },
+    {
+      "start": 311.12,
+      "end": 318.07,
+      "en": "We are going to remove this logic here and we're going to call store dot select Advanced courses.",
+      "zh": "移除這段邏輯，改呼叫 store.selectAdvancedCourses。"
+    },
+    {
+      "start": 318.08,
+      "end": 322.03,
+      "en": "And now take a look at the current form of the home component.",
+      "zh": "看看 Home 元件目前的樣子。"
+    },
+    {
+      "start": 322.04,
+      "end": 326.69,
+      "en": "The component is now much simpler than our initial implementation.",
+      "zh": "它比最初的實作簡單多了。"
+    },
+    {
+      "start": 326.69,
+      "end": 328.76,
+      "en": "We have here very little logic.",
+      "zh": "這裡只有很少的邏輯。"
+    },
+    {
+      "start": 328.79,
+      "end": 331.85,
+      "en": "The component is a pure projection of state.",
+      "zh": "元件只是狀態的純粹呈現。"
+    },
+    {
+      "start": 331.88,
+      "end": 340.54,
+      "en": "We simply define here our observable streams and we consume the data that we need from the store using selected methods.",
+      "zh": "我們只定義 Observable 串流，再透過選取方法，使用 Store 裡需要的資料。"
+    },
+    {
+      "start": 340.55,
+      "end": 345.05,
+      "en": "Let's have a look at this new version of the home component in action.",
+      "zh": "看看新版 Home 元件的實際運作。"
+    },
+    {
+      "start": 345.05,
+      "end": 356.75,
+      "en": "And we're going to see that whenever we reload the application, we are going to get here in the network log an initial courses request that got the courses here from the backend.",
+      "zh": "重新載入應用程式時，網路記錄中會出現初始課程請求，從後端取得課程。"
+    },
+    {
+      "start": 356.75,
+      "end": 363.15,
+      "en": "But now as we navigate through the application and we go back to the home component, we are going to",
+      "zh": "但現在在應用程式裡導覽，再回到 Home 元件，會"
+    },
+    {
+      "start": 363.15,
+      "end": 373.08,
+      "en": "see that the component is still getting the courses from the store, but we are no longer doing Http requests to the backend each time.",
+      "zh": "看到元件仍從 Store 取得課程，但不再每次都向後端發出 HTTP 請求。"
+    },
+    {
+      "start": 373.08,
+      "end": 377.55,
+      "en": "And this is because the data is now stored in the centralized store.",
+      "zh": "因為資料現在存放在集中式 Store 裡。"
+    },
+    {
+      "start": 377.55,
+      "end": 383.31,
+      "en": "So this means that whenever we recreate the home component, we don't have to contact the backend again.",
+      "zh": "因此，每次重建 Home 元件，都不必重新聯絡後端。"
+    },
+    {
+      "start": 383.31,
+      "end": 392.43,
+      "en": "Instead, we can simply contact the store and subscribe to the data that we are going to eventually receive once it arrives from the backend.",
+      "zh": "只要向 Store 訂閱資料，等後端資料抵達時就會收到。"
+    },
+    {
+      "start": 392.43,
+      "end": 397.65999999999997,
+      "en": "And with this we have shown what a component looks like that consumes data from the store.",
+      "zh": "至此，我們示範了使用 Store 資料的元件會是什麼樣子。"
+    },
+    {
+      "start": 397.68,
+      "end": 406.02,
+      "en": "Let's now show what a component looks like if it needs to modify some of the data already existing in the store.",
+      "zh": "接著看看，如果元件需要修改 Store 中既有資料，會如何實作。"
+    }
+  ]
+}

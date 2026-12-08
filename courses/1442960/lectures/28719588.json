@@ -1,0 +1,529 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28719588",
+  "title": "Angular Material Select Box",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "07bdf5dea86e62ab98166aa6d3a31252cf8c42c4e0f585049a38ac285f247f72",
+  "cues": [
+    {
+      "start": 3.87,
+      "end": 5.94,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.21,
+      "end": 15.27,
+      "en": "In these new lesson, we're going to introduce a new, very commonly used foreign control in angular material, which is the select dropdown box.",
+      "zh": "這一堂介紹 Angular Material 很常用的表單控制項，也就是下拉選單。"
+    },
+    {
+      "start": 15.39,
+      "end": 26.79,
+      "en": "This is useful for a field such as, for example, the category field that can have multiple different options, such as, for example, beginner, intermediate, advanced, etc. So let's have a look at",
+      "zh": "它適合分類這種有多個選項的欄位，例如入門、中階和進階。先看看"
+    },
+    {
+      "start": 26.79,
+      "end": 28.26,
+      "en": "what this field looks like.",
+      "zh": "這個欄位的外觀。"
+    },
+    {
+      "start": 28.47,
+      "end": 40.44,
+      "en": "Let's talk about some of the most useful options that it provides, such as, for example, the ability to select multiple values or to categorize the multiple options into different groups.",
+      "zh": "我們也會介紹實用選項，例如同時選取多個值，或將選項分成不同群組。"
+    },
+    {
+      "start": 40.71,
+      "end": 46.8,
+      "en": "Let's first give the simplest example, which is a plain select box with multiple options.",
+      "zh": "先從包含多個選項的一般下拉選單開始。"
+    },
+    {
+      "start": 47.01,
+      "end": 57.33,
+      "en": "Now, unlike the radial group that we have presented in our previous lesson, this field should be wrapped here in the Material Form Field Directive.",
+      "zh": "和前一堂的單選按鈕群組不同，這個欄位要包在 mat-form-field 指令裡。"
+    },
+    {
+      "start": 57.57,
+      "end": 60.33,
+      "en": "So let's have inside our material form.",
+      "zh": "先在 Material 表單欄位"
+    },
+    {
+      "start": 60.33,
+      "end": 66.03,
+      "en": "Fill the material select dropdown just like we did for our input field.",
+      "zh": "裡放入 Material 下拉選單，就像先前的輸入欄位一樣。"
+    },
+    {
+      "start": 66.03,
+      "end": 74.24,
+      "en": "We can configure here the look and feel of the material select dropdown using here the appearance property.",
+      "zh": "可以使用 appearance 屬性設定下拉選單的外觀。"
+    },
+    {
+      "start": 74.25,
+      "end": 76.62,
+      "en": "Let's set it, for example, to fill.",
+      "zh": "例如設成 fill。"
+    },
+    {
+      "start": 76.62,
+      "end": 82.38,
+      "en": "For example, we are going to have a look at what other appearances we have available right now.",
+      "zh": "稍後也會看看其他外觀；目前"
+    },
+    {
+      "start": 82.53,
+      "end": 90.42,
+      "en": "We just want to link here these materials select books to our form control here in our form definition.",
+      "zh": "先將 Material 下拉選單連到表單定義中的控制項。"
+    },
+    {
+      "start": 90.69,
+      "end": 99.21000000000001,
+      "en": "So we want to link this here to the category field, and we can do so using, as usual, the Form Control Name Directive.",
+      "zh": "我們要連到 category 欄位，一樣使用 formControlName 指令。"
+    },
+    {
+      "start": 99.33,
+      "end": 105.72,
+      "en": "Now we want to link our materials, select books here to this form filled the category form field.",
+      "zh": "也就是將下拉選單連到 category 表單欄位。"
+    },
+    {
+      "start": 105.9,
+      "end": 114.53999999999999,
+      "en": "We can do so by applying, as usual, the Form Control Name Directive here directly on the materials select control.",
+      "zh": "將 formControlName 直接套在 mat-select 控制項上即可。"
+    },
+    {
+      "start": 114.75,
+      "end": 117.50999999999999,
+      "en": "And let's link these to the category filled.",
+      "zh": "把它連到 category 欄位。"
+    },
+    {
+      "start": 117.81,
+      "end": 126.09,
+      "en": "Let's also define a place holder that will be visible in the Materials Select Box when the value is selected.",
+      "zh": "另外定義下拉選單的提示文字；這裡口述為選取值時會顯示的文字。"
+    },
+    {
+      "start": 126.09,
+      "end": 130.08,
+      "en": "Yet we are just going to add the text here select category.",
+      "zh": "提示內容填入 Select category。"
+    },
+    {
+      "start": 130.44,
+      "end": 134.82,
+      "en": "Now it's time to add here the multiple options of our select box.",
+      "zh": "接下來加入下拉選單中的選項。"
+    },
+    {
+      "start": 134.83,
+      "end": 139.05,
+      "en": "We can have a new option by using the Matte Option Directive.",
+      "zh": "使用 mat-option 指令新增選項。"
+    },
+    {
+      "start": 139.35,
+      "end": 143.99,
+      "en": "Let's first appear here the text that the user is going to see on the screen.",
+      "zh": "先填入使用者會在畫面上看到的文字。"
+    },
+    {
+      "start": 144,
+      "end": 151.92000000000002,
+      "en": "So the first option is going to be beginners, and the value of this option is going to be also beginners with lower keys.",
+      "zh": "第一個選項是 Beginners，其 value 也是 beginners，但使用小寫。"
+    },
+    {
+      "start": 152.1,
+      "end": 159.48,
+      "en": "Again, these two values could be completely different, and I'm going to quickly add here a couple more options.",
+      "zh": "再提醒一次，這兩個值可以完全不同；我再快速加入兩個選項。"
+    },
+    {
+      "start": 159.48,
+      "end": 163.8,
+      "en": "So this is going to be the intermediate option and the advanced option.",
+      "zh": "分別是 Intermediate 和 Advanced。"
+    },
+    {
+      "start": 163.98,
+      "end": 169.98,
+      "en": "Now, in this particular case, the values are known up front, so we can add them directly to the template.",
+      "zh": "這裡的值事先已知，所以能直接寫在範本裡。"
+    },
+    {
+      "start": 170.25,
+      "end": 175.23,
+      "en": "But if you need to lower these values from the back, end end to list them dynamically.",
+      "zh": "不過，如果要從後端載入這些值並動態列出，"
+    },
+    {
+      "start": 175.38,
+      "end": 185.34,
+      "en": "You can also do so by applying here the energy for the directive to Matt option, so the values of your select the box do not have to be predetermined up front.",
+      "zh": "也可以在 mat-option 使用 ngFor，所以選項不必預先決定。"
+    },
+    {
+      "start": 185.37,
+      "end": 188.7,
+      "en": "They can also be found dynamically at runtime.",
+      "zh": "也可以在執行時動態取得。"
+    },
+    {
+      "start": 188.88,
+      "end": 199.65,
+      "en": "Now you would think at this point that the Materials Select DROPDOWN is actually very similar to a radio button group and that it also doesn't have a lot of customization options.",
+      "zh": "看到這裡，你可能覺得 Material 下拉選單與單選按鈕群組很像，可自訂的選項也不多。"
+    },
+    {
+      "start": 199.89,
+      "end": 201.96,
+      "en": "That is actually not the case here.",
+      "zh": "其實並非如此。"
+    },
+    {
+      "start": 201.96,
+      "end": 206.34,
+      "en": "With the material select box, we can break down the multiple options into groups.",
+      "zh": "Material 下拉選單可以把選項分成群組。"
+    },
+    {
+      "start": 206.55,
+      "end": 215.57999999999998,
+      "en": "We can enable multiple selection, so it's a much more powerful component for handling the selection of a list of predetermined values.",
+      "zh": "也能啟用多選，因此對於從既定值清單中做選擇，它是功能更強的元件。"
+    },
+    {
+      "start": 215.76,
+      "end": 220.47,
+      "en": "But first, let's have a look at what this simple example looks like on the screen.",
+      "zh": "先看看這個簡單範例在畫面上的樣子。"
+    },
+    {
+      "start": 220.5,
+      "end": 230.53,
+      "en": "Let's then switch here to a lesser window where we can see here our select dropdown with our free available options, so we can see here the background.",
+      "zh": "切換到較大的視窗，可以看到三個選項的下拉選單，也能看到背景填色。"
+    },
+    {
+      "start": 230.55,
+      "end": 233.88,
+      "en": "This is due to the use of the fill appearance.",
+      "zh": "這是因為使用了 fill 外觀。"
+    },
+    {
+      "start": 234.12,
+      "end": 240.69,
+      "en": "Let's have a look at the other appearances so we can also set you this, for example, to outline.",
+      "zh": "再看看其他外觀，例如改成 outline。"
+    },
+    {
+      "start": 240.87,
+      "end": 244.77,
+      "en": "And here is what the outline select box is going to look like.",
+      "zh": "這就是 outline 下拉選單的樣子。"
+    },
+    {
+      "start": 244.77,
+      "end": 250.65,
+      "en": "We can see that this is much closer to a typical select the box that we see on other websites.",
+      "zh": "它更接近其他網站常見的下拉選單。"
+    },
+    {
+      "start": 250.86,
+      "end": 262.61,
+      "en": "And you can also leave these without any appearance, and that is going to apply the default appearance to the select dropdown so we can see if we check what these looks like.",
+      "zh": "也可以不設定 appearance，使用預設外觀；看看實際效果，"
+    },
+    {
+      "start": 262.65,
+      "end": 267.42,
+      "en": "This will give it the typical material look and feel without any ball of it.",
+      "zh": "就會得到典型的 Material 外觀，周圍沒有邊框。"
+    },
+    {
+      "start": 267.54,
+      "end": 274.86,
+      "en": "Now, in the case of this dropdown, we always have to select here a value, but in some cases we might",
+      "zh": "目前這個下拉選單總是必須選一個值，但有時候可能"
+    },
+    {
+      "start": 274.86,
+      "end": 281.07,
+      "en": "want to adhere to the list and then option for fields that can accept a blank value.",
+      "zh": "希望替允許空白的欄位加入 None 選項。"
+    },
+    {
+      "start": 281.15999999999997,
+      "end": 285.45,
+      "en": "We can do so by adding here a new option to our materials.",
+      "zh": "可以在 Material 下拉"
+    },
+    {
+      "start": 285.45,
+      "end": 286.38,
+      "en": "Select the box.",
+      "zh": "選單中加入新的選項。"
+    },
+    {
+      "start": 286.62,
+      "end": 290.13,
+      "en": "So let's have here the matte option directive.",
+      "zh": "先加入 mat-option 指令。"
+    },
+    {
+      "start": 290.28,
+      "end": 293.69,
+      "en": "Let's add here some text for the default option.",
+      "zh": "再為這個預設選項填入文字。"
+    },
+    {
+      "start": 293.7,
+      "end": 299.52,
+      "en": "Let's set this to LEN, and let's not add any value here to this option.",
+      "zh": "將文字設成 None，而且不要指定任何 value。"
+    },
+    {
+      "start": 299.86,
+      "end": 305.86,
+      "en": "So this way, when this option gets selected, the value is going to be set to know, let's try this",
+      "zh": "這樣選取這個選項時，值就會設成 null；來試試看。"
+    },
+    {
+      "start": 305.86,
+      "end": 313.45,
+      "en": "out so we can see here in our dropdown that we have here the NEN option and that when we selected the",
+      "zh": "可以看到下拉選單裡的 None 選項，選取之後，"
+    },
+    {
+      "start": 313.45,
+      "end": 322.66,
+      "en": "field gets empty and marks in red because in our form, this is the mandatory field, so it always has to have some value selected.",
+      "zh": "欄位會清空並變紅，因為這個表單將它設為必填，必須選取某個值。"
+    },
+    {
+      "start": 322.84,
+      "end": 326.02,
+      "en": "So in the particular case of this form, this would cause an error.",
+      "zh": "所以在這個表單中，這樣做會造成驗證錯誤。"
+    },
+    {
+      "start": 326.32,
+      "end": 328.33,
+      "en": "This is just for demonstration purposes.",
+      "zh": "這裡只是示範，"
+    },
+    {
+      "start": 328.33,
+      "end": 331.72,
+      "en": "For fields that might not be mandatory.",
+      "zh": "適用於可能不是必填的欄位。"
+    },
+    {
+      "start": 332.05,
+      "end": 339.1,
+      "en": "A very useful feature of select dropdowns is the ability of organizing the multiple options into different groups.",
+      "zh": "下拉選單另一個很實用的功能，是把選項整理成不同群組。"
+    },
+    {
+      "start": 339.37,
+      "end": 348.13,
+      "en": "For example, you can organize a list of countries per continent, and this is in general useful when you have a lot of options available on the list.",
+      "zh": "例如將國家按洲別分組；當選項很多時，這通常很有用。"
+    },
+    {
+      "start": 348.37,
+      "end": 351.37,
+      "en": "So let's see how this works in angular material.",
+      "zh": "來看看 Angular Material 如何實作。"
+    },
+    {
+      "start": 351.58,
+      "end": 361.33,
+      "en": "We can, instead of listing here the options we can create here what is known as option groups using the Matched Up Group Directive.",
+      "zh": "可以使用 mat-optgroup 指令建立選項群組，而不是直接列出所有選項。"
+    },
+    {
+      "start": 361.81,
+      "end": 364.69,
+      "en": "We need to add here a label to these groups.",
+      "zh": "需要替這些群組加上標籤。"
+    },
+    {
+      "start": 364.69,
+      "end": 373.62,
+      "en": "So let's create here a group that is going to specify in more detail what type of beginner user the user is.",
+      "zh": "這裡建立一個群組，進一步區分使用者是哪一種初學者。"
+    },
+    {
+      "start": 373.63,
+      "end": 379.33,
+      "en": "We are going to split these into, for example, users new to JavaScript, new to programming, etc.",
+      "zh": "例如剛開始學 JavaScript、剛開始學程式設計等等。"
+    },
+    {
+      "start": 379.6,
+      "end": 382.15,
+      "en": "So let's start by having a new label.",
+      "zh": "首先新增標籤。"
+    },
+    {
+      "start": 382.39,
+      "end": 389.77,
+      "en": "This is going to be the beginners group, and they are going to quickly based in here three different options.",
+      "zh": "這是 Beginners 群組，我快速貼上三個選項。"
+    },
+    {
+      "start": 390.01,
+      "end": 396.1,
+      "en": "So we are going to have here the option new to programming, new to JavaScript and new to angular.",
+      "zh": "分別是初學程式設計、初學 JavaScript，以及初學 Angular。"
+    },
+    {
+      "start": 396.37,
+      "end": 403.48,
+      "en": "So this is inside here, our option group and we can also have here other options outside the group.",
+      "zh": "這些選項放在群組裡，也可以在群組外放其他選項。"
+    },
+    {
+      "start": 403.93,
+      "end": 406.99,
+      "en": "Let's have a look at what option groups look like.",
+      "zh": "看看選項群組的外觀。"
+    },
+    {
+      "start": 407.2,
+      "end": 413.35,
+      "en": "So if we select our dropdown, we can see here that big in this group, we can see here the option then.",
+      "zh": "開啟下拉選單，就能看到 Beginners 群組，也能看到 None 選項。"
+    },
+    {
+      "start": 413.53,
+      "end": 418.48,
+      "en": "And if you now scroll down, you're going to see here the other options available.",
+      "zh": "往下捲動，還能看到其他選項。"
+    },
+    {
+      "start": 418.65999999999997,
+      "end": 423.1,
+      "en": "So as we can see, this is very useful for organizing long selection lists.",
+      "zh": "所以這非常適合整理長長的選項清單。"
+    },
+    {
+      "start": 423.34,
+      "end": 428.05,
+      "en": "Now let's talk about the ability of selecting multiple elements of a list.",
+      "zh": "接著談談同時選取多個清單項目的功能。"
+    },
+    {
+      "start": 428.29,
+      "end": 431.83,
+      "en": "So in the particular case of this list, these will not be applicable.",
+      "zh": "這個清單本身不適用多選，"
+    },
+    {
+      "start": 432.01,
+      "end": 434.68,
+      "en": "But let's just demonstrate how we will do it.",
+      "zh": "但我們仍示範實作方式。"
+    },
+    {
+      "start": 434.92,
+      "end": 436.03,
+      "en": "It's very simple.",
+      "zh": "方法非常簡單。"
+    },
+    {
+      "start": 436.21,
+      "end": 443.08,
+      "en": "This component is extremely powerful, and all we have to do is to add here the multiple properties",
+      "zh": "這個元件功能很強，只要加入 multiple 屬性，"
+    },
+    {
+      "start": 443.08,
+      "end": 449.72,
+      "en": "here to the select box, and that's all that we need to do in order to activate multiple selection.",
+      "zh": "將它設在下拉選單上，就能啟用多選。"
+    },
+    {
+      "start": 449.8,
+      "end": 458.11,
+      "en": "So if we open now here our selection box, we can see here a checkbox next to every option that allows",
+      "zh": "現在打開選單，每個選項旁邊都有核取方塊，讓"
+    },
+    {
+      "start": 458.11,
+      "end": 463.65999999999997,
+      "en": "us to when we close here, this box to select multiple options at the same time.",
+      "zh": "使用者可以同時選取多個選項，再關閉選單。"
+    },
+    {
+      "start": 463.81,
+      "end": 469.78,
+      "en": "So the forum value for this field is going to be an array containing the values of each option selected",
+      "zh": "這個表單欄位的值會是一個陣列，包含每個已選選項的值。"
+    },
+    {
+      "start": 469.93,
+      "end": 479.89,
+      "en": "as we can see, even though it didn't look like it initially, the material select component is actually a much more powerful component than the radial button.",
+      "zh": "因此，雖然一開始看不出來，Material 下拉選單其實比單選按鈕功能更強。"
+    },
+    {
+      "start": 480.1,
+      "end": 486.04,
+      "en": "Radial button is ideal when you only have a few options that typically you know up front.",
+      "zh": "單選按鈕適合只有少量、通常事先已知的選項。"
+    },
+    {
+      "start": 486.16,
+      "end": 495.55,
+      "en": "While the select dropdown is much more useful when there are a lot more options available in your list and you want to group them in groups, for example.",
+      "zh": "下拉選單則適合更多選項，例如需要將它們分組的情況。"
+    },
+    {
+      "start": 495.88,
+      "end": 500.3,
+      "en": "And with this, we now know the most useful options of the materials select component.",
+      "zh": "到這裡，我們已經了解 Material 下拉選單最實用的選項。"
+    },
+    {
+      "start": 500.32,
+      "end": 504.13,
+      "en": "Let's now move on to another very commonly used component.",
+      "zh": "接下來介紹另一個常用元件。"
+    },
+    {
+      "start": 504.31,
+      "end": 515.89,
+      "en": "The date picker the the speaker is one of the most powerful and configurable components of the whole angular material library, and we are going to cover it in detail in our next lesson.",
+      "zh": "日期選擇器是 Angular Material 中功能最強、設定最豐富的元件之一，下一堂會詳細介紹。"
+    },
+    {
+      "start": 516.1,
+      "end": 525.16,
+      "en": "Right now, in order to finish this lesson, one last thing let's make sure that we remove here the multiple option from our materials select books.",
+      "zh": "結束前還有一件事：記得移除下拉選單的 multiple 選項。"
+    },
+    {
+      "start": 525.4,
+      "end": 536.62,
+      "en": "Otherwise, our forum would throw an error because remember that the field category that we are using here for the select dropdown is not the multiple options field, it's a single value field.",
+      "zh": "否則表單會發生錯誤，因為 category 並不是多選欄位，而是單一值欄位。"
+    }
+  ]
+}

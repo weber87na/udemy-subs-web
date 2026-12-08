@@ -1,0 +1,193 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322344",
+  "title": "Subscription Lifecycle",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "014d193e14c21b44596663b366f3bec9801057a18a0a247eaf1937bc9fa43add",
+  "cues": [
+    {
+      "start": 1.49,
+      "end": 4.37,
+      "en": "Let's now go through the whole Subscription's lifecycle.",
+      "zh": "現在來看完整的訂閱生命週期。"
+    },
+    {
+      "start": 5.08,
+      "end": 9.73,
+      "en": "At first we have some Observable which, as we know, doesn't do anything by itself.",
+      "zh": "一開始有某個 Observable，我們知道它本身不會做任何事。"
+    },
+    {
+      "start": 9.97,
+      "end": 11.98,
+      "en": "It just has some logic stored inside.",
+      "zh": "只是內部儲存邏輯。"
+    },
+    {
+      "start": 12.78,
+      "end": 18.84,
+      "en": "Sometimes this logic can be very simple, for example, it can emit a few static values after we subscribe",
+      "zh": "有時邏輯很簡單，例如訂閱後發出幾個固定值，"
+    },
+    {
+      "start": 18.84,
+      "end": 29.07,
+      "en": "and complete. On the other hand, we can have much more complicated Observables. In those, the values might come from some external server, for example.",
+      "zh": "然後完成。另一方面，也可能有複雜得多的 Observable，例如值來自外部伺服器。"
+    },
+    {
+      "start": 30.26,
+      "end": 40.88,
+      "en": "Regardless of what the source is and what happens inside of the Observable, the interface and the set of notifications that can be emitted by the Observable is the same for all of them.",
+      "zh": "無論來源是什麼，Observable 內部發生什麼事，介面與可發出的通知集合都相同。"
+    },
+    {
+      "start": 42.08,
+      "end": 45.88,
+      "en": "OK, so we have our Observable let's subscribe to it.",
+      "zh": "有了 Observable，接著訂閱它。"
+    },
+    {
+      "start": 46.82,
+      "end": 50.24,
+      "en": "This executes the code inside of the Observable.",
+      "zh": "這會執行內部程式碼。"
+    },
+    {
+      "start": 52.3,
+      "end": 58.63,
+      "en": "At this point, a new Subscription has been created and the code inside of the Observable is running for our new Subscription.",
+      "zh": "這時新的 Subscription 已建立，Observable 內部程式碼會為這個訂閱執行。"
+    },
+    {
+      "start": 59.26,
+      "end": 63.13,
+      "en": "As we know, the Observable can emit notifications.",
+      "zh": "我們知道，Observable 可以發出通知。"
+    },
+    {
+      "start": 64.05,
+      "end": 71.01,
+      "en": "The first and probably the most important one is the next notification used to emit values. Each time",
+      "zh": "第一種、可能最重要的通知是 next，用來發出值。每當"
+    },
+    {
+      "start": 71.01,
+      "end": 79.11,
+      "en": "a new value, a new next notification is emitted by the Observable, it is passed to the Observer's handler for the next notifications.",
+      "zh": "Observable 發出新值，也就是 next 通知，就會傳給 Observer 的 next 處理函式。"
+    },
+    {
+      "start": 79.65,
+      "end": 87.03,
+      "en": "And after the next notification gets handled, the Observable's code will continue and will be able to further emit values.",
+      "zh": "next 通知處理完畢後，Observable 程式碼會繼續，也能繼續發出值。"
+    },
+    {
+      "start": 88.15,
+      "end": 93.49000000000001,
+      "en": "This might be stopped by emitting the error or complete notification.",
+      "zh": "發出 error 或 complete 通知，就可能讓這個流程停止。"
+    },
+    {
+      "start": 94.92,
+      "end": 102.63,
+      "en": "When an error is emitted, the error handler for the provided Observer will be called and accordingly,",
+      "zh": "發出 error 時，會呼叫提供的 Observer 的 error 處理函式；相對地，"
+    },
+    {
+      "start": 102.87,
+      "end": 109.74000000000001,
+      "en": "if the complete notification would be emitted, our Observer's complete handler would be called. In these",
+      "zh": "若發出 complete，就會呼叫 complete 處理函式。在這些"
+    },
+    {
+      "start": 109.74000000000001,
+      "end": 117.39,
+      "en": "cases, namely, after emitting a complete or error notification, the Observable won't be able to emit any more values.",
+      "zh": "情況，也就是發出 complete 或 error 後，Observable 就無法再發出任何值。"
+    },
+    {
+      "start": 117.53999999999999,
+      "end": 120.18,
+      "en": "Instead, the Subscription will get closed.",
+      "zh": "訂閱會關閉。"
+    },
+    {
+      "start": 121.22,
+      "end": 130.08,
+      "en": "And the Teardown logic provided by the Observable will be run. In this optional Teardown logic, the Observable can clean up after itself.",
+      "zh": "接著執行 Observable 提供的 Teardown 邏輯。在這個選用邏輯裡，Observable 可以清理自己。"
+    },
+    {
+      "start": 130.4,
+      "end": 139.73,
+      "en": "For example, it can release the resources it was using, cancel timers or intervals, or even close a connection to the server if that was the source of the Observable.",
+      "zh": "例如釋放使用的資源、取消 timeout 或 interval，如果來源是伺服器連線，甚至可以關閉連線。"
+    },
+    {
+      "start": 140.79,
+      "end": 151.73,
+      "en": "The complete or error notifications are a way of saying that the Observable has no more items to emit or there was some error and the Observable won't be able to emit values anymore.",
+      "zh": "complete 或 error 就是在表示，Observable 已沒有值要發出，或出錯後無法再發出值。"
+    },
+    {
+      "start": 152.55,
+      "end": 158.81,
+      "en": "There might be some Observables which never complete or error, like an infinite interval counter.",
+      "zh": "有些 Observable 可能永不完成，也不出錯，例如無限 interval 計數器。"
+    },
+    {
+      "start": 159.36,
+      "end": 163.25,
+      "en": "We need to unsubscribe to stop the counting.",
+      "zh": "必須取消訂閱，才能停止計數。"
+    },
+    {
+      "start": 163.8,
+      "end": 169.56,
+      "en": "So the third way to finish a Subscription, is to use the unsubscribe method on it.",
+      "zh": "因此，第三種結束訂閱的方法，是對它呼叫 unsubscribe。"
+    },
+    {
+      "start": 171.2,
+      "end": 174.57999999999998,
+      "en": "As you can see, there are three ways in which the Subscription can end.",
+      "zh": "可見，訂閱有三種結束方式。"
+    },
+    {
+      "start": 174.98,
+      "end": 185.6,
+      "en": "One is in our hands - unsubscribing, and two are in the hands of the Observable's logic, which can error or complete. Regardless of the way the subscription ends,",
+      "zh": "一種由我們掌控，也就是取消訂閱；另外兩種由 Observable 邏輯掌控，也就是 error 或 complete。不論透過哪種方式結束，"
+    },
+    {
+      "start": 185.81,
+      "end": 188.4,
+      "en": "the Teardown logic will always be run.",
+      "zh": "Teardown 邏輯都會執行。"
+    },
+    {
+      "start": 188.87,
+      "end": 191.3,
+      "en": "Of course, if it was provided by the Observable.",
+      "zh": "當然，前提是 Observable 有提供它。"
+    },
+    {
+      "start": 192.36,
+      "end": 199.51,
+      "en": "This single graphic that you can see on the screen right now addresses all key elements that are important to know about the Subscription's lifecycle.",
+      "zh": "畫面上這張圖就涵蓋了訂閱生命週期中需要理解的所有關鍵元素。"
+    },
+    {
+      "start": 199.98,
+      "end": 204,
+      "en": "Let's now try all of these topics in the live-coding exercises.",
+      "zh": "接著在即時程式實作中，練習這些主題。"
+    }
+  ]
+}

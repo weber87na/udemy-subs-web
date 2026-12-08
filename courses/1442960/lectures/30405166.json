@@ -1,0 +1,289 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30405166",
+  "title": "Introduction to The Angular Material Tree Component",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5bbd88c68766476ea70ade2241efd6e4ab7e419e8d46f7bd8fdf7d0ed10ac7f6",
+  "cues": [
+    {
+      "start": 3.57,
+      "end": 15.06,
+      "en": "Hello, everyone, and welcome back in this new section of the angular material in-depth course, we're going to be covering the angular material three component in this initial lesson.",
+      "zh": "各位好，歡迎來到 Angular Material In Depth 的新部分，我們會介紹樹狀元件；這一堂先"
+    },
+    {
+      "start": 15.06,
+      "end": 20.06,
+      "en": "We're going to simply set up the playground that we're going to be using to demonstrate the component.",
+      "zh": "準備示範元件的環境。"
+    },
+    {
+      "start": 20.39,
+      "end": 27.57,
+      "en": "We're going to be covering the two different component trees available, so the nested tree and the flat tree.",
+      "zh": "我們會介紹兩種樹狀元件，也就是巢狀樹和平面樹。"
+    },
+    {
+      "start": 27.78,
+      "end": 34.17,
+      "en": "We're going to talk about when to use each type of tree and why in order to demonstrate how to use the tree component.",
+      "zh": "並談何時使用各類型，以及原因；為了示範樹狀元件，"
+    },
+    {
+      "start": 34.17,
+      "end": 39.36,
+      "en": "We're going to be using this component here in our simple application called tree demo.",
+      "zh": "會使用範例應用程式中的 TreeDemo 元件。"
+    },
+    {
+      "start": 39.39,
+      "end": 42.55,
+      "en": "You can find it here under the source app folder.",
+      "zh": "可以在 src/app 資料夾找到。"
+    },
+    {
+      "start": 42.57,
+      "end": 51.96,
+      "en": "If you click into it, you are going to see that the component is initially empty there, just here, some place holders where we are going to be adding our trees.",
+      "zh": "打開後會看到，元件一開始是空的，只有幾個之後要放樹狀元件的位置。"
+    },
+    {
+      "start": 52.11,
+      "end": 58.22,
+      "en": "And here the component itself, as you can see, it's mostly empty.",
+      "zh": "元件本身也大致是空的。"
+    },
+    {
+      "start": 58.23,
+      "end": 64.2,
+      "en": "So this is an empty, angular component class with an energy only need met for and nothing more.",
+      "zh": "就是一個只有 ngOnInit 方法的 Angular 元件類別。"
+    },
+    {
+      "start": 64.29,
+      "end": 70.62,
+      "en": "We are going to cover in the moment what this tree data is and what the interface course no, these used for.",
+      "zh": "稍後會介紹 TREE_DATA，以及 CourseNode 介面的用途。"
+    },
+    {
+      "start": 70.89,
+      "end": 78.17,
+      "en": "Right now, we just want to plug our tree demo component into our application here at the level of the side menu.",
+      "zh": "目前先將 TreeDemo 接到應用程式的側邊選單。"
+    },
+    {
+      "start": 78.18,
+      "end": 80.11,
+      "en": "So let's just added here below.",
+      "zh": "把它放在"
+    },
+    {
+      "start": 80.13,
+      "end": 81.03,
+      "en": "Drag and drop.",
+      "zh": "Drag and Drop 下方。"
+    },
+    {
+      "start": 81.57,
+      "end": 89.01,
+      "en": "Let's go ahead and switch here to our application component and here below the drag and drop menu entry.",
+      "zh": "切換到應用程式元件，在 Drag and Drop 選單項目下方，"
+    },
+    {
+      "start": 89.01,
+      "end": 93.21000000000001,
+      "en": "I'm going to enter here a new entry for the tree there.",
+      "zh": "加入 TreeDemo"
+    },
+    {
+      "start": 93.21000000000001,
+      "end": 94.11,
+      "en": "More component.",
+      "zh": "元件的新項目。"
+    },
+    {
+      "start": 94.22999999999999,
+      "end": 101.31,
+      "en": "So you need to use this router link tag accessing the tree there root in order to display the tree there.",
+      "zh": "使用 routerLink 指向 tree-demo 路由，顯示 TreeDemo"
+    },
+    {
+      "start": 101.31,
+      "end": 102.3,
+      "en": "More component.",
+      "zh": "元件。"
+    },
+    {
+      "start": 102.45,
+      "end": 109.94,
+      "en": "Once you have added this entry to your menu, you should see here on the hamburger lateral menu at tree them or entry.",
+      "zh": "加到選單後，漢堡側邊選單裡就會有 Tree Demo。"
+    },
+    {
+      "start": 109.95,
+      "end": 113.64,
+      "en": "And if you click on it, you should see here our tree there.",
+      "zh": "按下它，就會看到 TreeDemo"
+    },
+    {
+      "start": 113.64,
+      "end": 114.6,
+      "en": "More component.",
+      "zh": "元件。"
+    },
+    {
+      "start": 114.87,
+      "end": 120.54,
+      "en": "So this is the playground that we're going to be using to demonstrate how three components work in English.",
+      "zh": "這就是用來示範 Angular 樹狀元件的環境。"
+    },
+    {
+      "start": 120.72,
+      "end": 123.12,
+      "en": "Now let's talk about here this tree data.",
+      "zh": "接著談 TREE_DATA。"
+    },
+    {
+      "start": 123.33,
+      "end": 132.11,
+      "en": "This is just some ready to use test data that we're going to be passing to our tree components in order just to be able to display some data quickly on the screen.",
+      "zh": "這只是事先準備好的測試資料，傳給樹狀元件，就能快速在畫面顯示內容。"
+    },
+    {
+      "start": 132.21,
+      "end": 137.46,
+      "en": "As we can see, the tree component is meant to display year radical data.",
+      "zh": "樹狀元件用來呈現階層式資料。"
+    },
+    {
+      "start": 137.57999999999998,
+      "end": 144.63,
+      "en": "For example, imagine a course that has multiple sections that you can open by collapsing them or expanding",
+      "zh": "例如一門課程包含多個章節，可以分別展開或"
+    },
+    {
+      "start": 144.63,
+      "end": 149.94,
+      "en": "them individually, adding Save each section you have lessons that you can click on.",
+      "zh": "收合，每個章節裡面又有可以點擊的單元。"
+    },
+    {
+      "start": 150.15,
+      "end": 151.71,
+      "en": "So that's an example here.",
+      "zh": "這裡就是一個例子。"
+    },
+    {
+      "start": 151.92000000000002,
+      "end": 154.95,
+      "en": "We have a course here at the top level of the tree.",
+      "zh": "樹的最上層是一門課程。"
+    },
+    {
+      "start": 155.16,
+      "end": 158.19,
+      "en": "And then we have here a series of lessons.",
+      "zh": "下面則是一系列單元。"
+    },
+    {
+      "start": 158.37,
+      "end": 161.4,
+      "en": "But this is not just a two level structured.",
+      "zh": "但它不限於兩層結構。"
+    },
+    {
+      "start": 161.67000000000002,
+      "end": 164.64,
+      "en": "You can nest things indefinitely in a tree.",
+      "zh": "樹狀資料可以持續巢狀下去。"
+    },
+    {
+      "start": 164.82,
+      "end": 169.26,
+      "en": "So, for example, here we have a course angular material in depth.",
+      "zh": "例如這裡有 Angular Material In Depth 課程。"
+    },
+    {
+      "start": 169.53,
+      "end": 175.74,
+      "en": "The children are, of course, sections, so we have an introductory section and we have an advanced section.",
+      "zh": "子節點是課程章節，包含入門章節與進階章節。"
+    },
+    {
+      "start": 176.01,
+      "end": 180,
+      "en": "And inside each of the sections you have here different lessons.",
+      "zh": "各章節裡面又有不同的單元。"
+    },
+    {
+      "start": 180.3,
+      "end": 183.05,
+      "en": "As you can see, these data is erratic.",
+      "zh": "可以看到，這是階層式資料，"
+    },
+    {
+      "start": 183.43,
+      "end": 189.96,
+      "en": "It's nested, and it's ideally represented by a tree in certain user interfaces.",
+      "zh": "具有巢狀結構，在某些介面裡非常適合用樹狀方式呈現。"
+    },
+    {
+      "start": 190.26,
+      "end": 199.56,
+      "en": "The tree is composed by a series of nodes, so in order to represent the node, we have defined here a course no interface with a couple of properties.",
+      "zh": "樹由一系列節點組成；為了表示節點，定義了包含幾個屬性的 CourseNode 介面。"
+    },
+    {
+      "start": 199.77,
+      "end": 209.1,
+      "en": "So one of the properties is the name of the node used to represent the title of the course, the title of the sex and the title of the lesson.",
+      "zh": "其中一個是 name，用來表示課程標題、章節標題或單元標題。"
+    },
+    {
+      "start": 209.28,
+      "end": 214.29,
+      "en": "And we also have here a children array property containing an array of nodes.",
+      "zh": "另外還有 children 陣列，包含一組節點。"
+    },
+    {
+      "start": 214.41,
+      "end": 221.94,
+      "en": "So each node can have, as children, a series of other course nodes that by themselves can have children,",
+      "zh": "每個節點都能以其他 CourseNode 作為子節點，而子節點又能有自己的子節點。"
+    },
+    {
+      "start": 221.94,
+      "end": 233.67000000000002,
+      "en": "etc. As you can see, this type of nested theoretical data would be hard to represent in a normal angle material data table, but this is the ideal use case for a tree component.",
+      "zh": "這類巢狀階層資料，很難用一般 Material 資料表格呈現，卻是樹狀元件的理想使用情境。"
+    },
+    {
+      "start": 233.85,
+      "end": 234.93,
+      "en": "Let's then go heaven.",
+      "zh": "接著"
+    },
+    {
+      "start": 234.93,
+      "end": 238.52,
+      "en": "Let's start learning about the material tree component.",
+      "zh": "開始學習 Material 樹狀元件。"
+    },
+    {
+      "start": 238.53,
+      "end": 240.81,
+      "en": "We're going to be covering two types of trees.",
+      "zh": "我們會介紹兩種類型。"
+    },
+    {
+      "start": 241.02,
+      "end": 246,
+      "en": "Let's start with the first one in our next lesson, which are going to be nested trees.",
+      "zh": "下一堂從第一種，也就是巢狀樹開始。"
+    }
+  ]
+}

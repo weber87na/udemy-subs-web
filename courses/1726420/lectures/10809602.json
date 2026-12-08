@@ -1,0 +1,325 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10809602",
+  "title": "Setting Up the Course Component",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c8a85e2f137db383b0ccf5e82cc32e7e43c6d4c63660c0cfd4ee9cc1fd02ea04",
+  "cues": [
+    {
+      "start": 4.15,
+      "end": 6.46,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.46,
+      "end": 9.19,
+      "en": "In this lesson, we are going to be covering the switch map.",
+      "zh": "這堂課要介紹 switchMap"
+    },
+    {
+      "start": 9.22,
+      "end": 9.99,
+      "en": "Operator.",
+      "zh": "運算子。"
+    },
+    {
+      "start": 10,
+      "end": 20.41,
+      "en": "The switch map operator is very commonly used for implementing search type aheads, which is exactly the use case that we are going to be implementing in this next few lessons.",
+      "zh": "switchMap 非常常用來實作搜尋即時提示，這正是接下來幾堂課要實作的使用情境。"
+    },
+    {
+      "start": 20.41,
+      "end": 25.66,
+      "en": "For that we are going to be switching component we will no longer use here the home component.",
+      "zh": "為此，我們會切換元件，不再使用 Home 元件。"
+    },
+    {
+      "start": 25.66,
+      "end": 29.47,
+      "en": "Instead, we are going to be using the course component.",
+      "zh": "改用 Course 元件。"
+    },
+    {
+      "start": 29.5,
+      "end": 34.99,
+      "en": "The course component is the component that we see here whenever we click view course.",
+      "zh": "Course 元件就是點選 View Course 時看到的元件。"
+    },
+    {
+      "start": 34.99,
+      "end": 38.05,
+      "en": "So as you can see, we have here a type ahead.",
+      "zh": "如你所見，這裡有即時搜尋輸入框。"
+    },
+    {
+      "start": 38.05,
+      "end": 42.76,
+      "en": "This type of head is going to be used to search for the lessons of a given course.",
+      "zh": "它會用來搜尋某門課程的課堂。"
+    },
+    {
+      "start": 42.76,
+      "end": 48.73,
+      "en": "Let's then start by defining here what will be the member variables of this class?",
+      "zh": "先定義這個類別的成員變數。"
+    },
+    {
+      "start": 48.73,
+      "end": 51.49,
+      "en": "What observables are we going to be defining?",
+      "zh": "我們要定義哪些 Observable？"
+    },
+    {
+      "start": 51.49,
+      "end": 55.09,
+      "en": "So the first one is going to be the course observable.",
+      "zh": "第一個是 course Observable。"
+    },
+    {
+      "start": 55.09,
+      "end": 59.5,
+      "en": "So that's the first observable that we will need to fill in with some data.",
+      "zh": "這是首先需要填入資料的 Observable。"
+    },
+    {
+      "start": 59.5,
+      "end": 67.85,
+      "en": "We will also be having here a lessons observable that is going to be emitting values that are arrays of lessons.",
+      "zh": "另外還有 lessons Observable，會發出課堂陣列作為值。"
+    },
+    {
+      "start": 67.85,
+      "end": 71.39,
+      "en": "Let's then fill in here the definition of the course observable.",
+      "zh": "先填入 course Observable 的定義。"
+    },
+    {
+      "start": 71.39,
+      "end": 76.46000000000001,
+      "en": "We are going to fetch the course from the backend using an Http observable.",
+      "zh": "我們會透過 HTTP Observable，向後端取得課程。"
+    },
+    {
+      "start": 76.46000000000001,
+      "end": 79.1,
+      "en": "Let's then do an Http get request.",
+      "zh": "發出 HTTP GET 請求。"
+    },
+    {
+      "start": 79.13,
+      "end": 89.99,
+      "en": "We are going to be hitting slash API slash courses and we are going to be hitting this particular course with this particular ID that we are retrieving here.",
+      "zh": "存取 /api/courses，並取得具有這個特定 ID 的課程，而這個 ID 是從"
+    },
+    {
+      "start": 89.99,
+      "end": 95.3,
+      "en": "From the URL, we can see that our course observable is already being used here.",
+      "zh": "網址取得的。可以看到，這裡已經在使用 course Observable。"
+    },
+    {
+      "start": 95.3,
+      "end": 104.33,
+      "en": "We are subscribing to it using the async pipe and we are printing out the course description and we are showing an image with the course thumbnail.",
+      "zh": "我們透過 async pipe 訂閱它，輸出課程簡述，並顯示課程縮圖。"
+    },
+    {
+      "start": 104.33,
+      "end": 110.27000000000001,
+      "en": "Let's then switch to our component and confirm that the data is indeed being correctly loaded.",
+      "zh": "切到元件，確認資料確實正確載入。"
+    },
+    {
+      "start": 110.27000000000001,
+      "end": 118.13,
+      "en": "If we now reload the application, we are going to see that indeed we have here the title and the thumbnail correctly filled in.",
+      "zh": "重新載入應用程式後，就會看到標題與縮圖確實正確顯示。"
+    },
+    {
+      "start": 118.13,
+      "end": 121.4,
+      "en": "Let's now continue the implementation of this component.",
+      "zh": "接著繼續實作這個元件。"
+    },
+    {
+      "start": 121.4,
+      "end": 124.82,
+      "en": "So now we are showing here some initial data to the user.",
+      "zh": "現在已經向使用者顯示一些初始資料。"
+    },
+    {
+      "start": 124.82,
+      "end": 131.96,
+      "en": "We will also like to show to the user here below the search type ahead an initial list of lessons.",
+      "zh": "我們也希望在即時搜尋輸入框下方，顯示初始的課堂清單。"
+    },
+    {
+      "start": 131.96,
+      "end": 136.61,
+      "en": "So we would like this observable to have some sort of initial value.",
+      "zh": "因此，希望這個 Observable 有某種初始值。"
+    },
+    {
+      "start": 136.61,
+      "end": 143.24,
+      "en": "And then as soon as we start typing, we would like to apply a filter to the list that we see here.",
+      "zh": "然後一開始輸入，就對這裡顯示的清單進行篩選。"
+    },
+    {
+      "start": 143.24,
+      "end": 148.4,
+      "en": "But let's first fill the list in with some initial lessons.",
+      "zh": "不過先把初始課堂填入清單。"
+    },
+    {
+      "start": 148.4,
+      "end": 151.73,
+      "en": "Let's then assign a new value to the lessons observable.",
+      "zh": "我們為 lessons Observable 指定新值。"
+    },
+    {
+      "start": 151.73,
+      "end": 157.34,
+      "en": "We are going to make an Http request to the Lessons API endpoint.",
+      "zh": "向 Lessons API 端點發出 HTTP 請求。"
+    },
+    {
+      "start": 157.34,
+      "end": 167.15,
+      "en": "So the URL that we want to hit this time is going to be slash API slash lessons and then we are going to be passing here a couple of parameters.",
+      "zh": "這次要存取的網址是 /api/lessons，並傳入幾個參數。"
+    },
+    {
+      "start": 167.15,
+      "end": 170.75,
+      "en": "So the first parameter that we want to pass in is course ID.",
+      "zh": "第一個參數是 courseId。"
+    },
+    {
+      "start": 170.96,
+      "end": 175.61,
+      "en": "This is going to define what course should the lessons belong to.",
+      "zh": "它會決定這些課堂應屬於哪門課程。"
+    },
+    {
+      "start": 175.64,
+      "end": 177.65,
+      "en": "So course ID is filled in.",
+      "zh": "courseId 已經填好了。"
+    },
+    {
+      "start": 177.65,
+      "end": 183.77,
+      "en": "Now let's fill in here a second Http parameter, which is going to be the page size.",
+      "zh": "接著填入第二個 HTTP 參數，也就是 pageSize。"
+    },
+    {
+      "start": 183.77,
+      "end": 188.39,
+      "en": "So initially we will have here a maximum of 100 lessons.",
+      "zh": "因此，初始最多會有 100 堂課。"
+    },
+    {
+      "start": 188.42,
+      "end": 192.29,
+      "en": "Now this response here is going to be an Http response.",
+      "zh": "這裡的回應會是 HTTP 回應。"
+    },
+    {
+      "start": 192.29,
+      "end": 197.12,
+      "en": "This is not the data that we want to pass into the page, which is an array of lessons.",
+      "zh": "這不是我們想傳給頁面的資料，我們想要的是課堂陣列。"
+    },
+    {
+      "start": 197.12,
+      "end": 202.46,
+      "en": "So let's map this Http observable and extract its payload.",
+      "zh": "因此，對 HTTP Observable 進行映射，取出它的 payload。"
+    },
+    {
+      "start": 202.46,
+      "end": 206.99,
+      "en": "We are going to apply here pipe and we are going to map the Http response.",
+      "zh": "套用 pipe，映射 HTTP 回應。"
+    },
+    {
+      "start": 206.99,
+      "end": 211.79,
+      "en": "We are going to extract the response payload just like we did before.",
+      "zh": "就像先前一樣，取出回應的 payload。"
+    },
+    {
+      "start": 211.79,
+      "end": 217.76,
+      "en": "Let's now confirm that this lessons observable is being correctly used here in our template.",
+      "zh": "現在確認範本有正確使用 lessons Observable。"
+    },
+    {
+      "start": 217.76,
+      "end": 229.31,
+      "en": "So we can see here that below the image and the type ahead which is here, this input box we have here a lessons table, you can see that it has three columns, a sequential number, a description and a",
+      "zh": "可以看到，圖片和即時搜尋輸入框下方有課堂表格，包含三個欄位：序號、說明，以及"
+    },
+    {
+      "start": 229.31,
+      "end": 230.42000000000002,
+      "en": "lesson duration.",
+      "zh": "課堂長度。"
+    },
+    {
+      "start": 230.42000000000002,
+      "end": 236.36,
+      "en": "And we can see that we are looping here through the list of lessons and printing them all to the screen.",
+      "zh": "這裡會走訪課堂清單，將所有課堂顯示到畫面。"
+    },
+    {
+      "start": 236.36,
+      "end": 241.94,
+      "en": "We are subscribing here to the lessons observable using the async pipe as usual.",
+      "zh": "一如往常，使用 async pipe 訂閱 lessons Observable。"
+    },
+    {
+      "start": 241.94,
+      "end": 246.17,
+      "en": "Let's now try this out and make sure that everything is working correctly.",
+      "zh": "來試試看，確認一切正常。"
+    },
+    {
+      "start": 246.17,
+      "end": 249.17,
+      "en": "If we now refresh the application, we are going to see that.",
+      "zh": "重新整理應用程式後，就會看到，"
+    },
+    {
+      "start": 249.17,
+      "end": 253.7,
+      "en": "Now we have here a list of lessons that is getting fetched from the backend.",
+      "zh": "這裡有一份從後端取得的課堂清單。"
+    },
+    {
+      "start": 253.73,
+      "end": 258.59,
+      "en": "We now have everything in place that we will need to build our Typeahead logic.",
+      "zh": "現在，建置即時搜尋邏輯所需的一切都準備好了。"
+    },
+    {
+      "start": 258.62,
+      "end": 262.88,
+      "en": "The main operator for this type of logic is going to be switchmap.",
+      "zh": "這類邏輯主要會用到 switchMap。"
+    },
+    {
+      "start": 262.88,
+      "end": 271.34,
+      "en": "But we will also be learning several new operators, including debounce time distinct until changed and with latest from.",
+      "zh": "另外也會學習幾個新運算子，包括 debounceTime、distinctUntilChanged 與 withLatestFrom。"
+    }
+  ]
+}

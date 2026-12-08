@@ -1,0 +1,1027 @@
+{
+  "courseId": "2195176",
+  "lectureId": "20322251",
+  "title": "Internationalization (localization)",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "63793716a53e268ff468c0d9c8bf6792039541216aa63f38386ccd1874d1a358",
+  "cues": [
+    {
+      "start": 2.21,
+      "end": 10.25,
+      "en": "In this video, we're going to talk about internationalization of our extension or also known as a localization,",
+      "zh": "這支影片要談擴充功能的國際化，也稱為在地化，"
+    },
+    {
+      "start": 10.43,
+      "end": 19.79,
+      "en": "what it means is that our extension will be able to change language to a language which user is currently using in their Chrome browser.",
+      "zh": "意思是，擴充功能能切換成使用者目前在 Chrome 瀏覽器採用的語言。"
+    },
+    {
+      "start": 19.94,
+      "end": 21.08,
+      "en": "So let's say an example.",
+      "zh": "舉個例子，"
+    },
+    {
+      "start": 21.14,
+      "end": 23.9,
+      "en": "I have a Google Chrome running in English.",
+      "zh": "我目前的 Chrome 是英文，"
+    },
+    {
+      "start": 23.93,
+      "end": 30.5,
+      "en": "But let's say when I change language to German, then I want EXT to be in a German language.",
+      "zh": "但如果改成德文，就希望擴充功能也是德文。"
+    },
+    {
+      "start": 30.62,
+      "end": 32.13,
+      "en": "So localization is good.",
+      "zh": "所以，在地化很適合，"
+    },
+    {
+      "start": 32.15,
+      "end": 38.12,
+      "en": "When you want to adapt your extension to different languages and region and target different markets.",
+      "zh": "想讓擴充功能適應不同語言、地區，接觸不同市場的情況。"
+    },
+    {
+      "start": 38.3,
+      "end": 44.33,
+      "en": "Another example is that let's say you developed an extension in German and now you want to target broader audience.",
+      "zh": "另一個例子，是原本用德文開發擴充功能，現在想接觸更廣的使用者，"
+    },
+    {
+      "start": 44.39,
+      "end": 48.98,
+      "en": "So you would like to change it to English and maybe in the future other languages.",
+      "zh": "所以，想加入英文，未來或許再加其他語言，"
+    },
+    {
+      "start": 49.16,
+      "end": 51.85,
+      "en": "So this way you also need to stop this localization.",
+      "zh": "這時，就需要設定在地化。"
+    },
+    {
+      "start": 52.1,
+      "end": 57.83,
+      "en": "So the first step into localizing our extension is to decide which locals we want to support.",
+      "zh": "第一步，是決定要支援哪些 locale，也就是語言地區設定。"
+    },
+    {
+      "start": 57.98,
+      "end": 64.85,
+      "en": "Currently, if we go to this link, which are also providing the resources, we can see the table of languages which are supported.",
+      "zh": "到這個連結，我也有附在資源中，就能看到支援的語言表格，"
+    },
+    {
+      "start": 64.94,
+      "end": 69.14,
+      "en": "And there are also local codes because this one we'll need at next step.",
+      "zh": "以及 locale 代碼，下一步會用到。"
+    },
+    {
+      "start": 69.41,
+      "end": 76.07,
+      "en": "So let's say we want to support the English and also want to support the German after we have decided what we want to support.",
+      "zh": "假設想支援英文與德文，決定好之後，"
+    },
+    {
+      "start": 76.1,
+      "end": 83.78,
+      "en": "We go back to our extension and in the source folder we create a new folder which will be called Underscore Locales.",
+      "zh": "回到擴充功能，在 src 資料夾建立 _locales 資料夾。"
+    },
+    {
+      "start": 83.99,
+      "end": 91.34,
+      "en": "And inside this folder, we need to create a new sub folder, which name needs to be equal to the local code.",
+      "zh": "裡面再建立子資料夾，名稱必須等於 locale 代碼，"
+    },
+    {
+      "start": 92,
+      "end": 94.55,
+      "en": "So for English, the subfolder will be e n.",
+      "zh": "所以，英文的子資料夾是 en，"
+    },
+    {
+      "start": 95.03,
+      "end": 99.62,
+      "en": "So we go here, create the new folder and call it E N and for the German.",
+      "zh": "在這裡建立 en。至於德文，"
+    },
+    {
+      "start": 99.64,
+      "end": 102.8,
+      "en": "We also want to support German and we've read the E.",
+      "zh": "我們也想支援，代碼是 de，"
+    },
+    {
+      "start": 103.52000000000001,
+      "end": 106.31,
+      "en": "So under the locals create new folder and Deasey.",
+      "zh": "因此，在 _locales 下建立 de 資料夾。"
+    },
+    {
+      "start": 106.91,
+      "end": 113.87,
+      "en": "So now we have these two folders under the locals, the E for German and E N for English and Google",
+      "zh": "現在，_locales 下有兩個資料夾，de 是德文，en 是英文。Google，"
+    },
+    {
+      "start": 113.87,
+      "end": 120.53,
+      "en": "Chrome will adjust and pick the folder according to what the user who is using in the currently there.",
+      "zh": "Chrome 會依使用者目前，"
+    },
+    {
+      "start": 120.56,
+      "end": 122.97,
+      "en": "From what is their default language there.",
+      "zh": "預設的語言，選取對應資料夾。"
+    },
+    {
+      "start": 123.47,
+      "end": 132.8,
+      "en": "If, for example, user is having a Spanish language and we are not supporting it there, then it will default, the one which we set as the default logo.",
+      "zh": "例如，使用者用西班牙文，而我們沒有支援，就會回到設定的預設 locale。"
+    },
+    {
+      "start": 132.95,
+      "end": 135.32,
+      "en": "So now what we have to do let's start with English.",
+      "zh": "接下來，先從英文開始，"
+    },
+    {
+      "start": 135.32,
+      "end": 139.12,
+      "en": "We create a new file called the messages dot Jason.",
+      "zh": "建立一個新檔案，叫 messages.json。"
+    },
+    {
+      "start": 139.31,
+      "end": 144.07999999999998,
+      "en": "And inside here in a curly brackets, we will define all our variables.",
+      "zh": "大括號中，會定義所有變數，"
+    },
+    {
+      "start": 144.29,
+      "end": 150.41,
+      "en": "These variables will be picked up and then inserted to the places in our extension and localized.",
+      "zh": "系統會取出這些變數，放進擴充功能對應位置，完成在地化。"
+    },
+    {
+      "start": 150.44,
+      "end": 154.84,
+      "en": "So let me show an example of localizing the manifest file in a manifest file.",
+      "zh": "我來示範如何在地化 manifest 檔，"
+    },
+    {
+      "start": 154.85,
+      "end": 158.21,
+      "en": "We can localize the name and we can localize the description.",
+      "zh": "可以翻譯 name，也能翻譯 description。"
+    },
+    {
+      "start": 158.75,
+      "end": 165.89,
+      "en": "So let's create a variable called up name and each variable needs to have a value called message.",
+      "zh": "先建立代表 app name 的變數，每個變數都得有一個叫 message 的值，"
+    },
+    {
+      "start": 166.1,
+      "end": 172.62,
+      "en": "So app name will help of message value, which we can call basically YouTube dark mode.",
+      "zh": "所以，app name 的 message 值，可以填 YouTube Dark Mode。"
+    },
+    {
+      "start": 172.67000000000002,
+      "end": 176.36,
+      "en": "So we can take this out and inserted here.",
+      "zh": "把原本的文字取出，放到這裡，"
+    },
+    {
+      "start": 176.51,
+      "end": 180.05,
+      "en": "So this is our variable up name, which we just defined here.",
+      "zh": "這就是剛定義的 app name 變數，"
+    },
+    {
+      "start": 180.26,
+      "end": 185.93,
+      "en": "And this will be the value YouTube dark mod, which needs to be assigned to a message.",
+      "zh": "對應的值是 YouTube Dark Mode，必須放在 message 中，"
+    },
+    {
+      "start": 186.08,
+      "end": 187.37,
+      "en": "This needs to be always message.",
+      "zh": "這裡一定要叫 message。"
+    },
+    {
+      "start": 187.4,
+      "end": 191.25,
+      "en": "So if we want to create a new variable, it's called up description.",
+      "zh": "如果再建立一個變數，叫 app description，"
+    },
+    {
+      "start": 191.69,
+      "end": 198.89,
+      "en": "Then again, we need to create a message here which the value will be equal to the one which we are using here.",
+      "zh": "同樣要建立 message，值就是原本這裡的說明，"
+    },
+    {
+      "start": 198.92000000000002,
+      "end": 202.31,
+      "en": "So we can just take this out and paste it over here.",
+      "zh": "把它取出，貼到這裡。"
+    },
+    {
+      "start": 203.15,
+      "end": 209.27,
+      "en": "So now we have two variables up and I am an app description and their value is inside the message here.",
+      "zh": "現在，有 app name 與 app description 兩個變數，內容都在各自的 message 裡。"
+    },
+    {
+      "start": 210.02,
+      "end": 214.43,
+      "en": "So now how do we use these values inside our manifest file?",
+      "zh": "那麼，manifest 檔如何使用這些值？"
+    },
+    {
+      "start": 214.55,
+      "end": 221.19,
+      "en": "Because we can use localization manifest file and also in our script files, for example, content script.",
+      "zh": "因為 manifest 能在地化，指令碼也能，例如內容指令碼，"
+    },
+    {
+      "start": 221.24,
+      "end": 221.96,
+      "en": "We'll get to it.",
+      "zh": "稍後會談到。"
+    },
+    {
+      "start": 222.2,
+      "end": 226.91,
+      "en": "Well, we will just need to use this variable, which we can just copy.",
+      "zh": "只要使用這個變數，可以複製名稱，"
+    },
+    {
+      "start": 227.15,
+      "end": 229.25,
+      "en": "And we are going to use it over here.",
+      "zh": "然後放在這裡，"
+    },
+    {
+      "start": 229.73,
+      "end": 231.74,
+      "en": "And there is a special way how to use it.",
+      "zh": "但使用方式比較特別，"
+    },
+    {
+      "start": 231.77,
+      "end": 233.7,
+      "en": "We need to use underscore.",
+      "zh": "要先寫底線，"
+    },
+    {
+      "start": 233.74,
+      "end": 234.52,
+      "en": "Underscore.",
+      "zh": "再一個底線，"
+    },
+    {
+      "start": 234.68,
+      "end": 235.94,
+      "en": "So two underscores.",
+      "zh": "也就是兩個底線，"
+    },
+    {
+      "start": 236.15,
+      "end": 237.74,
+      "en": "Capital M as G.",
+      "zh": "接著大寫 MSG，"
+    },
+    {
+      "start": 237.91,
+      "end": 243.47,
+      "en": "Then another underscore and the name of our variable now which we called up name.",
+      "zh": "再一個底線，後面是變數名稱，也就是剛才的 app name，"
+    },
+    {
+      "start": 244.22,
+      "end": 246.63,
+      "en": "And then another double underscore.",
+      "zh": "最後，再加兩個底線，"
+    },
+    {
+      "start": 246.74,
+      "end": 247.75,
+      "en": "So underscore.",
+      "zh": "底線，"
+    },
+    {
+      "start": 247.84,
+      "end": 248.44,
+      "en": "Underscore.",
+      "zh": "底線。"
+    },
+    {
+      "start": 248.67,
+      "end": 250.67,
+      "en": "And now same goes for the description.",
+      "zh": "description 也一樣，"
+    },
+    {
+      "start": 250.7,
+      "end": 255.11,
+      "en": "So we go back to messages, copy our variable and then description.",
+      "zh": "回到 messages，複製變數，再到 description，"
+    },
+    {
+      "start": 255.2,
+      "end": 259.25,
+      "en": "We again to underscore underscore M as G shorter for message.",
+      "zh": "同樣寫兩個底線、MSG，代表 message，"
+    },
+    {
+      "start": 259.61,
+      "end": 263.36,
+      "en": "Underscore our variable name and an underscore underscore.",
+      "zh": "再一個底線、變數名稱，最後兩個底線，"
+    },
+    {
+      "start": 264.26,
+      "end": 265.31,
+      "en": "And then we safe.",
+      "zh": "然後儲存。"
+    },
+    {
+      "start": 265.58,
+      "end": 270.02,
+      "en": "So now next what we have to do is to specify a default locale.",
+      "zh": "下一步，是指定 default_locale，"
+    },
+    {
+      "start": 270.68,
+      "end": 274.28,
+      "en": "This means what will be our default language for this extension?",
+      "zh": "也就是這個擴充功能的預設語言。"
+    },
+    {
+      "start": 274.46,
+      "end": 277.82,
+      "en": "Well, for us it will be default locale.",
+      "zh": "我們要設定 default_locale，"
+    },
+    {
+      "start": 278.34000000000003,
+      "end": 281.51,
+      "en": "And we can set it to E n for English.",
+      "zh": "值設為 en，代表英文。"
+    },
+    {
+      "start": 281.9,
+      "end": 284,
+      "en": "And there needs to be E at the end.",
+      "zh": "注意，locale 最後有個 e，"
+    },
+    {
+      "start": 284.03,
+      "end": 285.89,
+      "en": "So its default locale.",
+      "zh": "所以是 default_locale。"
+    },
+    {
+      "start": 286.31,
+      "end": 289.61,
+      "en": "So what this will does is our Google Chrome is in English.",
+      "zh": "這樣，Chrome 如果是英文，"
+    },
+    {
+      "start": 289.94,
+      "end": 294.37,
+      "en": "Then it will replace these variables with the ones defined in the low.",
+      "zh": "就會把這些變數，換成 _locales 中，"
+    },
+    {
+      "start": 294.86,
+      "end": 297.23,
+      "en": "English in the messages that Jason.",
+      "zh": "英文 messages.json 定義的內容。"
+    },
+    {
+      "start": 297.5,
+      "end": 301.43,
+      "en": "So the message at the name will be actually equal to YouTube.",
+      "zh": "所以，app name 的 message，實際會是 YouTube Dark，"
+    },
+    {
+      "start": 301.79,
+      "end": 306.26,
+      "en": "Mode and then message of the scripture, and we will be then replaced.",
+      "zh": "Mode，而 description 的 message，會替換成，"
+    },
+    {
+      "start": 307.32,
+      "end": 310.37,
+      "en": "We've done this extension to a neutral background, to black.",
+      "zh": "這個擴充功能會把 YouTube 背景變黑的說明。"
+    },
+    {
+      "start": 310.85,
+      "end": 315.59,
+      "en": "But what happens when the user has, for example, Google Chrome in Spanish?",
+      "zh": "但如果使用者的 Chrome 是西班牙文呢？"
+    },
+    {
+      "start": 315.8,
+      "end": 320.27,
+      "en": "Well, then if we don't have it specified here, a page will default to English version.",
+      "zh": "如果這裡沒有指定西班牙文，就會使用預設的英文版本。"
+    },
+    {
+      "start": 321.05,
+      "end": 324.05,
+      "en": "So now let's localize the German version.",
+      "zh": "現在，來做德文在地化，"
+    },
+    {
+      "start": 324.08,
+      "end": 325.67,
+      "en": "So we go to German folder.",
+      "zh": "進到德文資料夾，"
+    },
+    {
+      "start": 325.79,
+      "end": 328.7,
+      "en": "Create a new file called Messages that Jason.",
+      "zh": "建立 messages.json，"
+    },
+    {
+      "start": 329.72,
+      "end": 333.96,
+      "en": "And in here, we to localize the messages which we have in English.",
+      "zh": "在裡面，翻譯英文版的訊息。"
+    },
+    {
+      "start": 334.07,
+      "end": 338.69,
+      "en": "So we go here, copy, paste them from English to the German.",
+      "zh": "把英文內容複製過來，"
+    },
+    {
+      "start": 338.75,
+      "end": 340.52,
+      "en": "So we go here, paste them.",
+      "zh": "貼在這裡，"
+    },
+    {
+      "start": 341.03,
+      "end": 344.87,
+      "en": "Here, we just localized it to German soldiers as Google Translate.",
+      "zh": "再翻成德文。講師在示範中，使用 Google 翻譯，"
+    },
+    {
+      "start": 344.89,
+      "end": 345.84000000000003,
+      "en": "To translate these.",
+      "zh": "翻譯這些文字。"
+    },
+    {
+      "start": 346.01,
+      "end": 348.68,
+      "en": "So Google Translate that, translated it to YouTube.",
+      "zh": "Google 翻譯把它譯成 YouTube，"
+    },
+    {
+      "start": 348.69,
+      "end": 351.05,
+      "en": "Dunklin models for the YouTube dark mode.",
+      "zh": "深色模式的德文說法，"
+    },
+    {
+      "start": 352.22,
+      "end": 354.56,
+      "en": "And second one to something like this.",
+      "zh": "第二句則是這樣。"
+    },
+    {
+      "start": 354.92,
+      "end": 359.45,
+      "en": "I don't know if this correct, but let's just say it is correct for the demo purposes.",
+      "zh": "我不知道翻得對不對，但為了示範，先當作正確。"
+    },
+    {
+      "start": 360.02,
+      "end": 362,
+      "en": "And now we have localized it to German.",
+      "zh": "現在，德文在地化已完成。"
+    },
+    {
+      "start": 362.21,
+      "end": 363.74,
+      "en": "So let's try to test this out.",
+      "zh": "來測試看看。"
+    },
+    {
+      "start": 363.92,
+      "end": 366.05,
+      "en": "So currently I have Google Chrome in English.",
+      "zh": "目前，Chrome 是英文，"
+    },
+    {
+      "start": 366.41,
+      "end": 375.41,
+      "en": "So when I got extensions, a refresh it, I see YouTube dark mode and I see also the description is in English, but you see, I refreshed.",
+      "zh": "到擴充功能頁面，重新整理，可以看到 YouTube Dark Mode，說明也是英文。不過，重新整理後，"
+    },
+    {
+      "start": 375.8,
+      "end": 377.84,
+      "en": "And these values are not the hardcoded.",
+      "zh": "這些值不再直接寫死，"
+    },
+    {
+      "start": 377.85,
+      "end": 382.88,
+      "en": "Now here they are now coming from the localization files, which we defined in locals.",
+      "zh": "而是來自 _locales 中定義的在地化檔案。"
+    },
+    {
+      "start": 383.06,
+      "end": 387.02,
+      "en": "So now let's change language of our Google Chrome to German.",
+      "zh": "接著，把 Chrome 的語言改成德文，"
+    },
+    {
+      "start": 387.26,
+      "end": 393.11,
+      "en": "We can do this by going to those three dots, going to settings, everything here.",
+      "zh": "到三點選單，再到 Settings，在這裡，"
+    },
+    {
+      "start": 393.14,
+      "end": 396.05,
+      "en": "Language clicking on this language dropdown.",
+      "zh": "選 Language，下拉展開。"
+    },
+    {
+      "start": 396.40999999999997,
+      "end": 398.84000000000003,
+      "en": "And here I already have the German edit.",
+      "zh": "我已經加入德文，"
+    },
+    {
+      "start": 398.87,
+      "end": 403.42,
+      "en": "But you can also add your own language when you add your own language and you want to switch it.",
+      "zh": "你也能加入自己的語言。加入後，如果想切換，"
+    },
+    {
+      "start": 403.46,
+      "end": 406.19,
+      "en": "You can click these three dots and click.",
+      "zh": "點這三個點，再選，"
+    },
+    {
+      "start": 406.22,
+      "end": 409.94,
+      "en": "Display Google Chrome in this language, but be careful when you press it.",
+      "zh": "Display Google Chrome in This Language。但按下前要留意，"
+    },
+    {
+      "start": 410.18,
+      "end": 411.86,
+      "en": "Everything will change to the language.",
+      "zh": "所有東西都會改成那個語言，"
+    },
+    {
+      "start": 412.22,
+      "end": 414.53,
+      "en": "So that means you need to speak that language.",
+      "zh": "所以，最好要看得懂，"
+    },
+    {
+      "start": 414.56,
+      "end": 415.90999999999997,
+      "en": "I guess to to go back.",
+      "zh": "才知道怎麼改回來。"
+    },
+    {
+      "start": 415.94,
+      "end": 416.81,
+      "en": "So let me show you.",
+      "zh": "我來示範，"
+    },
+    {
+      "start": 417.26,
+      "end": 418.37,
+      "en": "So I switch to German.",
+      "zh": "切成德文，"
+    },
+    {
+      "start": 419,
+      "end": 421.34,
+      "en": "I need to ask you to relaunch the Google Chrome.",
+      "zh": "它會要求重新啟動 Chrome，"
+    },
+    {
+      "start": 421.67,
+      "end": 424.37,
+      "en": "This will restart your Google Chrome in that language.",
+      "zh": "瀏覽器會以該語言重新啟動。"
+    },
+    {
+      "start": 424.43,
+      "end": 427.4,
+      "en": "So let's do that after it has been restarted.",
+      "zh": "來做。重新啟動後，"
+    },
+    {
+      "start": 427.46,
+      "end": 432.53,
+      "en": "We can see everything is in German and I cannot longer search for language because that's not in German.",
+      "zh": "可以看到，所有內容都是德文，不能再搜尋英文 Language，因為這裡不是英文，"
+    },
+    {
+      "start": 432.92,
+      "end": 434.25,
+      "en": "In German, it's brak.",
+      "zh": "德文叫 Sprache，"
+    },
+    {
+      "start": 434.54,
+      "end": 435.86,
+      "en": "So then I can change later on.",
+      "zh": "稍後可以再改回去。"
+    },
+    {
+      "start": 435.89,
+      "end": 438.53,
+      "en": "But now let's go to our extension, refresh it.",
+      "zh": "現在，到擴充功能頁面，重新整理，"
+    },
+    {
+      "start": 438.71,
+      "end": 440.09,
+      "en": "But we don't even need to refresh.",
+      "zh": "其實，甚至不需要重新整理，"
+    },
+    {
+      "start": 440.12,
+      "end": 444.08,
+      "en": "And we can already see it was been it has been translated to German.",
+      "zh": "就能看到已經翻成德文。"
+    },
+    {
+      "start": 444.14,
+      "end": 452.49,
+      "en": "So now it's picking up the variables which we defined in locales D e, which is local code for a German and in here.",
+      "zh": "目前取得的是 _locales/de 中定義的變數，de 就是德文 locale 代碼，"
+    },
+    {
+      "start": 452.51,
+      "end": 454.43,
+      "en": "So now it's picking up these variables.",
+      "zh": "因此，會取用這些變數。"
+    },
+    {
+      "start": 454.7,
+      "end": 462.86,
+      "en": "So the variables which you use, for example, the manifest file, they need to be specified in all the locals which are supported.",
+      "zh": "所以，你使用的變數，例如 manifest 裡的變數，都需要在所有支援的 locale 中定義。"
+    },
+    {
+      "start": 463.34000000000003,
+      "end": 472.08,
+      "en": "So if we defined up the name and end up description in English local, they need to be also defined in German, local and all other, which we are using.",
+      "zh": "如果在英文中定義了 app name 與 app description，德文及所有其他語言，也必須定義相同的變數。"
+    },
+    {
+      "start": 472.37,
+      "end": 477.83,
+      "en": "But now we know that our extension is also having one more text.",
+      "zh": "不過，我們知道擴充功能還有另一段文字，"
+    },
+    {
+      "start": 478.22,
+      "end": 486.29,
+      "en": "When we go to YouTube, we can see we have this text to do it dark and well, this is not good because now we are in German Google Chrome.",
+      "zh": "到 YouTube，可以看到 Do It Dark，但目前 Chrome 已是德文，這樣不太理想，"
+    },
+    {
+      "start": 486.53,
+      "end": 488.36,
+      "en": "So we would like to also localize this.",
+      "zh": "所以，也想把它在地化，"
+    },
+    {
+      "start": 488.75,
+      "end": 490.76,
+      "en": "But this is in the content script.",
+      "zh": "可是，這段文字在內容指令碼中。"
+    },
+    {
+      "start": 490.94,
+      "end": 498.05,
+      "en": "So let's go to our content script in content, the J.S. and we can see here we are hard coding this valley, do it dark.",
+      "zh": "到 content.js，可以看到，Do It Dark 是直接寫死的值，"
+    },
+    {
+      "start": 498.14,
+      "end": 500.95,
+      "en": "But now we would like to localize this text as well.",
+      "zh": "現在也要把它在地化。"
+    },
+    {
+      "start": 501.2,
+      "end": 504.35,
+      "en": "So let's go to English and let's create a new variable.",
+      "zh": "到英文檔，建立新變數，"
+    },
+    {
+      "start": 504.89,
+      "end": 508.82,
+      "en": "Let's call it an able dark mode text.",
+      "zh": "名稱表示 enable dark mode text，"
+    },
+    {
+      "start": 509.57,
+      "end": 515.36,
+      "en": "We'll give it a value message like so and we can say, do it dark.",
+      "zh": "指定 message 值為 Do It Dark，"
+    },
+    {
+      "start": 515.96,
+      "end": 524.75,
+      "en": "Then we need to copy paste this exact same variable and go to German localization and based it underneath here.",
+      "zh": "再把完全相同的變數複製到德文在地化檔案，貼在下面，"
+    },
+    {
+      "start": 525.08,
+      "end": 530.45,
+      "en": "And we just need to translate it to German here, which according to Google, should be something like this.",
+      "zh": "只需要把內容翻成德文。依照講師示範中的 Google 翻譯，會是這樣。"
+    },
+    {
+      "start": 530.75,
+      "end": 537.89,
+      "en": "Now we save it, but we are not done yet because our content script is not yet working with these variables.",
+      "zh": "儲存，但還沒完成，因為內容指令碼還沒使用這些變數。"
+    },
+    {
+      "start": 538.79,
+      "end": 539.9,
+      "en": "So how do we do it?",
+      "zh": "要怎麼做？"
+    },
+    {
+      "start": 540.08,
+      "end": 550.93,
+      "en": "Well, instead of hard coding a string, now we are going to use chrome API called Chrome Dot AI 18 N and a Y AI 18 n.",
+      "zh": "不再把字串寫死，而是使用 Chrome API，叫 chrome.i18n。"
+    },
+    {
+      "start": 551.13,
+      "end": 561.64,
+      "en": "Well, it's a fun fact because internationalization, the word itself starts with AI and with N, and it has 18 letters in between.",
+      "zh": "為什麼是 i18n？有個小知識，internationalization 這個字以 i 開頭、n 結尾，中間有十八個字母，"
+    },
+    {
+      "start": 561.8,
+      "end": 564.56,
+      "en": "So that's why it's a shortcut of AI 18.",
+      "zh": "所以，就縮寫成 i18n。"
+    },
+    {
+      "start": 564.68,
+      "end": 569.69,
+      "en": "And so now we know and in here chrome dot AI 18 n dot.",
+      "zh": "現在知道了。在 chrome.i18n 後面，"
+    },
+    {
+      "start": 569.78,
+      "end": 572.22,
+      "en": "And we can call something called code message.",
+      "zh": "呼叫 getMessage，"
+    },
+    {
+      "start": 573.16,
+      "end": 575.54,
+      "en": "And inside here it accepts a string.",
+      "zh": "它接受一個字串，"
+    },
+    {
+      "start": 575.72,
+      "end": 578.45,
+      "en": "So here we just passed exactly the same name.",
+      "zh": "這裡傳入完全相同的變數名稱，"
+    },
+    {
+      "start": 579.08,
+      "end": 586.28,
+      "en": "But now without any prefixes or underscores just as it is enable dark moult text as it is defined in our local.",
+      "zh": "但不加前綴或底線，直接用在地化檔案中定義的 enable dark mode text 那個名稱。"
+    },
+    {
+      "start": 586.82,
+      "end": 596.43,
+      "en": "Now we just go and refresh our extension, refresh the YouTube aswell, and now we can see that it has been actually internationalized to German and this out apply.",
+      "zh": "重新載入擴充功能、重新整理 YouTube，就能看到文字確實已改成德文。至於 Auto Apply，"
+    },
+    {
+      "start": 596.51,
+      "end": 600.65,
+      "en": "You can take it as exercise and try it yourself if you can internationalize it as well.",
+      "zh": "你可以當作練習，試著自己把它在地化。"
+    },
+    {
+      "start": 601.34,
+      "end": 605.63,
+      "en": "So now if you go back to settings and try to change language back to English.",
+      "zh": "再回到設定，把語言改回英文，"
+    },
+    {
+      "start": 605.66,
+      "end": 611.06,
+      "en": "So we go to English and select the first one and click restart.",
+      "zh": "選英文，點第一個選項，再按 Restart。"
+    },
+    {
+      "start": 611.24,
+      "end": 613.49,
+      "en": "Now, the Google Chrome has been reloaded in English.",
+      "zh": "現在，Chrome 已重新以英文載入，"
+    },
+    {
+      "start": 613.73,
+      "end": 617.87,
+      "en": "And when we go to YouTube, we can see that again, the text is in English.",
+      "zh": "到 YouTube，可以看到文字又是英文，"
+    },
+    {
+      "start": 617.87,
+      "end": 620.59,
+      "en": "So now it's picking up the English localization.",
+      "zh": "因為現在取得的是英文在地化內容。"
+    },
+    {
+      "start": 620.81,
+      "end": 622.22,
+      "en": "So let's summarize what we did.",
+      "zh": "總結剛才做的事。"
+    },
+    {
+      "start": 622.34,
+      "end": 626.39,
+      "en": "So first of all, we had to decide which locals we are going to support.",
+      "zh": "首先，決定要支援哪些 locale，"
+    },
+    {
+      "start": 626.9,
+      "end": 628.66,
+      "en": "We did that by looking at the.",
+      "zh": "做法是查看，"
+    },
+    {
+      "start": 629.35,
+      "end": 640.91,
+      "en": "Languages which we can support, and picking up the local codes of the specific languages which we want to support, then in our code we created underscore a low cost folder right under the source.",
+      "zh": "支援的語言，取得想支援語言的 locale 代碼。接著，在 src 下建立 _locales 資料夾，"
+    },
+    {
+      "start": 641.18,
+      "end": 648.53,
+      "en": "And inside we created sub folders, which needs to be equal to the local codes specified here.",
+      "zh": "裡面建立子資料夾，名稱必須與這裡指定的 locale 代碼相同。"
+    },
+    {
+      "start": 650.34,
+      "end": 662.22,
+      "en": "Each specific locale needs to messages that Jason file and the variables needs to be specified here and exactly same for all or other locales and the variable names must be the same.",
+      "zh": "每個 locale 都需要 messages.json，裡面定義變數；所有 locale 的變數名稱必須完全一樣。"
+    },
+    {
+      "start": 662.58,
+      "end": 666.06,
+      "en": "Each of them has another value inside, which is called the message.",
+      "zh": "每個變數裡，都有一個叫 message 的值，"
+    },
+    {
+      "start": 666.27,
+      "end": 673.02,
+      "en": "And in there we need to translate our text when we have translated the German version and also the English version.",
+      "zh": "我們在那裡翻譯文字，像是剛才的德文與英文版本。"
+    },
+    {
+      "start": 673.53,
+      "end": 676.07,
+      "en": "Then we decided to the manifest Jason file.",
+      "zh": "接著，到 manifest.json，"
+    },
+    {
+      "start": 676.44,
+      "end": 684.24,
+      "en": "We used it by writing underscore underscore M as G underscore the variable in this must be exactly the same.",
+      "zh": "使用兩個底線、MSG、底線，再接變數名稱，名稱必須完全相同，"
+    },
+    {
+      "start": 684.78,
+      "end": 687.12,
+      "en": "And then another two underscores.",
+      "zh": "最後，再加兩個底線。"
+    },
+    {
+      "start": 687.6,
+      "end": 689.19,
+      "en": "Same goes for the description.",
+      "zh": "description 也一樣，"
+    },
+    {
+      "start": 689.49,
+      "end": 693.62,
+      "en": "The variable m this one is exactly the same as in the messages, Jason.",
+      "zh": "這裡的變數名稱，必須與 messages.json 相同。"
+    },
+    {
+      "start": 694.38,
+      "end": 699.24,
+      "en": "And then this is the prefix and is the suffix to underscores the very important.",
+      "zh": "這是前綴，這是後綴，兩個底線非常重要。"
+    },
+    {
+      "start": 699.26,
+      "end": 702.75,
+      "en": "You also need to specify the default locale e in the end.",
+      "zh": "也必須指定 default_locale，注意字尾的 e，"
+    },
+    {
+      "start": 702.99,
+      "end": 709.44,
+      "en": "If you don't specify this will when you try to load it to your Google Chrome browser, it will fail to manifest file.",
+      "zh": "沒有指定，嘗試載入 Chrome 時，manifest 檔就會出錯。"
+    },
+    {
+      "start": 709.44,
+      "end": 711.45,
+      "en": "We localize the description and the name.",
+      "zh": "我們把 description 與 name 在地化，"
+    },
+    {
+      "start": 711.96,
+      "end": 722.46,
+      "en": "And then we went to content script and we localized the text content of the button by calling it the chrome api dot ie eleven eighteen dot get the message.",
+      "zh": "再到內容指令碼，用 chrome.i18n.getMessage，把按鈕的 textContent 在地化，"
+    },
+    {
+      "start": 723.12,
+      "end": 729.06,
+      "en": "And here we just needed to specify the variable name without any prefixes or suffixes.",
+      "zh": "只要指定變數名稱，不加任何前綴或後綴，"
+    },
+    {
+      "start": 729.21,
+      "end": 732.63,
+      "en": "And this is exactly the same as the one specified here.",
+      "zh": "必須與這裡定義的名稱完全相同。"
+    },
+    {
+      "start": 733.17,
+      "end": 735.88,
+      "en": "So this is how you use it in the script files.",
+      "zh": "這就是在指令碼中使用的方式。"
+    },
+    {
+      "start": 735.9,
+      "end": 742.26,
+      "en": "By calling this API, when you localize your chrome extension and in the future you would like to add a new locale.",
+      "zh": "透過這個 API 完成在地化後，如果未來想加入新的 locale，"
+    },
+    {
+      "start": 742.41,
+      "end": 753.42,
+      "en": "Well, then it's pretty simple because you can just add a new folder and locals create the new messages to Jason and just translate those messages and then everything else will be already set up.",
+      "zh": "很簡單，在 _locales 下多建一個資料夾，建立 messages.json，再翻譯訊息，其他部分都已經準備好。"
+    },
+    {
+      "start": 753.45,
+      "end": 761.04,
+      "en": "So it's in the first time, which takes a bit of work to remove those hard coded values and move them two messages to Jason.",
+      "zh": "只有第一次，需要花一點時間，把寫死的值移到 messages.json。"
+    },
+    {
+      "start": 761.31,
+      "end": 765.36,
+      "en": "So this is very simple example how you can localize your chrome extension.",
+      "zh": "這就是 Chrome 擴充功能在地化的簡單例子。"
+    }
+  ]
+}

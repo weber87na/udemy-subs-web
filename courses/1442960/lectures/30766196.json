@@ -1,0 +1,403 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30766196",
+  "title": "Angular Material In Depth - Helicopter View",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "365fd5523da7ace47068682f2b13f84ad8f1f155387cb416189906a02165c185",
+  "cues": [
+    {
+      "start": 3.82,
+      "end": 13.45,
+      "en": "Hello, everyone, and welcome to the angular material, in-depth course, Invesco from the angular diversity, and I will be your instructor for this course.",
+      "zh": "大家好，歡迎來到 Angular Material 深入課程。我是 Angular University 的 Vasco，擔任這門課的講師。"
+    },
+    {
+      "start": 13.84,
+      "end": 18.13,
+      "en": "In this course, we're going to do a deep dive into the angular material library.",
+      "zh": "這門課會深入探討 Angular Material 函式庫。"
+    },
+    {
+      "start": 18.73,
+      "end": 22.6,
+      "en": "So angular by itself is an amazing framework, as you know.",
+      "zh": "如你所知，Angular 本身是很棒的框架。"
+    },
+    {
+      "start": 23.02,
+      "end": 32.26,
+      "en": "But imagine what it would be like to have to develop an application in England while not having a baseline set of components to use.",
+      "zh": "但想像一下，如果開發 Angular 應用程式，卻沒有基本元件可以使用，會是什麼情況。"
+    },
+    {
+      "start": 32.68,
+      "end": 40.12,
+      "en": "Imagine what it would be to have to develop your own data picker from scratch every time that you get to a new project.",
+      "zh": "想像每個新專案都必須從零開發自己的日期選擇器。"
+    },
+    {
+      "start": 40.36,
+      "end": 42.73,
+      "en": "It just would not make sense, right?",
+      "zh": "這顯然不合理，對吧？"
+    },
+    {
+      "start": 42.94,
+      "end": 53.5,
+      "en": "We really need a baseline set of components that we can reuse in any application components of high quality that are ready to be used whenever we need them.",
+      "zh": "我們真的需要一套能在任何應用程式重複使用的基本元件，而且品質要好，需要時就能直接用。"
+    },
+    {
+      "start": 53.71,
+      "end": 59.68,
+      "en": "You might for a moment think that it's really not that hard to develop some of these baseline user interface",
+      "zh": "你也許會覺得，這些基本介面"
+    },
+    {
+      "start": 59.68,
+      "end": 66.64,
+      "en": "elements, but the reality is that some of these UI elements might take between weeks to months to develop",
+      "zh": "元素應該不難做，但實際上有些 UI 元素可能需要幾週到幾個月，"
+    },
+    {
+      "start": 66.91,
+      "end": 73,
+      "en": "because they're sometimes quite complex, and we need to make sure that they work in all scenarios.",
+      "zh": "因為有時很複雜，還必須確保各種情況都能運作。"
+    },
+    {
+      "start": 73.48,
+      "end": 82.24,
+      "en": "Besides the baseline UI elements, how about developing the styling for your pages from scratch from a blank page?",
+      "zh": "除了基本 UI 元素，每次都從空白頁開始設計樣式呢？"
+    },
+    {
+      "start": 82.48,
+      "end": 88.18,
+      "en": "How about giving everything a consistent style and look and feel across the whole application?",
+      "zh": "如何讓整個應用程式的外觀與操作感受一致？"
+    },
+    {
+      "start": 88.57,
+      "end": 96.85,
+      "en": "Imagine what it would be like to have to style an application from scratch from a blank page every time that you are in a new project.",
+      "zh": "想像每個新專案，都要從空白開始替整個應用程式寫樣式。"
+    },
+    {
+      "start": 97.15,
+      "end": 103.39,
+      "en": "This is the type of costs and development time that most teams and companies prefer to avoid.",
+      "zh": "大多數團隊與公司都希望避免這類成本與開發時間。"
+    },
+    {
+      "start": 103.9,
+      "end": 106.84,
+      "en": "So this is where angular material comes in.",
+      "zh": "這就是 Angular Material 的用途。"
+    },
+    {
+      "start": 107.14,
+      "end": 119.05,
+      "en": "Angular material is an amazing component library developed by the angular team that allows you to quickly give your applications that Android like look and feel in a consistent way.",
+      "zh": "Angular Material 是 Angular 團隊開發的優秀元件庫，能快速讓應用程式以一致方式，呈現類似 Android 的外觀。"
+    },
+    {
+      "start": 119.28999999999999,
+      "end": 126.25,
+      "en": "It contains a series of ready to be used widgets, including data pictures, input fields, text fields,",
+      "zh": "它包含許多可直接使用的控制項，包括日期選擇器、輸入欄位、文字欄位、"
+    },
+    {
+      "start": 126.43,
+      "end": 138.04,
+      "en": "select boxes, dropdowns, text areas and all sorts of container elements, as well as some very advanced components such as, for example, data tables, tree components.",
+      "zh": "選取方塊、下拉選單、文字區域，以及各種容器，還有資料表格、樹狀元件等進階功能。"
+    },
+    {
+      "start": 138.22,
+      "end": 140.26,
+      "en": "We have support for a virtual scrolling.",
+      "zh": "支援虛擬捲動。"
+    },
+    {
+      "start": 140.41,
+      "end": 147.76,
+      "en": "We can add our own custom themes and much more angular material is really the go to solution, if you",
+      "zh": "可以加入自訂主題，還有更多功能。講者認為 Angular Material 是"
+    },
+    {
+      "start": 147.76,
+      "end": 158.47,
+      "en": "will, to develop a typical enterprise angular application because it gives you a very good starting point in terms of user interface elements such as commonly used form controls.",
+      "zh": "開發典型企業 Angular 應用程式的首選，因為它提供很好的介面起點，例如常用表單控制項。"
+    },
+    {
+      "start": 158.65,
+      "end": 168.01,
+      "en": "And also it gives you immediately from day one a consistent style, consistent look and feel for your whole application with minimal work.",
+      "zh": "而且從第一天開始，只需少量工作，整個應用程式就有一致樣式與外觀。"
+    },
+    {
+      "start": 168.13,
+      "end": 174.01,
+      "en": "The angular material components are some of the highest quality components that you can use in any application.",
+      "zh": "Angular Material 元件的品質，在應用程式可用元件中名列前茅。"
+    },
+    {
+      "start": 174.25,
+      "end": 180.34,
+      "en": "They are designed and built by the angular theme themselves, so this is not a third party library.",
+      "zh": "由 Angular 團隊親自設計與建立，所以不是第三方函式庫。"
+    },
+    {
+      "start": 180.58,
+      "end": 191.38,
+      "en": "They have been tested in thousands of applications internally and externally at Google, and they are optimized for responsiveness, user friendliness and performance.",
+      "zh": "經過 Google 內外數千個應用程式測試，並針對響應式設計、易用性與效能最佳化。"
+    },
+    {
+      "start": 191.59,
+      "end": 199.63,
+      "en": "So these are the best angular components available, and there is really no other library that can be compared to angular material.",
+      "zh": "講者認為這些是最好的 Angular 元件，沒有其他函式庫能與它相比。"
+    },
+    {
+      "start": 199.99,
+      "end": 204.22,
+      "en": "So I hope I've convinced you to use angular material in your project.",
+      "zh": "希望已經說服你在專案使用 Angular Material。"
+    },
+    {
+      "start": 204.55,
+      "end": 212.8,
+      "en": "Now, let's have a look at the content of the course, and let's talk about how we're going to approach learning angular material in this course.",
+      "zh": "接著看看課程內容，以及學習方式。"
+    },
+    {
+      "start": 212.8,
+      "end": 218.95,
+      "en": "What we are going to do is we are going to build an angular material application from scratch using the library.",
+      "zh": "我們會使用這個函式庫，從零建立 Angular Material 應用程式。"
+    },
+    {
+      "start": 219.22,
+      "end": 224.05,
+      "en": "So we are going to start at the beginning by setting up a complete menu system.",
+      "zh": "先設定完整選單系統。"
+    },
+    {
+      "start": 224.47,
+      "end": 230.05,
+      "en": "Then we are going to use some of the container components of the library, such as, for example, type",
+      "zh": "接著使用容器元件，例如 tab"
+    },
+    {
+      "start": 230.05,
+      "end": 238.87,
+      "en": "containers or material cards, in order to display some data to the user using the angular material specifications standard.",
+      "zh": "容器或 Material 卡片，依照 Angular Material 的規範顯示資料。"
+    },
+    {
+      "start": 239.07999999999998,
+      "end": 245.53,
+      "en": "So we are trying to build here an application that looks a lot like the applications that you see on an Android device.",
+      "zh": "要建立的應用程式，看起來會很像 Android 裝置上的 app。"
+    },
+    {
+      "start": 245.77,
+      "end": 249.64,
+      "en": "The user interface and the look and feel is very similar.",
+      "zh": "介面與外觀非常相似。"
+    },
+    {
+      "start": 249.7,
+      "end": 255.31,
+      "en": "We are then going to learn how to use some of the most commonly used form controls, such as, for example,",
+      "zh": "接著學習常見表單控制項，例如"
+    },
+    {
+      "start": 255.31,
+      "end": 264.97,
+      "en": "input boxes, text boxes, data speakers, dropdowns, combo boxes, check boxes and all sorts of commonly",
+      "zh": "輸入框、文字框、日期選擇器、下拉選單、組合方塊、核取方塊，以及各種常用"
+    },
+    {
+      "start": 264.97,
+      "end": 266.65,
+      "en": "used form elements.",
+      "zh": "表單元素。"
+    },
+    {
+      "start": 266.95,
+      "end": 277.6,
+      "en": "We are also going to be building a more complex form using the angular material forms components, and we're going to learn how to properly display error messages to the user.",
+      "zh": "也會使用 Angular Material 表單元件，建立比較複雜的表單，學習如何正確顯示錯誤訊息。"
+    },
+    {
+      "start": 277.78,
+      "end": 289.78,
+      "en": "We will then give you a very detailed and complete example of how to display tabulated data in an English material application using the Angular Material Data Table, which is a very powerful component.",
+      "zh": "之後會完整且詳細示範，使用功能強大的 Angular Material Data Table，顯示表格式資料。"
+    },
+    {
+      "start": 289.93,
+      "end": 292.78,
+      "en": "It's one of the most advanced components in the library.",
+      "zh": "這是函式庫最進階的元件之一。"
+    },
+    {
+      "start": 293.02,
+      "end": 299.65,
+      "en": "We are going to show you everything that you need to use this component properly, including how to display sorted data.",
+      "zh": "會介紹正確使用所需的內容，包括如何顯示排序資料。"
+    },
+    {
+      "start": 299.86,
+      "end": 300.46,
+      "en": "How to buy.",
+      "zh": "如何為資料分頁，"
+    },
+    {
+      "start": 301,
+      "end": 312.1,
+      "en": "Data and also how to display a loathing indicate that whenever the data is getting a little of it from the back end next, we're also going to be covering another commonly used feature in detail, which",
+      "zh": "以及從後端載入資料時顯示載入指示器。接著也會詳細介紹另一個常見功能，"
+    },
+    {
+      "start": 312.1,
+      "end": 314.02,
+      "en": "are angular material dialogs.",
+      "zh": "就是 Angular Material 對話框。"
+    },
+    {
+      "start": 314.35,
+      "end": 316.9,
+      "en": "So here we're going to talk about best practices.",
+      "zh": "會談最佳實務。"
+    },
+    {
+      "start": 316.9,
+      "end": 321.25,
+      "en": "We're going to talk about when to use dialogs and also when not to use them.",
+      "zh": "也會討論何時適合用對話框、何時不適合。"
+    },
+    {
+      "start": 321.67,
+      "end": 327.67,
+      "en": "So in general, the course, even though it centers around the angular material library, we are also",
+      "zh": "所以雖然課程以 Angular Material 為中心，"
+    },
+    {
+      "start": 327.67,
+      "end": 337.39,
+      "en": "going to be teaching about UI design, best practices, when to use certain elements, when not to use them, when a solution is better than the that.",
+      "zh": "也會介紹 UI 設計最佳實務、何時用某些元素、何時不用，以及不同解法的取捨。"
+    },
+    {
+      "start": 337.57,
+      "end": 340.51,
+      "en": "We are also going to be covering that in this course.",
+      "zh": "這些也包含在課程中。"
+    },
+    {
+      "start": 340.9,
+      "end": 351.28,
+      "en": "We will also cover other advanced components, such as, for example, the angular material tree component, which is one of the most complex components in the component suite.",
+      "zh": "另外有進階元件，例如整套元件裡相當複雜的樹狀元件。"
+    },
+    {
+      "start": 351.61,
+      "end": 361.06,
+      "en": "And we are also going to be covering other advanced angular material functionalities, such as, for example, the powerful drag and drop feature of the library.",
+      "zh": "也會介紹其他進階功能，例如強大的拖放。"
+    },
+    {
+      "start": 361.27,
+      "end": 370.12,
+      "en": "We're going to talk about virtual scrolling, how to handle large volume of data in your application without causing performance problems in your frontend.",
+      "zh": "會談虛擬捲動，如何處理大量資料，而不造成前端效能問題。"
+    },
+    {
+      "start": 370.36,
+      "end": 379.75,
+      "en": "And we're going to round up the course by talking about custom theming, how to build a completely custom theme from scratch for your angular application.",
+      "zh": "最後介紹自訂主題，如何從零建立完整的 Angular 應用程式主題。"
+    },
+    {
+      "start": 380.17,
+      "end": 385.32,
+      "en": "We're also going to include, in the course, a complete section on responsive design.",
+      "zh": "也有完整一章介紹響應式設計。"
+    },
+    {
+      "start": 385.33,
+      "end": 390.55,
+      "en": "We are going to learn how to make our pages responsive using the material at least component.",
+      "zh": "會使用 Material grid list，讓頁面適應不同尺寸。"
+    },
+    {
+      "start": 390.82,
+      "end": 402.52,
+      "en": "We're going to learn how to make the angular components responsive without having to write our own media queries by using the responsive observer breakpoint service.",
+      "zh": "也會透過 BreakpointObserver 服務，不必自己寫媒體查詢，就讓 Angular 元件回應不同螢幕。"
+    },
+    {
+      "start": 402.79,
+      "end": 409.51,
+      "en": "We are even going to learn how to make material dialogue responsive and usable on mobile devices as well.",
+      "zh": "甚至讓 Material 對話框也能在行動裝置好用。"
+    },
+    {
+      "start": 409.75,
+      "end": 413.42,
+      "en": "So I hope that this gives you a good overview over the course of the course.",
+      "zh": "希望這能讓你掌握課程全貌。"
+    },
+    {
+      "start": 413.44,
+      "end": 418.63,
+      "en": "So in summary, yes, we are going to be covering the angular material library from eight to Z.",
+      "zh": "總之，會從頭到尾介紹 Angular Material。"
+    },
+    {
+      "start": 418.84000000000003,
+      "end": 429.25,
+      "en": "We're going to learn from the most basic to the most advanced components, but we are also going to mix that with talking about UI design, best practices.",
+      "zh": "從最基本到最進階的元件，也會穿插 UI 設計最佳實務。"
+    },
+    {
+      "start": 429.49,
+      "end": 435.52,
+      "en": "So the focus here is not only to cover the components, but to learn when to use them and why.",
+      "zh": "重點不只是介紹元件，還要了解何時使用、為什麼使用。"
+    },
+    {
+      "start": 435.67,
+      "end": 438.19,
+      "en": "So I hope that you will enjoy this course.",
+      "zh": "希望你喜歡這門課。"
+    },
+    {
+      "start": 438.19,
+      "end": 444.07,
+      "en": "If you have any issues or questions, please let me know in the comments section below and I will get back to you.",
+      "zh": "有任何問題，請在下方留言，我會回覆。"
+    },
+    {
+      "start": 444.25,
+      "end": 449.32,
+      "en": "And now, without further ado, let's get started learning angular material together.",
+      "zh": "現在不多說，一起開始學 Angular Material。"
+    },
+    {
+      "start": 449.77,
+      "end": 452.77,
+      "en": "Thank you for watching, and I will see you inside the course.",
+      "zh": "謝謝觀看，課程裡見。"
+    }
+  ]
+}

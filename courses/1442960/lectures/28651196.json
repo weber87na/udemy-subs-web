@@ -1,0 +1,775 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28651196",
+  "title": "Angular Material Cards - How to Use Them?",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8facf3f0aa0c8d4bdf9326de07dbfc1a6265c0323103ea80f9c92199706be1e9",
+  "cues": [
+    {
+      "start": 4.02,
+      "end": 15.22,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to introduce one of the most commonly used contain that elements of angular material and of material design in general.",
+      "zh": "大家好，歡迎回來。這堂介紹 Angular Material 與 Material Design 最常用的容器之一。"
+    },
+    {
+      "start": 15.48,
+      "end": 24.75,
+      "en": "The material and this is a character element with an elevated shadow that allows you to highlight one of the elements of your user interface.",
+      "zh": "就是 Material Card，帶有浮起陰影的卡片，能凸顯介面元素。"
+    },
+    {
+      "start": 24.99,
+      "end": 34.34,
+      "en": "In our case, we're going to be displaying here in these two tabs a list of courses, and each course is going to be in its own material CAD.",
+      "zh": "這裡兩個 tab 都會顯示課程清單，每門課放在自己的卡片。"
+    },
+    {
+      "start": 34.5,
+      "end": 41.7,
+      "en": "The material is one of the most flexible user interface design elements that we have available in material design.",
+      "zh": "Card 是 Material Design 最有彈性的介面元素之一。"
+    },
+    {
+      "start": 41.91,
+      "end": 48.06,
+      "en": "It can be used in many different ways, for example, for highlighting parts of your user interface,",
+      "zh": "有許多用途，例如凸顯介面部分，"
+    },
+    {
+      "start": 48.21,
+      "end": 55.44,
+      "en": "for displaying data, for displaying multiple different widgets, etc. It's a very flexible element",
+      "zh": "顯示資料、不同控制項等，非常有彈性。"
+    },
+    {
+      "start": 55.56,
+      "end": 61.02,
+      "en": "and you will probably have multiple uses for it in just about any application that you built.",
+      "zh": "幾乎任何應用程式都有許多使用機會。"
+    },
+    {
+      "start": 61.11,
+      "end": 69.27,
+      "en": "In our particular case, we want to display here a list, of course, cards, so we need a component for that here inside the building.",
+      "zh": "這裡需要顯示課程卡片清單，所以需要一個元件，在這裡的 tab 裡，"
+    },
+    {
+      "start": 69.84,
+      "end": 78.24,
+      "en": "We're going to add here a course core, scattered least component and then each course in that course card list is going to be a material card.",
+      "zh": "加入 CoursesCardList，每門課用一張 Material Card。"
+    },
+    {
+      "start": 78.45,
+      "end": 85.86,
+      "en": "We already have here the skeleton for a course card, at least component here under the Courses card, at the least folder.",
+      "zh": "courses-card-list 資料夾已經有元件骨架。"
+    },
+    {
+      "start": 85.98,
+      "end": 92.93,
+      "en": "So if you open it and you have a look at the component, you're going to see that this is just an empty skeleton for a component.",
+      "zh": "開啟後會看到只是空白骨架。"
+    },
+    {
+      "start": 92.94,
+      "end": 96.39,
+      "en": "It's just a starting point for our implementation.",
+      "zh": "作為實作起點。"
+    },
+    {
+      "start": 96.6,
+      "end": 106.56,
+      "en": "You are going to see that this component is a purely presentational component in the sense that it does not receive any data from any observables.",
+      "zh": "這是純呈現元件，不會從任何 Observable 取得資料。"
+    },
+    {
+      "start": 106.74000000000001,
+      "end": 112.59,
+      "en": "We won't be injecting here any services and all the data that the component receives is here.",
+      "zh": "不注入服務，收到的所有資料"
+    },
+    {
+      "start": 112.59,
+      "end": 118.56,
+      "en": "Under the form of this course is input to better understand how this component is meant to be used.",
+      "zh": "都透過 courses input。為了了解預期用法，"
+    },
+    {
+      "start": 118.59,
+      "end": 124.08,
+      "en": "Let's go back here to our home component template, which corresponds to the screen that we see here.",
+      "zh": "回 Home 範本，就是目前看到的畫面。"
+    },
+    {
+      "start": 124.08,
+      "end": 126.99,
+      "en": "And let's go ahead and let's use the component.",
+      "zh": "使用這個元件。"
+    },
+    {
+      "start": 127.23,
+      "end": 130.38,
+      "en": "So let's add here that course catalyst component.",
+      "zh": "加入 CoursesCardList。"
+    },
+    {
+      "start": 130.59,
+      "end": 136.62,
+      "en": "So this contains a list, of course, cards, and now we need to fill in here the courses property.",
+      "zh": "它容納課程卡片清單，現在要填 courses 屬性。"
+    },
+    {
+      "start": 136.77,
+      "end": 142.71,
+      "en": "We are going to access here the beginner courses observable, which belongs here to our home component.",
+      "zh": "取得 Home 的 beginnerCourses Observable。"
+    },
+    {
+      "start": 142.86,
+      "end": 146.91,
+      "en": "If you remember, it's a very simple observable that we have defined here.",
+      "zh": "記得這是先前定義的簡單 Observable，"
+    },
+    {
+      "start": 147.15,
+      "end": 153.69,
+      "en": "That square is our back in and fills in here as embedded values, a list of beginner only courses.",
+      "zh": "查詢後端，發出只含初學課程的清單。"
+    },
+    {
+      "start": 153.9,
+      "end": 160.68,
+      "en": "We are going to take these observable and we are going to subscribe to it using the angular core async pipe.",
+      "zh": "用 Angular Core 的 async pipe 訂閱。"
+    },
+    {
+      "start": 160.92000000000002,
+      "end": 171.27,
+      "en": "This is going to get back the value emitted by the observable, which is going to be the array of beginner courses and that is going to get fed here to the courses cannibalized.",
+      "zh": "取得 Observable 發出的值，也就是初學課程陣列，傳入 CoursesCardList。"
+    },
+    {
+      "start": 171.54,
+      "end": 176.25,
+      "en": "We are also going to do the same here at the level of the advanced that.",
+      "zh": "Advanced tab 也一樣。"
+    },
+    {
+      "start": 176.46,
+      "end": 182.22,
+      "en": "So here, instead of consuming the beginner courses, we are going to be consuming the advanced courses.",
+      "zh": "不使用 beginnerCourses，而是 advancedCourses。"
+    },
+    {
+      "start": 182.46,
+      "end": 184.02,
+      "en": "But the result is the same.",
+      "zh": "結果相同。"
+    },
+    {
+      "start": 184.2,
+      "end": 192.36,
+      "en": "We are passing to our course catalyst component, the least of courses that we want to display and of the form of a list of cards.",
+      "zh": "把要顯示的課程清單傳入 CoursesCardList，以卡片方式呈現。"
+    },
+    {
+      "start": 192.57,
+      "end": 200.55,
+      "en": "So now that we understand how the data ended up here in our course catalyst component, let's go ahead and let's implement our list of cards.",
+      "zh": "了解資料如何傳入後，就實作卡片清單。"
+    },
+    {
+      "start": 200.76,
+      "end": 204.75,
+      "en": "So let's use here the angular material care component.",
+      "zh": "使用 mat-card。"
+    },
+    {
+      "start": 204.96,
+      "end": 207.78,
+      "en": "This is going to display a single card.",
+      "zh": "它顯示單一卡片。"
+    },
+    {
+      "start": 207.99,
+      "end": 211.17000000000002,
+      "en": "Because here we want to display a list of cards.",
+      "zh": "因為要清單，"
+    },
+    {
+      "start": 211.38,
+      "end": 216.09,
+      "en": "Let's go ahead and let's loop through the courses using the N.G. for syntax.",
+      "zh": "用 ngFor 走訪 courses。"
+    },
+    {
+      "start": 216.27,
+      "end": 220.98,
+      "en": "So we are going to use here the typical syntax led course of courses.",
+      "zh": "使用一般 let course of courses。"
+    },
+    {
+      "start": 221.19,
+      "end": 226.89,
+      "en": "And now we have here these local course variable, which contains the data of only one course.",
+      "zh": "區域變數 course 就包含單門課資料。"
+    },
+    {
+      "start": 227.16,
+      "end": 231.6,
+      "en": "Let's go ahead, and let's add a little bit of styling here to this card.",
+      "zh": "為卡片加一點樣式。"
+    },
+    {
+      "start": 231.78,
+      "end": 232.86,
+      "en": "Let's add it here.",
+      "zh": "加上這個，"
+    },
+    {
+      "start": 232.86,
+      "end": 235.32,
+      "en": "That course CIUSSS class.",
+      "zh": "course CSS class。"
+    },
+    {
+      "start": 235.53,
+      "end": 244.06,
+      "en": "This is just going to add a little bit of spacing between the cards of the list so that they don't show up all next to each other.",
+      "zh": "只是讓卡片之間有間距，不會全部緊貼。"
+    },
+    {
+      "start": 244.08,
+      "end": 250.14,
+      "en": "You can have a look at this CIUSSS class here in the course card list component CSV file.",
+      "zh": "可以到 CoursesCardList 的 CSS 檔查看。"
+    },
+    {
+      "start": 250.14,
+      "end": 255.84,
+      "en": "As we can see, we are just having here some margin to separate the multiple cards of the list.",
+      "zh": "只是一些 margin，分隔各張卡片。"
+    },
+    {
+      "start": 255.99,
+      "end": 262.2,
+      "en": "So now back here to our course card list component, we are looping through the list of cards.",
+      "zh": "回元件，目前正走訪課程。"
+    },
+    {
+      "start": 262.44,
+      "end": 265.23,
+      "en": "Let's go ahead and define the structure of each can.",
+      "zh": "定義每張卡片結構。"
+    },
+    {
+      "start": 265.5,
+      "end": 270.09,
+      "en": "Each material care is going to have a card, have it inside the header.",
+      "zh": "每個 mat-card 都有 mat-card-header，裡面"
+    },
+    {
+      "start": 270.09,
+      "end": 277.11,
+      "en": "In our case, we are going to be adding here a title and we can do so by using the Medicare Title Directive.",
+      "zh": "這次放標題，使用 mat-card-title。"
+    },
+    {
+      "start": 277.29,
+      "end": 278.38,
+      "en": "Let's pass in here.",
+      "zh": "傳入"
+    },
+    {
+      "start": 278.4,
+      "end": 287.15999999999997,
+      "en": "The title of the card, which is going to correspond to the title of the course, the title of the course is available under the description property.",
+      "zh": "卡片標題，也就是課程標題，它存在 description 屬性。"
+    },
+    {
+      "start": 287.34000000000003,
+      "end": 292.8,
+      "en": "Now let's add the main body of the card, which is going to contain an image.",
+      "zh": "接著加入主要內容，其中有圖片。"
+    },
+    {
+      "start": 292.98,
+      "end": 299.87,
+      "en": "So we are going to add here just an image tag and we are going to annotated with the Medicare image.",
+      "zh": "使用一般 img，套用 mat-card-image"
+    },
+    {
+      "start": 299.99,
+      "end": 307.16,
+      "en": "DirecTV now, all we have to do is to pass the value of the source property of the image that's accessed",
+      "zh": "指令。只需要設定圖片的 src，取得"
+    },
+    {
+      "start": 307.16,
+      "end": 312.65,
+      "en": "here, the course object, and let's access here the Aikin URL properties.",
+      "zh": "course 物件的 iconUrl。"
+    },
+    {
+      "start": 312.65,
+      "end": 316.88,
+      "en": "So this contains the full URL to the course thumbnail.",
+      "zh": "這是課程縮圖的完整 URL。"
+    },
+    {
+      "start": 317.03,
+      "end": 322.06,
+      "en": "Let's now add here some more data to the castle below the heather and the image.",
+      "zh": "在標頭與圖片下方，"
+    },
+    {
+      "start": 322.07,
+      "end": 324.52,
+      "en": "We are going to be adding a bit more content.",
+      "zh": "加入其他內容。"
+    },
+    {
+      "start": 324.53,
+      "end": 327.14,
+      "en": "Let's add a long description to the card.",
+      "zh": "放詳細介紹。"
+    },
+    {
+      "start": 327.38,
+      "end": 331.13,
+      "en": "And for that, we are going to be using the Matt Cabot Content Directive.",
+      "zh": "使用 mat-card-content。"
+    },
+    {
+      "start": 331.37,
+      "end": 335.93,
+      "en": "The kind of content in our case is only going to contain one paragraph.",
+      "zh": "這次內容只有一個段落。"
+    },
+    {
+      "start": 336.14,
+      "end": 340.19,
+      "en": "Let's go ahead and let's access here the course long description.",
+      "zh": "取得 course.longDescription。"
+    },
+    {
+      "start": 340.46,
+      "end": 345.53,
+      "en": "But we could add here any content that we would need here inside our care.",
+      "zh": "但卡片裡也能放其他所需內容。"
+    },
+    {
+      "start": 345.59000000000003,
+      "end": 348.44,
+      "en": "We could have here over angular components.",
+      "zh": "例如其他 Angular 元件。"
+    },
+    {
+      "start": 348.62,
+      "end": 351.02,
+      "en": "We could add here widgets, et cetera.",
+      "zh": "可以放控制項等。"
+    },
+    {
+      "start": 351.2,
+      "end": 353.81,
+      "en": "This can be any content that we want.",
+      "zh": "任何內容都可以。"
+    },
+    {
+      "start": 354.02,
+      "end": 360.2,
+      "en": "And finally, at the bottom of the car, we are going to add the kind of actions so we are going to",
+      "zh": "最後在底部加入卡片動作，"
+    },
+    {
+      "start": 360.2,
+      "end": 367.19,
+      "en": "be using here the Matter of Actions Directive and we are going to be adding here a couple of actions.",
+      "zh": "使用 mat-card-actions，放幾個動作。"
+    },
+    {
+      "start": 367.43,
+      "end": 372.41,
+      "en": "Let's add here a button that is going to allow us to view the cards.",
+      "zh": "先加按鈕，讓我們查看課程。"
+    },
+    {
+      "start": 372.59,
+      "end": 377.19,
+      "en": "Let's add here the text view cards and let's annotate these.",
+      "zh": "文字寫 View course，再套用，"
+    },
+    {
+      "start": 377.21,
+      "end": 384.72,
+      "en": "Let's make it a material button by using the mat, but then directive to make the button look a little bit better.",
+      "zh": "透過 mat-button 變成 Material 按鈕。若想更好看，"
+    },
+    {
+      "start": 384.74,
+      "end": 389.36,
+      "en": "We are going to be using a different directive, which is the material raised the button.",
+      "zh": "使用不同指令 mat-raised-button。"
+    },
+    {
+      "start": 389.54,
+      "end": 393.40999999999997,
+      "en": "This is going to give the button a shadow and highlight it a bit more.",
+      "zh": "會有陰影，更顯眼。"
+    },
+    {
+      "start": 393.59000000000003,
+      "end": 396.02,
+      "en": "Let's also give a color to the button.",
+      "zh": "也給按鈕顏色。"
+    },
+    {
+      "start": 396.02,
+      "end": 404.27,
+      "en": "Let's give it the primary color of our theme by using here the property color, and we don't need to use this syntax.",
+      "zh": "透過 color 使用主題 primary，不必用這種方括號語法。"
+    },
+    {
+      "start": 404.27,
+      "end": 406.58,
+      "en": "We can simply pass in here a string.",
+      "zh": "直接傳字串。"
+    },
+    {
+      "start": 406.82,
+      "end": 410.06,
+      "en": "Let's say that this should have the primary color.",
+      "zh": "指定 primary。"
+    },
+    {
+      "start": 410.18,
+      "end": 415.15999999999997,
+      "en": "Let's not add here a second button, so I'm going to copy paste this one.",
+      "zh": "再加第二個按鈕，我複製這個。"
+    },
+    {
+      "start": 415.34000000000003,
+      "end": 425.03,
+      "en": "This is going to be the edit course button, and this is going to open a dialogue later on in the course that is going to allow us to modify the data of the course.",
+      "zh": "這是 Edit course，稍後會開啟對話框，修改課程資料。"
+    },
+    {
+      "start": 425.27,
+      "end": 430.76,
+      "en": "Because this is the data modification operation, let's highlighted even further using the accent color.",
+      "zh": "因為是資料修改操作，用 accent 更凸顯。"
+    },
+    {
+      "start": 430.82,
+      "end": 435.83,
+      "en": "Now, let's quickly give here the finishing touches here to our action section.",
+      "zh": "接著替動作區收尾。"
+    },
+    {
+      "start": 436.1,
+      "end": 439.28,
+      "en": "Let's center these buttons by applying here.",
+      "zh": "透過 class 讓按鈕置中。"
+    },
+    {
+      "start": 439.28,
+      "end": 447.32,
+      "en": "The course actions here glass that, as we can see here on our assist file, simply aligns the buttons to the center.",
+      "zh": "course-actions CSS class，可以看到只是將按鈕置中。"
+    },
+    {
+      "start": 447.59,
+      "end": 452.39,
+      "en": "And let's now also implement here the logic for the View course button.",
+      "zh": "也實作 View course 的邏輯。"
+    },
+    {
+      "start": 452.63,
+      "end": 459.23,
+      "en": "So this is a button that if click that Bond is going to trigger router navigation to the view or screen",
+      "zh": "點擊後，會觸發 Router 導向課程"
+    },
+    {
+      "start": 459.40999999999997,
+      "end": 467.12,
+      "en": "in order to trigger these route of navigation, let's go ahead and let's use here the Router Link Directive and let's pass in here.",
+      "zh": "畫面。使用 routerLink，傳入"
+    },
+    {
+      "start": 467.75,
+      "end": 475.73,
+      "en": "Configuration array In this array, we are going to provide the router path segments that we need for our target screen.",
+      "zh": "設定陣列，提供目標畫面的路徑片段。"
+    },
+    {
+      "start": 475.88,
+      "end": 482.3,
+      "en": "So the first segment that we need is the Courses Path segment, and then we need to course identify it.",
+      "zh": "第一個是 courses，接著需要課程 ID。"
+    },
+    {
+      "start": 482.54,
+      "end": 487.91,
+      "en": "So if in our application, we navigate to slash courses slash zero one.",
+      "zh": "例如前往 /courses/01，"
+    },
+    {
+      "start": 488.06,
+      "end": 491.15,
+      "en": "We are going to go to the course with ADA zero one.",
+      "zh": "就會開啟 ID 01 的課程。"
+    },
+    {
+      "start": 491.45,
+      "end": 495.44,
+      "en": "Now let's go ahead and let's implement here the Every Course button.",
+      "zh": "接著處理 Edit course。"
+    },
+    {
+      "start": 495.74,
+      "end": 501.59,
+      "en": "So whenever this button gets clicked, we want to trigger Mefford in our component.",
+      "zh": "點擊時觸發元件方法。"
+    },
+    {
+      "start": 501.59,
+      "end": 510.41,
+      "en": "We want to call here the edit course method and pass in the course that we are editing these Mefford, if we shake, is currently empty.",
+      "zh": "呼叫 editCourse，傳入正在編輯的 course。查看方法，目前是空的。"
+    },
+    {
+      "start": 510.41,
+      "end": 514.64,
+      "en": "But later on, we're going to be opening here and angular material dialog.",
+      "zh": "稍後在這裡開啟 Material 對話框。"
+    },
+    {
+      "start": 514.82,
+      "end": 518.15,
+      "en": "Let's now try out the implementation of our component.",
+      "zh": "測試元件實作。"
+    },
+    {
+      "start": 518.33,
+      "end": 524.93,
+      "en": "Let's head over here to the terminal, and let's confirm that we have the angular Clia development server up and running.",
+      "zh": "到終端機，確認 Angular CLI 開發伺服器已運作。"
+    },
+    {
+      "start": 525.14,
+      "end": 529.43,
+      "en": "And also our local development server on Port 9000.",
+      "zh": "也有本機後端，連接埠 9000。"
+    },
+    {
+      "start": 529.7,
+      "end": 534.05,
+      "en": "So this is where the data that we're going to be displaying on the screen is going to come from.",
+      "zh": "畫面顯示的資料來自這裡。"
+    },
+    {
+      "start": 534.2,
+      "end": 540.53,
+      "en": "Once we have everything running, let's go ahead and let's refresh the application and see the end result.",
+      "zh": "全部運作後，重新整理，看看結果。"
+    },
+    {
+      "start": 540.74,
+      "end": 544.97,
+      "en": "As we can see, we now have here on the screen a list of courses.",
+      "zh": "現在有課程清單。"
+    },
+    {
+      "start": 544.97,
+      "end": 552.35,
+      "en": "If we scroll down, we have here the beginner courses and each course is being displayed in the material care.",
+      "zh": "往下捲，看到初學課程，每門都在 Material Card。"
+    },
+    {
+      "start": 552.62,
+      "end": 556.64,
+      "en": "This is the card, however, we can see here the material kind of image.",
+      "zh": "這是卡片標頭，也有圖片。"
+    },
+    {
+      "start": 556.85,
+      "end": 561.74,
+      "en": "This is the card content containing the description, and here are the course actions.",
+      "zh": "這裡是含介紹的內容，下方是課程動作。"
+    },
+    {
+      "start": 562.1,
+      "end": 570.2,
+      "en": "Free shake here, the advanced that we can see here the list of advanced courses, so everything is nicely displayed.",
+      "zh": "切 Advanced，就有進階清單，一切排列良好。"
+    },
+    {
+      "start": 570.23,
+      "end": 576.59,
+      "en": "As expected, you can see here the drop shadow that gives the material card a great look and feel.",
+      "zh": "可以看到陰影，讓卡片很有層次。"
+    },
+    {
+      "start": 576.74,
+      "end": 584.72,
+      "en": "But if you want to make this shadow a little bit sharper and more visible, you can do so by using this standard of angular material classes.",
+      "zh": "如果希望陰影更明顯，可以用 Material 標準 class。"
+    },
+    {
+      "start": 585.05,
+      "end": 586.58,
+      "en": "Mat Z.",
+      "zh": "也就是 mat-elevation-z。"
+    },
+    {
+      "start": 586.76,
+      "end": 591.03,
+      "en": "And this is for the drop shadow class and you have all these classes available.",
+      "zh": "這是陰影 class，有這些不同等級。"
+    },
+    {
+      "start": 591.08,
+      "end": 595.25,
+      "en": "The higher the number, the more pronounced the shadow is going to be.",
+      "zh": "數字越大，陰影越明顯。"
+    },
+    {
+      "start": 595.43,
+      "end": 599.75,
+      "en": "Let's make this, for example, a mat elevation of ten and.",
+      "zh": "例如用 mat-elevation-z10。"
+    },
+    {
+      "start": 599.89,
+      "end": 607.03,
+      "en": "Let's reload with here the application, and you're going to notice that now the card is much more visible.",
+      "zh": "重新載入，會注意到卡片更突出。"
+    },
+    {
+      "start": 607.21,
+      "end": 609.43,
+      "en": "So this is for a much larger shadow.",
+      "zh": "陰影更大。"
+    },
+    {
+      "start": 609.67,
+      "end": 613.52,
+      "en": "Usually I use the value seven for my material cards.",
+      "zh": "我通常用 7。"
+    },
+    {
+      "start": 613.54,
+      "end": 619.18,
+      "en": "I think that it's a great balance and it's a little bit more noticeable than the default setting.",
+      "zh": "我覺得很平衡，比預設稍微明顯。"
+    },
+    {
+      "start": 619.45,
+      "end": 624.94,
+      "en": "Before going any further, let's quickly test here the functionality of our View Course button.",
+      "zh": "繼續之前，快速測試 View course。"
+    },
+    {
+      "start": 625.18,
+      "end": 629.17,
+      "en": "So here we cannot properly see the browser address bar.",
+      "zh": "目前看不清瀏覽器網址列。"
+    },
+    {
+      "start": 629.17,
+      "end": 631.21,
+      "en": "So let's switch here to a larger window.",
+      "zh": "換大一點的視窗。"
+    },
+    {
+      "start": 631.39,
+      "end": 635.2,
+      "en": "Let's click here, for example, on view, course and notice here the URL.",
+      "zh": "點 View course，注意 URL。"
+    },
+    {
+      "start": 635.32,
+      "end": 640.33,
+      "en": "We are indeed going to the last courses slash course, the path.",
+      "zh": "確實前往 /courses/課程ID。"
+    },
+    {
+      "start": 640.33,
+      "end": 646.27,
+      "en": "This is mapped in our routine configuration to this course component that we are seeing here on the screen.",
+      "zh": "路由設定把它對應到畫面上的 Course 元件。"
+    },
+    {
+      "start": 646.48,
+      "end": 652.88,
+      "en": "This is just the initial skeleton of our component, where we are going to be learning about the angular material table.",
+      "zh": "這是初始骨架，之後會在這裡學 Material Table。"
+    },
+    {
+      "start": 652.93,
+      "end": 660.31,
+      "en": "We are going to display here a list of lessons and what going to be using at 10 of the options that we have available for the material table.",
+      "zh": "顯示講座清單，使用許多表格選項。"
+    },
+    {
+      "start": 660.49,
+      "end": 662.29,
+      "en": "But that is for later on in the course.",
+      "zh": "不過那是後面的內容。"
+    },
+    {
+      "start": 662.29,
+      "end": 665.38,
+      "en": "Right now, let's just go back here to our home component.",
+      "zh": "現在回 Home。"
+    },
+    {
+      "start": 665.38,
+      "end": 666.94,
+      "en": "Let's click on another card.",
+      "zh": "點另一張卡片。"
+    },
+    {
+      "start": 667.18,
+      "end": 670.2,
+      "en": "And indeed, we can see that the component is working correctly.",
+      "zh": "確實正常。"
+    },
+    {
+      "start": 670.21,
+      "end": 677.02,
+      "en": "We can see here the data for the care that we have navigated into, so everything seems to be working as expected.",
+      "zh": "可以看到目前課程資料，一切符合預期。"
+    },
+    {
+      "start": 677.2,
+      "end": 681.01,
+      "en": "Let's now continue exploring the angular material library.",
+      "zh": "繼續探索 Angular Material。"
+    },
+    {
+      "start": 681.25,
+      "end": 684.73,
+      "en": "We are now going to talk about commonly used form controls.",
+      "zh": "接著談常用表單控制項。"
+    },
+    {
+      "start": 685.02,
+      "end": 692.14,
+      "en": "I'm talking about inputs, text areas, radio buttons, checkboxes, data, speakers, tooltips, everything",
+      "zh": "包括 input、textarea、radio button、checkbox、日期選擇器、tooltip，"
+    },
+    {
+      "start": 692.14,
+      "end": 698.32,
+      "en": "that we need to create a typical form in an angular application using the material components.",
+      "zh": "也就是使用 Material 建立典型 Angular 表單所需的元素。"
+    }
+  ]
+}

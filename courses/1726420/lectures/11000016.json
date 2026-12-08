@@ -1,0 +1,649 @@
+{
+  "courseId": "1726420",
+  "lectureId": "11000016",
+  "title": "BehaviorSubject Store - Example of a Data Modification Operation",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "268452d602a00f04d3ee86b37f6934032bbdb502ac0d690ea2826362152cdd31",
+  "cues": [
+    {
+      "start": 4.51,
+      "end": 6.88,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.91,
+      "end": 11.05,
+      "en": "In this lesson, we are going to complete the implementation of our store.",
+      "zh": "這堂課要完成 Store 的實作。"
+    },
+    {
+      "start": 11.08,
+      "end": 14.26,
+      "en": "We are going to add it a modification operation.",
+      "zh": "我們會加入修改操作。"
+    },
+    {
+      "start": 14.26,
+      "end": 24.94,
+      "en": "So far we have only added here read only operations that have the home component consuming the data from the store using selector methods.",
+      "zh": "目前只有唯讀操作，讓 Home 元件透過選取方法，使用 Store 的資料。"
+    },
+    {
+      "start": 24.94,
+      "end": 34.18,
+      "en": "We are now going to add to the store a data modification operation that is going to be used here in our course dialogue component.",
+      "zh": "現在要新增資料修改操作，供 Course Dialog 元件使用。"
+    },
+    {
+      "start": 34.21,
+      "end": 46.18,
+      "en": "So in this component we are going to be able to edit the course and we would like when we hit save for a request to be sent to the backend to save the new data of the course.",
+      "zh": "在這個元件裡可以編輯課程，希望按下儲存時，向後端發出請求，儲存課程的新資料。"
+    },
+    {
+      "start": 46.18,
+      "end": 52.78,
+      "en": "But we would also like that a new value of the course is observable to be emitted so that the changes",
+      "zh": "但也希望 courses Observable 發出新值，讓"
+    },
+    {
+      "start": 52.78,
+      "end": 61.55,
+      "en": "that we made to the course in memory are also immediately reflected in an optimistic way in the remainder of the application.",
+      "zh": "記憶體裡對課程的變更，能立即以樂觀更新方式反映到應用程式其他部分，"
+    },
+    {
+      "start": 61.55,
+      "end": 69.02,
+      "en": "While the backend save request is still ongoing, let's then start implementing our save course logic.",
+      "zh": "即使後端儲存請求仍在進行。開始實作 saveCourse 邏輯。"
+    },
+    {
+      "start": 69.02,
+      "end": 76.1,
+      "en": "We are going to switch here to the course dialogue component which corresponds to this dialogue that we can see now on the screen.",
+      "zh": "切到 Course Dialog 元件，也就是畫面上的對話框。"
+    },
+    {
+      "start": 76.1,
+      "end": 80.24,
+      "en": "It's here that we are going to trigger the backend save request.",
+      "zh": "我們會在這裡觸發後端儲存請求。"
+    },
+    {
+      "start": 80.27,
+      "end": 86.75,
+      "en": "We are going to do that in response to the user clicking here on the save button, let's add here a",
+      "zh": "當使用者按下儲存按鈕時執行。因此加入"
+    },
+    {
+      "start": 86.75,
+      "end": 93.53,
+      "en": "click handler that is going to trigger a save method here in our course dialogue component.",
+      "zh": "click 處理函式，觸發 Course Dialog 元件裡的 save 方法。"
+    },
+    {
+      "start": 93.56,
+      "end": 98.81,
+      "en": "This save method, what it's going to do is it's going to call the store.",
+      "zh": "save 方法會呼叫 Store。"
+    },
+    {
+      "start": 98.81,
+      "end": 104.75,
+      "en": "We are going to need the store here, so let's inject it in our component as usual.",
+      "zh": "這裡需要 Store，所以和往常一樣，把它注入元件。"
+    },
+    {
+      "start": 104.75,
+      "end": 110.42,
+      "en": "Now that we have here the store, we are going to trigger here a modification method.",
+      "zh": "取得 Store 後，就觸發修改方法。"
+    },
+    {
+      "start": 110.42,
+      "end": 114.83,
+      "en": "We are going to call this dot store, dot save course.",
+      "zh": "呼叫 this.store.saveCourse。"
+    },
+    {
+      "start": 114.83,
+      "end": 121.4,
+      "en": "This is going to be the new method that we are about to implement and this method is going to do the following.",
+      "zh": "這就是即將實作的新方法，它會做以下事情。"
+    },
+    {
+      "start": 121.4,
+      "end": 131.84,
+      "en": "The first thing that this method is going to do is to save the course in the in-memory store and broadcast the new value of the course to all subscribers.",
+      "zh": "首先，把課程儲存到記憶體裡的 Store，並將課程新值廣播給所有訂閱者。"
+    },
+    {
+      "start": 131.84,
+      "end": 136.1,
+      "en": "So the store is going to be modified optimistically in memory.",
+      "zh": "因此，會先在記憶體中樂觀更新 Store。"
+    },
+    {
+      "start": 136.1,
+      "end": 143.57,
+      "en": "Then a request is going to be made to the backend and the course is also going to be saved in our database.",
+      "zh": "接著向後端發出請求，也將課程儲存到資料庫。"
+    },
+    {
+      "start": 143.6,
+      "end": 147.35,
+      "en": "This save course method is going to have two arguments.",
+      "zh": "saveCourse 方法有兩個引數。"
+    },
+    {
+      "start": 147.35,
+      "end": 154.55,
+      "en": "The first argument is the course ID that uniquely identifies which course we are modifying.",
+      "zh": "第一個是課程 ID，唯一識別要修改的課程。"
+    },
+    {
+      "start": 154.55,
+      "end": 162.17000000000002,
+      "en": "And the second argument are the modified properties of the course that we can obtain from this form",
+      "zh": "第二個是已修改的課程屬性，可以從畫面上的"
+    },
+    {
+      "start": 162.17000000000002,
+      "end": 170.9,
+      "en": "here that we can see on the screen by calling this dot form dot value, by calling this dot form dot",
+      "zh": "表單呼叫 this.form.value 取得。呼叫 this.form."
+    },
+    {
+      "start": 170.9,
+      "end": 179.32999999999998,
+      "en": "value, this is going to return a JavaScript object that contains all the values that have been modified here by the user.",
+      "zh": "value，會傳回 JavaScript 物件，包含使用者修改的所有值。"
+    },
+    {
+      "start": 179.36,
+      "end": 184.22,
+      "en": "These methods save course is then going to return us an observable.",
+      "zh": "saveCourse 方法接著傳回 Observable。"
+    },
+    {
+      "start": 184.22,
+      "end": 191.24,
+      "en": "This observable here returned by the save course call is going to provide us some information about",
+      "zh": "這個 saveCourse 呼叫傳回的 Observable，會提供"
+    },
+    {
+      "start": 191.24,
+      "end": 199.49,
+      "en": "the backend save request so this observable is going to complete successfully if the save request went",
+      "zh": "後端儲存請求的資訊。如果儲存請求"
+    },
+    {
+      "start": 199.49,
+      "end": 205.1,
+      "en": "through without a problem, but it's also going to throw an error in case something goes wrong.",
+      "zh": "順利執行，就會成功完成；出問題時則會拋出錯誤。"
+    },
+    {
+      "start": 205.1,
+      "end": 213.05,
+      "en": "So if the save happens successfully, what we want to do is we want to close this dialog and if an error",
+      "zh": "如果儲存成功，希望關閉對話框。如果發生錯誤，"
+    },
+    {
+      "start": 213.05,
+      "end": 218.87,
+      "en": "occurs, we want to handle that error here locally at the level of the course dialogue component.",
+      "zh": "就在 Course Dialog 元件這一層的本地處理。"
+    },
+    {
+      "start": 218.87,
+      "end": 227.57,
+      "en": "In this case, we are going to add here a logging message and we are going to print to the console that an error occurred saving the course.",
+      "zh": "這裡會加入記錄訊息，在主控台輸出儲存課程時發生錯誤。"
+    },
+    {
+      "start": 227.57,
+      "end": 231.76,
+      "en": "And we are also going to add the error to the console log.",
+      "zh": "也會把錯誤加入主控台記錄。"
+    },
+    {
+      "start": 231.77,
+      "end": 236.53,
+      "en": "Let's now implement the save course method here in our store.",
+      "zh": "現在實作 Store 裡的 saveCourse 方法。"
+    },
+    {
+      "start": 236.54,
+      "end": 240.29,
+      "en": "First, let's define here the method signature.",
+      "zh": "先定義方法簽章。"
+    },
+    {
+      "start": 240.29,
+      "end": 245.9,
+      "en": "We're going to add here a first argument, which is going to be the course ID of type number.",
+      "zh": "第一個引數是課程 ID，型別為 number。"
+    },
+    {
+      "start": 245.9,
+      "end": 254.63,
+      "en": "And the second argument is going to contain our course modifications that we did here in the edit course dialog form.",
+      "zh": "第二個引數包含編輯課程對話框表單中所做的課程變更。"
+    },
+    {
+      "start": 254.63,
+      "end": 261.65,
+      "en": "So now what we're going to do is we are going to first start by modifying the course in memory.",
+      "zh": "首先，我們要修改記憶體中的課程。"
+    },
+    {
+      "start": 261.65,
+      "end": 271.07,
+      "en": "We are going to change the course with these changes and we are going to broadcast the changes to the rest of the application using our subject.",
+      "zh": "將變更套用到課程，再透過 Subject 廣播給應用程式其他部分。"
+    },
+    {
+      "start": 271.07,
+      "end": 276.53,
+      "en": "The first thing that we need is to get a reference here to the course with this particular ID.",
+      "zh": "首先需要取得具有這個特定 ID 的課程參考。"
+    },
+    {
+      "start": 276.56,
+      "end": 281.84000000000003,
+      "en": "So let's first start by getting a reference to the complete array of courses.",
+      "zh": "先取得完整課程陣列的參考。"
+    },
+    {
+      "start": 281.84000000000003,
+      "end": 286.49,
+      "en": "We can get that directly from the subject by calling Getvalue.",
+      "zh": "可以直接對 Subject 呼叫 getValue 取得。"
+    },
+    {
+      "start": 286.49,
+      "end": 289.43,
+      "en": "So now we have here an array of courses.",
+      "zh": "現在已經有課程陣列。"
+    },
+    {
+      "start": 289.46,
+      "end": 300.59,
+      "en": "Now we want to find the course with this particular ID, So let's do that Using the find index method, we are going to loop through all the courses and we are going to.",
+      "zh": "接著要找出具有這個 ID 的課程。使用 findIndex 方法走訪所有課程，"
+    },
+    {
+      "start": 300.7,
+      "end": 306.79,
+      "en": "Search for the course with the ID identical to the course ID argument.",
+      "zh": "搜尋 ID 與 courseId 引數相同的課程。"
+    },
+    {
+      "start": 306.82,
+      "end": 312.64,
+      "en": "We are going to take this index and we are going to store it here in the course index variable.",
+      "zh": "把找到的索引存放在 courseIndex 變數。"
+    },
+    {
+      "start": 312.67,
+      "end": 318.91,
+      "en": "Now we know where the course is in the array and we could directly modify it, but we should avoid to do that.",
+      "zh": "現在知道課程在陣列中的位置，可以直接修改，但應避免這樣做。"
+    },
+    {
+      "start": 318.91,
+      "end": 329.98,
+      "en": "Instead of modifying the in-memory value directly, we should instead create here a new value of the courses array and emit that value using the subject.",
+      "zh": "不要直接修改記憶體裡的值，而應建立新的課程陣列，再用 Subject 發出新值。"
+    },
+    {
+      "start": 330.01,
+      "end": 337.54,
+      "en": "The idea is that the consumers of the courses data will get notified that a new value is available.",
+      "zh": "目的是讓課程資料的使用者收到通知，知道有新值可用。"
+    },
+    {
+      "start": 337.54,
+      "end": 348.85,
+      "en": "If we would mutate the data directly in memory, the components would not know that the data has been modified and they would not be able to react to that modification.",
+      "zh": "如果直接修改記憶體資料，元件就不知道資料已變更，也無法回應這個變更。"
+    },
+    {
+      "start": 348.85,
+      "end": 356.35,
+      "en": "So let's then create here a new courses array that we are going to be broadcasting as the new courses value.",
+      "zh": "因此，建立新的課程陣列，作為新課程值廣播出去。"
+    },
+    {
+      "start": 356.38,
+      "end": 363.26,
+      "en": "We are going to start by taking the existing courses array and we are going to create a copy of the",
+      "zh": "先取得既有課程陣列，再建立它的"
+    },
+    {
+      "start": 363.26,
+      "end": 368.45,
+      "en": "array using the slice operator in this array copy that we have here.",
+      "zh": "副本，使用 slice。對於這個陣列副本，"
+    },
+    {
+      "start": 368.45,
+      "end": 376.61,
+      "en": "We are going to look now for the course with our course index and we are going to assign it a completely new JavaScript object.",
+      "zh": "找到 courseIndex 對應的課程，指定一個全新的 JavaScript 物件。"
+    },
+    {
+      "start": 376.61,
+      "end": 383.09,
+      "en": "So the idea here is to avoid mutating any data that was already passed to the components.",
+      "zh": "目的是避免修改已經傳給元件的資料。"
+    },
+    {
+      "start": 383.09,
+      "end": 387.65,
+      "en": "Instead, we are going to create here a new course object.",
+      "zh": "而是建立全新的課程物件。"
+    },
+    {
+      "start": 387.65,
+      "end": 396.83,
+      "en": "Let's fill in this course object by creating a copy of the course that we are trying to modify so we",
+      "zh": "先複製要修改的課程，填入新物件。我們"
+    },
+    {
+      "start": 396.83,
+      "end": 403.55,
+      "en": "can obtain that object here from the original courses array using the index.",
+      "zh": "可以利用索引，從原始課程陣列取得那個物件。"
+    },
+    {
+      "start": 403.55,
+      "end": 409.25,
+      "en": "So at this point we are simply creating a copy of the course object itself.",
+      "zh": "因此，目前只是建立課程物件本身的副本。"
+    },
+    {
+      "start": 409.25,
+      "end": 415.1,
+      "en": "In order to create a copy of the course object, we are using the JavaScript spread operator.",
+      "zh": "使用 JavaScript 的展開運算子來複製課程物件。"
+    },
+    {
+      "start": 415.1,
+      "end": 423.02,
+      "en": "Now what we want to do is we want to modify this copy here with the changes that we have received here.",
+      "zh": "接著，要以收到的變更，修改這個副本。"
+    },
+    {
+      "start": 423.02,
+      "end": 429.35,
+      "en": "So let's use again here the spread operator to apply the changes on top of the copy.",
+      "zh": "因此再使用展開運算子，將變更套用到副本上。"
+    },
+    {
+      "start": 429.35,
+      "end": 441.17,
+      "en": "At this point we have here a new courses array that is in everything identical to the previous courses array that we had here, with the exception that the course that we are modifying has been replaced",
+      "zh": "現在有新的課程陣列，其他內容與原本完全相同，只有要修改的課程被替換成"
+    },
+    {
+      "start": 441.17,
+      "end": 444.08,
+      "en": "with a new object that reflects the changes.",
+      "zh": "反映變更的新物件。"
+    },
+    {
+      "start": 444.08,
+      "end": 451.04,
+      "en": "So we now can take these new courses value and we can broadcast it to our application using the subject.",
+      "zh": "現在就能取得這個新的課程值，透過 Subject 廣播給應用程式。"
+    },
+    {
+      "start": 451.04,
+      "end": 460.61,
+      "en": "Let's call subject dot next and broadcast the new courses object containing the changes that we made here in the form.",
+      "zh": "呼叫 subject.next，廣播包含表單變更的新課程資料。"
+    },
+    {
+      "start": 460.61,
+      "end": 469.73,
+      "en": "And with this we have optimistically modified in memory the course object with the changes, but we also want to save this to the backend.",
+      "zh": "至此，我們已先在記憶體中樂觀更新課程物件，但也想把它儲存到後端。"
+    },
+    {
+      "start": 469.73,
+      "end": 481.28,
+      "en": "So in order to do a request to the backend, we are going to be using the from Promise method and we are going to be returning this observable here as the result of calling save course.",
+      "zh": "要向後端發出請求，就使用 fromPromise 方法，並將這個 Observable 作為 saveCourse 的結果傳回。"
+    },
+    {
+      "start": 481.31,
+      "end": 483.86,
+      "en": "Let's add here a type annotation.",
+      "zh": "加入型別註記。"
+    },
+    {
+      "start": 483.86,
+      "end": 488.45,
+      "en": "We are going to say that we are going to return here an observable of type any.",
+      "zh": "指定傳回 Observable<any>。"
+    },
+    {
+      "start": 488.48,
+      "end": 491.48,
+      "en": "Let's then fill in here our Http promise.",
+      "zh": "接著填入 HTTP Promise。"
+    },
+    {
+      "start": 491.51,
+      "end": 497.24,
+      "en": "We are going to be using as usual, the fetch API and we are going to be hitting the following URL.",
+      "zh": "一如往常使用 fetch API，存取以下網址。"
+    },
+    {
+      "start": 497.27,
+      "end": 506.6,
+      "en": "We are going to be looking for the course with the URL slash API slash courses and then we are looking for this particular course.",
+      "zh": "我們透過 /api/courses 網址，尋找這個特定的課程"
+    },
+    {
+      "start": 506.6,
+      "end": 511.49,
+      "en": "ID as we know, fetch by default is going to create an Http get method.",
+      "zh": "ID。你知道，fetch 預設會發出 HTTP GET 請求。"
+    },
+    {
+      "start": 511.49,
+      "end": 514.55,
+      "en": "So let's pass in here a couple more arguments.",
+      "zh": "因此，傳入另外幾個引數。"
+    },
+    {
+      "start": 514.55,
+      "end": 520.37,
+      "en": "We are going to specify that the Http method that we are looking for is an Http put.",
+      "zh": "指定需要的 HTTP 方法為 PUT。"
+    },
+    {
+      "start": 520.4,
+      "end": 524.33,
+      "en": "We're going to fill in the body of the Http request.",
+      "zh": "填入 HTTP 請求的主體。"
+    },
+    {
+      "start": 524.36,
+      "end": 531.8,
+      "en": "We are going to pass in the changes object that we received here that contains the new value for the course.",
+      "zh": "傳入收到的 changes 物件，包含課程的新值。"
+    },
+    {
+      "start": 531.83,
+      "end": 541.1,
+      "en": "We are going to transform this into a string by using Json dot stringify and we are going to fill in here our headers.",
+      "zh": "使用 JSON.stringify 將它轉成字串，再填入標頭。"
+    },
+    {
+      "start": 541.1,
+      "end": 547.67,
+      "en": "We need just only one header for our server to recognize that this is a Json payload.",
+      "zh": "只需要一個標頭，讓伺服器識別這是 JSON 資料。"
+    },
+    {
+      "start": 547.67,
+      "end": 557.54,
+      "en": "We are going to fill in content type with application slash Jason And with this we have completed the implementation of our save course method.",
+      "zh": "將 Content-Type 設為 application/json，這樣就完成 saveCourse 方法的實作。"
+    },
+    {
+      "start": 557.54,
+      "end": 560.48,
+      "en": "So let's remember that there are two parts of it.",
+      "zh": "記得，它包含兩個部分。"
+    },
+    {
+      "start": 560.48,
+      "end": 567.74,
+      "en": "First, we are optimistically modifying the in-memory data in the store and next we are doing a request",
+      "zh": "首先，樂觀更新 Store 中的記憶體資料，接著向"
+    },
+    {
+      "start": 567.74,
+      "end": 573.65,
+      "en": "to the backend and we are returning this promise here to the course dialogue.",
+      "zh": "後端發出請求，並將這個 Promise 包裝後的結果傳回 Course Dialog。"
+    },
+    {
+      "start": 573.65,
+      "end": 575.81,
+      "en": "Here we are going to close the dialog.",
+      "zh": "這裡會關閉對話框，"
+    },
+    {
+      "start": 575.81,
+      "end": 582.35,
+      "en": "If the save happens successfully or we are going to log out the error in case something goes wrong,",
+      "zh": "前提是儲存成功；如果出問題，就記錄錯誤。"
+    },
+    {
+      "start": 582.35,
+      "end": 593.09,
+      "en": "let's then try this new version of our store we have here, the new version already running and we are going to go ahead and open the edit course screen.",
+      "zh": "現在測試新版 Store。這裡已經執行新版，接著開啟編輯課程畫面。"
+    },
+    {
+      "start": 593.09,
+      "end": 594.56,
+      "en": "Let's change here a bit.",
+      "zh": "稍微修改"
+    },
+    {
+      "start": 594.56,
+      "end": 596.33,
+      "en": "The title of the course.",
+      "zh": "課程標題。"
+    },
+    {
+      "start": 596.33,
+      "end": 600.32,
+      "en": "Let's also switch here the category from beginner to advanced.",
+      "zh": "也把分類從初階改成進階。"
+    },
+    {
+      "start": 600.5,
+      "end": 608.99,
+      "en": "And notice that when we click Save the New value with the new category is going to be immediately broadcasted to the rest of the application.",
+      "zh": "注意，按下儲存後，包含新分類的新值會立即廣播給應用程式其他部分。"
+    },
+    {
+      "start": 608.99,
+      "end": 613.13,
+      "en": "And this course here is going to be moved to the advanced tab.",
+      "zh": "這門課程會移到進階分頁。"
+    },
+    {
+      "start": 613.13,
+      "end": 614.42,
+      "en": "So we hit save.",
+      "zh": "我們按下儲存。"
+    },
+    {
+      "start": 614.45,
+      "end": 616.28,
+      "en": "The request is ongoing in the back end.",
+      "zh": "後端的請求仍在進行。"
+    },
+    {
+      "start": 616.28,
+      "end": 623.57,
+      "en": "Meanwhile, the UI has already been optimistically updated with the new in-memory changes.",
+      "zh": "同時，UI 已透過記憶體中的變更完成樂觀更新。"
+    },
+    {
+      "start": 623.6,
+      "end": 629.36,
+      "en": "If we switch here to the advanced tab, we can see that we have here the new title of the course.",
+      "zh": "切到進階分頁，可以看到新的課程標題。"
+    },
+    {
+      "start": 629.57,
+      "end": 635.21,
+      "en": "If we edit the course again and we select the category to beginner, we are going to see that again.",
+      "zh": "如果再次編輯課程，把分類改回初階，就會看到，"
+    },
+    {
+      "start": 635.21,
+      "end": 639.44,
+      "en": "This value has been moved here to the beginners tab.",
+      "zh": "這個值又移到初階分頁。"
+    },
+    {
+      "start": 639.44,
+      "end": 644.06,
+      "en": "As expected, these changes are also getting reflected in the backend.",
+      "zh": "如同預期，這些變更也會反映到後端。"
+    },
+    {
+      "start": 644.06,
+      "end": 650.78,
+      "en": "So the name of the course is now rxjs course as opposed to rxjs in practice course.",
+      "zh": "所以，課程名稱現在是 rxjs course，而不是 rxjs in practice course。"
+    },
+    {
+      "start": 650.78,
+      "end": 656.23,
+      "en": "And if we reload our application we are going to see that we are getting the new title from the back end.",
+      "zh": "重新載入應用程式，就會看到後端傳回新標題。"
+    },
+    {
+      "start": 656.24,
+      "end": 664.29,
+      "en": "So this shows that our save course request was executed successfully as expected, and with this we",
+      "zh": "這表示 saveCourse 請求確實如預期成功執行。至此，"
+    },
+    {
+      "start": 664.29,
+      "end": 670.23,
+      "en": "have completed the implementation of the home component using the new centralized store design.",
+      "zh": "我們完成了採用新集中式 Store 設計的 Home 元件。"
+    },
+    {
+      "start": 670.23,
+      "end": 676.38,
+      "en": "Let's now do a similar refactoring to the course component that displays a single course.",
+      "zh": "接著對顯示單一課程的 Course 元件，做類似重構。"
+    },
+    {
+      "start": 676.38,
+      "end": 680.61,
+      "en": "We are going to see how can we change it in order to use the store as well.",
+      "zh": "看看如何修改它，讓它也使用 Store。"
+    }
+  ]
+}

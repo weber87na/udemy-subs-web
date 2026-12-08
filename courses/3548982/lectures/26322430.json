@@ -1,0 +1,313 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322430",
+  "title": "Cancellation - Unsubscribe",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ec4aac53097c351add51c1cd023510b1dda3e3eed4266ddd4bf0a598476d9999",
+  "cues": [
+    {
+      "start": 1.59,
+      "end": 8.13,
+      "en": "And lastly, let's try unsubscribing. We've already done this, however in this case, we'll be able",
+      "zh": "最後，試著取消訂閱。我們已做過，不過這次能"
+    },
+    {
+      "start": 8.13,
+      "end": 15.15,
+      "en": "to do it with a better understanding of what's actually happening and we'll also see the Teardown logic in real action.",
+      "zh": "更理解實際發生的事，也能看見 Teardown 的真正作用。"
+    },
+    {
+      "start": 16.01,
+      "end": 24.07,
+      "en": "We'll create an Observable which will emit values in intervals, and would keep on counting endlessly,",
+      "zh": "我們建立一個以固定間隔發出值、持續無限計數的 Observable，"
+    },
+    {
+      "start": 24.08,
+      "end": 29.09,
+      "en": "so we'll need to unsubscribe to stop the emissions from reaching our Observer.",
+      "zh": "所以必須取消訂閱，才能阻止值抵達 Observer。"
+    },
+    {
+      "start": 29.99,
+      "end": 37.97,
+      "en": "This will be a harder one, but would be a great exercise to try to code and see a bit more complicated Observable than we had so far.",
+      "zh": "這會比較難，但很適合練習，看看比先前稍複雜的 Observable。"
+    },
+    {
+      "start": 41.47,
+      "end": 44.08,
+      "en": "In this exercise, we'll start from scratch.",
+      "zh": "這個練習從零開始。"
+    },
+    {
+      "start": 44.77,
+      "end": 52.09,
+      "en": "The task is to create an Observable which will emit increasing values in two-second intervals after subscribing.",
+      "zh": "任務是建立 Observable，訂閱後每兩秒發出遞增的值。"
+    },
+    {
+      "start": 52.6,
+      "end": 61.03,
+      "en": "Then a Subscription should be made to this Observable immediately when the app starts and all emitted values should be console logged.",
+      "zh": "應用程式啟動時立即訂閱它，並將所有發出的值記錄到主控台。"
+    },
+    {
+      "start": 61.39,
+      "end": 68.08,
+      "en": "Finally, the Subscription should be ended by unsubscribing after seven seconds after the app starts.",
+      "zh": "最後，在應用程式啟動七秒後，透過取消訂閱結束 Subscription。"
+    },
+    {
+      "start": 69.4,
+      "end": 76.9,
+      "en": "This one is more difficult than the ones that we had so far, so I encourage you to at least try to do this on your own.",
+      "zh": "這比先前的練習更難，鼓勵你至少先自己試試。"
+    },
+    {
+      "start": 77.56,
+      "end": 87.57,
+      "en": "And as a hint, you can use the 'new Observable' constructor, as we did so far, and try using the 'setInterval' function to emit values in intervals.",
+      "zh": "提示是，可以像先前用 new Observable 建構函式，再嘗試用 setInterval 定期發出值。"
+    },
+    {
+      "start": 88.42,
+      "end": 90.82,
+      "en": "You can pause here before we do this together.",
+      "zh": "一起做之前，可以先暫停。"
+    },
+    {
+      "start": 93.75999999999999,
+      "end": 95.3,
+      "en": "Did you manage to get it working?",
+      "zh": "成功讓它運作了嗎？"
+    },
+    {
+      "start": 96.31,
+      "end": 106.24000000000001,
+      "en": "Let's start with creating a new const 'interval$' and use the 'new Observable' constructor, which we need",
+      "zh": "先建立 const interval$，使用 new Observable 建構函式，需要"
+    },
+    {
+      "start": 106.24000000000001,
+      "end": 112.21000000000001,
+      "en": "to import from RxJS. We'll emit numeric values, so I'll add the type over here.",
+      "zh": "從 RxJS 匯入。我們發出數字，所以在這裡加上型別。"
+    },
+    {
+      "start": 112.81,
+      "end": 116.41,
+      "en": "Now let's provide the logic for our Observable.",
+      "zh": "接著提供 Observable 邏輯。"
+    },
+    {
+      "start": 116.92,
+      "end": 128.11,
+      "en": "And as soon as the Subscription starts, we'll set a new interval using the well known 'setInterval' function, inside of which we'll emit the",
+      "zh": "訂閱開始後，立即使用熟悉的 setInterval 建立新的計時器，在裡面每"
+    },
+    {
+      "start": 129.99,
+      "end": 141.24,
+      "en": "next notifications every 2000 milliseconds. We'd like the emitted values to keep incrementing with each emission.",
+      "zh": "2000 毫秒發出 next 通知。希望每次發出的值都遞增。"
+    },
+    {
+      "start": 141.81,
+      "end": 146.19,
+      "en": "So let's implement a counter over here.",
+      "zh": "因此，在這裡實作計數器，"
+    },
+    {
+      "start": 148.89,
+      "end": 151.29,
+      "en": "And pass it as the value,",
+      "zh": "並把它作為值傳入，"
+    },
+    {
+      "start": 153.29,
+      "end": 158.54,
+      "en": "here. And also keep it incrementing over here as well.",
+      "zh": "放在這裡，同時也在這裡讓它遞增。"
+    },
+    {
+      "start": 160.92000000000002,
+      "end": 166.29,
+      "en": "Looks like ready, so let's subscribe to our Observable.",
+      "zh": "看起來準備好了，接著訂閱 Observable。"
+    },
+    {
+      "start": 170.52,
+      "end": 174.04,
+      "en": "And pass the handler for the next notifications.",
+      "zh": "傳入 next 通知的處理函式。"
+    },
+    {
+      "start": 174.05,
+      "end": 180.69,
+      "en": "So once again, we are interested in the next notifications only, so we can use the shorthand version of the Observer.",
+      "zh": "同樣因為只處理 next，所以可以使用 Observer 簡寫。"
+    },
+    {
+      "start": 180.69,
+      "end": 185.43,
+      "en": "So we'll simply console log each emitted value.",
+      "zh": "只把每個值記錄到主控台。"
+    },
+    {
+      "start": 186.87,
+      "end": 194.16,
+      "en": "Before we implement the unsubscribing, let's find out what we've managed to accomplish so far, so I'll run the code now.",
+      "zh": "實作取消訂閱前，先看看目前做到什麼，現在執行。"
+    },
+    {
+      "start": 203.4,
+      "end": 214.86,
+      "en": "And we can see the never ending emissions. The counter also works correctly. So, let's stop this endless console log flood and implement unsubscribing after seven seconds.",
+      "zh": "會看到無止盡發出值，計數器也正常運作。先停止這些持續的記錄，實作七秒後取消訂閱。"
+    },
+    {
+      "start": 215.27,
+      "end": 221.4,
+      "en": "So first, we need the reference to our Subscription.",
+      "zh": "首先，需要 Subscription 的參考。"
+    },
+    {
+      "start": 222.15,
+      "end": 224.73,
+      "en": "And now let's use 'setTimeout'",
+      "zh": "接著用 setTimeout，"
+    },
+    {
+      "start": 226.54,
+      "end": 236.44,
+      "en": "to call the subscription unsubscribe after 7000 milliseconds. Let's also add a console log",
+      "zh": "在 7000 毫秒後呼叫 subscription.unsubscribe。也加上 console.log，"
+    },
+    {
+      "start": 236.44,
+      "end": 239.11,
+      "en": "over here to see",
+      "zh": "放在這裡，觀察"
+    },
+    {
+      "start": 241.74,
+      "end": 249.45,
+      "en": "when it's executed. OK, let's see how it works right now. I'll save and clear the console.",
+      "zh": "何時執行。看看目前效果，儲存並清除主控台。"
+    },
+    {
+      "start": 257.91,
+      "end": 267.26,
+      "en": "OK, we've received three emissions and then unsubscribed, so it looks that everything works fine, but is it really?",
+      "zh": "收到三個值後取消訂閱，看起來一切正常，但真的嗎？"
+    },
+    {
+      "start": 267.75,
+      "end": 273,
+      "en": "So, let's add one more console log over here,",
+      "zh": "在這裡再加入一個 console.log，"
+    },
+    {
+      "start": 279.95,
+      "end": 284.75,
+      "en": "so we can see the value just before it gets emitted.",
+      "zh": "觀察值即將發出前的情況。"
+    },
+    {
+      "start": 286.38,
+      "end": 289.2,
+      "en": "Let's save the code and run this.",
+      "zh": "儲存並執行。"
+    },
+    {
+      "start": 301.53,
+      "end": 307.56,
+      "en": "Now we can see something strange. We've unsubscribed, but the code inside of the Observable is still running.",
+      "zh": "現在看到奇怪的事：已取消訂閱，但 Observable 裡的程式碼仍在執行。"
+    },
+    {
+      "start": 308.3,
+      "end": 311.71,
+      "en": "That's because we didn't clean up after ourselves properly.",
+      "zh": "因為沒有妥善清理。"
+    },
+    {
+      "start": 312.27,
+      "end": 315.04,
+      "en": "This is what the Teardown logic is for.",
+      "zh": "這就是 Teardown 的用途。"
+    },
+    {
+      "start": 315.05,
+      "end": 322.85,
+      "en": "So let's implement the Teardown logic, in which we'll clear the interval, so we don't have any side effects or we don't have",
+      "zh": "來實作 Teardown，清除 interval，避免副作用，也不會"
+    },
+    {
+      "start": 322.85,
+      "end": 331.25,
+      "en": "any code running like this after the Subscription ends. To do so, we can return a function over here,",
+      "zh": "在訂閱結束後留下程式碼繼續運作。做法是在這裡傳回函式，"
+    },
+    {
+      "start": 331.25,
+      "end": 340.76,
+      "en": "at the end of our Observable logic. And we can call 'clearInterval' function, and we need to have the ID",
+      "zh": "放在 Observable 邏輯尾端。呼叫 clearInterval，但需要計時器的"
+    },
+    {
+      "start": 340.76,
+      "end": 341.75,
+      "en": "of the interval.",
+      "zh": "ID。"
+    },
+    {
+      "start": 341.76,
+      "end": 347.06,
+      "en": "So let's store it in this 'intervalId' const.",
+      "zh": "所以，把 ID 存在 intervalId 常數。"
+    },
+    {
+      "start": 348.33,
+      "end": 358.1,
+      "en": "And let's use it as the 'clearInterval' argument. OK, let's now run the code once more.",
+      "zh": "再將它傳給 clearInterval。重新執行一次。"
+    },
+    {
+      "start": 368.78,
+      "end": 369.53,
+      "en": "Success!",
+      "zh": "成功！"
+    },
+    {
+      "start": 369.97,
+      "end": 380.04,
+      "en": "This time we could see that our Observable properly cleaned up after the Subscription ended. We don't have any memory leaks or any left over code running.",
+      "zh": "這次能看到訂閱結束後，Observable 妥善清理，沒有記憶體洩漏，也沒有殘留程式碼繼續執行。"
+    },
+    {
+      "start": 380.84,
+      "end": 385.55,
+      "en": "So, as you can see, the source of our emissions got way more interesting right now.",
+      "zh": "可見，現在發出值的來源更有意思了。"
+    },
+    {
+      "start": 385.55,
+      "end": 391.49,
+      "en": "And in the further sections of this course, we'll learn much more about the possible sources of emissions,",
+      "zh": "課程後續會學到更多可能的來源，"
+    },
+    {
+      "start": 391.64,
+      "end": 397.76,
+      "en": "and we'll also learn about many RxJS tools, which will make a lot of the work like this for us.",
+      "zh": "也會介紹許多 RxJS 工具，代替我們完成大量這類工作。"
+    }
+  ]
+}

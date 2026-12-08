@@ -1,0 +1,187 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322512",
+  "title": "interval",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8f28cdddc5fd62ab89582aa08a3caca5274ee3238416ca7d561748406614d318",
+  "cues": [
+    {
+      "start": 2.42,
+      "end": 8.96,
+      "en": "The 'interval' creation function is similar to 'timer'. This time it's about intervals, not a single timeout.",
+      "zh": "interval 建立函式與 timer 相似，但這次是固定間隔，不是單次逾時。"
+    },
+    {
+      "start": 9.47,
+      "end": 12.68,
+      "en": "You can compare its behavior to the 'setInterval' function.",
+      "zh": "可以把它的行為和 setInterval 比較。"
+    },
+    {
+      "start": 13.62,
+      "end": 20.01,
+      "en": "Let's see the marble diagram if we'd create our Observable using the 'interval(1000)' command. Once",
+      "zh": "看看使用 interval(1000) 建立 Observable 的彈珠圖。它同樣是"
+    },
+    {
+      "start": 20.01,
+      "end": 25.92,
+      "en": "again, it's a Cold Observable, so each new Subscription will produce its own new interval instance.",
+      "zh": "冷 Observable，所以每個新訂閱都產生自己的 interval 實例。"
+    },
+    {
+      "start": 26.77,
+      "end": 28.14,
+      "en": "Let's subscribe to it then.",
+      "zh": "現在訂閱。"
+    },
+    {
+      "start": 29.43,
+      "end": 37.24,
+      "en": "Our interval starts working, and as we've provided one thousand milliseconds, we will receive the first value after one second.",
+      "zh": "interval 開始執行，因為指定 1000 毫秒，所以一秒後收到第一個值。"
+    },
+    {
+      "start": 37.83,
+      "end": 41.45,
+      "en": "Then, the next after one more second... and so on.",
+      "zh": "再過一秒收到下一個，依此類推。"
+    },
+    {
+      "start": 42.81,
+      "end": 48.49,
+      "en": "As you can see, the emitted values come from some internal counter which gets incremented with each emission.",
+      "zh": "可以看到，值來自內部計數器，每發出一次就遞增。"
+    },
+    {
+      "start": 49.08,
+      "end": 54.13,
+      "en": "That's why we had that '0' value in the previous 'timer' example, as it had only one emission.",
+      "zh": "這也是上一個 timer 例子發出 0 的原因，因為只發出一次。"
+    },
+    {
+      "start": 54.72,
+      "end": 60.11,
+      "en": "Let's go back to the coding mode and see how the 'interval' creation function works in action.",
+      "zh": "回到實作，看看 interval 的實際運作。"
+    },
+    {
+      "start": 63.66,
+      "end": 71.06,
+      "en": "Let's go on with our 'timer' example, and try to adapt it to work in intervals. Let's for now comment",
+      "zh": "接續 timer 例子，試著改成固定間隔。先註解"
+    },
+    {
+      "start": 71.15,
+      "end": 77.75,
+      "en": "out this unsubscribing section and use the 'interval' creation function over here.",
+      "zh": "取消訂閱那段，改用 interval。"
+    },
+    {
+      "start": 78.8,
+      "end": 85.59,
+      "en": "We need to import it from 'rxjs' and I will use one thousand milliseconds as the interval time.",
+      "zh": "從 rxjs 匯入，間隔使用 1000 毫秒。"
+    },
+    {
+      "start": 86.42,
+      "end": 88.13,
+      "en": "OK, let's run this.",
+      "zh": "執行看看。"
+    },
+    {
+      "start": 91.26,
+      "end": 102.45,
+      "en": "Zero, one, two, three, four, five. OK, it works! We can see the neverending emissions and they would keep on going until we unsubscribe.",
+      "zh": "0、1、2、3、4、5，正常！可以看到無止盡發出值，會持續直到取消訂閱。"
+    },
+    {
+      "start": 102.63,
+      "end": 109.82,
+      "en": "So let's uncomment the unsubscription and make it happen after five seconds.",
+      "zh": "因此，取消註解取消訂閱那段，改成五秒後發生。"
+    },
+    {
+      "start": 110.19,
+      "end": 111.3,
+      "en": "I'll save now.",
+      "zh": "現在儲存。"
+    },
+    {
+      "start": 112.14,
+      "end": 113.91,
+      "en": "And we see the app started.",
+      "zh": "應用程式啟動，"
+    },
+    {
+      "start": 116.38,
+      "end": 123.16,
+      "en": "And that after five seconds, we've stopped receiving the values from our Observable. Let's now try to",
+      "zh": "五秒後，就不再收到 Observable 的值。接著試著"
+    },
+    {
+      "start": 123.16,
+      "end": 131.62,
+      "en": "recreate this behavior with our own implementation of the Observable using intervals. First I'll rename it.",
+      "zh": "自行用 interval 重建這個行為。首先重新命名，"
+    },
+    {
+      "start": 138.16,
+      "end": 147.82999999999998,
+      "en": "And then I will use the 'setInterval' and 'clearInterval' functions.",
+      "zh": "再使用 setInterval 與 clearInterval。"
+    },
+    {
+      "start": 147.85,
+      "end": 151.3,
+      "en": "Of course, we need to remove this complete as it never completes.",
+      "zh": "當然要移除 complete，因為它永遠不會完成。"
+    },
+    {
+      "start": 153.05,
+      "end": 160.46,
+      "en": "And one more thing, we need to implement the counter, over here. So each new emission will have another",
+      "zh": "另外，還要在這裡實作計數器，讓每次發出都有下一個"
+    },
+    {
+      "start": 160.46,
+      "end": 166.96,
+      "en": "value and it will get incremented over here. OK. And let's adjust the",
+      "zh": "值，並在這裡遞增。接著調整"
+    },
+    {
+      "start": 168.4,
+      "end": 174.28,
+      "en": "interval to one second. OK. And let's plug our Observable in and test it.",
+      "zh": "間隔為一秒，再接上自訂 Observable 測試。"
+    },
+    {
+      "start": 183.2,
+      "end": 186.92,
+      "en": "OK, so it worked exactly as expected. Except for this 'Timeout!'",
+      "zh": "結果完全符合預期。除了這個「Timeout!」"
+    },
+    {
+      "start": 187.4,
+      "end": 189.89,
+      "en": "console log, it works exactly the same.",
+      "zh": "記錄之外，運作方式完全相同。"
+    },
+    {
+      "start": 190.19,
+      "end": 198.69,
+      "en": "So as you could see, the 'timer' and 'interval' creation functions are very easy to use and they provide a convenient way to cancel them.",
+      "zh": "可見，timer 與 interval 建立函式非常容易使用，也提供方便的取消方式。"
+    },
+    {
+      "start": 199.61,
+      "end": 204.11,
+      "en": "Let's see what other Creation Functions do we have available in RxJS!",
+      "zh": "看看 RxJS 還有哪些建立函式！"
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19591706",
+  "title": "homer drawing part 4",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c12021411ec44b7d1ec0eb2db899095c758c1170ab7817fc64298756892b3aa0",
+  "cues": [
+    {
+      "start": 0.45,
+      "end": 1.32,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.32,
+      "end": 2.86,
+      "en": "Welcome to this new lesson.",
+      "zh": "歡迎來到新的一堂。"
+    },
+    {
+      "start": 2.88,
+      "end": 7.28,
+      "en": "In the course in this lesson we will continue working on our Homer drawing.",
+      "zh": "這一堂繼續製作荷馬。"
+    },
+    {
+      "start": 7.29,
+      "end": 12.15,
+      "en": "So in the last lesson we created the mouth which was a challenging lesson.",
+      "zh": "上一堂做了嘴巴，是比較有挑戰的一堂。"
+    },
+    {
+      "start": 12.15,
+      "end": 16.02,
+      "en": "And in this one we will create the neck and the color of our drawing.",
+      "zh": "這一堂要做脖子和衣領。"
+    },
+    {
+      "start": 16.32,
+      "end": 18.88,
+      "en": "So let's see how we can do that.",
+      "zh": "看看如何製作。"
+    },
+    {
+      "start": 18.9,
+      "end": 26.29,
+      "en": "I will start here in my HMO by adding a div and give it a class of neck.",
+      "zh": "先在 HTML 加入 div，類別設為 neck。"
+    },
+    {
+      "start": 26.53,
+      "end": 36.01,
+      "en": "So this will be the neck of our drawing then below that I will add another one.",
+      "zh": "它會是脖子，下面再加入另一個，"
+    },
+    {
+      "start": 36.13,
+      "end": 37.67,
+      "en": "Give it a class of color.",
+      "zh": "類別設為 collar-"
+    },
+    {
+      "start": 37.69,
+      "end": 38.26,
+      "en": "Left",
+      "zh": "left。"
+    },
+    {
+      "start": 43.15,
+      "end": 44.23,
+      "en": "then another one",
+      "zh": "再加入另一個，"
+    },
+    {
+      "start": 47.31,
+      "end": 49.13,
+      "en": "and give it a class of color.",
+      "zh": "類別設為 collar-"
+    },
+    {
+      "start": 49.14,
+      "end": 49.59,
+      "en": "Right",
+      "zh": "right。"
+    },
+    {
+      "start": 52.85,
+      "end": 53.64,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 53.66,
+      "end": 58.99,
+      "en": "Now let's move to our C Ss and start making these divs look the way we want.",
+      "zh": "到 CSS，讓這些 div 呈現需要的樣子。"
+    },
+    {
+      "start": 59,
+      "end": 72.59,
+      "en": "I will start by targeting the div with the class of Nick and I will add position absolute width 125",
+      "zh": "先選取 neck，加入 position: absolute、width: 125"
+    },
+    {
+      "start": 72.7,
+      "end": 73.24,
+      "en": "pixels",
+      "zh": "px，"
+    },
+    {
+      "start": 77.14,
+      "end": 78.7,
+      "en": "150 pixels",
+      "zh": "height 為 150px。"
+    },
+    {
+      "start": 81.88,
+      "end": 86.51,
+      "en": "background color our yellow color.",
+      "zh": "背景使用黃色。"
+    },
+    {
+      "start": 86.53,
+      "end": 92.09,
+      "en": "And in order to position it I will add top 200 pixels",
+      "zh": "為了定位，加入 top: 200px，"
+    },
+    {
+      "start": 96.36,
+      "end": 97.56,
+      "en": "28 pixels",
+      "zh": "另一個定位值為 28px。"
+    },
+    {
+      "start": 101.72,
+      "end": 110.3,
+      "en": "and just like that you can see we have a big yellow background that sits in this position and is covering the mouth and parts of the nose.",
+      "zh": "現在這塊大型黃色背景蓋住嘴巴與部分鼻子。"
+    },
+    {
+      "start": 111.11,
+      "end": 121.87,
+      "en": "So in order to make sure it doesn't cover them we can go back to our HCM now and move the div with the class of neck above the div with the class of mouth",
+      "zh": "要避免遮住它們，回到 HTML，將 neck 移到 mouth 前面。"
+    },
+    {
+      "start": 126.9,
+      "end": 132.92,
+      "en": "and just like that you can see the neck is now sitting underneath the mouth and nose cool.",
+      "zh": "脖子就會位於嘴巴與鼻子下層，很好。"
+    },
+    {
+      "start": 133.32,
+      "end": 134.97,
+      "en": "Let's keep on going.",
+      "zh": "繼續。"
+    },
+    {
+      "start": 134.97,
+      "end": 140.29,
+      "en": "Let's add some borders around the neck to make it fit nicely with the rest of the face.",
+      "zh": "替脖子周圍加上邊框，和臉部搭配。"
+    },
+    {
+      "start": 140.37,
+      "end": 147.04,
+      "en": "I will add border left one pixel solid",
+      "zh": "加入 border-left: 1px solid，"
+    },
+    {
+      "start": 151.57999999999998,
+      "end": 159.93,
+      "en": "and border right one pixel solid black as well.",
+      "zh": "以及 border-right: 1px solid black。"
+    },
+    {
+      "start": 161.61,
+      "end": 165.57,
+      "en": "Then I want to rotate it just a little bit to the right.",
+      "zh": "再稍微向右旋轉。"
+    },
+    {
+      "start": 165.57,
+      "end": 171.18,
+      "en": "So I will add transform rotate 2 degrees",
+      "zh": "加入 transform: rotate(2deg)。"
+    },
+    {
+      "start": 174.8,
+      "end": 175.34,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 175.43,
+      "end": 183.98,
+      "en": "Now the neck is finished and looking good let's move to creating the color I will target the div with the class of color left",
+      "zh": "脖子完成了，接著做衣領，選取 collar-left，"
+    },
+    {
+      "start": 188.63,
+      "end": 197.43,
+      "en": "and I will add position absolute width one hundred and ten pixels",
+      "zh": "加入 position: absolute、width: 110px，"
+    },
+    {
+      "start": 201.06,
+      "end": 205.16,
+      "en": "sixty pixels background color.",
+      "zh": "height: 60px，再設定背景色。"
+    },
+    {
+      "start": 209.36,
+      "end": 215.42000000000002,
+      "en": "And in order to position it I will add top three hundred and thirty pixels",
+      "zh": "為了定位，加入 top: 330px，"
+    },
+    {
+      "start": 219.28,
+      "end": 220.15,
+      "en": "ten pixels",
+      "zh": "另一個定位值是 10px。"
+    },
+    {
+      "start": 223.78,
+      "end": 226.54,
+      "en": "and here you can see this is just a white background.",
+      "zh": "現在這裡只有白色背景。"
+    },
+    {
+      "start": 226.6,
+      "end": 235.71,
+      "en": "Sitting in this position all right let's keep it going I will go right here and add transform rotate",
+      "zh": "繼續，加入 transform: rotate，"
+    },
+    {
+      "start": 236.8,
+      "end": 237.85,
+      "en": "15 degrees",
+      "zh": "旋轉 15 度。"
+    },
+    {
+      "start": 242.52,
+      "end": 243.75,
+      "en": "border radius",
+      "zh": "再加入 border-radius，"
+    },
+    {
+      "start": 247.13,
+      "end": 247.91,
+      "en": "10 percent",
+      "zh": "設為 10%。"
+    },
+    {
+      "start": 252.55,
+      "end": 253.57,
+      "en": "and border",
+      "zh": "以及 border，"
+    },
+    {
+      "start": 256.55,
+      "end": 258.88,
+      "en": "one pixel solid",
+      "zh": "設為 1px solid。"
+    },
+    {
+      "start": 264.72,
+      "end": 265.28,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 265.29,
+      "end": 273.22,
+      "en": "So now you can see the color is rotated and curved with some thin border around it and it looks exactly the way we want.",
+      "zh": "衣領現在已旋轉、有圓角，周圍帶細邊框，符合預期。"
+    },
+    {
+      "start": 273.48,
+      "end": 274.02,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 274.02,
+      "end": 276.33,
+      "en": "Now let's move to the right color.",
+      "zh": "接著做右衣領。"
+    },
+    {
+      "start": 276.36,
+      "end": 279.24,
+      "en": "I will target the div with the class of color.",
+      "zh": "選取 collar-"
+    },
+    {
+      "start": 279.24,
+      "end": 279.72,
+      "en": "Right",
+      "zh": "right，"
+    },
+    {
+      "start": 284.19,
+      "end": 287.37,
+      "en": "and I will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 290.97,
+      "end": 291.87,
+      "en": "twenty pixels",
+      "zh": "一個尺寸為 20px，"
+    },
+    {
+      "start": 295.28,
+      "end": 299.13,
+      "en": "50 pixels background color",
+      "zh": "另一個為 50px，再設定背景色。"
+    },
+    {
+      "start": 305.36,
+      "end": 307.33,
+      "en": "three hundred and forty pixels",
+      "zh": "一個定位值為 340px，"
+    },
+    {
+      "start": 311.26,
+      "end": 312.91,
+      "en": "one hundred and fifty pixels",
+      "zh": "另一個為 150px。"
+    },
+    {
+      "start": 316.9,
+      "end": 317.67,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 317.71,
+      "end": 321.85,
+      "en": "As expected there's just a white background sitting in this place.",
+      "zh": "如預期，這個位置出現白色背景。"
+    },
+    {
+      "start": 322.03,
+      "end": 330.2,
+      "en": "I will go back here and add transform rotate minus 20 degrees",
+      "zh": "回去加入 transform: rotate(-20deg)，"
+    },
+    {
+      "start": 333.27,
+      "end": 339.3,
+      "en": "then border one pixel solid",
+      "zh": "再加入 border: 1px solid。"
+    },
+    {
+      "start": 345.11,
+      "end": 351.35,
+      "en": "and just like that everyone the right color is now finished and we have almost finished the whole drawing.",
+      "zh": "各位，右衣領完成了，整個圖案也幾乎完成。"
+    },
+    {
+      "start": 351.35,
+      "end": 355.76,
+      "en": "The only thing left is the ear and we will create that in the next lesson.",
+      "zh": "只剩耳朵，下一堂製作。"
+    },
+    {
+      "start": 355.76,
+      "end": 357.02,
+      "en": "So see you then.",
+      "zh": "到時見。"
+    }
+  ]
+}

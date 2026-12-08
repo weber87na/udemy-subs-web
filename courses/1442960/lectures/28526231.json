@@ -1,0 +1,571 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28526231",
+  "title": "Setting Up a Complete Navigation System With Angular Material",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c91671359cfd65925ef17ad4809efaa048627924f023adeb414f3bc446f8ff7e",
+  "cues": [
+    {
+      "start": 3.84,
+      "end": 5.97,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.21,
+      "end": 12.54,
+      "en": "In these new lesson, we're going to build the navigation system of our application using angular material.",
+      "zh": "這堂使用 Angular Material 建立應用程式的導覽系統。"
+    },
+    {
+      "start": 12.66,
+      "end": 17.07,
+      "en": "So if you start our application currently, we have here a blank page.",
+      "zh": "目前啟動應用程式，只會看到空白頁。"
+    },
+    {
+      "start": 17.34,
+      "end": 20.47,
+      "en": "Let's then add a navigation system to this application.",
+      "zh": "接著加入導覽。"
+    },
+    {
+      "start": 20.49,
+      "end": 26.28,
+      "en": "We're going to add here a top menu bar, and we're going to add here an icon that, when clicked upon,",
+      "zh": "會有頂部選單列，以及一個圖示，點擊後，"
+    },
+    {
+      "start": 26.28,
+      "end": 35.31,
+      "en": "is going to open a navigation sidebar where we are going to have our several menu entries that are going to take us to other screens of our application.",
+      "zh": "開啟側邊導覽列，裡面有不同選單項目，帶我們到其他畫面。"
+    },
+    {
+      "start": 35.49,
+      "end": 46.38,
+      "en": "So the best way to add the top level navigation system in your application is to add it directly here on the application component template, which is currently empty.",
+      "zh": "加入最上層導覽最好的位置，是目前空白的 App 元件範本。"
+    },
+    {
+      "start": 46.38,
+      "end": 53.58,
+      "en": "We only have here the slider that we have used just to prove that angular material is up and running in this application.",
+      "zh": "只有之前用來確認 Material 已正常運作的 Slider。"
+    },
+    {
+      "start": 53.85,
+      "end": 58.38,
+      "en": "Let's then have hit our navigation system by using the angular material.",
+      "zh": "接著使用 Angular Material 加入導覽。"
+    },
+    {
+      "start": 58.38,
+      "end": 66.06,
+      "en": "Mutt save nav contain that component, so the container component is going to have a couple of elements inside it.",
+      "zh": "先放 mat-sidenav-container，裡面有幾個元素。"
+    },
+    {
+      "start": 66.39,
+      "end": 69.66,
+      "en": "The first element is going to be the side nav.",
+      "zh": "第一個是 sidenav。"
+    },
+    {
+      "start": 69.93,
+      "end": 81.91,
+      "en": "So this is the container of the navigation elements that are going to show up here and this enough is going to be shown are a heathen, depending on if we click here on an open menu icon.",
+      "zh": "它容納側邊導覽項目，依是否點擊開啟選單圖示，顯示或隱藏。"
+    },
+    {
+      "start": 81.96000000000001,
+      "end": 88.35,
+      "en": "And besides the material side nav, we are also going to be adding here another element, which is a",
+      "zh": "除了 mat-sidenav，還要有另一個元素，"
+    },
+    {
+      "start": 88.36,
+      "end": 94.28999999999999,
+      "en": "top level toolbar that is going to be always visible here at the top of our application.",
+      "zh": "也就是永遠在應用程式頂部可見的工具列。"
+    },
+    {
+      "start": 94.53,
+      "end": 98.34,
+      "en": "For that, we're going to be using the material toolbar component.",
+      "zh": "使用 mat-toolbar。"
+    },
+    {
+      "start": 98.78999999999999,
+      "end": 107.72999999999999,
+      "en": "Besides these two main navigation elements, we also need to foresee where are we going to display the main content of the angular router?",
+      "zh": "除了這兩個主要導覽元素，也需要預留 Angular Router 的主要內容位置。"
+    },
+    {
+      "start": 107.94,
+      "end": 113.37,
+      "en": "So the component that is going to be activated whenever we navigate to a given route, such as, for",
+      "zh": "也就是到某個路由時，要啟動的元件，例如"
+    },
+    {
+      "start": 113.37,
+      "end": 122.5,
+      "en": "example, the login page, the courses page, etc. The simple application that we are running here already contains some routing configuration.",
+      "zh": "Login、Courses 等。這個範例已經有路由設定。"
+    },
+    {
+      "start": 122.52,
+      "end": 127.83,
+      "en": "So if you open here your project, you're going to see here an app routing module.",
+      "zh": "開啟專案，能找到 AppRoutingModule。"
+    },
+    {
+      "start": 127.92,
+      "end": 131.88,
+      "en": "So this contains the rooting configuration of our application.",
+      "zh": "裡面就是應用程式的路由設定。"
+    },
+    {
+      "start": 132.12,
+      "end": 138.9,
+      "en": "We can see here the different components that we are about to build using many different angular material components.",
+      "zh": "可以看到即將透過各種 Material 元件建立的畫面。"
+    },
+    {
+      "start": 139.11,
+      "end": 150.99,
+      "en": "So in order to display these components on the screen, such as, for example, the home component in case that we access the root path of our application, we need to add here on the main component of",
+      "zh": "要顯示這些元件，例如根路徑顯示 Home，就需要在根元件加入"
+    },
+    {
+      "start": 150.99,
+      "end": 154.49,
+      "en": "our application what is known as that router outlets.",
+      "zh": "router-outlet。"
+    },
+    {
+      "start": 154.65,
+      "end": 157.75,
+      "en": "So this is a special angular router directive.",
+      "zh": "這是 Angular Router 的特殊指令。"
+    },
+    {
+      "start": 157.82999999999998,
+      "end": 169.68,
+      "en": "This is not specific of angular material that is going to inform the angular router, where the main component of the route that we have just reached should be displayed on the screen.",
+      "zh": "不是 Material 專用，它告訴 Router，目前路由對應的主要元件應顯示在哪裡。"
+    },
+    {
+      "start": 169.89,
+      "end": 174.3,
+      "en": "So we, for example, here we navigate to the about page.",
+      "zh": "例如導向 About，"
+    },
+    {
+      "start": 174.42000000000002,
+      "end": 183.48,
+      "en": "Then the about component that matches this path in the browser is going to be displayed here in place of the router outlet directive.",
+      "zh": "與這個路徑對應的 About 元件，就會顯示在 router-outlet 的位置。"
+    },
+    {
+      "start": 183.75,
+      "end": 188.44,
+      "en": "So now that we have identified here the main elements of our navigation system.",
+      "zh": "辨識出導覽主要元素後，"
+    },
+    {
+      "start": 188.46,
+      "end": 193.77,
+      "en": "Let's go ahead and let's implement them one by one, starting here with the outer containment.",
+      "zh": "逐一實作，先從外層容器開始。"
+    },
+    {
+      "start": 193.86,
+      "end": 198.51,
+      "en": "We want to make sure that the container occupies the full viewport of the browser.",
+      "zh": "希望容器占滿瀏覽器可視區域。"
+    },
+    {
+      "start": 198.63,
+      "end": 201.99,
+      "en": "So let's add here the full screen attribute.",
+      "zh": "所以加入 fullscreen 屬性。"
+    },
+    {
+      "start": 202.14,
+      "end": 205.44,
+      "en": "Next, let's take care here of our toolbar.",
+      "zh": "接著處理工具列。"
+    },
+    {
+      "start": 205.53,
+      "end": 207.5,
+      "en": "So first, let's set the color.",
+      "zh": "先設定顏色。"
+    },
+    {
+      "start": 207.51,
+      "end": 210.99,
+      "en": "We are going to use the primary color of our theme.",
+      "zh": "使用主題的 primary。"
+    },
+    {
+      "start": 211.14,
+      "end": 218.07,
+      "en": "You could also use here the accent color, for example, but the menu elements typically use the primary colored.",
+      "zh": "也可以用 accent，但選單通常用 primary。"
+    },
+    {
+      "start": 218.25,
+      "end": 222.9,
+      "en": "These material toolbar is going to be displayed here on top of the screen.",
+      "zh": "mat-toolbar 會顯示在頂部。"
+    },
+    {
+      "start": 223.17000000000002,
+      "end": 225.78,
+      "en": "So let's go ahead and let's add its content.",
+      "zh": "接著加入內容。"
+    },
+    {
+      "start": 225.93,
+      "end": 229.56,
+      "en": "For the moment, we are going to simply add a button to it.",
+      "zh": "目前先放按鈕。"
+    },
+    {
+      "start": 229.82999999999998,
+      "end": 236.35,
+      "en": "So so far, this is a plain HTML button, but now we are going to turn this into an angular material.",
+      "zh": "目前只是一般 HTML button，但現在要轉成 Material"
+    },
+    {
+      "start": 236.37,
+      "end": 244.57,
+      "en": "I can button by adding here the matte Aiken button directive, and let's define what icons should be displayed here.",
+      "zh": "圖示按鈕，加入 mat-icon-button 指令，並指定圖示。"
+    },
+    {
+      "start": 244.59,
+      "end": 249.11,
+      "en": "We are going to be using another English material detective called Matt Icon.",
+      "zh": "使用另一個 Material 元件，叫 mat-icon。"
+    },
+    {
+      "start": 249.33,
+      "end": 252.12,
+      "en": "And we're going to add here the menu icon.",
+      "zh": "加入 menu 圖示。"
+    },
+    {
+      "start": 252.24,
+      "end": 260.94,
+      "en": "You can choose between any of the icons available on the angular material icons page that we have shown earlier on in the course.",
+      "zh": "可以選之前介紹的 Material Icons 頁面任何圖示。"
+    },
+    {
+      "start": 261.18,
+      "end": 263.52,
+      "en": "Whenever this icon gets click.",
+      "zh": "每次點擊圖示，"
+    },
+    {
+      "start": 263.67,
+      "end": 269.97,
+      "en": "Then our side menu with all our menu entries is going to get opened and that is going to be displayed",
+      "zh": "就開啟包含所有項目的側邊選單，透過"
+    },
+    {
+      "start": 269.97,
+      "end": 276.57,
+      "en": "here using the materials side and have contained that element inside the material satnav container.",
+      "zh": "mat-sidenav-container 裡的 mat-sidenav 顯示。"
+    },
+    {
+      "start": 276.65999999999997,
+      "end": 282.54,
+      "en": "We're going to add our list of menu entries using the material nav least contain there.",
+      "zh": "選單項目清單使用 mat-nav-list。"
+    },
+    {
+      "start": 282.84000000000003,
+      "end": 287.52,
+      "en": "Now let's go ahead, and let's add here some commonly used menu items.",
+      "zh": "接著加入幾個常見選單項目。"
+    },
+    {
+      "start": 287.79,
+      "end": 297.21,
+      "en": "Each menu item will be under the form of an HMO anchor tag that has the Mat List Item Directive applied",
+      "zh": "每個項目用 HTML a 標籤，套用 mat-list-item"
+    },
+    {
+      "start": 297.21,
+      "end": 297.72,
+      "en": "to it.",
+      "zh": "指令。"
+    },
+    {
+      "start": 297.81,
+      "end": 299.94,
+      "en": "Each menu item is going to have some.",
+      "zh": "每個都有一些"
+    },
+    {
+      "start": 300.08,
+      "end": 303.89,
+      "en": "Text associated to it and added insight, Espen.",
+      "zh": "文字，放在 span 裡。"
+    },
+    {
+      "start": 304.13,
+      "end": 312.36,
+      "en": "So this first entry is going to be to the courses screen and we can option up here an icon to each menu entry.",
+      "zh": "第一個前往 Courses，也可以為每個項目加圖示。"
+    },
+    {
+      "start": 312.38,
+      "end": 317.18,
+      "en": "In our case, we're going to add here the library books icon.",
+      "zh": "這裡使用 library_books。"
+    },
+    {
+      "start": 317.42,
+      "end": 324.41,
+      "en": "Let's have here a material icon directive, and let's add here the key for the library books can.",
+      "zh": "加入 mat-icon，填入 library_books 的 key。"
+    },
+    {
+      "start": 324.62,
+      "end": 329.48,
+      "en": "So the keys for each icon are displayed on the material icons documentation.",
+      "zh": "每個圖示的 key 都能在文件找到。"
+    },
+    {
+      "start": 329.69,
+      "end": 338.12,
+      "en": "Besides the text and the optional icon, we need to tell here Angular two which screen to navigate whenever we click here on an entry.",
+      "zh": "除了文字與可選圖示，也要告訴 Angular 點擊後前往哪個畫面。"
+    },
+    {
+      "start": 338.24,
+      "end": 341.9,
+      "en": "And we do so by using the Router Link Directive.",
+      "zh": "使用 routerLink。"
+    },
+    {
+      "start": 342.14,
+      "end": 345.88,
+      "en": "So again, this is not an angular, material specific directive.",
+      "zh": "同樣不是 Material 專用。"
+    },
+    {
+      "start": 345.89,
+      "end": 347.75,
+      "en": "This is a router that active.",
+      "zh": "而是 Router 指令。"
+    },
+    {
+      "start": 347.96,
+      "end": 359.9,
+      "en": "Let's navigate here to the root of our application that is linked here to the courses screen, as we can see here on the route in configuration, in the app routing module file.",
+      "zh": "這裡前往根路徑，依 AppRoutingModule 設定，會對應 Courses 畫面。"
+    },
+    {
+      "start": 360.05,
+      "end": 363.38,
+      "en": "So now we have here our first menu entry.",
+      "zh": "第一個項目就有了。"
+    },
+    {
+      "start": 363.56,
+      "end": 368.12,
+      "en": "Let's go ahead, and let's add here a few more commonly used menu entries.",
+      "zh": "再加幾個常見選項。"
+    },
+    {
+      "start": 368.36,
+      "end": 373.91,
+      "en": "And because the structure of the other menu entries is very similar to the one that we have just written.",
+      "zh": "因為其他結構與剛才很相似，"
+    },
+    {
+      "start": 373.94,
+      "end": 378.77,
+      "en": "I'm simply going to paste them in here and we're going to quickly review them together.",
+      "zh": "我直接貼上，再快速一起看。"
+    },
+    {
+      "start": 378.83,
+      "end": 385.82,
+      "en": "So as we can see, we have here a couple more menu entries we have here a link to the about page that",
+      "zh": "這裡多幾個項目，有 About，"
+    },
+    {
+      "start": 385.82,
+      "end": 396.98,
+      "en": "is linked here to the about path that, as you can see here on the angle router, is going to trigger the display of the about component here at the level of the router outlet.",
+      "zh": "連到 about 路徑，依 Router 設定，在 router-outlet 顯示 About 元件。"
+    },
+    {
+      "start": 397.22,
+      "end": 408.56,
+      "en": "We have also here another commonly used menu entries, such as an entry for registering a new user on the application and an entry for signing in to the application.",
+      "zh": "也有其他常見選單，例如註冊新使用者與登入。"
+    },
+    {
+      "start": 408.65,
+      "end": 411.92,
+      "en": "So these are all very commonly used menu options.",
+      "zh": "都是很常見的選項。"
+    },
+    {
+      "start": 412.1,
+      "end": 415.64,
+      "en": "Now let's add some interactivity here to our menu.",
+      "zh": "接著加入互動。"
+    },
+    {
+      "start": 415.76,
+      "end": 422.75,
+      "en": "We want to make sure that whenever we click here on the menu icon that the save nav is going to get displayed.",
+      "zh": "希望點選單圖示，sidenav 就顯示。"
+    },
+    {
+      "start": 422.9,
+      "end": 426.71,
+      "en": "So for that, we are going to be creating here a couple of references.",
+      "zh": "因此建立幾個參照。"
+    },
+    {
+      "start": 426.92,
+      "end": 430.62,
+      "en": "Let's give here a name to the side nav component.",
+      "zh": "替 sidenav 元件命名。"
+    },
+    {
+      "start": 430.79,
+      "end": 436.97,
+      "en": "And with these local templates referenced, we're going to be able to refer to the saved nav anywhere on the page.",
+      "zh": "透過區域範本參照，就能在頁面各處引用它。"
+    },
+    {
+      "start": 437.3,
+      "end": 444.08,
+      "en": "Now, the logic that we want to implement is whenever the menu icon button gets clicked, we want to",
+      "zh": "邏輯是，點擊選單圖示按鈕時，"
+    },
+    {
+      "start": 444.08,
+      "end": 452.69,
+      "en": "access the site nav and we want to open it by calling the open method of its public API in a very similar way.",
+      "zh": "取得 sidenav，呼叫公開 API 的 open 方法。類似地，"
+    },
+    {
+      "start": 452.72,
+      "end": 460.19,
+      "en": "Whenever we click in any of the menu items that we have added here, we want to close the save nav.",
+      "zh": "點任何選單項目時，希望關閉 sidenav。"
+    },
+    {
+      "start": 460.31,
+      "end": 468.65,
+      "en": "So for that, we are going to be detecting here the click event at the level of the nav least component.",
+      "zh": "所以在 mat-nav-list 層級偵測 click。"
+    },
+    {
+      "start": 468.83,
+      "end": 477.56,
+      "en": "So the click event that we're going to trigger whenever we click here on one of the menu entries is going to bubble here to the nav least contain it.",
+      "zh": "點選單項目的 click 會冒泡到 mat-nav-list 容器。"
+    },
+    {
+      "start": 477.69,
+      "end": 483.14,
+      "en": "Once we detect this click event, we want to go ahead and we want to close the site nav.",
+      "zh": "偵測到後，關閉 sidenav。"
+    },
+    {
+      "start": 483.35,
+      "end": 487.34,
+      "en": "And with these, we have finished the implementation of our navigation system.",
+      "zh": "導覽系統就完成了。"
+    },
+    {
+      "start": 487.52,
+      "end": 489.26,
+      "en": "Let's go ahead and let's try this out.",
+      "zh": "測試看看。"
+    },
+    {
+      "start": 489.29,
+      "end": 493.2,
+      "en": "So at the moment, you don't have to have your back in server running.",
+      "zh": "目前不需要後端伺服器。"
+    },
+    {
+      "start": 493.22,
+      "end": 495.11,
+      "en": "You only need the angle of Selah.",
+      "zh": "只需要 Angular CLI。"
+    },
+    {
+      "start": 495.26,
+      "end": 500.06,
+      "en": "And once you have here the code compiled successfully, you can go ahead and access here.",
+      "zh": "程式成功編譯後，就能前往"
+    },
+    {
+      "start": 500.06,
+      "end": 509.42,
+      "en": "Port localhost four thousand two hundred and you're going to see here your application with our top menu material toolbar.",
+      "zh": "localhost:4200，看到應用程式，以及頂部的 Material 工具列。"
+    },
+    {
+      "start": 509.6,
+      "end": 515.87,
+      "en": "So these that we see here corresponds to this component here, the material toolbar.",
+      "zh": "看到的這部分，就是 mat-toolbar。"
+    },
+    {
+      "start": 515.99,
+      "end": 523.19,
+      "en": "And once we click here on the side menu, we are going to open the material save navigation bar, which",
+      "zh": "點側邊選單，會開啟 mat-sidenav，"
+    },
+    {
+      "start": 523.19,
+      "end": 532.28,
+      "en": "contains here the entries that we have added to the courses screen that we currently see on the screen, but also, for example, here to the about screen.",
+      "zh": "裡面有剛加入的項目，包括目前的 Courses，以及 About。"
+    },
+    {
+      "start": 532.46,
+      "end": 538.04,
+      "en": "And you can notice that if we click on the about entry, the saved nav is going to get closed.",
+      "zh": "點 About 時，sidenav 會關閉。"
+    },
+    {
+      "start": 538.28,
+      "end": 544.49,
+      "en": "If you open it again and click on courses, we are going to be going back here to the courses screen as expected.",
+      "zh": "再開啟並點 Courses，就回到預期的課程畫面。"
+    },
+    {
+      "start": 544.7,
+      "end": 549.95,
+      "en": "And with these, we now have here in place a simple navigation system for our application.",
+      "zh": "現在有一個簡單導覽系統了。"
+    },
+    {
+      "start": 550.16,
+      "end": 557.27,
+      "en": "Let's go ahead and let's learn in our next lesson what other navigation elements we have available with angular material.",
+      "zh": "下一堂繼續了解其他 Material 導覽元素。"
+    }
+  ]
+}

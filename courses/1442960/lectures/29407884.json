@@ -1,0 +1,265 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29407884",
+  "title": "Angular Material Dialog - Best Practices, Patterns and Anti-Patterns",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3f525356645e27cfcba277360b3851309590b4d1d793f309cfab53f96f84ed02",
+  "cues": [
+    {
+      "start": 3.66,
+      "end": 11.82,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to talk about when to use and when not to use angular material dialogues.",
+      "zh": "各位好，歡迎回來；這一堂談何時該使用、何時不該使用 Angular Material 對話框。"
+    },
+    {
+      "start": 12.09,
+      "end": 16.86,
+      "en": "Let's hear the example of the dialogue that we have just built here in our courts.",
+      "zh": "先看看課程中剛建立的對話框範例。"
+    },
+    {
+      "start": 16.89,
+      "end": 19.8,
+      "en": "We are going to be switching here to a larger window.",
+      "zh": "切換到較大的視窗。"
+    },
+    {
+      "start": 20.1,
+      "end": 28.29,
+      "en": "So here, as we can see, whenever we click on edit course, we have a typical example of when a dialogue tends to be used.",
+      "zh": "按下 Edit Course，就會看到對話框典型的使用情境。"
+    },
+    {
+      "start": 28.53,
+      "end": 32.04,
+      "en": "It's often associated to the modification of data.",
+      "zh": "通常與資料修改有關。"
+    },
+    {
+      "start": 32.25,
+      "end": 35.82,
+      "en": "For example, on a data table, you want to edit a row.",
+      "zh": "例如要編輯資料表格中的某一列。"
+    },
+    {
+      "start": 36.03,
+      "end": 44.73,
+      "en": "You don't have enough space on the data roll to show the user the form controls that the user needs to modify the data so you open a dialogue.",
+      "zh": "資料列沒有足夠空間顯示編輯資料所需的表單控制項，因此開啟對話框。"
+    },
+    {
+      "start": 45.06,
+      "end": 53.98,
+      "en": "In this particular case, a dialogue makes sense because our data does not require a lot of fields to be displayed and modified by the user.",
+      "zh": "這裡使用對話框很合理，因為顯示與修改資料所需的欄位不多。"
+    },
+    {
+      "start": 54,
+      "end": 59.88,
+      "en": "There are only a few very simple fields, so the dialogue is a good match for this use case.",
+      "zh": "只有幾個很簡單的欄位，所以適合這種情境。"
+    },
+    {
+      "start": 60.15,
+      "end": 72.09,
+      "en": "Another good match for dialogue is going to be a confirmation dialogue where you are just asking the user if he really wants to delete something or asking for confirmation before a dangerous operation,",
+      "zh": "另一個適合的情境是確認對話框，例如詢問是否真的要刪除資料，或在有風險的操作前要求確認。"
+    },
+    {
+      "start": 72.09,
+      "end": 79.8,
+      "en": "etc. What would not be a good fit for a dialogue would be, for example, if our course object, instead",
+      "zh": "相反地，如果課程物件不是"
+    },
+    {
+      "start": 79.8,
+      "end": 86.16,
+      "en": "of only having a few editable fields, would have 10 or 20 different editable fields.",
+      "zh": "只有幾個可編輯欄位，而是有 10 個或 20 個，"
+    },
+    {
+      "start": 86.46000000000001,
+      "end": 96.57,
+      "en": "Then in that case, that dialogue would not be a good fit for that use case because the dialogue would tend to occupy the vast majority of the screen.",
+      "zh": "就不適合用對話框，因為它可能占據畫面的絕大部分。"
+    },
+    {
+      "start": 96.78,
+      "end": 100.32,
+      "en": "And also because there would be some scrolling involved.",
+      "zh": "而且還需要捲動。"
+    },
+    {
+      "start": 100.59,
+      "end": 106.47,
+      "en": "So if in general, you are showing so much data to the user that the user has to scroll for the dialogue",
+      "zh": "一般來說，如果對話框顯示太多資料，讓使用者必須捲動，"
+    },
+    {
+      "start": 106.71000000000001,
+      "end": 116.12,
+      "en": "that is a well known user interface and type pattern, it's very unintuitive and annoying for the user to have to scroll through a dialogue.",
+      "zh": "這是眾所周知的介面反模式；在對話框裡捲動並不直覺，也令人厭煩。"
+    },
+    {
+      "start": 116.22,
+      "end": 121.68,
+      "en": "So if there is scrolling involved, it means that the dialogue is usually not a good fit.",
+      "zh": "所以需要捲動，通常代表對話框不適合。"
+    },
+    {
+      "start": 121.95,
+      "end": 125.64,
+      "en": "Another good example is to show data tables on a dialogue.",
+      "zh": "另一個例子是在對話框裡顯示資料表格。"
+    },
+    {
+      "start": 125.7,
+      "end": 134.61,
+      "en": "In those cases where there are a lot of components on the dialogue and the dialogue does not have enough space, then it's recommended to.",
+      "zh": "如果對話框裡元件很多、空間不夠，建議"
+    },
+    {
+      "start": 134.61,
+      "end": 145.07999999999998,
+      "en": "Instead of using a dialogue to go for a master detailed user interface button that would go like these, we would click here on edit course instead of opening a dialogue.",
+      "zh": "改用主從式介面模式；例如按下 Edit Course，不開啟對話框，"
+    },
+    {
+      "start": 145.29,
+      "end": 156.54,
+      "en": "This whole section of the page would be replaced by an edit course form that would have a back button, allowing us to quickly go back here to the home component.",
+      "zh": "而是將頁面的這一整塊換成編輯課程表單，再提供返回按鈕，快速回到 Home 元件。"
+    },
+    {
+      "start": 156.69,
+      "end": 166.5,
+      "en": "So if you see that your edit later form is going to have a large number of fields, you can go directly for a master to detail pattern instead of a dialog.",
+      "zh": "如果編輯表單有大量欄位，可以直接採用主從式模式，取代對話框。"
+    },
+    {
+      "start": 166.65,
+      "end": 173.07,
+      "en": "Another way that that they look might be used is if it's staking the vast majority of the page.",
+      "zh": "另一種誤用，是讓對話框占掉頁面大部分空間。"
+    },
+    {
+      "start": 173.34,
+      "end": 179.49,
+      "en": "In that case, you also want to use a master detail user interface pattern instead.",
+      "zh": "這種情況也應改用主從式介面模式。"
+    },
+    {
+      "start": 179.71,
+      "end": 191.52,
+      "en": "Another misuse of the dialogue tends to happen whenever you have here and agitate that dialogue and inside it, you have a button that then opens a second dialogue.",
+      "zh": "還有一種常見誤用，是在編輯資料對話框裡放按鈕，再開啟第二個對話框。"
+    },
+    {
+      "start": 191.76,
+      "end": 198.32999999999998,
+      "en": "So opening dialogues inside of dialogues is also not a good idea in terms of user experience.",
+      "zh": "在對話框裡再開對話框，使用體驗也不好。"
+    },
+    {
+      "start": 198.51,
+      "end": 200.57999999999998,
+      "en": "It's very confusing to the user.",
+      "zh": "這對使用者很混亂。"
+    },
+    {
+      "start": 200.79,
+      "end": 203.01,
+      "en": "It's just not a good idea.",
+      "zh": "並不是好做法。"
+    },
+    {
+      "start": 203.13,
+      "end": 211.84,
+      "en": "So in general, if you see that your user interface inside the dialogue is so complex that you would need to open a second dialogue again.",
+      "zh": "如果對話框內的介面複雜到需要再開第二個對話框，"
+    },
+    {
+      "start": 211.86,
+      "end": 216.51,
+      "en": "You want to refactor that and using a master detailed pattern.",
+      "zh": "應該重構成主從式模式。"
+    },
+    {
+      "start": 216.72,
+      "end": 227.01,
+      "en": "You might think that using dialogues is not a good idea on mobile, but actually later on in discourse, we're going to show you how to use dialogues in a responsive way.",
+      "zh": "你可能覺得對話框不適合行動裝置，但課程稍後會示範如何以響應式方式使用它。"
+    },
+    {
+      "start": 227.13,
+      "end": 236.25,
+      "en": "When we get our responsive design section, so dialogues also work fine on mobile, so you shouldn't hesitate to use them in that context.",
+      "zh": "在響應式設計部分會介紹；對話框在行動裝置也能正常使用，所以不用因此排斥。"
+    },
+    {
+      "start": 236.46,
+      "end": 241.77,
+      "en": "My general advice to you concerning user interface dialogues is to use them sparingly.",
+      "zh": "我對介面對話框的一般建議是節制使用。"
+    },
+    {
+      "start": 241.98,
+      "end": 246.18,
+      "en": "By default, I think that it's always better to use a master detail.",
+      "zh": "預設情況下，我認為主從式模式通常更好。"
+    },
+    {
+      "start": 246.45,
+      "end": 255.57,
+      "en": "It tends to work a lot better to replace the main part of the interface with our added data form that tends to work better.",
+      "zh": "將介面的主要區塊換成資料編輯表單，通常效果更佳。"
+    },
+    {
+      "start": 255.81,
+      "end": 263.28,
+      "en": "For example, using floater elements such as, for example, the calendar that in this case gets displayed correctly.",
+      "zh": "例如使用日曆這種浮動元素，這裡目前能正常顯示，"
+    },
+    {
+      "start": 263.28,
+      "end": 273.24,
+      "en": "But sometimes certain overlays that get shown inside dialogues tend to be get out by the dialogue due to the lack of space inside of a lock.",
+      "zh": "但有些浮動面板放在對話框裡，會因空間不足而被裁切。"
+    },
+    {
+      "start": 273.51,
+      "end": 280.53,
+      "en": "So in general, do use dialogues, especially for confirmation operations and for editing a little bit of data.",
+      "zh": "因此，確認操作和編輯少量資料時，確實可以使用對話框。"
+    },
+    {
+      "start": 280.74,
+      "end": 292.5,
+      "en": "But most of the times you probably want to use a master detail pattern instead, especially if editing data that requires a lot of firm controls to be shown to the user.",
+      "zh": "但多數時候可能更適合主從式模式，尤其是編輯資料需要大量表單控制項時。"
+    },
+    {
+      "start": 292.71,
+      "end": 297.40999999999997,
+      "en": "And with this, we have reached the end of our section on angular material dialogues.",
+      "zh": "到這裡，就完成 Angular Material 對話框的介紹。"
+    },
+    {
+      "start": 297.45,
+      "end": 299.89,
+      "en": "Next, we're going to be covering a lot of the.",
+      "zh": "接下來會介紹許多"
+    },
+    {
+      "start": 300.01,
+      "end": 306.42,
+      "en": "Advanced features of angular material, including drag and drop, responsive design and much more.",
+      "zh": "Angular Material 進階功能，包含拖放、響應式設計，以及更多內容。"
+    }
+  ]
+}

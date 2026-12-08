@@ -1,0 +1,319 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29985506",
+  "title": "The Angular Material mat-grid-list Component",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "677d3027e008fac8456ace1c4809c42aa5e0574cdcb4d5740f2141f067a6dfb1",
+  "cues": [
+    {
+      "start": 3.63,
+      "end": 5.52,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 5.85,
+      "end": 15.54,
+      "en": "This new listen, we're going to do a quick introduction to the English material materialist component that we're going to be using to make the course catalyst component responsive.",
+      "zh": "這一堂快速介紹 Angular Material 的 mat-grid-list，用它讓 CoursesCardList 支援響應式版面。"
+    },
+    {
+      "start": 15.75,
+      "end": 22.98,
+      "en": "So right now, the course catalyst component is just a series of cards that get split here in only one column.",
+      "zh": "目前 CoursesCardList 只是一串以單欄顯示的卡片。"
+    },
+    {
+      "start": 23.31,
+      "end": 25.2,
+      "en": "Let's further he knows this.",
+      "zh": "我們要進一步改善，"
+    },
+    {
+      "start": 25.39,
+      "end": 31.47,
+      "en": "And let's introduce here in the layout of the course catalyst component, the material great list.",
+      "zh": "在 CoursesCardList 的版面中加入 mat-grid-list。"
+    },
+    {
+      "start": 31.65,
+      "end": 37.77,
+      "en": "This is a container component from angular material that can be made out of a series of material.",
+      "zh": "這是 Angular Material 的容器元件，由多個 mat-grid-tile 組成。"
+    },
+    {
+      "start": 39.15,
+      "end": 44.58,
+      "en": "So each style is going to correspond to a course card that we see here on the screen.",
+      "zh": "每個 tile 都會對應畫面上的一張課程卡片。"
+    },
+    {
+      "start": 44.79,
+      "end": 50.88,
+      "en": "So that means when material care that we see here on the template for the material agreed, at least",
+      "zh": "也就是範本中的一個 mat-card；至於 mat-grid-list，"
+    },
+    {
+      "start": 50.88,
+      "end": 58.53,
+      "en": "we can define here several attributes, including the number of columns of the material list.",
+      "zh": "可以定義幾個屬性，包含欄數。"
+    },
+    {
+      "start": 58.86,
+      "end": 67.11,
+      "en": "Let's say that we would like, for example, for our green list to have free columns can specify that here hardcoded in the template.",
+      "zh": "例如希望網格有三欄，可以先把它寫死在範本中。"
+    },
+    {
+      "start": 67.38,
+      "end": 72.73,
+      "en": "Each material agree the least is going to be composed of a series of material agreed styles.",
+      "zh": "每個 mat-grid-list 都由一系列 mat-grid-tile 組成。"
+    },
+    {
+      "start": 72.81,
+      "end": 76.11,
+      "en": "So let's go ahead and let's adhere the Dell directive.",
+      "zh": "接著加入 tile 指令。"
+    },
+    {
+      "start": 76.33,
+      "end": 79.92,
+      "en": "We're going to be having one tile per call scared.",
+      "zh": "每張課程卡片對應一個 tile。"
+    },
+    {
+      "start": 80.01,
+      "end": 83.88,
+      "en": "So let's go ahead and let's put this in silent energy for a loop.",
+      "zh": "因此要在這裡使用 ngFor 迴圈。"
+    },
+    {
+      "start": 84,
+      "end": 89.66,
+      "en": "We'll take this condition that we were using to loop through the material cards directly.",
+      "zh": "把原本直接走訪 Material 卡片的條件，"
+    },
+    {
+      "start": 89.67,
+      "end": 92.94,
+      "en": "Then we're going to apply this energy for condition here.",
+      "zh": "改套用到這裡的 ngFor。"
+    },
+    {
+      "start": 93,
+      "end": 101.55,
+      "en": "So each tile is going to correspond to a course, and each tile is also going to correspond to one angular material card.",
+      "zh": "如此每個 tile 都對應一門課程，也對應一張 Angular Material 卡片。"
+    },
+    {
+      "start": 101.72999999999999,
+      "end": 108.75,
+      "en": "So we're going to take the Material Care Directive and we are going to move it here inside the tile.",
+      "zh": "將 mat-card 移到 tile 裡面。"
+    },
+    {
+      "start": 108.75,
+      "end": 113.67,
+      "en": "And with this, we should now see our course cards organized in three columns.",
+      "zh": "這樣課程卡片應該就會分成三欄。"
+    },
+    {
+      "start": 113.91,
+      "end": 117.15,
+      "en": "Let's have a look at what this looks like here in the lecture window.",
+      "zh": "切換到較大的視窗，看看效果。"
+    },
+    {
+      "start": 117.36,
+      "end": 123.81,
+      "en": "So if we refresh here our home component, we going see that indeed, we have here three columns as expected.",
+      "zh": "重新整理 Home 元件，的確出現預期的三欄。"
+    },
+    {
+      "start": 124.08,
+      "end": 132.96,
+      "en": "But the problem is that we have here a max width for the container where all these styles are, that these two small.",
+      "zh": "但問題是，所有 tile 所在容器的最大寬度太小。"
+    },
+    {
+      "start": 132.96,
+      "end": 137.78,
+      "en": "We need more space in order for the cards to be visible more clearly.",
+      "zh": "需要更多空間，才能清楚顯示卡片。"
+    },
+    {
+      "start": 137.79,
+      "end": 142.59,
+      "en": "So in order to increase the amount of space the styles can occupy.",
+      "zh": "要增加 tile 可占用的空間，"
+    },
+    {
+      "start": 142.8,
+      "end": 154.8,
+      "en": "We want to switch over here to our home component and inside our home component of to see here on the screen, we're going to open the corresponding home component CIUSSS file.",
+      "zh": "切換到 Home 元件，開啟它的 CSS 檔。"
+    },
+    {
+      "start": 155.01,
+      "end": 159.32999999999998,
+      "en": "And here we can see that we have a max width of 400.",
+      "zh": "這裡有一個 max-width，值為 400。"
+    },
+    {
+      "start": 159.6,
+      "end": 167.91,
+      "en": "This means that this container here that contains all our tiles can only be of a maximum of 400 pixels of width.",
+      "zh": "表示放置所有 tile 的容器，最多只有 400px 寬。"
+    },
+    {
+      "start": 168.03,
+      "end": 172.96,
+      "en": "We're going to increase these to, for example, a 4500.",
+      "zh": "我們把它增加，例如字幕這裡說的 4500。"
+    },
+    {
+      "start": 173.01,
+      "end": 175.98,
+      "en": "This is going to give us a lot more space to work with.",
+      "zh": "這樣就有更多空間可以使用。"
+    },
+    {
+      "start": 176.1,
+      "end": 179.43,
+      "en": "Let's have a look at what these looks like now on the screen.",
+      "zh": "看看現在畫面的樣子。"
+    },
+    {
+      "start": 179.73,
+      "end": 184.02,
+      "en": "So as we can see, we have here three columns.",
+      "zh": "可以看到三欄。"
+    },
+    {
+      "start": 184.32,
+      "end": 187.74,
+      "en": "Everything is getting occupied in a very natural way.",
+      "zh": "整個空間的分配很自然。"
+    },
+    {
+      "start": 187.95,
+      "end": 192.75,
+      "en": "All the space is getting filled in by our tiles as expected.",
+      "zh": "tile 如預期填滿可用空間。"
+    },
+    {
+      "start": 193.05,
+      "end": 197.57999999999998,
+      "en": "What we see here on the screen is ideal for a screen of this size.",
+      "zh": "這對目前這種尺寸的螢幕很理想。"
+    },
+    {
+      "start": 197.91,
+      "end": 201.63,
+      "en": "But notice the following If we want, we can change here.",
+      "zh": "不過，注意我們也可以修改"
+    },
+    {
+      "start": 201.63,
+      "end": 210.12,
+      "en": "These columns attribute to, for example, two columns, and this is going to rearrange the tiles in the following way.",
+      "zh": "cols 屬性，例如設成兩欄，就會這樣重新排列 tile。"
+    },
+    {
+      "start": 210.18,
+      "end": 214.65,
+      "en": "So now we only have two tiles here per each row.",
+      "zh": "現在每列只有兩個 tile。"
+    },
+    {
+      "start": 214.92000000000002,
+      "end": 220.5,
+      "en": "We can see that the size of the cards is slightly different, so the size of the tile is going to be",
+      "zh": "可以看到卡片大小有些不同，tile 的尺寸會"
+    },
+    {
+      "start": 220.5,
+      "end": 227.25,
+      "en": "adjusted to the space that we have available, and we can see that we have here only two tiles per role.",
+      "zh": "根據可用空間調整，而且每列只剩兩個 tile。"
+    },
+    {
+      "start": 227.28,
+      "end": 235.68,
+      "en": "As expected, the materialist component gives us here other attributes that allow us to specify the size of the tiles.",
+      "zh": "mat-grid-list 也有其他屬性，可以指定 tile 大小。"
+    },
+    {
+      "start": 235.95,
+      "end": 243.66,
+      "en": "So, for example, we have here another attribute that comes in very handy, which is the row height attribute.",
+      "zh": "例如另一個實用屬性 rowHeight。"
+    },
+    {
+      "start": 243.93,
+      "end": 247.2,
+      "en": "And let's give it here a default value.",
+      "zh": "先給它一個預設值。"
+    },
+    {
+      "start": 247.41,
+      "end": 255.36,
+      "en": "Let's say that, for example, this is going to be 500 pixels, and let's make sure that we are passing in here a string.",
+      "zh": "例如 500px，並且要確保傳入的是字串。"
+    },
+    {
+      "start": 255.51,
+      "end": 264.69,
+      "en": "If we now try these out, we are going to see that this time around, the height of each row is going to be limited to 500 pixels only.",
+      "zh": "測試後，就會看到每列高度這次限制在 500px。"
+    },
+    {
+      "start": 264.72,
+      "end": 269.67,
+      "en": "So that gives us a bit more control about the look and feel of our tile grid.",
+      "zh": "這讓我們能更精確控制網格的外觀。"
+    },
+    {
+      "start": 269.82,
+      "end": 279.25,
+      "en": "Now all we have to do is to find a way to define here different values here for the attribute, depending on the screen size that we are on.",
+      "zh": "接著只需要找到方法，根據螢幕尺寸替這些屬性設定不同的值。"
+    },
+    {
+      "start": 279.27,
+      "end": 284.05,
+      "en": "So we would like to set this to one in mobile portrait mode.",
+      "zh": "例如手機直向時設成一欄。"
+    },
+    {
+      "start": 284.1,
+      "end": 289.61,
+      "en": "We would like set this to two, for example, on a tablet and free on the desktop.",
+      "zh": "平板設成兩欄，桌面則是三欄。"
+    },
+    {
+      "start": 289.65,
+      "end": 298.29,
+      "en": "We are going to learn how to make the number of columns responsive, depending on the screen size, without having to write our own CIUSSS media queries.",
+      "zh": "我們要學習根據畫面尺寸調整欄數，而且不用自行撰寫 CSS 媒體查詢。"
+    },
+    {
+      "start": 298.38,
+      "end": 299.71,
+      "en": "For that, we're going to be using the.",
+      "zh": "為此會使用"
+    },
+    {
+      "start": 299.82,
+      "end": 306.24,
+      "en": "Breakpoint observer service from angular material that we're going to be learning about in our next lesson.",
+      "zh": "Angular Material 的 BreakpointObserver 服務，下一堂會介紹。"
+    }
+  ]
+}

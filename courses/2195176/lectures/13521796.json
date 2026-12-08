@@ -1,0 +1,127 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521796",
+  "title": "Mid Summary",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "05d36647d5df40afeab887de15be9fcbb95b9451455885b13a873eac99b7f4f0",
+  "cues": [
+    {
+      "start": 7.04,
+      "end": 9.4,
+      "en": "So let's summarize, what we have learned so far.",
+      "zh": "總結目前學到的內容。"
+    },
+    {
+      "start": 9.41,
+      "end": 17.6,
+      "en": "We have the manifest file, which describes our extension, also describes the background and content script and any permissions",
+      "zh": "有 manifest 檔，用來描述擴充功能，也描述背景、內容指令碼，以及，"
+    },
+    {
+      "start": 17.6,
+      "end": 23.87,
+      "en": "our extension also wants to access. The background scripts are specified in the background property, pointing",
+      "zh": "想要求的權限。背景指令碼，放在 background 屬性中，指向，"
+    },
+    {
+      "start": 23.87,
+      "end": 30.23,
+      "en": "to any background scripts we have and by the default we should have as rule of thumb, persistence",
+      "zh": "所有背景指令碼。一般原則是把 persistent，"
+    },
+    {
+      "start": 30.26,
+      "end": 37.7,
+      "en": "set to false. The background scripts are chrome listeners, listening to browser specific events, such as",
+      "zh": "設成 false。背景指令碼是 Chrome 事件的 listener，例如，"
+    },
+    {
+      "start": 37.76,
+      "end": 45.02,
+      "en": "\"onInstalled\" or \"onCreated\" and execute only within the background scripts and these API's",
+      "zh": "onInstalled、onCreated，再執行相關程式。這些 API，"
+    },
+    {
+      "start": 45.08,
+      "end": 54.85,
+      "en": "most of them are not available in the content scripts. In the content scripts we have access usually to runtime, but not others, such as bookmarks or other API calls.",
+      "zh": "多數不能在內容指令碼中使用。內容指令碼通常能存取 runtime，但沒有 bookmarks 等其他 API。"
+    },
+    {
+      "start": 54.89,
+      "end": 66.22,
+      "en": "If you want to inspect the background script we go ahead and click on the background page and we can see that our background script console logs installed, when the extension was successfully installed",
+      "zh": "要檢查背景指令碼，可以點 Background Page，看到擴充功能成功安裝時，背景指令碼輸出 Installed，"
+    },
+    {
+      "start": 66.56,
+      "end": 71.13,
+      "en": "and also where we create the bookmark, which we can do for YouTube for example.",
+      "zh": "也能看看建立書籤時的反應，例如把 YouTube，"
+    },
+    {
+      "start": 71.51,
+      "end": 73.73,
+      "en": "Go ahead go here to bookmarks.",
+      "zh": "加入書籤，到 Bookmarks，"
+    },
+    {
+      "start": 73.73,
+      "end": 80.48,
+      "en": "Bookmark this page and we get an alert that the bookmark was successfully saved. On the contrast, when",
+      "zh": "選 Bookmark This Page，就會收到書籤已成功儲存的 alert。相較之下，"
+    },
+    {
+      "start": 80.48,
+      "end": 87.86,
+      "en": "we check the content scripts, content scripts consist of one or multiple JavaScript files.",
+      "zh": "內容指令碼可以包含一或多個 JavaScript 檔，"
+    },
+    {
+      "start": 88.33,
+      "end": 91.64,
+      "en": "It specifies when the context script will be executed.",
+      "zh": "並指定何時執行。"
+    },
+    {
+      "start": 92.09,
+      "end": 99.16,
+      "en": "So we need to specify the matches and in case we need or we want, we can specify exclude matches, any patterns",
+      "zh": "所以，要設定 matches，需要時也能設定 exclude_matches，指定排除模式，"
+    },
+    {
+      "start": 99.35,
+      "end": 105.56,
+      "en": "and also when the script will be run: at the document end or at the document start or at the document",
+      "zh": "以及何時執行：document_end、document_start，或 document，"
+    },
+    {
+      "start": 105.67,
+      "end": 113,
+      "en": "idle. The content scripts live in an isolate worlds and it modifies the page as well as reads from it if needed.",
+      "zh": "_idle。內容指令碼在隔離世界中執行，修改網頁，需要時也能讀取它。"
+    },
+    {
+      "start": 113,
+      "end": 118.28,
+      "en": "We showed an example of injecting a button on a YouTube home page which toggles the dark mode.",
+      "zh": "我們示範在 YouTube 首頁注入按鈕，切換深色模式。"
+    },
+    {
+      "start": 118.34,
+      "end": 122.66,
+      "en": "So if you refresh and click the button, we can see the background changes.",
+      "zh": "重新整理、按一下按鈕，就會看到背景改變。"
+    },
+    {
+      "start": 122.66,
+      "end": 128.75,
+      "en": "Also remember whenever you save, head to extensions and hit the reload button, so you have always the newest code.",
+      "zh": "另外，記得每次儲存後，都到擴充功能頁面按 Reload，確保使用最新程式碼。"
+    }
+  ]
+}

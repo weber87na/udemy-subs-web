@@ -1,0 +1,259 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322240",
+  "title": "Warm-up Observable - Multiple Subscriptions",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e9e5aedd9147e29673d428e34bdc31f742fc5e026b47130a29bc737f775f0cd3",
+  "cues": [
+    {
+      "start": 1.71,
+      "end": 11.31,
+      "en": "We have one more important thing to cover here. What would happen if we would call the subscribe method on the same Observable multiple times?",
+      "zh": "這裡還有個重要觀念：如果對同一個 Observable 多次呼叫 subscribe，會發生什麼事？"
+    },
+    {
+      "start": 12.63,
+      "end": 19.79,
+      "en": "What difference would it make or will it make any difference if we would pass the same or different Observers as an argument?",
+      "zh": "傳入相同或不同的 Observer 作為引數，會有什麼差異，還是完全沒有差異？"
+    },
+    {
+      "start": 20.22,
+      "end": 21.03,
+      "en": "Let's have a look.",
+      "zh": "來看看。"
+    },
+    {
+      "start": 22.15,
+      "end": 33.52,
+      "en": "In this example, we have created a new Subscription and it's running, just as previously. The logic inside of the Observable is run and each notification will be passed to the provided Observer.",
+      "zh": "這個例子和先前一樣，建立並執行新的 Subscription。Observable 內部邏輯執行，每個通知都會傳給提供的 Observer。"
+    },
+    {
+      "start": 34.42,
+      "end": 41.08,
+      "en": "Now, what would happen if we would create one more Subscription to the same Observable and use the same Observer?",
+      "zh": "如果再訂閱同一個 Observable 一次，並使用相同 Observer，會發生什麼事？"
+    },
+    {
+      "start": 42.66,
+      "end": 52.41,
+      "en": "In this case, the new Subscription will run the Observable's logic once more, and it will produce the data, the emissions independently from the first Subscription.",
+      "zh": "新的訂閱會再次執行 Observable 邏輯，獨立於第一次訂閱產生和發出資料。"
+    },
+    {
+      "start": 53.07,
+      "end": 62.02,
+      "en": "All in all, subscribing is about executing the callback inside of the Observable, and each Subscription is a separate execution of the Observable.",
+      "zh": "整體而言，訂閱就是執行 Observable 內的回呼，每個訂閱都是獨立的 Observable 執行。"
+    },
+    {
+      "start": 62.67,
+      "end": 68.16,
+      "en": "So, if you would create another Subscription to the same Observable but with a different Observer provided,",
+      "zh": "因此，若再訂閱同一個 Observable，但提供不同的 Observer，"
+    },
+    {
+      "start": 68.78999999999999,
+      "end": 76.11,
+      "en": "the logic inside of the Observable would be run once more, again, independently from the other executions.",
+      "zh": "Observable 裡的邏輯會再執行一次，同樣獨立於其他執行。"
+    },
+    {
+      "start": 76.35,
+      "end": 83.3,
+      "en": "And the only difference here is that the reaction to the emitted values might be different as we've provided a different Observer.",
+      "zh": "唯一差別是提供了不同 Observer，所以對發出值的反應可能不同。"
+    },
+    {
+      "start": 83.82,
+      "end": 91.02,
+      "en": "So the most important thing to remember here is that each new Subscription runs the code embedded in",
+      "zh": "最重要的是記住，每個新訂閱都會執行"
+    },
+    {
+      "start": 91.02,
+      "end": 96.15,
+      "en": "the Observable, in this callback independently from the other Subscriptions.",
+      "zh": "Observable 回呼裡的程式碼，而且獨立於其他訂閱。"
+    },
+    {
+      "start": 96.15,
+      "end": 103.13,
+      "en": "So subscribing is just like running a regular function with the Observer object passed as an argument.",
+      "zh": "因此，訂閱就像呼叫一般函式，並以 Observer 物件作為引數。"
+    },
+    {
+      "start": 103.97,
+      "end": 108.95,
+      "en": "As it may sound a little bit complicated, let's try this out in the coding section.",
+      "zh": "聽起來可能稍微複雜，來在實作中試試。"
+    },
+    {
+      "start": 112.36,
+      "end": 122.14,
+      "en": "We will start where we were a moment ago. I'll clean up a little bit and remove the unsubscribing as we won't need this in this example.",
+      "zh": "從剛才的地方開始。先整理，移除取消訂閱，這個例子不需要。"
+    },
+    {
+      "start": 123.26,
+      "end": 130.94,
+      "en": "OK, now let's create more Subscriptions to see what would happen if you would subscribe multiple times to the same Observable.",
+      "zh": "接著建立更多訂閱，觀察多次訂閱相同 Observable 的結果。"
+    },
+    {
+      "start": 131.93,
+      "end": 134.64,
+      "en": "The first one will start immediately.",
+      "zh": "第一個立即開始。"
+    },
+    {
+      "start": 135.29,
+      "end": 144.35,
+      "en": "I'll just add 'Subscription 1:' over here, so we can recognize from which Subscription the",
+      "zh": "這裡加入「Subscription 1:」，辨別值來自哪個"
+    },
+    {
+      "start": 144.35,
+      "end": 145.31,
+      "en": "values are coming.",
+      "zh": "訂閱。"
+    },
+    {
+      "start": 146.06,
+      "end": 155.24,
+      "en": "Also, I'll add a console log over here, which will inform that 'Subscription 1 starts' at this point.",
+      "zh": "再加入 console.log，通知這裡「Subscription 1 starts」。"
+    },
+    {
+      "start": 156.18,
+      "end": 161.25,
+      "en": "OK, let's now add another Subscription after 1000 milliseconds.",
+      "zh": "接著在 1000 毫秒後新增另一個訂閱。"
+    },
+    {
+      "start": 165.63,
+      "end": 175.23,
+      "en": "OK, like so. And let's also add... Let's use this as it will be the same. And let's also add 'Subscription 2:'",
+      "zh": "像這樣。另外使用相同內容，再加上「Subscription 2:」，"
+    },
+    {
+      "start": 175.98,
+      "end": 180.65,
+      "en": "over here and the information that the 'Subscription 2 starts' as well.",
+      "zh": "以及「Subscription 2 starts」的資訊。"
+    },
+    {
+      "start": 182.46,
+      "end": 185.38,
+      "en": "Now we have two Subscriptions in our code.",
+      "zh": "現在程式裡有兩個訂閱。"
+    },
+    {
+      "start": 185.73,
+      "end": 191.52,
+      "en": "The first one will start immediately and the other will do so one second after that.",
+      "zh": "第一個立即開始，另一個則在一秒後開始。"
+    },
+    {
+      "start": 192.61,
+      "end": 203.53,
+      "en": "So before we run this, let's try to predict the outcome of our current code. Let's have a look at the function with our Observable's logic once more.",
+      "zh": "執行前，先預測結果。再看看包含 Observable 邏輯的函式。"
+    },
+    {
+      "start": 204.91,
+      "end": 215.35,
+      "en": "So, it generates the first value 'Alice' immediately, then the value 'Ben' after 2000 milliseconds, and lastly, the value 'Charlie' after four seconds.",
+      "zh": "它會立即產生 Alice，2000 毫秒後產生 Ben，最後在四秒後產生 Charlie。"
+    },
+    {
+      "start": 216.73,
+      "end": 222,
+      "en": "We've said previously that subscribing is just like calling the function inside of the Observable.",
+      "zh": "先前說過，訂閱就像呼叫 Observable 內的函式。"
+    },
+    {
+      "start": 222.34,
+      "end": 230.22,
+      "en": "So the first Subscription, which starts immediately, will run this Observable's logic first,",
+      "zh": "因此，立即開始的第一個訂閱會先執行 Observable 邏輯，"
+    },
+    {
+      "start": 230.23,
+      "end": 241.63,
+      "en": "and will get the notifications, the emissions as we've just described it, like: 'Alice' immediately, then 'Ben' after two seconds, and lastly, 'Charlie' after four seconds after the Subscription starts.",
+      "zh": "收到的通知就像剛才描述：立即收到 Alice，訂閱開始兩秒後收到 Ben，四秒後收到 Charlie。"
+    },
+    {
+      "start": 242.11,
+      "end": 248.98,
+      "en": "And in the meantime, one second after the first Subscription starts, the second Subscription will",
+      "zh": "同時，第一個訂閱開始一秒後，第二個訂閱"
+    },
+    {
+      "start": 248.98,
+      "end": 258.5,
+      "en": "also run this Observable's logic and will also get these emissions in the same way, like: 'Alice' immediately then 'Ben', and lastly, 'Charlie'.",
+      "zh": "也執行 Observable 邏輯，以相同方式收到這些值：立即收到 Alice，再來 Ben，最後 Charlie。"
+    },
+    {
+      "start": 259.24,
+      "end": 266.98,
+      "en": "So in other words, these Subscriptions will execute our Observable's logic independently from each other.",
+      "zh": "換句話說，這些訂閱會彼此獨立地執行 Observable 邏輯。"
+    },
+    {
+      "start": 267.13,
+      "end": 275.65,
+      "en": "And as the second Subscription is made a second later, we will see a one second delay, a one second difference between the emitted values in the console.",
+      "zh": "因為第二個訂閱晚一秒開始，所以主控台中的值也會相差一秒。"
+    },
+    {
+      "start": 276.4,
+      "end": 278.95,
+      "en": "Let's see whether that's true and run this code.",
+      "zh": "執行程式，確認是否如此。"
+    },
+    {
+      "start": 279.43,
+      "end": 280.81,
+      "en": "Watch closely for the delay.",
+      "zh": "留意這個延遲。"
+    },
+    {
+      "start": 288.57,
+      "end": 296.85,
+      "en": "As we can see, it worked exactly as expected, so each Subscription executed the Observable's logic independently.",
+      "zh": "如你所見，完全符合預期，每個訂閱都獨立執行 Observable 邏輯。"
+    },
+    {
+      "start": 297.15,
+      "end": 304.72,
+      "en": "And we've observed also a one second delay between the values which reached the Observers provided for each Subscription.",
+      "zh": "我們也觀察到，傳到各個訂閱所提供的 Observer 的值，有一秒延遲。"
+    },
+    {
+      "start": 305.52,
+      "end": 310.14,
+      "en": "So, as you can see, subscribing is just like calling the function inside of the Observable.",
+      "zh": "因此，訂閱就像呼叫 Observable 內的函式。"
+    },
+    {
+      "start": 310.35,
+      "end": 317.93,
+      "en": "And in other words, each time we call the subscribe method on the Observable, the function embedded inside of the Observable is run.",
+      "zh": "換句話說，每次對 Observable 呼叫 subscribe，都會執行其內部函式。"
+    },
+    {
+      "start": 318.24,
+      "end": 323.82,
+      "en": "So each Subscription is a separate independent Observable's execution.",
+      "zh": "所以，每個訂閱都是彼此獨立的 Observable 執行。"
+    }
+  ]
+}

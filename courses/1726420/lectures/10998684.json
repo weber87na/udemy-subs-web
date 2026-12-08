@@ -1,0 +1,169 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10998684",
+  "title": "Subjects and Stores - New Section Kickoff",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "03a3b637367c6bb0fde8f42d3ac15c132b034148c9ad2910238badf31ef25762",
+  "cues": [
+    {
+      "start": 3.7,
+      "end": 6.04,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.04,
+      "end": 11.16,
+      "en": "In this lesson, we are going to start a new section of the Rxjs in practice course.",
+      "zh": "這堂課開始進入 RxJS 實務課程的新章節。"
+    },
+    {
+      "start": 11.17,
+      "end": 19.9,
+      "en": "In this section we are going to be covering the store observable pattern and we are going to be implementing our own custom store from scratch.",
+      "zh": "本章會介紹 Store Observable 模式，並從零實作自己的 Store。"
+    },
+    {
+      "start": 19.9,
+      "end": 27.76,
+      "en": "We will first introduce the notion of Rxjs subject and we will talk about different types of subjects.",
+      "zh": "首先介紹 RxJS Subject，以及不同種類的 Subject。"
+    },
+    {
+      "start": 27.76,
+      "end": 34.96,
+      "en": "We are going to be covering a plane, subject behavior subjects, a sink subjects and replay subjects.",
+      "zh": "包括一般 Subject、BehaviorSubject、AsyncSubject 與 ReplaySubject。"
+    },
+    {
+      "start": 34.96,
+      "end": 41.59,
+      "en": "We are then going to cover a few more rxjs operators that are commonly used together with the store pattern.",
+      "zh": "接著再介紹幾個常與 Store 模式搭配使用的 RxJS 運算子。"
+    },
+    {
+      "start": 41.59,
+      "end": 49.12,
+      "en": "So let's get started by grabbing the lessons code that we can find here in the course repository in the branch.",
+      "zh": "先取得課程儲存庫裡的課程程式碼，位於分支"
+    },
+    {
+      "start": 49.12,
+      "end": 50.86,
+      "en": "Two the store.",
+      "zh": "2-store。"
+    },
+    {
+      "start": 50.86,
+      "end": 62,
+      "en": "If you want to grab the lessons code as a zip file, we need first to click into the branch here in the dropdown and then we can get a zip file using the download zip button.",
+      "zh": "若要以 ZIP 檔取得程式碼，必須先在下拉選單切換分支，再按 Download ZIP。"
+    },
+    {
+      "start": 62,
+      "end": 67.91,
+      "en": "Another way of grabbing the lessons code is to use the following git command in your workspace.",
+      "zh": "另一種方式，是在工作目錄執行以下 Git 命令。"
+    },
+    {
+      "start": 67.91,
+      "end": 76.52,
+      "en": "You can type git checkout minus B the name of the local branch to the store and here the name of the remote branch.",
+      "zh": "輸入 git checkout -b，加上本機分支名稱 2-store，接著是遠端分支名稱。"
+    },
+    {
+      "start": 76.52,
+      "end": 81.32,
+      "en": "Once you have the lessons code installed, we can go ahead and start here.",
+      "zh": "取得課程程式碼後，就可以啟動"
+    },
+    {
+      "start": 81.32,
+      "end": 85.76,
+      "en": "Our rest API server by running the command NPM run server.",
+      "zh": "REST API 伺服器，執行 npm run server。"
+    },
+    {
+      "start": 85.76,
+      "end": 91.76,
+      "en": "And after a moment we should get here the message that the server is running as usual in Port 9000.",
+      "zh": "稍等片刻，就應該看到伺服器一如往常在連接埠 9000 執行的訊息。"
+    },
+    {
+      "start": 91.76,
+      "end": 97.28,
+      "en": "Let's then switch here to another terminal and start our front end by running NPM.",
+      "zh": "切到另一個終端機，執行 npm"
+    },
+    {
+      "start": 97.28,
+      "end": 98.96000000000001,
+      "en": "Start after a moment.",
+      "zh": "start，啟動前端。稍等片刻，"
+    },
+    {
+      "start": 98.96000000000001,
+      "end": 103.61,
+      "en": "Our development server will be up and running in port 4200.",
+      "zh": "開發伺服器就會在連接埠 4200 執行。"
+    },
+    {
+      "start": 103.64,
+      "end": 111.71000000000001,
+      "en": "As usual, now that we have our project playground ready, let's now introduce the notion of Rxjs subject.",
+      "zh": "一如往常，練習專案準備好後，接著介紹 RxJS Subject。"
+    },
+    {
+      "start": 111.71000000000001,
+      "end": 114.35,
+      "en": "In the next couple of lessons we are going to cover.",
+      "zh": "接下來幾堂課會說明，"
+    },
+    {
+      "start": 114.35,
+      "end": 116.50999999999999,
+      "en": "What is an Rxjs subject?",
+      "zh": "RxJS Subject 是什麼？"
+    },
+    {
+      "start": 116.50999999999999,
+      "end": 118.22,
+      "en": "When should we use it and why?",
+      "zh": "何時應該使用它，為什麼？"
+    },
+    {
+      "start": 118.25,
+      "end": 122.12,
+      "en": "And what are the different types of subjects that we have available?",
+      "zh": "以及有哪些不同類型的 Subject？"
+    },
+    {
+      "start": 122.12,
+      "end": 130.19,
+      "en": "And we will then use one of those subjects to implement our own centralized store following the centralized store pattern.",
+      "zh": "之後會使用其中一種 Subject，遵循集中式 Store 模式，實作自己的集中式 Store。"
+    },
+    {
+      "start": 130.19,
+      "end": 132.88,
+      "en": "But we won't be using a third party library.",
+      "zh": "不過，我們不使用第三方函式庫。"
+    },
+    {
+      "start": 132.89,
+      "end": 138.17000000000002,
+      "en": "Instead, we are going to be writing our own custom store for learning purposes.",
+      "zh": "而是為了學習，自行撰寫 Store。"
+    },
+    {
+      "start": 138.2,
+      "end": 141.29,
+      "en": "This is coming right up in the next few lessons.",
+      "zh": "接下來幾堂課就會講解。"
+    }
+  ]
+}

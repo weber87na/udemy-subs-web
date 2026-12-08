@@ -1,0 +1,427 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19246930",
+  "title": "pepsi logo",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b6f95714198284e2b1354e0bc475b2f2a603af992da86ee0ae4f4c703c46ce20",
+  "cues": [
+    {
+      "start": 0.85,
+      "end": 1.9,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.9,
+      "end": 4.15,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 4.15,
+      "end": 9.85,
+      "en": "In this lesson we're going to create the Pepsi logo using only H T L and C Ss.",
+      "zh": "這一堂只用 HTML 和 CSS 製作 Pepsi 標誌。"
+    },
+    {
+      "start": 10,
+      "end": 11.88,
+      "en": "It's gonna be an easy and fun lesson.",
+      "zh": "這會是輕鬆有趣的一堂。"
+    },
+    {
+      "start": 11.95,
+      "end": 14.15,
+      "en": "So let's see how we can create it.",
+      "zh": "來看看如何製作。"
+    },
+    {
+      "start": 14.17,
+      "end": 24.06,
+      "en": "I will start here in my h t demo by adding a div and giving it a class of Pepsi and that's all we need for HDMI out.",
+      "zh": "先在 HTML 加入 div，類別設成 pepsi；HTML 只需要這樣。"
+    },
+    {
+      "start": 24.53,
+      "end": 38.19,
+      "en": "Then I will go to my C Ss and I will target the Pepsi class give it height three hundred pixels width",
+      "zh": "接著到 CSS 選取 pepsi 類別，height 設為 300px，width"
+    },
+    {
+      "start": 39.78,
+      "end": 46.59,
+      "en": "300 pixels background color this blue color.",
+      "zh": "也是 300px，background-color 使用這種藍色。"
+    },
+    {
+      "start": 46.76,
+      "end": 54.54,
+      "en": "So the Pepsi div will be the blue part of the Pepsi logo and we will be adding the white and red parts to it to form the logo shape.",
+      "zh": "pepsi 這個 div 會是標誌的藍色部分，再加上白色與紅色，形成標誌。"
+    },
+    {
+      "start": 54.8,
+      "end": 68.83,
+      "en": "And because the logo is a circle I will add border radius 50 percent then border 10 pixels solid",
+      "zh": "因為標誌是圓形，加入 border-radius: 50%，再加上 border: 10px solid。"
+    },
+    {
+      "start": 72.4,
+      "end": 79.62,
+      "en": "and finally position relative.",
+      "zh": "最後加入 position: relative。"
+    },
+    {
+      "start": 79.65,
+      "end": 84.21000000000001,
+      "en": "So now you can see we just have a blue circle with a white border around it.",
+      "zh": "現在可以看到一個藍色圓形，周圍有白色邊框。"
+    },
+    {
+      "start": 84.24,
+      "end": 84.91,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 84.93,
+      "end": 87.44,
+      "en": "Now let's work on the white part of the logo.",
+      "zh": "接著製作標誌的白色部分。"
+    },
+    {
+      "start": 87.48,
+      "end": 91.02,
+      "en": "We will use the before sudo element to create this white part.",
+      "zh": "使用 ::before 偽元素來製作。"
+    },
+    {
+      "start": 91.02,
+      "end": 102.59,
+      "en": "So I will go to my C Ss and say Pepsi colon before and inside that I will add content empty strings",
+      "zh": "到 CSS 加入 .pepsi::before，content 設為空字串，"
+    },
+    {
+      "start": 102.8,
+      "end": 106.09,
+      "en": "because we don't want any text in there position.",
+      "zh": "因為不需要文字；再加入 position，"
+    },
+    {
+      "start": 107.36,
+      "end": 108.08,
+      "en": "Absolute",
+      "zh": "設成 absolute。"
+    },
+    {
+      "start": 111.31,
+      "end": 118.16,
+      "en": "400 pixels width 500 pixels.",
+      "zh": "尺寸這裡使用 400px，width 則為 500px。"
+    },
+    {
+      "start": 118.19,
+      "end": 129.94,
+      "en": "Now if we go to our demo and we take a look at the white part you can see it's curved right here then it's a straight line but it's not a circle.",
+      "zh": "看看示範中的白色部分，這裡是曲線，接著變成直線，它不是圓形。"
+    },
+    {
+      "start": 129.94,
+      "end": 134.69,
+      "en": "In other words it has a curve or a radius that is less than 50 percent.",
+      "zh": "換句話說，它的圓角半徑小於 50%。"
+    },
+    {
+      "start": 134.83,
+      "end": 139.57,
+      "en": "Unlike the red part you can see the red one is part of a big circle.",
+      "zh": "紅色部分則不同，可以看到紅色是大圓的一部分。"
+    },
+    {
+      "start": 139.75,
+      "end": 141.66,
+      "en": "All right let's go back.",
+      "zh": "好，回到程式碼。"
+    },
+    {
+      "start": 142.06,
+      "end": 146.13,
+      "en": "In order to add this curve to the white part I will add border radius",
+      "zh": "要讓白色部分有這個曲線，加入 border-radius，"
+    },
+    {
+      "start": 149.07999999999998,
+      "end": 155.72,
+      "en": "25 percent then background color white.",
+      "zh": "設成 25%，background-color 設為 white。"
+    },
+    {
+      "start": 155.77,
+      "end": 158.99,
+      "en": "Of course.",
+      "zh": "當然就是白色。"
+    },
+    {
+      "start": 159.19,
+      "end": 166.65,
+      "en": "So now you can see the white background is completely covering up the blue circle because it has much more width and height.",
+      "zh": "現在白色背景完全蓋住藍色圓形，因為寬高大得多。"
+    },
+    {
+      "start": 166.69,
+      "end": 171.42000000000002,
+      "en": "So now we need to position it properly in order to make the blue part appear again.",
+      "zh": "所以必須正確定位，讓藍色部分重新露出。"
+    },
+    {
+      "start": 171.43,
+      "end": 179.78,
+      "en": "We need to shift it to the left and to the top and maybe rotated a little so that we can get the shape of the blue part to look how we want.",
+      "zh": "需要向左、向上移動，也可能稍微旋轉，讓藍色部分呈現想要的形狀。"
+    },
+    {
+      "start": 179.82999999999998,
+      "end": 185.9,
+      "en": "Let's actually do that in the browser with a little trial and error so we can see clearly what is happening.",
+      "zh": "直接在瀏覽器試著調整，就能清楚看到變化。"
+    },
+    {
+      "start": 185.92,
+      "end": 188.19,
+      "en": "I will right click and inspect the white part.",
+      "zh": "按右鍵，檢查白色部分。"
+    },
+    {
+      "start": 191.58,
+      "end": 192.57,
+      "en": "And I will go here.",
+      "zh": "接著到這裡，"
+    },
+    {
+      "start": 192.57,
+      "end": 194.31,
+      "en": "Inside its declaration.",
+      "zh": "在它的樣式宣告裡，"
+    },
+    {
+      "start": 194.31,
+      "end": 196.59,
+      "en": "And I will add top.",
+      "zh": "加入 top。"
+    },
+    {
+      "start": 196.8,
+      "end": 198.48,
+      "en": "We want to shift it to the top.",
+      "zh": "我們要向上移動。"
+    },
+    {
+      "start": 198.48,
+      "end": 204.18,
+      "en": "So we will use a negative value let's say minus 50 pixels to start.",
+      "zh": "所以使用負值，先試 -50px。"
+    },
+    {
+      "start": 204.18,
+      "end": 211.64,
+      "en": "So as you can see the white background was shifted toward the top by 50 pixels in order to change the value in real time.",
+      "zh": "可以看到白色背景向上移動 50px；要即時修改數值，"
+    },
+    {
+      "start": 211.65,
+      "end": 214.95,
+      "en": "I will press on it an increase or decrease it.",
+      "zh": "先點選數值，再增加或減少。"
+    },
+    {
+      "start": 215.01,
+      "end": 220.37,
+      "en": "Using the arrows of my keyboard that will change the values and affect the element immediately.",
+      "zh": "使用鍵盤方向鍵，就會立即改變數值並影響元素。"
+    },
+    {
+      "start": 220.38,
+      "end": 226.47,
+      "en": "As you can see so I will keep shifting the white part toward the top until I think it's in a good position.",
+      "zh": "因此持續將白色部分往上移，直到位置合適。"
+    },
+    {
+      "start": 227.67000000000002,
+      "end": 230.32,
+      "en": "I think minus 160 pixels is good.",
+      "zh": "我覺得 -160px 很好。"
+    },
+    {
+      "start": 230.4,
+      "end": 239.52,
+      "en": "Then I will hit enter and add left and I will also play with the values to shift the white part to the",
+      "zh": "接著按 Enter，加入 left，同樣調整數值，讓白色部分往"
+    },
+    {
+      "start": 239.52,
+      "end": 243.35,
+      "en": "left until it's in a good position.",
+      "zh": "左移，直到位置適當。"
+    },
+    {
+      "start": 243.48,
+      "end": 254.3,
+      "en": "So I think minus 240 pixels is a good position then we want to rotate it a little so I will add transform",
+      "zh": "我覺得 -240px 很適合，然後稍微旋轉，加入 transform，"
+    },
+    {
+      "start": 255.29,
+      "end": 259.87,
+      "en": "rotate and I will rotate it by minus 18 degrees",
+      "zh": "使用 rotate，旋轉 -18 度。"
+    },
+    {
+      "start": 263.15,
+      "end": 263.7,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 263.72,
+      "end": 268.86,
+      "en": "So now you can see the white part looks exactly the way we want it's curved from here.",
+      "zh": "現在白色部分正是想要的樣子，這裡是曲線，"
+    },
+    {
+      "start": 269,
+      "end": 270.82,
+      "en": "Then it becomes a straight line.",
+      "zh": "接著變成直線。"
+    },
+    {
+      "start": 270.84,
+      "end": 274.79,
+      "en": "OK let's just copy those values and paste them in our C Ss",
+      "zh": "把這些值複製，貼回 CSS。"
+    },
+    {
+      "start": 280.85,
+      "end": 281.49,
+      "en": "OK.",
+      "zh": "好。"
+    },
+    {
+      "start": 281.51,
+      "end": 284.24,
+      "en": "Now we want to work on the red part of the Pepsi logo.",
+      "zh": "接著製作 Pepsi 標誌的紅色部分。"
+    },
+    {
+      "start": 284.27,
+      "end": 286.76,
+      "en": "We will use the after pseudo element to create it.",
+      "zh": "使用 ::after 偽元素。"
+    },
+    {
+      "start": 287.18,
+      "end": 300.51,
+      "en": "I will go right here and say Pepsi colon after then inside that I will add position absolute content",
+      "zh": "加入 .pepsi::after，裡面設定 position: absolute，content"
+    },
+    {
+      "start": 301.9,
+      "end": 302.8,
+      "en": "empty strings",
+      "zh": "設成空字串。"
+    },
+    {
+      "start": 306.24,
+      "end": 320.08,
+      "en": "500 pixels width 550 pixels border radius 50 percent because it was a circular shape when we looked",
+      "zh": "這裡的尺寸使用 500px，width 為 550px，border-radius 設成 50%，因為示範中它是"
+    },
+    {
+      "start": 320.08,
+      "end": 331.1,
+      "en": "at our demo and background color our red color so here is the big red part sitting on top of our blue",
+      "zh": "圓形，再將背景設成紅色；這個大紅色部分會蓋在藍色"
+    },
+    {
+      "start": 331.1,
+      "end": 337.82,
+      "en": "circle again we just need to move it around until it's position properly so I will target it inside my inspector",
+      "zh": "圓形上，同樣只要移動到正確位置；在檢查工具選取它，"
+    },
+    {
+      "start": 342.03,
+      "end": 343.40999999999997,
+      "en": "and I will add top",
+      "zh": "加入 top，"
+    },
+    {
+      "start": 347.27,
+      "end": 348.95,
+      "en": "and I will start shifting it upward",
+      "zh": "開始往上移。"
+    },
+    {
+      "start": 357.87,
+      "end": 359.31,
+      "en": "then I will add left",
+      "zh": "接著加入 left，"
+    },
+    {
+      "start": 362.56,
+      "end": 371.58,
+      "en": "and start shifting it to the left.",
+      "zh": "開始向左移。"
+    },
+    {
+      "start": 371.65,
+      "end": 372.37,
+      "en": "Here we go.",
+      "zh": "就是這樣。"
+    },
+    {
+      "start": 372.4,
+      "end": 376.9,
+      "en": "I think those values are very good so let's copy them and paste them into our code",
+      "zh": "我覺得這些值很適合，複製後貼回程式碼。"
+    },
+    {
+      "start": 382.98,
+      "end": 388.98,
+      "en": "then finally let's remove all the parts that are visible outside our circle so that we can get our logo.",
+      "zh": "最後移除圓形外的所有可見部分，就能得到標誌。"
+    },
+    {
+      "start": 389.04,
+      "end": 395.27,
+      "en": "I will go inside the Pepsi selector and I will add overflow hidden",
+      "zh": "在 pepsi 選擇器裡加入 overflow: hidden。"
+    },
+    {
+      "start": 398.59000000000003,
+      "end": 399.68,
+      "en": "in just like that.",
+      "zh": "就這樣，"
+    },
+    {
+      "start": 399.73,
+      "end": 401.90999999999997,
+      "en": "You can see we now have our Pepsi logo.",
+      "zh": "現在有了 Pepsi 標誌。"
+    },
+    {
+      "start": 401.98,
+      "end": 403,
+      "en": "It looks great.",
+      "zh": "看起來很棒。"
+    },
+    {
+      "start": 403,
+      "end": 405.46,
+      "en": "And we did it all using simple CSX.",
+      "zh": "而且全部只用了簡單的 CSS。"
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322458",
+  "title": "Cold Observable",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d16fd4d5bd78b07170ba286a36c06fc1c5e3cc6981a219c5e67fd40d73031a8b",
+  "cues": [
+    {
+      "start": 2.07,
+      "end": 8.94,
+      "en": "First, let's start with the Observable, which we've done quite a few of - the Cold Observable. We had",
+      "zh": "先從我們已經做過好幾個的冷 Observable 開始。我們有些"
+    },
+    {
+      "start": 8.94,
+      "end": 16.47,
+      "en": "an Observable which when we subscribed, produced and emitted values, sometimes immediately, sometimes with a time delay.",
+      "zh": "Observable，在訂閱時會產生並發出值，有時立即，有時有延遲。"
+    },
+    {
+      "start": 16.98,
+      "end": 20.4,
+      "en": "We have even created an Observable which used intervals.",
+      "zh": "甚至也建立過使用 interval 的 Observable。"
+    },
+    {
+      "start": 21.03,
+      "end": 25.61,
+      "en": "All those Observables produced the values independently for each Subscription.",
+      "zh": "這些 Observable 都會為每個訂閱獨立產生值。"
+    },
+    {
+      "start": 26.16,
+      "end": 34.94,
+      "en": "So, let's have a look at an example of a Cold Observable, which would produce and emit three values spread in time, for each new Subscription.",
+      "zh": "來看冷 Observable 的例子，為每個新訂閱，分散在不同時間產生並發出三個值。"
+    },
+    {
+      "start": 35.73,
+      "end": 42.79,
+      "en": "Let's say we subscribe to such Observable at this point of time and the code inside of the Observable is run,",
+      "zh": "假設在這個時間點訂閱，Observable 內部程式碼執行，"
+    },
+    {
+      "start": 42.81,
+      "end": 50.22,
+      "en": "so it starts producing the values for this Subscription. And produces the first value after some time.",
+      "zh": "開始為這個訂閱產生值，過一段時間產生第一個值。"
+    },
+    {
+      "start": 51.28,
+      "end": 58.18,
+      "en": "Then, we create another Subscription to the same Observable at this point of time, and the Observable's",
+      "zh": "接著，在這個時間點再次訂閱相同 Observable，其"
+    },
+    {
+      "start": 58.18,
+      "end": 69.55,
+      "en": "logic is run again, this time for our second Subscription. And if the time would go on, we would see the values as they are produced independently for each Subscription.",
+      "zh": "邏輯又執行一次，這次為第二個訂閱執行。隨時間經過，會看到各個訂閱獨立產生值。"
+    },
+    {
+      "start": 70.24,
+      "end": 73.96000000000001,
+      "en": "This is exactly how the Observables we've created so far looked like.",
+      "zh": "這正是到目前為止建立的 Observable 的樣子。"
+    },
+    {
+      "start": 74.26,
+      "end": 81.46000000000001,
+      "en": "All values were produced independently for each Subscription, and this is what describes them as Cold Observables.",
+      "zh": "所有值都是為每個訂閱獨立產生，這就是冷 Observable 的特徵。"
+    },
+    {
+      "start": 82.28999999999999,
+      "end": 86.52,
+      "en": "OK, now let's have a look at another example of a Cold Observable.",
+      "zh": "接著看另一個冷 Observable 例子。"
+    },
+    {
+      "start": 89.84,
+      "end": 95.81,
+      "en": "The Cold Observables don't always need to emit the exact same values at the same points of time, after",
+      "zh": "冷 Observable 不一定在訂閱後相同時間點，發出完全相同的值。"
+    },
+    {
+      "start": 95.81,
+      "end": 102.8,
+      "en": "subscribing. In this example, we'll see a Cold Observable which will produce different results for each Subscription.",
+      "zh": "這個例子會看到，每個訂閱可能產生不同結果。"
+    },
+    {
+      "start": 103.52000000000001,
+      "end": 109.25,
+      "en": "Let's imagine an Observable, which would call an HTTP endpoint each time we subscribe.",
+      "zh": "想像每次訂閱，就呼叫 HTTP 端點的 Observable。"
+    },
+    {
+      "start": 109.78999999999999,
+      "end": 116,
+      "en": "It would still be a Cold Observable as each Subscription would produce a separate HTTP request.",
+      "zh": "它仍然是冷 Observable，因為每個訂閱各自產生 HTTP 請求。"
+    },
+    {
+      "start": 116.92,
+      "end": 122.44,
+      "en": "Now, let's say we create three Subscriptions to such Observable at the same time.",
+      "zh": "假設同時建立三個訂閱。"
+    },
+    {
+      "start": 123.5,
+      "end": 132.29,
+      "en": "This means that each Subscription will run the Observable's logic independently. So, there will be a separate request made for each one of them.",
+      "zh": "每個訂閱都獨立執行 Observable 邏輯，因此各自發出請求。"
+    },
+    {
+      "start": 133.44,
+      "end": 140.03,
+      "en": "The Observable's logic will wait for the HTTP response and then emit it as a next notification and complete.",
+      "zh": "Observable 的邏輯等待 HTTP 回應，再透過 next 發出，然後完成。"
+    },
+    {
+      "start": 140.04,
+      "end": 142.43,
+      "en": "So, let's wait for some request to finish.",
+      "zh": "等待某個請求結束。"
+    },
+    {
+      "start": 142.44,
+      "end": 150.62,
+      "en": "And as we know, the servers sometimes respond very quickly, sometimes slowly, and there might also be some timeout or other failure.",
+      "zh": "你知道，伺服器有時回應快，有時慢，也可能逾時或發生其他失敗。"
+    },
+    {
+      "start": 151.23,
+      "end": 157.59,
+      "en": "So, let's say the first to receive the response is the second Subscription. A value with the response is emitted.",
+      "zh": "假設第二個訂閱最先收到回應，就發出含有回應的值。"
+    },
+    {
+      "start": 157.86,
+      "end": 163.89,
+      "en": "And the Observable also emits a complete notification, ending the Subscription as it has nothing more to do.",
+      "zh": "Observable 也發出 complete，結束訂閱，因為沒有其他事要做。"
+    },
+    {
+      "start": 164.88,
+      "end": 173.82999999999998,
+      "en": "Then, after some more time, the first call gets the response, so the Observer for the first Subscription would receive the response and the complete notification.",
+      "zh": "再過一段時間，第一個呼叫收到回應，所以第一個訂閱的 Observer 收到回應與 complete。"
+    },
+    {
+      "start": 174.66,
+      "end": 181.11,
+      "en": "And lastly, let's say the third response timed out or there was some server error, which means that",
+      "zh": "最後，假設第三個回應逾時，或伺服器發生錯誤，代表"
+    },
+    {
+      "start": 181.29,
+      "end": 188.43,
+      "en": "for the third Subscription, the Observable's code will emit an error with the error details as the payload.",
+      "zh": "對第三個訂閱，Observable 會發出 error，並攜帶錯誤詳細資料。"
+    },
+    {
+      "start": 189.8,
+      "end": 195.08,
+      "en": "So as you can see, a Cold Observable can also emit different values for each Subscription.",
+      "zh": "所以，冷 Observable 的每個訂閱也可以發出不同值。"
+    },
+    {
+      "start": 195.29,
+      "end": 201.14,
+      "en": "The important thing to remember here is that we can say that the Observable is Cold when it produces",
+      "zh": "重要的是，如果 Observable 在自己的邏輯內產生"
+    },
+    {
+      "start": 201.14,
+      "end": 211.34,
+      "en": "the source of the data inside of the Observable's logic. Like in this example, the Observable produced a separate, independent HTTP call for each Subscription.",
+      "zh": "資料來源，就可以稱為冷 Observable。像這裡為每個訂閱各自產生獨立 HTTP 呼叫。"
+    },
+    {
+      "start": 212.19,
+      "end": 220.07999999999998,
+      "en": "Let's now move on to the coding section in which we'll also make HTTP calls to see a similar Cold Observable in action.",
+      "zh": "接著進入實作，也會發出 HTTP 呼叫，看看類似的冷 Observable。"
+    },
+    {
+      "start": 223.45,
+      "end": 233.56,
+      "en": "In this part, we'll call an API using an HTTP request. We'll use the Random Data API from random- data-api.com.",
+      "zh": "這部分會透過 HTTP 呼叫 API，使用 random-data-api.com 的 Random Data API。"
+    },
+    {
+      "start": 234.04,
+      "end": 243.51,
+      "en": "This is an open API which allows to easily test HTTP calls. We'll be using a URL which will return random names.",
+      "zh": "這是公開 API，能輕鬆測試 HTTP 呼叫。我們使用會傳回隨機姓名的網址。"
+    },
+    {
+      "start": 243.52,
+      "end": 250.42,
+      "en": "So if I load this URL in the browser, we can see that it returns some JSON object with various names.",
+      "zh": "在瀏覽器載入網址，可以看到回傳包含各種姓名的 JSON 物件。"
+    },
+    {
+      "start": 250.96,
+      "end": 259.41,
+      "en": "For example, we can see the first name 'Conchita'. If I would refresh now, we can see a new set of values.",
+      "zh": "例如，名字是 Conchita。重新整理後，又會有新的一組值。"
+    },
+    {
+      "start": 259.78,
+      "end": 262.81,
+      "en": "This time the first name is 'Jamel'.",
+      "zh": "這次名字是 Jamel。"
+    },
+    {
+      "start": 263.72,
+      "end": 264.95,
+      "en": "OK, looks awesome.",
+      "zh": "看起來很棒。"
+    },
+    {
+      "start": 264.97,
+      "end": 268.57,
+      "en": "Let's copy this URL and move to our code editor.",
+      "zh": "複製網址，回到編輯器。"
+    },
+    {
+      "start": 272.08,
+      "end": 277.99,
+      "en": "OK, we'll use the 'ajax' function from the RxJS library to call the API.",
+      "zh": "我們使用 RxJS 的 ajax 函式呼叫 API。"
+    },
+    {
+      "start": 279.02,
+      "end": 283.71,
+      "en": "The 'ajax' function can be imported from rxjs/ajax.",
+      "zh": "可以從 rxjs/ajax 匯入 ajax。"
+    },
+    {
+      "start": 283.8,
+      "end": 285.08,
+      "en": "rxjs/ajax.",
+      "zh": "也就是 rxjs/ajax。"
+    },
+    {
+      "start": 286.24,
+      "end": 289.18,
+      "en": "OK. Now, what is this 'ajax' function?",
+      "zh": "那 ajax 函式是什麼？"
+    },
+    {
+      "start": 289.84000000000003,
+      "end": 297.31,
+      "en": "So the 'ajax' function is a helper function provided by RxJS. Such helper functions are called Creation",
+      "zh": "它是 RxJS 提供的輔助函式，這類函式稱為建立"
+    },
+    {
+      "start": 297.31,
+      "end": 302.14,
+      "en": "Functions or Creation Operators, and we'll talk more about them in the next section.",
+      "zh": "函式或建立運算子，下一章會多談。"
+    },
+    {
+      "start": 302.65,
+      "end": 313.38,
+      "en": "In short, these functions create a new Observable for us, so we don't have to use the 'new Observable' constructor and provide the whole logic every time we'd like to create a new Observable.",
+      "zh": "簡單說，它們替我們建立新的 Observable，不必每次都使用 new Observable 並提供完整邏輯。"
+    },
+    {
+      "start": 314.08,
+      "end": 322.38,
+      "en": "For example, this 'ajax' function will create an Observable which will send an HTTP request to the endpoint provided as an argument.",
+      "zh": "例如，ajax 會建立 Observable，向引數指定的端點發出 HTTP 請求。"
+    },
+    {
+      "start": 322.99,
+      "end": 326.92,
+      "en": "So, let's provide the URL to the API we've got in our clipboard.",
+      "zh": "因此，傳入剪貼簿裡的 API 網址。"
+    },
+    {
+      "start": 327.16,
+      "end": 333.1,
+      "en": "I'll paste it in. And now we can subscribe to our new AJAX Observable.",
+      "zh": "貼進來，現在就能訂閱新的 AJAX Observable。"
+    },
+    {
+      "start": 334.94,
+      "end": 341.3,
+      "en": "And let's provide the handler for the data we will receive. And once again, we'll just console log it.",
+      "zh": "也提供接收資料的處理函式，同樣只記錄到主控台。"
+    },
+    {
+      "start": 342.4,
+      "end": 344.23,
+      "en": "OK, let's now run the code.",
+      "zh": "現在執行。"
+    },
+    {
+      "start": 346.13,
+      "end": 351.83,
+      "en": "And we can see that we've successfully received the AJAX response from the API. And inside of",
+      "zh": "可以看到成功收到 API 的 AJAX 回應。而回應"
+    },
+    {
+      "start": 351.83,
+      "end": 358.15999999999997,
+      "en": "the response, we can see the same object we just saw with some random names in it.",
+      "zh": "裡可以看到剛才那種物件，包含隨機姓名。"
+    },
+    {
+      "start": 358.19,
+      "end": 363.02,
+      "en": "So this endpoint responds with random names each time we call it.",
+      "zh": "因此，每次呼叫端點都會傳回隨機姓名。"
+    },
+    {
+      "start": 364.01,
+      "end": 370.31,
+      "en": "This is cool, but this example is about explaining what the Cold Observable is about. So I'd like",
+      "zh": "這很有趣，不過這個例子是在解釋冷 Observable。我想"
+    },
+    {
+      "start": 370.31,
+      "end": 380.42,
+      "en": "to show you what would happen if we would subscribe to this Observable multiple times. So, each Subscription should make a separate HTTP call.",
+      "zh": "示範多次訂閱會如何，所以每個訂閱都應發出獨立 HTTP 呼叫。"
+    },
+    {
+      "start": 381.49,
+      "end": 389.65,
+      "en": "Before we add other Subscriptions, let's prepare our code a bit. So, let's assign our AJAX Observable to a const.",
+      "zh": "新增其他訂閱前，先整理程式碼，把 AJAX Observable 指定給 const。"
+    },
+    {
+      "start": 391.41,
+      "end": 392.73,
+      "en": "Like so.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 395.07,
+      "end": 398.78,
+      "en": "And adjust our current Subscription to use it.",
+      "zh": "調整目前的訂閱，使用它。"
+    },
+    {
+      "start": 400.85,
+      "end": 408.48,
+      "en": "And let's also not console log the whole data set we receive, but just the first name.",
+      "zh": "另外，不要記錄整份資料，只記錄名字。"
+    },
+    {
+      "start": 409.39,
+      "end": 418.25,
+      "en": "And as we're using TypeScript, we should also provide the type of the response over here. For now, I'll just put 'any' to solve the typing issues.",
+      "zh": "因為使用 TypeScript，也應指定回應型別。暫時用 any 解決型別問題。"
+    },
+    {
+      "start": 418.81,
+      "end": 427.84,
+      "en": "OK, let's also add 'Sub 1:' over here, to the console log, as a reference to see which Subscription received",
+      "zh": "在記錄中加入「Sub 1:」，方便辨識是哪個訂閱收到"
+    },
+    {
+      "start": 427.84,
+      "end": 428.71,
+      "en": "what the value.",
+      "zh": "哪個值。"
+    },
+    {
+      "start": 429.68,
+      "end": 437.12,
+      "en": "Now, let's add two more Subscriptions. Let's just duplicate the first one and adjust the console logs.",
+      "zh": "接著再加兩個訂閱，複製第一個並修改記錄訊息。"
+    },
+    {
+      "start": 439.04,
+      "end": 445.91,
+      "en": "So if we would run the code now, we should have three HTTP requests made, one by each Subscription.",
+      "zh": "現在執行，應該有三個 HTTP 請求，每個訂閱各一個。"
+    },
+    {
+      "start": 446.21,
+      "end": 449.38,
+      "en": "And each Subscription should receive a random value.",
+      "zh": "而且每個訂閱都應收到隨機值。"
+    },
+    {
+      "start": 449.75,
+      "end": 450.89,
+      "en": "Let's check whether that's true.",
+      "zh": "確認是否如此。"
+    },
+    {
+      "start": 451.87,
+      "end": 459.82,
+      "en": "I'll save the code now to run the code. And we can see that each of our Subscriptions received a different",
+      "zh": "儲存以執行程式。可以看到，每個訂閱收到不同"
+    },
+    {
+      "start": 459.82,
+      "end": 465.31,
+      "en": "response, which means that the Observable created with the 'ajax' function is an example of a Cold",
+      "zh": "回應，代表 ajax 建立的 Observable 是冷"
+    },
+    {
+      "start": 465.31,
+      "end": 472.75,
+      "en": "Observable as it produced a new source of emissions, namely a new HTTP request for each Subscription.",
+      "zh": "Observable 的例子，因為為每個訂閱產生新的資料來源，也就是新的 HTTP 請求。"
+    },
+    {
+      "start": 473.62,
+      "end": 477.13,
+      "en": "Let's now move on and see an example of a Hot Observable.",
+      "zh": "接著看看熱 Observable 的例子。"
+    }
+  ]
+}

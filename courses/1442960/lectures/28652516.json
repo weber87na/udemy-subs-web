@@ -1,0 +1,841 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28652516",
+  "title": "Angular Material Input Field: Lots Of Useful Options",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "425bb0979e28662a504fea6a7c00dbfbe3fb13692bf47b893f73fad06a3bf266",
+  "cues": [
+    {
+      "start": 3.72,
+      "end": 5.76,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.33,
+      "end": 12.66,
+      "en": "This new section of the course, we are going to introduce some of the most commonly used angular material form controls.",
+      "zh": "在課程接下來的部分，我們會介紹一些最常用的 Angular Material 表單控制項。"
+    },
+    {
+      "start": 12.87,
+      "end": 18.81,
+      "en": "And we're going to start in this lesson with what is probably the most used form control of all.",
+      "zh": "這一堂先從可能是使用頻率最高的表單控制項開始。"
+    },
+    {
+      "start": 18.81,
+      "end": 21.93,
+      "en": "I'm talking about the plain input text field.",
+      "zh": "也就是一般的文字輸入欄位。"
+    },
+    {
+      "start": 22.29,
+      "end": 28.29,
+      "en": "This is one of the most flexible and configurable form fields that we have available, and it's what",
+      "zh": "這是功能最靈活、可設定選項最多的表單欄位之一，"
+    },
+    {
+      "start": 28.29,
+      "end": 35.04,
+      "en": "gives many of our angular material applications that typical look and feel that given the floating placeholder",
+      "zh": "也讓許多 Angular Material 應用程式呈現出典型的外觀，尤其是它浮動的提示文字。"
+    },
+    {
+      "start": 35.04,
+      "end": 42.74,
+      "en": "of the input text that makes this type of component ideal for both mobile and desktop applications,",
+      "zh": "這種文字輸入元件非常適合行動裝置和桌面應用程式。"
+    },
+    {
+      "start": 42.75,
+      "end": 52.02,
+      "en": "you will notice that in desktop applications many times you have the label of the form field next to the form filled with the material input component.",
+      "zh": "你會發現，桌面應用程式常把欄位標籤放在欄位旁邊；使用 Material 輸入元件時，"
+    },
+    {
+      "start": 52.23,
+      "end": 59.37,
+      "en": "The label is part of the field and it will float out of the way when the user starts typing it.",
+      "zh": "標籤本身是欄位的一部分，使用者開始輸入後，標籤會浮動到旁邊讓出空間。"
+    },
+    {
+      "start": 59.55,
+      "end": 60.66,
+      "en": "Let's see it in action.",
+      "zh": "來實際看看。"
+    },
+    {
+      "start": 60.9,
+      "end": 67.71,
+      "en": "We're going to implement it here in our multi-step form here on step one of our component.",
+      "zh": "我們要在多步驟表單的第一步實作這個欄位。"
+    },
+    {
+      "start": 67.89,
+      "end": 79.71000000000001,
+      "en": "Now, if you notice the initial skeleton of this component, where we are going to be demonstrating the angular material input field, this just contains here a very simple, angular or reactive form",
+      "zh": "看看用來示範 Angular Material 輸入欄位的元件骨架，目前只有一個很簡單的 Angular 回應式表單。"
+    },
+    {
+      "start": 79.71000000000001,
+      "end": 82.71000000000001,
+      "en": "we have here a couple of fields, namely the title.",
+      "zh": "裡面有幾個欄位，例如 title。"
+    },
+    {
+      "start": 82.92,
+      "end": 87,
+      "en": "This is a required field with a minimum length and a maximum length.",
+      "zh": "這是必填欄位，並且設定了最小和最大長度。"
+    },
+    {
+      "start": 87.3,
+      "end": 92.61,
+      "en": "We have a date that we're going to be using to demonstrate the date picker, a couple of MultiChoice",
+      "zh": "另外有用來示範日期選擇器的日期欄位，以及幾個選擇欄位，"
+    },
+    {
+      "start": 92.61,
+      "end": 100.97,
+      "en": "fields to demonstrate that radial button and the select dropdown one field for checkboxes and another for text areas.",
+      "zh": "用來示範單選按鈕和下拉選單，還有核取方塊與文字區域欄位。"
+    },
+    {
+      "start": 100.97999999999999,
+      "end": 105.42,
+      "en": "In this lesson, we are going to focus on the input text component.",
+      "zh": "這一堂先專注在文字輸入元件。"
+    },
+    {
+      "start": 105.57,
+      "end": 110.03999999999999,
+      "en": "So let's start by adding a new form field here to our form template.",
+      "zh": "先在表單範本加入一個新的表單欄位。"
+    },
+    {
+      "start": 110.28,
+      "end": 114.12,
+      "en": "We're going to do that using this material form field directive.",
+      "zh": "我們使用 Material 的 mat-form-field 指令。"
+    },
+    {
+      "start": 114.27000000000001,
+      "end": 121.98,
+      "en": "This is a container directive that is going to allow us to customize the look and feel of the form field, as we will see in the moment.",
+      "zh": "這個容器指令可以讓我們自訂表單欄位的外觀，稍後就會看到。"
+    },
+    {
+      "start": 122.01,
+      "end": 126.96,
+      "en": "Inside it, we're going to add a plain angular HTML element.",
+      "zh": "在裡面加入一般的 HTML input 元素。"
+    },
+    {
+      "start": 127.08,
+      "end": 132.69,
+      "en": "Now, if you just leave this element as it is, it won't be an angular material input.",
+      "zh": "如果只保留這個元素原本的樣子，它還不是 Angular Material 輸入欄位。"
+    },
+    {
+      "start": 132.87,
+      "end": 137.64,
+      "en": "In order to turn it into one, you need to add the matte input directive.",
+      "zh": "必須加上 matInput 指令，才會成為 Material 輸入欄位。"
+    },
+    {
+      "start": 137.85,
+      "end": 140.76,
+      "en": "Now let's will have been let's added a placeholder.",
+      "zh": "接著加入提示文字。"
+    },
+    {
+      "start": 141,
+      "end": 143.64,
+      "en": "Let's have here the text coarse title.",
+      "zh": "這裡填入 Course title。"
+    },
+    {
+      "start": 143.94,
+      "end": 148.76,
+      "en": "Let's link back this input to our form to this property here.",
+      "zh": "再將這個輸入欄位連結到表單中的這個屬性。"
+    },
+    {
+      "start": 148.77,
+      "end": 155.46,
+      "en": "The title property using, for example, the Form Control Name Directive, and we are going to link",
+      "zh": "也就是 title 屬性，例如使用 formControlName 指令，"
+    },
+    {
+      "start": 155.46,
+      "end": 162.78,
+      "en": "this to the title fields before showing the many customization options that we have for the plain input field.",
+      "zh": "將它連到 title 欄位；介紹其他自訂選項之前，"
+    },
+    {
+      "start": 162.99,
+      "end": 167.61,
+      "en": "Let's go ahead and see this simple example in action here on the separate screen.",
+      "zh": "先在另一個畫面看看這個簡單範例。"
+    },
+    {
+      "start": 167.79,
+      "end": 173.34,
+      "en": "So as we can see, we have here the input field we can see here the place holder.",
+      "zh": "可以看到輸入欄位及其提示文字。"
+    },
+    {
+      "start": 173.46,
+      "end": 183.24,
+      "en": "So this looks like a plain input field, but notice that if you click on it, the place holder is going to float to the top and become here minimized.",
+      "zh": "它看起來像一般輸入欄位，但點擊之後，提示文字會浮到上方並縮小。"
+    },
+    {
+      "start": 183.51,
+      "end": 188.81,
+      "en": "We can now enter here the title of the course, for example, angular for beginners.",
+      "zh": "現在可以輸入課程標題，例如 Angular for Beginners。"
+    },
+    {
+      "start": 188.88,
+      "end": 195.21,
+      "en": "And when we click away from the field, the placeholder is going to remain here in its floating position.",
+      "zh": "點擊欄位外面之後，提示文字仍會保持在浮動位置。"
+    },
+    {
+      "start": 195.39,
+      "end": 201.49,
+      "en": "If we remove null the content of the field, the field is going to get marked in red as expected.",
+      "zh": "如果清除欄位內容，欄位就會如預期地標示為紅色。"
+    },
+    {
+      "start": 201.63,
+      "end": 206.67000000000002,
+      "en": "And we can see here that the place holder is going to float back to the input box.",
+      "zh": "提示文字也會回到輸入框裡。"
+    },
+    {
+      "start": 206.85,
+      "end": 215.01,
+      "en": "As we can see, this makes it very simple to make more responsive forms because we don't have the label of the field next to the input box.",
+      "zh": "因為欄位標籤不需要放在輸入框旁邊，所以很容易製作響應式表單。"
+    },
+    {
+      "start": 215.34,
+      "end": 226.15,
+      "en": "This property comes in very handy for building responsive forums because, for example, imagine that using here the Chrome dev tools we switch here to a mobile device.",
+      "zh": "這對響應式表單非常實用，例如在 Chrome 開發人員工具中切換到行動裝置。"
+    },
+    {
+      "start": 226.2,
+      "end": 235.71,
+      "en": "We can do so by using here the toggle device part, and then you can switch here to a phone, for example this one, and put it on portrait mode.",
+      "zh": "可以使用裝置切換工具，選擇一款手機，並切成直向模式。"
+    },
+    {
+      "start": 236.04,
+      "end": 241.29,
+      "en": "So here the input field is occupying almost the full width of the device.",
+      "zh": "這時輸入欄位幾乎占滿裝置寬度。"
+    },
+    {
+      "start": 241.5,
+      "end": 248.58,
+      "en": "You can see here that having the placeholder float to the top makes it very convenient to build a responsive form.",
+      "zh": "可以看出，讓提示文字浮到上方，很適合製作響應式表單。"
+    },
+    {
+      "start": 248.61,
+      "end": 254.46,
+      "en": "Because imagine what it would be to have this placeholder here occupy these much space.",
+      "zh": "想像一下，如果這段提示文字要占掉這麼多空間，"
+    },
+    {
+      "start": 254.64,
+      "end": 262.68,
+      "en": "And then we would only have this remainder space for the input field itself by using angular material form fields.",
+      "zh": "輸入欄位本身就只剩下這一點寬度；使用 Angular Material 表單欄位，"
+    },
+    {
+      "start": 262.71,
+      "end": 267.45,
+      "en": "This is one less thing that we need to worry about while building responsive forums.",
+      "zh": "就能在製作響應式表單時少煩惱一件事。"
+    },
+    {
+      "start": 267.72,
+      "end": 276.99,
+      "en": "You will notice that the input field has this typical angular material look and feel where the input field does not have here any border around it.",
+      "zh": "目前的輸入欄位是典型 Angular Material 外觀，周圍沒有邊框。"
+    },
+    {
+      "start": 277.26,
+      "end": 288.51,
+      "en": "Now, although this field is very convenient, maybe you want to change this typical default material appearance, and you can do so in the following way by going back here to our code base.",
+      "zh": "雖然這種外觀很方便，你可能還是想修改預設的 Material 樣式；回到程式碼就能設定。"
+    },
+    {
+      "start": 288.75,
+      "end": 297.87,
+      "en": "I'm going to go here, then I'm going to copy this form field and I'm going to provide here another version of it with a different appearance.",
+      "zh": "我先複製這個表單欄位，再提供另一個不同外觀的版本。"
+    },
+    {
+      "start": 298.14,
+      "end": 299.90999999999997,
+      "en": "So the matte form fill direct.",
+      "zh": "mat-form-field 指令，"
+    },
+    {
+      "start": 299.94,
+      "end": 307.68,
+      "en": "He has here a property called appearance, and you can switch it to multiple options, so you have the",
+      "zh": "有一個 appearance 屬性，可以設定幾種選項，包含"
+    },
+    {
+      "start": 307.68,
+      "end": 312.66,
+      "en": "feel appearance and you also have the outline appearance.",
+      "zh": "fill 外觀和 outline 外觀。"
+    },
+    {
+      "start": 312.87,
+      "end": 319.92,
+      "en": "So in order to demonstrate the three different appearances, I'm going to put them here side by side for comparison.",
+      "zh": "為了示範這三種不同的外觀，我把它們並排放在一起比較。"
+    },
+    {
+      "start": 320.1,
+      "end": 322.26,
+      "en": "Normally, of course, we wouldn't do this.",
+      "zh": "正常情況當然不會這樣做。"
+    },
+    {
+      "start": 322.26,
+      "end": 326.46,
+      "en": "We wouldn't link multiple inputs to the same foreign property.",
+      "zh": "我們不會把多個輸入欄位綁到同一個表單屬性。"
+    },
+    {
+      "start": 326.61,
+      "end": 330.39,
+      "en": "So this is just see the different appearances in action.",
+      "zh": "這裡只是為了展示不同外觀。"
+    },
+    {
+      "start": 330.51,
+      "end": 339.24,
+      "en": "So as we can see, we have here the standard angular material appearance without any border we can see here the feel appearance.",
+      "zh": "可以看到，標準 Angular Material 外觀沒有邊框，旁邊則是 fill 外觀。"
+    },
+    {
+      "start": 339.39,
+      "end": 350.73,
+      "en": "We can see that there is a slight background feel to our input box and we have here the outline where we can see clearly an input border.",
+      "zh": "fill 輸入框有淡淡的背景填色；outline 則有清楚的輸入框邊框。"
+    },
+    {
+      "start": 350.85,
+      "end": 359.61,
+      "en": "So I'm going to type in here subtext in all three fields so that we can see what they look like with some input filled in.",
+      "zh": "我在三個欄位都輸入一些文字，看看有內容時的樣子。"
+    },
+    {
+      "start": 359.82,
+      "end": 370.17,
+      "en": "So as we can see in this case, it has the advantage that the place holder will float to the top, making it easy for the user to know what the field is about.",
+      "zh": "第一種外觀的優點是提示文字會浮到上方，讓使用者知道這是什麼欄位。"
+    },
+    {
+      "start": 370.44,
+      "end": 374.43,
+      "en": "And in the other two cases, the place holder has disappeared.",
+      "zh": "另外兩種情況下，提示文字則消失了。"
+    },
+    {
+      "start": 374.64,
+      "end": 381.72,
+      "en": "As you can see, the default appearance is slightly more user friendly because the user can still know what the field is about.",
+      "zh": "因此這裡的預設外觀稍微友善一些，因為使用者仍能知道欄位的用途。"
+    },
+    {
+      "start": 382.05,
+      "end": 391.47,
+      "en": "The presence of the visible place holder really helps out the user to understand a more complex for we then of different fields and options available.",
+      "zh": "提示文字保持可見，有助於使用者理解包含許多欄位和選項的複雜表單。"
+    },
+    {
+      "start": 391.62,
+      "end": 394.1,
+      "en": "So let's then go back here to our code base.",
+      "zh": "接著回到程式碼。"
+    },
+    {
+      "start": 394.24,
+      "end": 403.86,
+      "en": "We're going to remove these two alternative appearances, and let's now see what options we have available for customizing the behavior of these material input field.",
+      "zh": "刪除這兩個替代外觀，看看有哪些選項能自訂 Material 輸入欄位的行為。"
+    },
+    {
+      "start": 404.1,
+      "end": 408.36,
+      "en": "First of all, let's talk about the positioning of the floating label.",
+      "zh": "首先談談浮動標籤的位置。"
+    },
+    {
+      "start": 408.48,
+      "end": 414.63,
+      "en": "So by default, the placeholder is going to float if you type some text on the field.",
+      "zh": "預設情況下，當你在欄位輸入文字，提示文字就會浮起來。"
+    },
+    {
+      "start": 414.64,
+      "end": 423.3,
+      "en": "Otherwise, the placeholder will remain in its natural place in a non float that state you can control this behavior using here.",
+      "zh": "否則提示文字會留在原來的位置，不會浮動；可以透過"
+    },
+    {
+      "start": 423.3,
+      "end": 427.83,
+      "en": "The float labeled property of the material firm feel very active.",
+      "zh": "Material 表單欄位指令的 floatLabel 屬性控制這個行為。"
+    },
+    {
+      "start": 428.01,
+      "end": 432.12,
+      "en": "So, for example, let's say that you want to see the label always floated.",
+      "zh": "例如希望標籤永遠維持浮動狀態。"
+    },
+    {
+      "start": 432.36,
+      "end": 436.89,
+      "en": "You can set this property to always let's see what these looks like.",
+      "zh": "就把這個屬性設成 always，來看看效果。"
+    },
+    {
+      "start": 436.92,
+      "end": 441.39,
+      "en": "So as we can see, the label is always floated independently.",
+      "zh": "可以看到，標籤一直維持浮動，"
+    },
+    {
+      "start": 441.39,
+      "end": 447.93,
+      "en": "If you have type text in here or not, if we click away from it, we can see that this remains on the float.",
+      "zh": "不管有沒有輸入文字都一樣；即使點到外面，仍然保持"
+    },
+    {
+      "start": 447.93,
+      "end": 456.27,
+      "en": "That state use might be useful for some fields, but on the other hand, you might want to ensure that the label never floats.",
+      "zh": "浮動狀態。這對某些欄位可能有用，但你也可能希望標籤永遠不要浮動。"
+    },
+    {
+      "start": 456.57,
+      "end": 459.63,
+      "en": "You can do that by setting this property to never.",
+      "zh": "這時可以把屬性設成 never。"
+    },
+    {
+      "start": 459.9,
+      "end": 461.75,
+      "en": "Let's have a look at these in action.",
+      "zh": "來看看實際效果。"
+    },
+    {
+      "start": 461.76,
+      "end": 471.48,
+      "en": "So as we can see, the label is currently not floating, and if we type in here something, the label is still not being shown.",
+      "zh": "目前標籤沒有浮起來，輸入文字之後，也不會顯示浮動標籤。"
+    },
+    {
+      "start": 471.65999999999997,
+      "end": 482.82,
+      "en": "If you want to restore the default behavior for the label, you can also set here at the property to auto or simply remove it, and auto will be the default value.",
+      "zh": "要恢復標籤的預設行為，可以設成 auto，或直接移除這個屬性，因為 auto 就是預設值。"
+    },
+    {
+      "start": 482.97,
+      "end": 491.34,
+      "en": "Another very useful feature of the material input field is the ability to add suffixes and prefixes to the form field.",
+      "zh": "Material 輸入欄位另一個很實用的功能，是在欄位加入前綴和後綴。"
+    },
+    {
+      "start": 491.55,
+      "end": 499.59,
+      "en": "So let's say, for example, that this is a phone number field and we would like to have, for example, a prefix for a given country.",
+      "zh": "例如這是一個電話欄位，希望顯示某個國家的電話區碼作為前綴。"
+    },
+    {
+      "start": 499.77,
+      "end": 504.99,
+      "en": "We can do so by using here the Mat Prefix Directive in a very similar way.",
+      "zh": "可以使用 matPrefix 指令。"
+    },
+    {
+      "start": 504.99,
+      "end": 509.43,
+      "en": "We can add here a suffix by using MUT suffix.",
+      "zh": "同樣地，也可以使用 matSuffix 加上後綴。"
+    },
+    {
+      "start": 509.64,
+      "end": 515.31,
+      "en": "Let's say that this is a monetary field that we want to end with dot zero zero.",
+      "zh": "例如金額欄位希望以 .00 結尾。"
+    },
+    {
+      "start": 515.49,
+      "end": 517.17,
+      "en": "Let's have a look at these in action.",
+      "zh": "來看看實際效果。"
+    },
+    {
+      "start": 517.38,
+      "end": 523.77,
+      "en": "As we can see, we have here the prefix and the suffix as expected, and this is part of the field.",
+      "zh": "可以看到，前綴和後綴如預期出現，而且是欄位的一部分。"
+    },
+    {
+      "start": 523.77,
+      "end": 527.4,
+      "en": "It's embedded inside the content of the input field.",
+      "zh": "它們直接嵌在輸入欄位的內容中。"
+    },
+    {
+      "start": 527.58,
+      "end": 535.89,
+      "en": "Besides suffixes and prefixes, we might also want to add an informative note below the input field.",
+      "zh": "除了前綴和後綴，也可能想在輸入欄位下方加入說明。"
+    },
+    {
+      "start": 535.98,
+      "end": 540.18,
+      "en": "We can do so very easily by using the Mat Hint Directive.",
+      "zh": "使用 matHint 指令就能輕鬆做到。"
+    },
+    {
+      "start": 540.39,
+      "end": 545.48,
+      "en": "This can be used to add any complementary information that you want about the field.",
+      "zh": "可以用它補充任何與欄位相關的資訊。"
+    },
+    {
+      "start": 545.49,
+      "end": 547.21,
+      "en": "You can set its alignment.",
+      "zh": "也可以設定對齊方式。"
+    },
+    {
+      "start": 547.23,
+      "end": 550.92,
+      "en": "I'm going to put it to the bottom end of the field.",
+      "zh": "我把它放在欄位下方的尾端。"
+    },
+    {
+      "start": 551.28,
+      "end": 558.03,
+      "en": "So in our case, I'm going to use it to display how many characters the user has already typed in here.",
+      "zh": "這裡會用它顯示使用者目前輸入了多少字元。"
+    },
+    {
+      "start": 558.27,
+      "end": 565.92,
+      "en": "If we check here the definition of our form field, we are going to see that the title field has a maximum length of 60 characters.",
+      "zh": "看看表單欄位的定義，可以知道 title 最長是 60 個字元。"
+    },
+    {
+      "start": 566.22,
+      "end": 570.79,
+      "en": "So we are going to display that here as the input hint for that.",
+      "zh": "我們要把這項資訊顯示為輸入提示。"
+    },
+    {
+      "start": 570.81,
+      "end": 574.64,
+      "en": "Let's start by giving here and name to the title field.",
+      "zh": "首先替 title 輸入欄位建立一個範本參考名稱。"
+    },
+    {
+      "start": 574.65,
+      "end": 576.33,
+      "en": "Let's call it simply title.",
+      "zh": "就叫 title。"
+    },
+    {
+      "start": 576.6,
+      "end": 582.21,
+      "en": "And now we can use this a reference to the title input to display here some text.",
+      "zh": "現在可以利用這個 title 輸入元素的參考顯示文字。"
+    },
+    {
+      "start": 582.42,
+      "end": 587.01,
+      "en": "Let's display the length of the string that the user has already typed.",
+      "zh": "顯示使用者已輸入字串的長度。"
+    },
+    {
+      "start": 587.31,
+      "end": 597.39,
+      "en": "We accessed the title field, so here we are accessing the actual input element because this is not an angular component so we can access the values drink.",
+      "zh": "存取 title 時，拿到的是實際的 input 元素，因為它不是 Angular 元件，所以可以取得 value 字串。"
+    },
+    {
+      "start": 597.63,
+      "end": 599.67,
+      "en": "And from there, we can grab the.",
+      "zh": "再從字串取得長度。"
+    },
+    {
+      "start": 600.35,
+      "end": 606.83,
+      "en": "And this is the length that the user has already typed out of a maximum of 60 characters.",
+      "zh": "這就是使用者已輸入的字元數，上限為 60 個字元。"
+    },
+    {
+      "start": 607.1,
+      "end": 608.87,
+      "en": "Let's have a look at these in action.",
+      "zh": "來看看效果。"
+    },
+    {
+      "start": 608.96,
+      "end": 612.73,
+      "en": "So switching here to a larger window, let's start typing here.",
+      "zh": "切換到較大的視窗，開始輸入。"
+    },
+    {
+      "start": 612.74,
+      "end": 616.97,
+      "en": "Our title notice that we're at zero of 60 characters.",
+      "zh": "注意目前標題字元數顯示為 0／60。"
+    },
+    {
+      "start": 617.21,
+      "end": 624.56,
+      "en": "If we start typing, we are going to see that our material hint is adapting to the content of the text.",
+      "zh": "開始輸入後，Material 提示會隨著文字內容更新。"
+    },
+    {
+      "start": 624.83,
+      "end": 631.48,
+      "en": "And if we keep typing, we are going to reach the 60 characters, so everything is working as expected.",
+      "zh": "繼續輸入就會到 60 個字元，因此目前運作符合預期。"
+    },
+    {
+      "start": 631.49,
+      "end": 637.88,
+      "en": "And this is a very typical example of how to use the Material Hint Directive, but you could use this",
+      "zh": "這是 matHint 指令很典型的用法，但也可以用它"
+    },
+    {
+      "start": 637.88,
+      "end": 643.58,
+      "en": "to display any helpful text that you want to associate to this particular field.",
+      "zh": "顯示任何對這個欄位有幫助的文字。"
+    },
+    {
+      "start": 643.79,
+      "end": 650.75,
+      "en": "One thing that you don't want to use the material directive for is for displaying Eyharts linked to the field.",
+      "zh": "不過，不應該使用 matHint 來顯示欄位的錯誤訊息。"
+    },
+    {
+      "start": 650.96,
+      "end": 656,
+      "en": "So for that, we have a separate directive, which is the material error directive.",
+      "zh": "錯誤訊息有專門的指令，也就是 mat-error。"
+    },
+    {
+      "start": 656.21,
+      "end": 663.92,
+      "en": "You can have as many material errors as directives as you need for a given text field, so one for each error.",
+      "zh": "同一個文字欄位可以依需求加入多個 mat-error，每種錯誤各用一個。"
+    },
+    {
+      "start": 664.19,
+      "end": 667.52,
+      "en": "In our case, we are going to demonstrate here only one.",
+      "zh": "這裡只示範其中一種。"
+    },
+    {
+      "start": 667.76,
+      "end": 672.32,
+      "en": "And let's link this to the minimum length requirement of the field.",
+      "zh": "把它連結到欄位的最小長度要求。"
+    },
+    {
+      "start": 672.59,
+      "end": 682.16,
+      "en": "So if the field has less than five characters and the user tabs away from the field, then we want to show here an error message.",
+      "zh": "如果欄位少於 5 個字元，而且使用者離開欄位，就顯示錯誤訊息。"
+    },
+    {
+      "start": 682.25,
+      "end": 688.61,
+      "en": "So I'm going to paste in here the error message it will see a minimum length of five characters is required.",
+      "zh": "我貼上錯誤訊息，內容是至少需要 5 個字元。"
+    },
+    {
+      "start": 688.76,
+      "end": 691.4,
+      "en": "Now, we don't want to show this all the time.",
+      "zh": "我們不希望訊息一直顯示。"
+    },
+    {
+      "start": 691.4,
+      "end": 699.68,
+      "en": "So let's add here and now if condition, we only want to show this if the error is active for this particular",
+      "zh": "所以加入 ngIf 條件，只有這個欄位出現該錯誤時，"
+    },
+    {
+      "start": 699.68,
+      "end": 707.2,
+      "en": "field and for that, we are going to need to access that form of field linked here to the title property.",
+      "zh": "才顯示訊息，因此需要取得與 title 屬性連結的表單欄位。"
+    },
+    {
+      "start": 707.21,
+      "end": 714.17,
+      "en": "We can access this form filled by using this get there that we have here in our component skeleton.",
+      "zh": "可以使用元件骨架中已有的 getter 取得這個表單欄位。"
+    },
+    {
+      "start": 714.32,
+      "end": 725.39,
+      "en": "So whenever we access this, get that we are accessing the form, we are accessing its controls and we are accessing the title control, using that title control.",
+      "zh": "存取這個 getter 時，就是存取 form 的 controls，再取得 title 控制項。"
+    },
+    {
+      "start": 725.63,
+      "end": 734.18,
+      "en": "We are going to be able to determine if this particular error is active or not by accessing here the errors object.",
+      "zh": "利用 title 控制項的 errors 物件，就能判斷這項錯誤目前是否存在。"
+    },
+    {
+      "start": 734.36,
+      "end": 739.37,
+      "en": "From here, we are going to check if the mean length error is present.",
+      "zh": "接著檢查其中是否有 minlength 錯誤。"
+    },
+    {
+      "start": 739.61,
+      "end": 744.08,
+      "en": "Notice that if the field is valid, then there won't be any errors object.",
+      "zh": "注意欄位有效時，不會有 errors 物件。"
+    },
+    {
+      "start": 744.08,
+      "end": 751.04,
+      "en": "So I'm using here this operator in order to avoid any error accessing it appropriately in an object that does not exist.",
+      "zh": "因此這裡使用這個運算子，避免存取不存在物件的屬性而發生錯誤。"
+    },
+    {
+      "start": 751.31,
+      "end": 753.62,
+      "en": "Let's now check out this feature in action.",
+      "zh": "現在來看看這項功能。"
+    },
+    {
+      "start": 753.86,
+      "end": 762.07,
+      "en": "So if we start typing here in our field, we are going to see that no error is being shown and this is normal.",
+      "zh": "開始在欄位輸入時，不會顯示錯誤，這是正常的。"
+    },
+    {
+      "start": 762.08,
+      "end": 773.78,
+      "en": "We wouldn't want to confuse the user showing an error too early, but if the user stops interacting with the field and clicks away from it, then and only then the field is going to be marked in error.",
+      "zh": "我們不希望太早顯示錯誤，讓使用者困惑；只有停止操作欄位並點到其他地方，才會將欄位標示為錯誤。"
+    },
+    {
+      "start": 773.78,
+      "end": 776.72,
+      "en": "And we can see here the corresponding error message.",
+      "zh": "這時就能看到對應的錯誤訊息。"
+    },
+    {
+      "start": 776.96,
+      "end": 779.99,
+      "en": "Now you can add as many messages as you want.",
+      "zh": "你可以加入任意數量的訊息。"
+    },
+    {
+      "start": 779.99,
+      "end": 788.72,
+      "en": "They will also appear below the input field, but typically you want to try to show only one error message at the time.",
+      "zh": "它們也會顯示在輸入欄位下方，但通常應盡量一次只顯示一則錯誤。"
+    },
+    {
+      "start": 788.84,
+      "end": 796.79,
+      "en": "If you follow that rule, then you can see that it's very easy to build a responsive forms using this type of input fields.",
+      "zh": "遵守這個原則，就很容易使用這類輸入欄位製作響應式表單。"
+    },
+    {
+      "start": 797.15,
+      "end": 803.63,
+      "en": "And this is because the material field has reserved here the space for one and only one error message.",
+      "zh": "因為 Material 欄位在這裡只預留了一則錯誤訊息的空間。"
+    },
+    {
+      "start": 803.93,
+      "end": 811.13,
+      "en": "If you continue to type in the field until you reach the minimum length, then the message is going to be immediately deleted.",
+      "zh": "繼續輸入，直到達到最小長度，訊息就會立刻消失。"
+    },
+    {
+      "start": 811.28,
+      "end": 814.79,
+      "en": "So as you can see, there are a ton of features for input fields.",
+      "zh": "可以看到，輸入欄位有非常多功能。"
+    },
+    {
+      "start": 815.03,
+      "end": 822.32,
+      "en": "These are the most typical components that we use in an angular material application in the sense that they are the most iconic.",
+      "zh": "這是 Angular Material 應用程式最典型、最具代表性的元件之一，"
+    },
+    {
+      "start": 822.53,
+      "end": 830.36,
+      "en": "With this floating placeholder system, we are now going to cover a lot more form controls in the angular material library.",
+      "zh": "尤其是浮動提示文字的設計；接下來會介紹 Angular Material 中更多表單控制項。"
+    },
+    {
+      "start": 830.39,
+      "end": 839.87,
+      "en": "We are going to talk about in the next few lessons about, for example, radio buttons, dropdown boxes, check boxes that speakers, tooltips, cetera.",
+      "zh": "後面幾堂會談到單選按鈕、下拉選單、核取方塊、日期選擇器、工具提示等等。"
+    },
+    {
+      "start": 840.11,
+      "end": 844.91,
+      "en": "All the firm controls that you need to build just about any application later on.",
+      "zh": "這些表單控制項足以建構各種應用程式。"
+    },
+    {
+      "start": 844.91,
+      "end": 856.25,
+      "en": "In the course, we are going to move on to much more complex components, such as, for example, data tables, three components we can talk about drag and drop responsive design, custom themes and much",
+      "zh": "課程稍後會介紹更複雜的元件，例如資料表格、樹狀元件，也會談拖放、響應式設計、自訂主題，以及"
+    },
+    {
+      "start": 856.25,
+      "end": 856.64,
+      "en": "more.",
+      "zh": "更多內容。"
+    },
+    {
+      "start": 856.76,
+      "end": 859.58,
+      "en": "This is coming right up in the next few lessons.",
+      "zh": "接下來幾堂就會陸續介紹。"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322366",
+  "title": "Synchronous Emission - Next Notification",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "af952d92af3a7f64396289628897d7686e5b9eeeaf0ca7474875955739b8c5c6",
+  "cues": [
+    {
+      "start": 1.73,
+      "end": 9.17,
+      "en": "Now, let's emit a single value, which in other words, means emitting a single next notification.",
+      "zh": "現在發出單一值，換句話說，就是發出單一 next 通知。"
+    },
+    {
+      "start": 12.59,
+      "end": 20.57,
+      "en": "Let's start where we left. The objective here is to make the Observable emit a string value 'Alice' immediately",
+      "zh": "從剛才的地方繼續。目標是讓 Observable 在訂閱後立即發出字串 Alice，"
+    },
+    {
+      "start": 20.57,
+      "end": 28.07,
+      "en": "after subscribing, and to provide the handler for the next notifications, which will console log each emitted value.",
+      "zh": "並提供 next 通知處理函式，把每個值記錄到主控台。"
+    },
+    {
+      "start": 29.29,
+      "end": 31.98,
+      "en": "You can pause now and try to do this on your own.",
+      "zh": "可以先暫停，自己試試。"
+    },
+    {
+      "start": 34.66,
+      "end": 35.56,
+      "en": "Did you succeed?",
+      "zh": "成功了嗎？"
+    },
+    {
+      "start": 36.45,
+      "end": 44.09,
+      "en": "Let's now do this together. First, let's emit the value 'Alice'. To do so we need to modify our Observable's",
+      "zh": "一起做。首先發出 Alice，需要修改 Observable"
+    },
+    {
+      "start": 44.1,
+      "end": 50.56,
+      "en": "logic and call the subscriber next and provide the value",
+      "zh": "邏輯，呼叫 subscriber.next，提供值"
+    },
+    {
+      "start": 50.58,
+      "end": 56.79,
+      "en": "'Alice'. As our Observable emits string values, we can provide the type over here.",
+      "zh": "Alice。因為 Observable 發出字串，可以在這裡指定型別。"
+    },
+    {
+      "start": 58.22,
+      "end": 65.57,
+      "en": "Now, let's add a handler for the next notifications. We could create an Observer object with the next",
+      "zh": "接著加入 next 通知處理函式。可以建立定義 next"
+    },
+    {
+      "start": 65.57,
+      "end": 73.43,
+      "en": "method defined, but as we are interested in handling the next notifications only, we can use the shorthand version of the Observer.",
+      "zh": "方法的 Observer 物件，但因為只想處理 next，可以用 Observer 簡寫。"
+    },
+    {
+      "start": 73.7,
+      "end": 82.78999999999999,
+      "en": "So let's provide a single callback to the subscribe method. For each value emitted, we'll simply console log it.",
+      "zh": "所以，只向 subscribe 傳入單一回呼，將每個值輸出到主控台。"
+    },
+    {
+      "start": 85.1,
+      "end": 87.32,
+      "en": "OK, let's run the code now.",
+      "zh": "執行程式。"
+    },
+    {
+      "start": 89.52,
+      "end": 99.12,
+      "en": "And we can see that everything was run as previously. The new thing is that we've emitted a value, which we've then console logged in the next notification handler.",
+      "zh": "一切和先前一樣執行，新增的部分是發出值，再由 next 通知處理函式記錄。"
+    },
+    {
+      "start": 100.49000000000001,
+      "end": 103.74000000000001,
+      "en": "We can see that we subscribe.",
+      "zh": "可以看到，我們先訂閱，"
+    },
+    {
+      "start": 105.53,
+      "end": 114.02000000000001,
+      "en": "Then, the Observable logic was instantly executed. Then, the next notification was emitted and the handler",
+      "zh": "Observable 邏輯立即執行，然後發出 next 通知，呼叫 next"
+    },
+    {
+      "start": 114.02000000000001,
+      "end": 118.94,
+      "en": "for the next notifications was called, which console logged the value.",
+      "zh": "處理函式，把值記錄到主控台。"
+    },
+    {
+      "start": 119.09,
+      "end": 125.36,
+      "en": "And after that, the console log which is placed just after calling the subscribe method, was run.",
+      "zh": "之後才執行位於 subscribe 呼叫後方的 console.log。"
+    },
+    {
+      "start": 126.69,
+      "end": 132.84,
+      "en": "The important thing to notice here is that the emitted values are passed to the Observer's next notification",
+      "zh": "這裡要注意的重要概念是，發出的值會立即傳給 Observer 的 next"
+    },
+    {
+      "start": 132.84,
+      "end": 142.38,
+      "en": "handler immediately, in a synchronous way. In the next example we'll add more emissions, including an asynchronous one.",
+      "zh": "處理函式，也就是同步傳送。下一個例子會加入更多值，包括非同步發出的值。"
+    }
+  ]
+}

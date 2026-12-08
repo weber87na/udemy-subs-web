@@ -1,0 +1,499 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10799520",
+  "title": "Form Draft Pre-Save Example and the RxJs Filter Operator",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cb2f04cc4692024495fddc022643405fb95d5820f7817e59e7f492b3eb3bbae6",
+  "cues": [
+    {
+      "start": 3.58,
+      "end": 5.65,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.65,
+      "end": 11.92,
+      "en": "In this lesson, we are going to implement an example of an operation that would benefit from observable concatenation.",
+      "zh": "這堂課會實作一個能受益於 Observable 串接的操作範例。"
+    },
+    {
+      "start": 11.92,
+      "end": 18.69,
+      "en": "We are also going to cover another commonly used rxjs operator, which is going to be the filter operator.",
+      "zh": "也會介紹另一個常用的 RxJS 運算子，也就是 filter。"
+    },
+    {
+      "start": 18.7,
+      "end": 23.38,
+      "en": "Let's then start by defining two streams that we would like to concatenate.",
+      "zh": "先定義兩個想要串接的串流。"
+    },
+    {
+      "start": 23.41,
+      "end": 28.99,
+      "en": "To give a concrete example, let's take here the edit course dialogue component.",
+      "zh": "舉個具體例子，我們使用這個編輯課程的對話框元件。"
+    },
+    {
+      "start": 29.02,
+      "end": 39.19,
+      "en": "This is a simple form where we can edit a couple of fields, such as the course description, the course category, and here a general description of the course.",
+      "zh": "這是簡單的表單，可以編輯幾個欄位，例如課程簡述、課程分類，以及這裡的完整課程說明。"
+    },
+    {
+      "start": 39.19,
+      "end": 43.36,
+      "en": "We want to implement an autosave functionality.",
+      "zh": "我們想實作自動儲存功能。"
+    },
+    {
+      "start": 43.36,
+      "end": 55.15,
+      "en": "So we want to implement in this dialog sort of a background save of this form so that the form is already being saved in the background as the user edits it.",
+      "zh": "也就是在這個對話框裡，讓表單在背景儲存，使用者編輯的同時就會儲存。"
+    },
+    {
+      "start": 55.18,
+      "end": 62.42,
+      "en": "This is very useful for creating a form draft where the form is pre saved and if the user comes back",
+      "zh": "這很適合建立表單草稿，預先儲存表單，讓使用者回到"
+    },
+    {
+      "start": 62.42,
+      "end": 70.31,
+      "en": "to the page, it already has some data in it in order to make it really simple to implement this type of use cases.",
+      "zh": "頁面時已經有資料。為了讓這類情境容易實作，"
+    },
+    {
+      "start": 70.31,
+      "end": 79.61,
+      "en": "The Angular framework provides here at the level of the form an observable that emits the values that are contained in the form.",
+      "zh": "Angular 在表單層級提供 Observable，會發出表單中的值。"
+    },
+    {
+      "start": 79.61,
+      "end": 91.4,
+      "en": "So this form here that contains these multiple fields has linked to it a value observable that we can subscribe to and combine with other observables.",
+      "zh": "因此，這個包含多個欄位的表單，會連結一個數值 Observable，可以訂閱並與其他 Observable 組合。"
+    },
+    {
+      "start": 91.4,
+      "end": 94.82,
+      "en": "Let's have a look at this particular observable in action.",
+      "zh": "我們來看看這個 Observable 的實際運作。"
+    },
+    {
+      "start": 94.82,
+      "end": 103.72999999999999,
+      "en": "We are going to go here to the initialization function of our component and we are going to see that indeed this value changes.",
+      "zh": "前往元件的初始化函式，可以看到 valueChanges"
+    },
+    {
+      "start": 103.72999999999999,
+      "end": 109,
+      "en": "Property here is, as you can see, an observable that is emitting values.",
+      "zh": "屬性確實是會發出值的 Observable。"
+    },
+    {
+      "start": 109.00999999999999,
+      "end": 116.39,
+      "en": "Let's have a look at what these values exactly are by printing the values of this observable to the console.",
+      "zh": "把這個 Observable 的值印到主控台，看看實際內容。"
+    },
+    {
+      "start": 116.39,
+      "end": 120.38,
+      "en": "Let's switch to a larger window to see what these values look like.",
+      "zh": "切到較大的視窗，觀察這些值的樣貌。"
+    },
+    {
+      "start": 120.38,
+      "end": 131.29,
+      "en": "So we have here our edit course dialog opened and if we now switch here any of the values in the form, we are going to see that here in the console we get emitted a new object.",
+      "zh": "這裡已開啟編輯課程對話框，如果修改表單中任何值，就會看到主控台發出一個新物件。"
+    },
+    {
+      "start": 131.29,
+      "end": 135.58,
+      "en": "This object contains all the properties of the form.",
+      "zh": "這個物件包含表單的所有屬性。"
+    },
+    {
+      "start": 135.58,
+      "end": 143.11,
+      "en": "As you can see, this observable here will emit a new value if we change any of the values in the form.",
+      "zh": "如你所見，只要更改表單中的任何值，這個 Observable 就會發出新值。"
+    },
+    {
+      "start": 143.11,
+      "end": 151.24,
+      "en": "So as you can see, if we edit here the description, we also get a new value and notice that we get",
+      "zh": "例如編輯簡述時，也會得到新值，而且注意，"
+    },
+    {
+      "start": 151.24,
+      "end": 156.22,
+      "en": "a new value with each keyup event here in the description.",
+      "zh": "簡述欄位每次發生 keyup 事件時，都會得到一個新值。"
+    },
+    {
+      "start": 156.22,
+      "end": 162.34,
+      "en": "So this value change is observable is a good example of a stream of values.",
+      "zh": "因此，valueChanges Observable 是很好的數值串流範例。"
+    },
+    {
+      "start": 162.34,
+      "end": 165.52,
+      "en": "The value emitted is the form content.",
+      "zh": "它發出的值就是表單內容。"
+    },
+    {
+      "start": 165.55,
+      "end": 172,
+      "en": "Going back to our program, we can now take this observable and apply new operations to it.",
+      "zh": "回到程式，現在可以對這個 Observable 套用其他操作。"
+    },
+    {
+      "start": 172,
+      "end": 177.67000000000002,
+      "en": "In this case, what we would like to do is to filter out the form values that are invalid.",
+      "zh": "這裡我們想濾除無效的表單值。"
+    },
+    {
+      "start": 177.67000000000002,
+      "end": 184.58,
+      "en": "So in order to filter out certain values of a stream, we are going to be using the Rxjs filter.",
+      "zh": "要濾除串流中的特定值，就會使用 RxJS 的 filter"
+    },
+    {
+      "start": 184.58,
+      "end": 185.45,
+      "en": "Operator.",
+      "zh": "運算子。"
+    },
+    {
+      "start": 185.45,
+      "end": 190.19,
+      "en": "This operator takes a predicate function that must return a boolean.",
+      "zh": "這個運算子接受一個判斷函式，必須傳回布林值，"
+    },
+    {
+      "start": 190.19,
+      "end": 191.63,
+      "en": "True or false?",
+      "zh": "也就是 true 或 false。"
+    },
+    {
+      "start": 191.66,
+      "end": 196.88,
+      "en": "If that value is true, it means that the value should be included in the output.",
+      "zh": "如果結果是 true，表示這個值應該包含在輸出中。"
+    },
+    {
+      "start": 196.91,
+      "end": 205.67000000000002,
+      "en": "If, on the other hand, the value is false, it means that the value should be filtered out and excluded from the output.",
+      "zh": "相反地，如果是 false，就表示應該將這個值濾除，不納入輸出。"
+    },
+    {
+      "start": 205.67000000000002,
+      "end": 212.54,
+      "en": "Let's then apply the pipe function and see the filter operator in action so we can check if the form",
+      "zh": "套用 pipe 函式，看看 filter 運算子的作用。我們可以檢查表單"
+    },
+    {
+      "start": 212.54,
+      "end": 218.66,
+      "en": "field is valid by inspecting here the valid flag of the form control.",
+      "zh": "控制項的 valid 旗標，判斷表單欄位是否有效。"
+    },
+    {
+      "start": 218.66,
+      "end": 223.34,
+      "en": "So this is going to be our first stream of values that we want to combine.",
+      "zh": "這就是第一個想要組合的數值串流。"
+    },
+    {
+      "start": 223.34,
+      "end": 233.75,
+      "en": "Now the second stream of values is going to be one Http request that we want to do to the backend to save the current value of the form.",
+      "zh": "第二個數值串流，則是向後端發出 HTTP 請求，儲存表單目前的值。"
+    },
+    {
+      "start": 233.75,
+      "end": 238.31,
+      "en": "Let's see how we would implement this logic without observables.",
+      "zh": "先看看如果不用 Observable，會怎麼實作這個邏輯。"
+    },
+    {
+      "start": 238.31,
+      "end": 245.57,
+      "en": "What we would do here is in the subscribe method we would take the form changes that correspond to a",
+      "zh": "我們會在 subscribe 方法中，取出對應於"
+    },
+    {
+      "start": 245.57,
+      "end": 252.32,
+      "en": "valid form value and we would make a call to the backend and we would do so using, for example, the fetch API.",
+      "zh": "有效表單值的變更，再呼叫後端，例如使用 fetch API。"
+    },
+    {
+      "start": 252.62,
+      "end": 258.29,
+      "en": "To make this Http call, we first need to specify here which URL do we want to hit.",
+      "zh": "要發出 HTTP 呼叫，首先得指定要存取哪個網址。"
+    },
+    {
+      "start": 258.29,
+      "end": 266.93,
+      "en": "So we are going to be hitting slash API slash courses and we are going to be hitting here the course ID that we want to save.",
+      "zh": "這裡會存取 /api/courses，並在後面加上要儲存的課程 ID。"
+    },
+    {
+      "start": 266.93,
+      "end": 273.38,
+      "en": "We have the course ID available here in the local course member variable of this component.",
+      "zh": "課程 ID 可以從這個元件的 course 成員變數取得。"
+    },
+    {
+      "start": 273.38,
+      "end": 278,
+      "en": "So this is the URL of our rest API that we want to target.",
+      "zh": "這就是要存取的 REST API 網址。"
+    },
+    {
+      "start": 278.03,
+      "end": 283.22,
+      "en": "Next, we need to specify what type of Http request do we want to do?",
+      "zh": "接著，需要指定要發出哪一種類型的 HTTP 請求。"
+    },
+    {
+      "start": 283.22,
+      "end": 293.75,
+      "en": "So the fetch API by default is going to do get requests, but we can specify here other types of Http requests using the method property.",
+      "zh": "fetch API 預設發出 GET 請求，但可以用 method 屬性指定其他 HTTP 請求類型。"
+    },
+    {
+      "start": 293.75,
+      "end": 298.04,
+      "en": "So we are going to say that we want to do an Http put request.",
+      "zh": "這裡指定要發出 HTTP PUT 請求。"
+    },
+    {
+      "start": 298.07,
+      "end": 300.23,
+      "en": "The next thing that we need to specify is the.",
+      "zh": "下一個需要指定的是"
+    },
+    {
+      "start": 300.34,
+      "end": 309.07,
+      "en": "Ball the of the put request, which in this case it's going to be the changes of the form that we are just making.",
+      "zh": "PUT 請求的 body，這裡就是剛剛所做的表單變更。"
+    },
+    {
+      "start": 309.07,
+      "end": 314.89,
+      "en": "So this object contains here valid form changes that we want to save in the back end.",
+      "zh": "這個物件包含要儲存到後端的有效表單變更。"
+    },
+    {
+      "start": 314.92,
+      "end": 318.46,
+      "en": "We want to make the body of the Http request a string.",
+      "zh": "我們要讓 HTTP 請求的主體是字串。"
+    },
+    {
+      "start": 318.46,
+      "end": 326.89,
+      "en": "So let's call json.stringify on the valid form object and we are going to make that the body of our",
+      "zh": "因此對有效的表單物件呼叫 JSON.stringify，並將結果作為"
+    },
+    {
+      "start": 326.89,
+      "end": 338.26,
+      "en": "put request in order for our back end to recognize this as a valid request, we need to just specify here a couple of headers, the content type header.",
+      "zh": "PUT 請求的主體。為了讓後端識別這是有效請求，還需要指定標頭，也就是 Content-Type。"
+    },
+    {
+      "start": 338.26,
+      "end": 345.34000000000003,
+      "en": "So we are going to say that the content type of this particular request is going to be application slash.",
+      "zh": "我們指定這個請求的內容類型是 application/"
+    },
+    {
+      "start": 345.34000000000003,
+      "end": 346.48,
+      "en": "Jason.",
+      "zh": "json。"
+    },
+    {
+      "start": 346.48,
+      "end": 351.88,
+      "en": "Otherwise our back end won't be able to extract the Json payload from the request.",
+      "zh": "否則，後端就無法從請求取出 JSON 資料。"
+    },
+    {
+      "start": 351.88,
+      "end": 354.31,
+      "en": "Fetch is now going to return a promise.",
+      "zh": "fetch 現在會傳回 Promise。"
+    },
+    {
+      "start": 354.31,
+      "end": 357.85,
+      "en": "So we could call here dot then and get here.",
+      "zh": "因此可以接上 .then，取得"
+    },
+    {
+      "start": 357.85,
+      "end": 367.64,
+      "en": "The result of evaluating this promise after the request goes through to the back end, we could also add here dot catch for error handling like we did before.",
+      "zh": "這個請求送到後端之後，Promise 處理完成的結果。也可以像先前一樣，加上 .catch 處理錯誤。"
+    },
+    {
+      "start": 367.64,
+      "end": 371.96,
+      "en": "We would like to handle this http request as an observable.",
+      "zh": "我們想把這個 HTTP 請求當成 Observable 來處理。"
+    },
+    {
+      "start": 371.96,
+      "end": 381.41,
+      "en": "So what we would like to do here is to convert this promise into an observable and we can do that by calling here from promise.",
+      "zh": "也就是把 Promise 轉成 Observable，這裡可以呼叫 fromPromise。"
+    },
+    {
+      "start": 381.41,
+      "end": 388.61,
+      "en": "This is an rxjs method that takes a promise and creates an observable derived from it.",
+      "zh": "這個 RxJS 方法接受 Promise，並建立從它衍生的 Observable。"
+    },
+    {
+      "start": 388.64,
+      "end": 394.7,
+      "en": "We can now take the output of from promise and assign this to an observable variable.",
+      "zh": "接著把 fromPromise 的輸出指定給 Observable 變數。"
+    },
+    {
+      "start": 394.7,
+      "end": 397.34000000000003,
+      "en": "We are going to call it save course.",
+      "zh": "把它稱為 saveCourse。"
+    },
+    {
+      "start": 397.34000000000003,
+      "end": 403.99,
+      "en": "So this observable will not trigger the Http request unless we subscribe to it.",
+      "zh": "講師表示，這個 Observable 要等到被訂閱時才會觸發 HTTP 請求。"
+    },
+    {
+      "start": 404,
+      "end": 409.33,
+      "en": "Let's now subscribe to this observable in order to trigger the Http request.",
+      "zh": "現在訂閱這個 Observable，以觸發 HTTP 請求。"
+    },
+    {
+      "start": 409.34000000000003,
+      "end": 417.05,
+      "en": "In this version of the program, we have combined the two streams by nesting here multiple subscription calls.",
+      "zh": "在這個版本的程式裡，我們透過巢狀的多次訂閱呼叫，組合了兩個串流。"
+    },
+    {
+      "start": 417.05,
+      "end": 419.78,
+      "en": "This is something that we want to avoid on Rxjs.",
+      "zh": "這是使用 RxJS 時想避免的事。"
+    },
+    {
+      "start": 419.81,
+      "end": 421.22,
+      "en": "It's an anti-pattern.",
+      "zh": "它是一種反模式。"
+    },
+    {
+      "start": 421.22,
+      "end": 424.43,
+      "en": "We have here a subscribe inside a Subscribe.",
+      "zh": "這裡是在 subscribe 裡面又放了一個 subscribe。"
+    },
+    {
+      "start": 424.43,
+      "end": 431.24,
+      "en": "Also, if we switch here to a larger window, we are going to see that this is not working exactly as one would expect.",
+      "zh": "此外，切到較大的視窗，也會看到運作情形並不完全符合預期。"
+    },
+    {
+      "start": 431.24,
+      "end": 437.51,
+      "en": "If we head over here to the network tab and we filter on Ajax requests, we are going to see that as",
+      "zh": "開啟 Network 分頁，篩選 Ajax 請求，就能看到當"
+    },
+    {
+      "start": 437.51,
+      "end": 443.86,
+      "en": "we start to type here in the course description, we are going to be generating here a new values.",
+      "zh": "我們開始輸入課程簡述時，這裡會產生新值。"
+    },
+    {
+      "start": 443.87,
+      "end": 448.76,
+      "en": "These values are being sent all at the same time to the backend.",
+      "zh": "這些值都同時送到後端。"
+    },
+    {
+      "start": 448.79,
+      "end": 458.09000000000003,
+      "en": "We can see here in the waterfall execution of our requests that a bunch of requests are being executed at the same time.",
+      "zh": "從請求的瀑布圖可以看到，一大批請求同時執行。"
+    },
+    {
+      "start": 458.09000000000003,
+      "end": 464.09000000000003,
+      "en": "And this is not the usual logic that we want for a save operation with a save operation.",
+      "zh": "這並不是儲存操作通常想要的邏輯。對儲存操作而言，"
+    },
+    {
+      "start": 464.09000000000003,
+      "end": 470.9,
+      "en": "What we want to do is we want to wait for the operation to complete before issuing another save.",
+      "zh": "我們希望等這次操作完成後，才發出下一次儲存。"
+    },
+    {
+      "start": 470.9,
+      "end": 478.22,
+      "en": "If we don't wait for the previous save to complete, then we have no guarantee that the last value saved",
+      "zh": "如果不等上一次儲存完成，就無法保證最後存進"
+    },
+    {
+      "start": 478.22,
+      "end": 483.2,
+      "en": "to the database is actually the last valid value of the form.",
+      "zh": "資料庫的值，確實是表單最後一個有效值。"
+    },
+    {
+      "start": 483.2,
+      "end": 489.47,
+      "en": "What we need here is to wait for the first save to complete before triggering a second save.",
+      "zh": "我們需要等第一次儲存完成後，再觸發第二次。"
+    },
+    {
+      "start": 489.47,
+      "end": 492.74,
+      "en": "So we need observable concatenation logic.",
+      "zh": "所以這裡需要 Observable 的串接邏輯。"
+    },
+    {
+      "start": 492.74,
+      "end": 503.18,
+      "en": "Let's then see how can we solve this and prevent the need for nested subscribes in an elegant way using concatenation and concatmap Operator.",
+      "zh": "接著看看如何用串接與 concatMap 運算子，優雅地解決問題，並避免巢狀 subscribe。"
+    }
+  ]
+}

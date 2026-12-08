@@ -1,0 +1,283 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323384",
+  "title": "Flattening Operators - Side by Side Comparison",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ee466b64edfb333aac669d87e858952ab456ce2a0961f855c944203aa1235bc0",
+  "cues": [
+    {
+      "start": 1.66,
+      "end": 11.08,
+      "en": "Let's now compare the Flattening Operators, which we've covered, side by side - the concatMap, switchMap, and the mergeMap operators.",
+      "zh": "接著並排比較介紹過的 concatMap、switchMap 與 mergeMap。"
+    },
+    {
+      "start": 11.93,
+      "end": 14.76,
+      "en": "We'll describe here how they differ.",
+      "zh": "說明差異。"
+    },
+    {
+      "start": 14.84,
+      "end": 21.08,
+      "en": "So we'll take into consideration how they handle concurrency and how safe and thus easy to use they",
+      "zh": "會考量如何處理並行，以及從容易引入記憶體洩漏的角度，"
+    },
+    {
+      "start": 21.08,
+      "end": 27.5,
+      "en": "are from the perspective of how easy can it be to potentially introduce memory leaks.",
+      "zh": "看它們的安全性與易用性。"
+    },
+    {
+      "start": 28.13,
+      "end": 32.6,
+      "en": "We'll also have a look at the order in which things are happening.",
+      "zh": "也會看事情發生的順序。"
+    },
+    {
+      "start": 33.58,
+      "end": 40.12,
+      "en": "Let's start with describing how they handle concurrency, which, in other words, means what happens",
+      "zh": "先說處理並行，也就是"
+    },
+    {
+      "start": 40.48,
+      "end": 47.98,
+      "en": "if the Flattening Operator is already having an active inner Subscription and the new value comes from the source.",
+      "zh": "已有有效內部訂閱，來源又有新值時，會如何。"
+    },
+    {
+      "start": 49.16,
+      "end": 56.6,
+      "en": "That 'concatMap' operator will queue the incoming values, and as soon as the previous inner Subscription",
+      "zh": "concatMap 會把值排入佇列，前個內部訂閱"
+    },
+    {
+      "start": 56.6,
+      "end": 63.02,
+      "en": "completes it will handle the next value in its buffer and create a new inner Subscription.",
+      "zh": "完成，就處理緩衝區下一個值，再建立新訂閱。"
+    },
+    {
+      "start": 63.88,
+      "end": 70.84,
+      "en": "Thanks to that, this operator is the safest as far as memory leaks are concerned, because if we would",
+      "zh": "講師認為，它在記憶體洩漏方面最安全，因為如果"
+    },
+    {
+      "start": 70.84,
+      "end": 80.53,
+      "en": "forget to make sure that the inner Observable completes the second value coming from the source would never be handled and we would notice this issue immediately.",
+      "zh": "忘記讓內部 Observable 完成，來源第二個值就永遠不處理，立刻能察覺。"
+    },
+    {
+      "start": 82.3,
+      "end": 89.71000000000001,
+      "en": "Also, it's 100 percent safe as far as the order in which everything gets done is concerned. 'concatMap'",
+      "zh": "就處理順序而言，講師表示它是百分之百安全的。concatMap"
+    },
+    {
+      "start": 89.71000000000001,
+      "end": 97.21000000000001,
+      "en": "makes sure that all of the values emitted by the source Observable are handled one by one in the",
+      "zh": "確保所有來源值都按照"
+    },
+    {
+      "start": 97.21000000000001,
+      "end": 105.67,
+      "en": "order they were emitted and also makes sure that the previous inner Subscription gets completed before starting a new one.",
+      "zh": "發出順序逐一處理，也確保前個內部訂閱完成，才開始新的。"
+    },
+    {
+      "start": 106.45,
+      "end": 111.25999999999999,
+      "en": "So summarizing, this is the safest choice if you are not sure what to choose.",
+      "zh": "因此，講師建議不確定選哪個時，這是最保守的選擇。"
+    },
+    {
+      "start": 111.52000000000001,
+      "end": 117.78999999999999,
+      "en": "It might not be the perfect fit in all situations, but it will definitely be the safest one.",
+      "zh": "不一定每個情況都最合適，但在這個比較中最保守。"
+    },
+    {
+      "start": 119.1,
+      "end": 126.43,
+      "en": "This operator has one drawback, one disadvantage. Due to all of this safety and handling all values",
+      "zh": "它有一個缺點，因為這些順序保證，以及"
+    },
+    {
+      "start": 126.45,
+      "end": 131.61,
+      "en": "one by one, it might be slow and inefficient in some scenarios.",
+      "zh": "逐一處理所有值，某些情況可能很慢、效率不佳。"
+    },
+    {
+      "start": 132.27,
+      "end": 134.94,
+      "en": "If that's your case, you can try the other ones.",
+      "zh": "若遇到這種情況，可以試其他運算子。"
+    },
+    {
+      "start": 135.92,
+      "end": 142.61,
+      "en": "Let's now have a look at the 'switchMap'. So, this operator cancels the previous inner Subscription if",
+      "zh": "再看 switchMap，來源有新值時，取消前個內部訂閱。"
+    },
+    {
+      "start": 142.61,
+      "end": 151.55,
+      "en": "a new value comes from the source. So, it unsubscribes from it and creates a new Subscription for the new value immediately.",
+      "zh": "也就是取消訂閱，立即為新值建立訂閱。"
+    },
+    {
+      "start": 152.39,
+      "end": 159.86,
+      "en": "So, if the inner Observable would be about making a request to the server, the 'switchMap' would unsubscribe",
+      "zh": "如果內部 Observable 是向伺服器發出請求，switchMap 就會取消"
+    },
+    {
+      "start": 159.86,
+      "end": 169.37,
+      "en": "from this Observable and would not care about the result and start a new Subscription, a new request for the new value coming from the source.",
+      "zh": "對它的訂閱，不關心其結果，立即為來源新值建立新訂閱、新請求。"
+    },
+    {
+      "start": 170.27,
+      "end": 182.13,
+      "en": "From the memory leak perspective, if the inner Observable wouldn't complete, that's not a problem because each new value emitted by the source Observable cancels the previous inner Subscription.",
+      "zh": "講師從記憶體洩漏角度說明，即使內部不完成，每個新來源值仍會取消前個訂閱。"
+    },
+    {
+      "start": 182.51,
+      "end": 187.67,
+      "en": "In other words, 'switchMap' unsubscribes from it so everything is cleaned up.",
+      "zh": "換句話說，switchMap 取消訂閱，讓清理執行。"
+    },
+    {
+      "start": 188.92,
+      "end": 196.98,
+      "en": "'switchMap' has only one active inner Subscription at the same time, and it's always the one for the latest value emitted by the source.",
+      "zh": "同時只有一個有效內部訂閱，而且永遠對應來源最新值。"
+    },
+    {
+      "start": 197.59,
+      "end": 206.11,
+      "en": "So if we receive something from the 'switchMap' operator, we are sure that it's the result of the latest value emitted by the source Observable.",
+      "zh": "因此，收到 switchMap 的值，就知道是來源最新值的結果。"
+    },
+    {
+      "start": 207.68,
+      "end": 219.32,
+      "en": "This operator is good for its responsiveness as it doesn't wait for the previous inner Subscription to finish before starting a new one for the latest value emitted by the source Observable.",
+      "zh": "它回應快，因為不等前個訂閱完成，就為最新值開始新訂閱。"
+    },
+    {
+      "start": 220.51,
+      "end": 229.24,
+      "en": "The order is predictable in most cases in a way that the values emitted by the 'switchMap' operator are always",
+      "zh": "大部分情況順序可預期，也就是輸出永遠"
+    },
+    {
+      "start": 229.24,
+      "end": 232.94,
+      "en": "a result of the most recent value emitted by the source.",
+      "zh": "來自來源最新值。"
+    },
+    {
+      "start": 233.8,
+      "end": 239.53,
+      "en": "There are a few cases, though, related to, for example, storing something on the server where the",
+      "zh": "但有些情況，例如儲存伺服器資料，"
+    },
+    {
+      "start": 239.53,
+      "end": 249.94,
+      "en": "request from those previous cancelled Subscriptions might actually reach the server after the requests made later due to Internet's unpredictable latency.",
+      "zh": "先前已取消訂閱的請求，可能因網路延遲不可預測，比後來請求更晚抵達。"
+    },
+    {
+      "start": 251.18,
+      "end": 259.52,
+      "en": "If you just want to read something from the server, for example, fetch autocomplete search ideas, 'switchMap' is a great choice.",
+      "zh": "如果只想讀取伺服器資料，例如搜尋自動完成提示，switchMap 很適合。"
+    },
+    {
+      "start": 260.68,
+      "end": 267.19,
+      "en": "Lastly, let's cover the 'mergeMap' operator. It can have multiple inner Subscriptions at the same",
+      "zh": "最後是 mergeMap，同時能有多個內部"
+    },
+    {
+      "start": 267.19,
+      "end": 274.69,
+      "en": "time. It starts a new one as soon as a new value comes from the source Observable. So, it doesn't wait",
+      "zh": "訂閱，來源一有新值，就開始新的，不會等"
+    },
+    {
+      "start": 274.69,
+      "end": 279.64,
+      "en": "for the previous one to complete and it also doesn't cancel the previous Subscriptions.",
+      "zh": "前個完成，也不取消舊訂閱。"
+    },
+    {
+      "start": 280.06,
+      "end": 284.02,
+      "en": "So we can say that those Subscriptions happen concurrently.",
+      "zh": "所以，這些訂閱並行發生。"
+    },
+    {
+      "start": 285.08,
+      "end": 294.94,
+      "en": "And there can be any number of those concurrent inner Subscriptions, and because of that, this operator is the least safe from the memory leak perspective.",
+      "zh": "並行內部訂閱可以有任意數量，因此從這個記憶體洩漏比較看，它最需要小心。"
+    },
+    {
+      "start": 295.28,
+      "end": 299.69,
+      "en": "So you need to make sure that the inner Observables complete at some point.",
+      "zh": "必須確保內部 Observable 在某個時候完成。"
+    },
+    {
+      "start": 300.38,
+      "end": 305.27,
+      "en": "If they wouldn't, there might be a lot of unused Subscriptions hanging in the memory.",
+      "zh": "否則，記憶體可能留著大量不再使用的訂閱。"
+    },
+    {
+      "start": 306.15,
+      "end": 315.92,
+      "en": "Also, as these Subscriptions are concurrent, every time any of them receive some value, this value will be flattened to the output,",
+      "zh": "另外，因為並行，只要任一個收到值，就展平到輸出，"
+    },
+    {
+      "start": 316.14,
+      "end": 325.68,
+      "en": "so we'll get this value immediately, however, we are not able to make any strong assumptions based on the order in which we receive the notifications.",
+      "zh": "立即取得，但無法對收到通知的順序作很強的假設。"
+    },
+    {
+      "start": 326.91,
+      "end": 337.79,
+      "en": "For the most part, all Flattening Operators work the same. It's when multiple values from the source Observable are to be handled concurrently when the differences show up.",
+      "zh": "大部分情況，展平運算子工作方式相同；來源多個值需要並行處理時，差異才顯現。"
+    },
+    {
+      "start": 338.8,
+      "end": 347.21,
+      "en": "As you can see, each Flattening Operator has its own nuances and has its own purpose. If in doubt and you're not sure which one to choose,",
+      "zh": "可見，每個都有細微差異與用途。如果不確定選哪個，"
+    },
+    {
+      "start": 347.5,
+      "end": 355.27,
+      "en": "I recommend starting with 'concatMap', and if you find some drawbacks in its behavior, you can move on to the other ones.",
+      "zh": "我建議先從 concatMap 開始，發現它的行為不適合時，再考慮其他選項。"
+    }
+  ]
+}

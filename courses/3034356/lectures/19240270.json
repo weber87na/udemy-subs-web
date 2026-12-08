@@ -1,0 +1,421 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19240270",
+  "title": "diamond",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "00aace583d61efedb84c323b8764ad5c1bce70057b02c0913b2d787512655e15",
+  "cues": [
+    {
+      "start": 0.52,
+      "end": 1.49,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.53,
+      "end": 3.58,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.66,
+      "end": 11.19,
+      "en": "In this lesson we're gonna create this nice looking Diamond using only A.T.M. L and C Ss so let's see how we can do that.",
+      "zh": "這一堂只用 HTML 和 CSS 製作這顆漂亮的鑽石，來看看怎麼做。"
+    },
+    {
+      "start": 11.22,
+      "end": 21.65,
+      "en": "I will start here in my HDMI out by adding a div and giving it a class of diamond then inside that div",
+      "zh": "先在 HTML 加入 div，類別設成 diamond，然後在裡面"
+    },
+    {
+      "start": 21.74,
+      "end": 25.81,
+      "en": "I will add four spans and each span will be a part of the diamond shape.",
+      "zh": "加入四個 span，每個 span 都是鑽石形狀的一部分。"
+    },
+    {
+      "start": 30.95,
+      "end": 37.5,
+      "en": "So before we begin creating this diamond let's look at some demos to help us figure out how this diamond shape was created.",
+      "zh": "開始之前，先看幾個示範，幫助我們理解鑽石形狀如何形成。"
+    },
+    {
+      "start": 38.21,
+      "end": 45.95,
+      "en": "I will go to our first demo and you can see we just have four squares in each square has a width and height of zero.",
+      "zh": "第一個示範只有四個正方形，而且每個正方形寬高都是 0。"
+    },
+    {
+      "start": 45.95,
+      "end": 50.93,
+      "en": "There are four thick borders around each one with a different color for each border.",
+      "zh": "每一個都有四條粗邊框，各邊的顏色不同。"
+    },
+    {
+      "start": 50.93,
+      "end": 57.56,
+      "en": "You can see that the first square in the top left corner has four borders a top yellow border a right",
+      "zh": "可以看到左上角第一個正方形，上方是黃色邊框，右邊"
+    },
+    {
+      "start": 57.56,
+      "end": 64.88,
+      "en": "red border a blue bottom border and a green left border the four squares will be the four spans we added",
+      "zh": "是紅色、下方是藍色、左邊是綠色；這四個正方形就是放在"
+    },
+    {
+      "start": 64.88,
+      "end": 72.71000000000001,
+      "en": "inside our diamond div and we will set the height and width of each span to zero then we will add four",
+      "zh": "diamond 容器裡的四個 span，我們會把各 span 的寬高設成 0，再加上四條"
+    },
+    {
+      "start": 72.71000000000001,
+      "end": 79.82,
+      "en": "borders to each one with four different colors and that will give us the four triangles we are seeing right now.",
+      "zh": "不同顏色的邊框，就會得到現在看到的四個三角形。"
+    },
+    {
+      "start": 79.84,
+      "end": 82.03999999999999,
+      "en": "Okay very cool so far.",
+      "zh": "目前很不錯。"
+    },
+    {
+      "start": 82.03999999999999,
+      "end": 84.67,
+      "en": "Now after doing that what's next.",
+      "zh": "接著要做什麼？"
+    },
+    {
+      "start": 84.68,
+      "end": 88.88,
+      "en": "Well let's take a look at the next demo to see what we are going to do next.",
+      "zh": "看看下一個示範。"
+    },
+    {
+      "start": 88.88,
+      "end": 96.05,
+      "en": "Here you can see we had the same four squares as before but now the first square has a transparent top and left borders.",
+      "zh": "這裡還是同樣四個正方形，但第一個的上邊框與左邊框變透明了。"
+    },
+    {
+      "start": 96.05,
+      "end": 100.67,
+      "en": "We just change the border colors to transparent instead of the solid colors.",
+      "zh": "只是把邊框的實色改成 transparent。"
+    },
+    {
+      "start": 100.67,
+      "end": 101.27000000000001,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 101.27000000000001,
+      "end": 103.83,
+      "en": "I think we're getting closer to our diamond shape.",
+      "zh": "看起來已經更接近鑽石形狀。"
+    },
+    {
+      "start": 104,
+      "end": 110.63,
+      "en": "We just need to rotate the diamond div to the right by 45 degrees so we will have the diamond shape we want.",
+      "zh": "只要將 diamond 容器向右旋轉 45 度，就會得到想要的鑽石形狀。"
+    },
+    {
+      "start": 110.63,
+      "end": 112.97,
+      "en": "And that's what we did in our next demo.",
+      "zh": "下一個示範就是這麼做。"
+    },
+    {
+      "start": 112.97,
+      "end": 118.62,
+      "en": "You can see the diamond div is now rotated by 45 degrees giving us the diamond shape.",
+      "zh": "可以看到 diamond 容器旋轉了 45 度，形成鑽石。"
+    },
+    {
+      "start": 118.7,
+      "end": 128.7,
+      "en": "And finally one thing left which is changing these border colors that we use to just clarify what we were doing and adding the colors of the diamond like we see in this demo.",
+      "zh": "最後剩下修改原本用來說明的邊框顏色，換成鑽石的配色，就像這個示範。"
+    },
+    {
+      "start": 128.72,
+      "end": 133.39,
+      "en": "So now you can understand the idea behind our nice little diamond is fairly simple.",
+      "zh": "現在可以了解，這顆漂亮小鑽石背後的想法其實很簡單。"
+    },
+    {
+      "start": 133.43,
+      "end": 136.44,
+      "en": "We created it using only C.S. s borders.",
+      "zh": "只使用 CSS 邊框就做出來了。"
+    },
+    {
+      "start": 136.52,
+      "end": 137.12,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 137.12,
+      "end": 139.11,
+      "en": "Now it's time to see it all in action.",
+      "zh": "接著實際動手。"
+    },
+    {
+      "start": 139.13,
+      "end": 151.53,
+      "en": "I will go to my C S S target the div with the class of diamond add position relative with two hundred",
+      "zh": "到 CSS 選取 diamond 這個 div，加入 position: relative，寬度 200"
+    },
+    {
+      "start": 151.53,
+      "end": 152.01,
+      "en": "pixels",
+      "zh": "px，"
+    },
+    {
+      "start": 155.36,
+      "end": 159.14,
+      "en": "two hundred pixels as well.",
+      "zh": "高度也是 200px。"
+    },
+    {
+      "start": 159.21,
+      "end": 165.43,
+      "en": "Okay now I will target just the first of the four span sitting inside our diamond div and I will say",
+      "zh": "接著只選取 diamond 裡四個 span 中的第一個，使用"
+    },
+    {
+      "start": 165.49,
+      "end": 177.74,
+      "en": "span into Child 1 then inside that I will add position absolute",
+      "zh": "span:nth-child(1)，加入 position: absolute。"
+    },
+    {
+      "start": 181.07,
+      "end": 181.64,
+      "en": "zero",
+      "zh": "將 top 設成 0，"
+    },
+    {
+      "start": 184.52,
+      "end": 202.63,
+      "en": "zero as well width zero and height zero then let's add our borders I will add Border top 50 pixels solid",
+      "zh": "left 也設成 0，width 與 height 都是 0；再加入 border-top，設為 50px solid"
+    },
+    {
+      "start": 203.98,
+      "end": 212.24,
+      "en": "yellow then border right 50 pixels solid",
+      "zh": "yellow；border-right 也設為 50px solid，"
+    },
+    {
+      "start": 215.18,
+      "end": 236.94,
+      "en": "border bottom 50 pixels solid blue and finally border left 50 pixels solid dark green.",
+      "zh": "border-bottom 是 50px solid blue，最後 border-left 是 50px solid darkgreen。"
+    },
+    {
+      "start": 236.99,
+      "end": 240.13,
+      "en": "So now you can see the first square in the top left corner.",
+      "zh": "現在可以看到左上角的第一個正方形。"
+    },
+    {
+      "start": 240.14,
+      "end": 242.09,
+      "en": "Now has these four borders around it.",
+      "zh": "周圍已經有這四條邊框。"
+    },
+    {
+      "start": 242.78,
+      "end": 247.23,
+      "en": "Now let's add these borders to the next square and position it next to this one.",
+      "zh": "接著替下一個正方形加上邊框，放在它旁邊。"
+    },
+    {
+      "start": 247.25,
+      "end": 257.86,
+      "en": "I will go back to my CSX copy this code pasted again changed one to two to target the second span.",
+      "zh": "回到 CSS，複製這段，再貼上，把 1 改成 2，選取第二個 span。"
+    },
+    {
+      "start": 258.02,
+      "end": 263.51,
+      "en": "And in order to make this square sit next to the first one we need to change the left value here to",
+      "zh": "為了讓這個正方形位於第一個旁邊，要將 left 改成"
+    },
+    {
+      "start": 263.51,
+      "end": 272.14,
+      "en": "50 percent instead of zero so that the second span will be shifted by 50 percent of the container width and sit next to the first one.",
+      "zh": "50%，而不是 0；這會向右移動容器寬度的 50%，放在第一個旁邊。"
+    },
+    {
+      "start": 272.3,
+      "end": 276.14,
+      "en": "So you can see now the second span is sitting next to the first one.",
+      "zh": "現在可以看到，第二個 span 已經放在第一個旁邊。"
+    },
+    {
+      "start": 276.14,
+      "end": 277.01,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 277.01,
+      "end": 279.68,
+      "en": "Now let's add the third and fourth spans.",
+      "zh": "接著加入第三和第四個 span。"
+    },
+    {
+      "start": 279.77,
+      "end": 282.40999999999997,
+      "en": "I will go back to my CSX again.",
+      "zh": "再回到 CSS。"
+    },
+    {
+      "start": 282.40999999999997,
+      "end": 294.13,
+      "en": "Copy the first span pasted again and change one to three and change top to 50 percent so that this third",
+      "zh": "複製第一個 span，貼上，把 1 改成 3，再把 top 改成 50%，讓第三個"
+    },
+    {
+      "start": 294.13,
+      "end": 303.4,
+      "en": "square will sit below the first one then I'll the first span again and change one to four to target",
+      "zh": "正方形位於第一個下面；再複製第一個 span，把 1 改成 4，選取"
+    },
+    {
+      "start": 303.43,
+      "end": 311.48,
+      "en": "the fourth square then change both left and top to 50 percent so that it will sit in the bottom right corner.",
+      "zh": "第四個正方形，將 left 和 top 都改成 50%，讓它位於右下角。"
+    },
+    {
+      "start": 311.87,
+      "end": 314.76,
+      "en": "Then I will go back to the browser and reload.",
+      "zh": "接著回到瀏覽器重新載入。"
+    },
+    {
+      "start": 314.99,
+      "end": 323.58,
+      "en": "And now you can see we have the four squares sitting in the positions we want them to be in and each square has four borders around it that are triangles.",
+      "zh": "現在四個正方形都在需要的位置，每個周圍的四條邊框都是三角形。"
+    },
+    {
+      "start": 324.08,
+      "end": 324.98,
+      "en": "Awesome.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 324.98,
+      "end": 332.54,
+      "en": "Now it's time to make the top and left borders of the first square transparent so that we can get the diamond shape we want.",
+      "zh": "接下來把第一個正方形的上邊框和左邊框設成透明，得到想要的鑽石形狀。"
+    },
+    {
+      "start": 332.57,
+      "end": 340.14,
+      "en": "I will go right here inside the first square and I will change the top border color from yellow to transparent",
+      "zh": "在第一個正方形裡，將上邊框從 yellow 改成 transparent。"
+    },
+    {
+      "start": 342.34000000000003,
+      "end": 345.04,
+      "en": "then I will do the same for the left border.",
+      "zh": "左邊框也一樣。"
+    },
+    {
+      "start": 345.04,
+      "end": 347.86,
+      "en": "I will change it from dark green to transparent as well",
+      "zh": "從 darkgreen 改成 transparent。"
+    },
+    {
+      "start": 351.77,
+      "end": 359.42,
+      "en": "and now you can see we have the diamond shape but we just need to rotate it 45 degrees to the right so that it will look like a diamond.",
+      "zh": "現在已有鑽石形狀，只要向右旋轉 45 度，外觀就會像鑽石。"
+    },
+    {
+      "start": 359.48,
+      "end": 366.11,
+      "en": "So I will go here inside the div with the class of diamond that contains all four of the spans inside it.",
+      "zh": "因此到包含四個 span 的 diamond 容器裡，"
+    },
+    {
+      "start": 366.56,
+      "end": 374.88,
+      "en": "And I will add transform rotate 45 degrees awesome.",
+      "zh": "加入 transform: rotate(45deg)，很好。"
+    },
+    {
+      "start": 375.24,
+      "end": 379.88,
+      "en": "So here we have the diamond we want and there's only one thing left to do to finish it.",
+      "zh": "已經有想要的鑽石，只差一件事就能完成。"
+    },
+    {
+      "start": 380.04,
+      "end": 385.71,
+      "en": "And that is changing the colors of the borders to make it look like a realistic illustration of a diamond.",
+      "zh": "就是修改邊框顏色，讓它更像真實鑽石的插畫。"
+    },
+    {
+      "start": 385.74,
+      "end": 389.24,
+      "en": "I will just pause the video and add the different colors of the borders.",
+      "zh": "我暫停影片，加入各個邊框的顏色。"
+    },
+    {
+      "start": 389.4,
+      "end": 393.15,
+      "en": "Then I will come back and reload to see the diamond we created.",
+      "zh": "然後回來重新載入，看看製作的鑽石。"
+    },
+    {
+      "start": 393.18,
+      "end": 393.95,
+      "en": "OK.",
+      "zh": "好。"
+    },
+    {
+      "start": 393.96,
+      "end": 401.33,
+      "en": "I've added all the border colors and now I will go and reload the browser page and here we have it.",
+      "zh": "已經加好所有邊框顏色，現在重新載入瀏覽器頁面，就完成了。"
+    },
+    {
+      "start": 401.54,
+      "end": 404.21,
+      "en": "The diamond is now finished and looks amazing.",
+      "zh": "鑽石已經做好，看起來很棒。"
+    },
+    {
+      "start": 404.21,
+      "end": 407.23,
+      "en": "And we created it using only CSX.",
+      "zh": "而且只用了 CSS。"
+    },
+    {
+      "start": 407.48,
+      "end": 408.59000000000003,
+      "en": "That was a lot of fun.",
+      "zh": "這個過程很有趣。"
+    }
+  ]
+}

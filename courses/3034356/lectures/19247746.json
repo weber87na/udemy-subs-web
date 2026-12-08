@@ -1,0 +1,595 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19247746",
+  "title": "beaver part 2",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d5c51ff5fe5f11e525f431886bf8f9e898dd03ad98e44e46492e15eb0fd7d13c",
+  "cues": [
+    {
+      "start": 0.8,
+      "end": 1.7,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.7,
+      "end": 3.92,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.98,
+      "end": 7.18,
+      "en": "In this lesson we will continue working on the beaver illustration.",
+      "zh": "這一堂繼續製作海狸插畫。"
+    },
+    {
+      "start": 7.19,
+      "end": 14.27,
+      "en": "We started in the last lesson if you remember we created the body the arms the bow and the heart parts.",
+      "zh": "上一堂做了身體、手臂、蝴蝶結與愛心。"
+    },
+    {
+      "start": 14.27,
+      "end": 16.52,
+      "en": "And in this lesson we will start where we left off.",
+      "zh": "這一堂接著繼續。"
+    },
+    {
+      "start": 16.94,
+      "end": 19.22,
+      "en": "So let's do that first of all.",
+      "zh": "先開始。"
+    },
+    {
+      "start": 19.25,
+      "end": 21.53,
+      "en": "We will start by adding the eyes of the beaver.",
+      "zh": "首先加入海狸眼睛。"
+    },
+    {
+      "start": 21.59,
+      "end": 26.7,
+      "en": "So I will go right here and add a new div.",
+      "zh": "新增 div，"
+    },
+    {
+      "start": 26.81,
+      "end": 27.86,
+      "en": "Give it a class of.",
+      "zh": "類別設為"
+    },
+    {
+      "start": 27.95,
+      "end": 32.14,
+      "en": "I left and inside it.",
+      "zh": "eye-left，在裡面"
+    },
+    {
+      "start": 32.14,
+      "end": 43.21,
+      "en": "I will add another div and give it a class of lashes then I will copy that paste it again and change",
+      "zh": "再加入 div，類別設為 lashes；複製這組，將"
+    },
+    {
+      "start": 43.21,
+      "end": 44.45,
+      "en": "left to right.",
+      "zh": "left 改為 right，"
+    },
+    {
+      "start": 44.53,
+      "end": 48.99,
+      "en": "To add the HDMI markup for the right I cool now.",
+      "zh": "加入右眼的 HTML，很好。"
+    },
+    {
+      "start": 49.02,
+      "end": 52.34,
+      "en": "Let's go to our CSX to start creating the eyes.",
+      "zh": "接著到 CSS 製作眼睛。"
+    },
+    {
+      "start": 52.5,
+      "end": 58.05,
+      "en": "Let's first quickly take a look at our demo so that we can remember how the eyes look.",
+      "zh": "先快速看看示範，回想眼睛的樣子。"
+    },
+    {
+      "start": 58.11,
+      "end": 65.45,
+      "en": "You can see the eyes are just a curved line from the bottom left and bottom right corners with three lashes attached to them.",
+      "zh": "眼睛只是左下與右下有圓角的曲線，上面接著三根睫毛。"
+    },
+    {
+      "start": 65.46,
+      "end": 66.78,
+      "en": "This will be easy to do.",
+      "zh": "這很容易做。"
+    },
+    {
+      "start": 66.78,
+      "end": 69.49,
+      "en": "So let's go back and start doing that.",
+      "zh": "回去開始。"
+    },
+    {
+      "start": 69.53999999999999,
+      "end": 77.08,
+      "en": "I will target the div with the class of I left and I will add position absolute",
+      "zh": "選取 eye-left，加入 position: absolute，"
+    },
+    {
+      "start": 80.26,
+      "end": 81.13,
+      "en": "twenty pixels",
+      "zh": "寬度 20px，"
+    },
+    {
+      "start": 84.36,
+      "end": 98.03999999999999,
+      "en": "ten pixels then border three pixels solid and this dark gray color so here you can see we just have",
+      "zh": "高度 10px，再加入 border: 3px solid，使用深灰色；現在"
+    },
+    {
+      "start": 98.03999999999999,
+      "end": 101.82,
+      "en": "a small transparent rectangle with a dark gray border around it.",
+      "zh": "只有透明小長方形，周圍是深灰色邊框。"
+    },
+    {
+      "start": 101.94,
+      "end": 109.56,
+      "en": "In order to get the eyes shape we will need to remove the top border and add some curves to the bottom left and bottom right corners.",
+      "zh": "要做出眼睛，需要移除上邊框，替左下和右下角加圓弧。"
+    },
+    {
+      "start": 109.62,
+      "end": 120.05,
+      "en": "So I will go back inside the I left selector and I will add Border top zero then border bottom left",
+      "zh": "回到 eye-left，加入 border-top: 0，再加入 border-bottom-left-"
+    },
+    {
+      "start": 120.05,
+      "end": 133.92,
+      "en": "radius one hundred pixels and border bottom right radius one hundred pixels as well then in order to",
+      "zh": "radius: 100px，border-bottom-right-radius 也為 100px；接著為了"
+    },
+    {
+      "start": 133.92,
+      "end": 145.8,
+      "en": "position it right we will add top thirty five percent and left 32 percent.",
+      "zh": "定位，加入 top: 35%、left: 32%。"
+    },
+    {
+      "start": 146.04,
+      "end": 146.57999999999998,
+      "en": "Nice.",
+      "zh": "很好。"
+    },
+    {
+      "start": 146.85,
+      "end": 148.29,
+      "en": "So here you can see the top.",
+      "zh": "現在可以看到，上"
+    },
+    {
+      "start": 148.29,
+      "end": 151.86,
+      "en": "Border is now removed and the border is now curved from the bottom.",
+      "zh": "邊框已移除，下面的邊框有圓弧。"
+    },
+    {
+      "start": 151.86,
+      "end": 156.86,
+      "en": "Giving us the ice shape we want and it's positioned in exactly the right place.",
+      "zh": "這形成需要的眼睛，也位於正確位置。"
+    },
+    {
+      "start": 156.87,
+      "end": 163.98,
+      "en": "All right let's now quickly create the eye and we'll just copy the left eye code paste it and change.",
+      "zh": "快速做右眼，只要複製左眼樣式再貼上，把"
+    },
+    {
+      "start": 164.04,
+      "end": 173.32999999999998,
+      "en": "I left to I Right then the only thing we need to change is the position we want to position this eye on the right side of course.",
+      "zh": "eye-left 改成 eye-right；唯一要修改的是位置，當然要放在右邊。"
+    },
+    {
+      "start": 173.32999999999998,
+      "end": 181.58,
+      "en": "So we will just change left here to right and now we have the second eye sitting on the right side of the face.",
+      "zh": "所以把 left 改成 right，第二隻眼睛就會位於臉部右側。"
+    },
+    {
+      "start": 181.65,
+      "end": 185.43,
+      "en": "Now let's create the three latches attached to the eyes.",
+      "zh": "接著做連接眼睛的三根睫毛。"
+    },
+    {
+      "start": 185.52,
+      "end": 193.2,
+      "en": "We will use the div with the class of lashes and we will use the before and after pseudo elements to create the three lashes.",
+      "zh": "用 lashes 這個 div，再加 ::before 和 ::after，做出三根。"
+    },
+    {
+      "start": 193.2,
+      "end": 195.99,
+      "en": "So I will target the div with the class of lashes",
+      "zh": "選取 lashes，"
+    },
+    {
+      "start": 199.01,
+      "end": 206.2,
+      "en": "and I will add position absolute width just two pixels",
+      "zh": "加入 position: absolute，width 只要 2px，"
+    },
+    {
+      "start": 209.93,
+      "end": 216.42000000000002,
+      "en": "eight pixels and background color the dark gray color.",
+      "zh": "height: 8px，背景使用深灰色。"
+    },
+    {
+      "start": 216.45,
+      "end": 226.74,
+      "en": "Then in order to attach it to the bottom of the eye curve we will add bottom minus eight pixels and this will be the one in the center.",
+      "zh": "要接到眼睛曲線底下，加入 bottom: -8px，這根位於中央。"
+    },
+    {
+      "start": 226.77,
+      "end": 233.36,
+      "en": "So we will add left 48 percent.",
+      "zh": "所以再加上 left: 48%。"
+    },
+    {
+      "start": 233.41,
+      "end": 237.57999999999998,
+      "en": "So now we have the first lash and it's centered on the eyes curve.",
+      "zh": "第一根睫毛就在眼睛曲線中央。"
+    },
+    {
+      "start": 237.57999999999998,
+      "end": 240.83,
+      "en": "Let's create the second one using the before pseudo element.",
+      "zh": "接著用 ::before 做第二根。"
+    },
+    {
+      "start": 240.85,
+      "end": 255.56,
+      "en": "I will go right here and say lashes colon before and inside that I will add content empty strings position",
+      "zh": "加入 .lashes::before，content: 空字串，position:"
+    },
+    {
+      "start": 256.65,
+      "end": 262,
+      "en": "absolute and because we want it to be identical to the one we just created.",
+      "zh": "absolute；因為要和剛才那根相同，"
+    },
+    {
+      "start": 262.03,
+      "end": 274.22,
+      "en": "We will add width 100 percent and height one hundred percent then background color the same dark gray",
+      "zh": "加入 width: 100%、height: 100%，背景同樣使用深灰"
+    },
+    {
+      "start": 274.22,
+      "end": 274.58,
+      "en": "color",
+      "zh": "色。"
+    },
+    {
+      "start": 277.42,
+      "end": 283.42,
+      "en": "and you can see nothing changed because the before pseudo element is sitting on top of the first lash.",
+      "zh": "現在沒有變化，因為 ::before 蓋在第一根睫毛上，"
+    },
+    {
+      "start": 283.48,
+      "end": 285.85,
+      "en": "And it centered on the eyes curve.",
+      "zh": "同樣置中於眼睛曲線。"
+    },
+    {
+      "start": 285.85,
+      "end": 288.51,
+      "en": "So let's go back and position it on the left.",
+      "zh": "回去把它移到左邊。"
+    },
+    {
+      "start": 288.61,
+      "end": 299.38,
+      "en": "I will add left minus 10 pixels and in order to attach it to the left side of the eye curve we will need to shift it a little to the top.",
+      "zh": "加入 left: -10px；為了接到眼睛曲線左側，還要稍微向上移。"
+    },
+    {
+      "start": 299.40999999999997,
+      "end": 307.87,
+      "en": "So I will add top just minus two pixels and let's also rotated a little to make it look nicer.",
+      "zh": "所以 top 只需 -2px，再稍微旋轉，讓它更好看。"
+    },
+    {
+      "start": 307.88,
+      "end": 313.77,
+      "en": "I will go back and add transform rotate just 20 degrees",
+      "zh": "加入 transform: rotate(20deg)。"
+    },
+    {
+      "start": 316.41,
+      "end": 316.89,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 317.31,
+      "end": 323.34,
+      "en": "So now you can see the left Lash is now attached to the eye curve and rotated and it looks nice.",
+      "zh": "左睫毛現在接到眼睛曲線，而且已旋轉，看起來很好。"
+    },
+    {
+      "start": 323.52,
+      "end": 326.01,
+      "en": "Let's quickly do the same for the right lash.",
+      "zh": "右睫毛也快速做相同處理。"
+    },
+    {
+      "start": 326.01,
+      "end": 336.98,
+      "en": "I will copy all of this code paste it again change before to after and inside the after pseudo element",
+      "zh": "複製全部內容再貼上，將 before 改成 after；在 ::after 裡，"
+    },
+    {
+      "start": 337.1,
+      "end": 343.85,
+      "en": "I will just change two things I will change left here to right to position it on the right side and",
+      "zh": "只修改兩件事，left 改為 right，放到右側，"
+    },
+    {
+      "start": 343.90999999999997,
+      "end": 350.48,
+      "en": "I will also change the rotation angle to minus 20 degrees instead of 20 to rotate it in the other direction",
+      "zh": "再將旋轉角度從 20 度改為 -20 度，往另一方向旋轉。"
+    },
+    {
+      "start": 351.63,
+      "end": 361.38,
+      "en": "and just like that you can see the right Lash is now created and looking nice and by creating it we have now finished the eyes of the Beaver which is awesome.",
+      "zh": "右睫毛就完成了，外觀也很好；海狸眼睛到這裡就完成了，太棒了。"
+    },
+    {
+      "start": 361.38,
+      "end": 365.02,
+      "en": "Let's go to our demo to see what we are going to do next.",
+      "zh": "到示範看看接下來要做什麼。"
+    },
+    {
+      "start": 365.04,
+      "end": 367.95,
+      "en": "Well let's work on the mouth part.",
+      "zh": "接著製作嘴部。"
+    },
+    {
+      "start": 367.95,
+      "end": 371.31,
+      "en": "We will start by working on this beige muzzle part right here.",
+      "zh": "先處理這裡的米色口鼻部。"
+    },
+    {
+      "start": 371.58,
+      "end": 373.89,
+      "en": "You can see it consists of two parts.",
+      "zh": "它由兩部分組成。"
+    },
+    {
+      "start": 374.25,
+      "end": 385.68,
+      "en": "We will create the first part using a div with the class of muzzle that we are going to add to our each team out and we will create the second part using the before pseudo element of this muzzle div.",
+      "zh": "第一部分使用即將加入 HTML 的 muzzle 這個 div，第二部分使用它的 ::before。"
+    },
+    {
+      "start": 385.71,
+      "end": 387.83,
+      "en": "So let's get to it.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 387.9,
+      "end": 398.36,
+      "en": "I will go right here in my T.A. now and I will add a div and give it a class of muzzle then I will go",
+      "zh": "在 HTML 加入 div，類別設為 muzzle，接著到"
+    },
+    {
+      "start": 398.36,
+      "end": 407.25,
+      "en": "to my C Ss and target the div with the class of muzzle then I will add position absolute",
+      "zh": "CSS 選取它，加入 position: absolute，"
+    },
+    {
+      "start": 410.27,
+      "end": 411.53,
+      "en": "eighty seven pixels",
+      "zh": "寬度 87px，"
+    },
+    {
+      "start": 415.98,
+      "end": 427.78,
+      "en": "fifty five pixels background color this beige color so you can see here we just have a beige background",
+      "zh": "高度 55px，背景使用米色；現在只有米色背景，"
+    },
+    {
+      "start": 427.78,
+      "end": 430.52,
+      "en": "sitting on the top left corner of the frame.",
+      "zh": "位於 frame 左上角。"
+    },
+    {
+      "start": 430.6,
+      "end": 432.6,
+      "en": "So let's go back and position it right.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 432.64,
+      "end": 436.15,
+      "en": "I will go here and add Top Forty five percent",
+      "zh": "加入 top: 45%，"
+    },
+    {
+      "start": 439.62,
+      "end": 440.89,
+      "en": "twenty seven percent",
+      "zh": "另一個定位值是 27%。"
+    },
+    {
+      "start": 444.86,
+      "end": 456,
+      "en": "and now you can see it moved to this new position and we just need to add some border radius on the top and bottom left corners and rotated a little to get the exact shape of our first part.",
+      "zh": "現在移到新位置，只要替左上與左下角加圓弧，再稍微旋轉，就能得到第一部分。"
+    },
+    {
+      "start": 456.11,
+      "end": 457.78,
+      "en": "So let's do that really quick.",
+      "zh": "快速處理。"
+    },
+    {
+      "start": 457.82,
+      "end": 467.09000000000003,
+      "en": "I will go back here and add border radius 50 pixels on the top left corner then zero on the top right",
+      "zh": "加入 border-radius，左上 50px，右上"
+    },
+    {
+      "start": 467.09000000000003,
+      "end": 471.26,
+      "en": "corner and zero on the bottom right corner as well.",
+      "zh": "0，右下也是 0，"
+    },
+    {
+      "start": 471.26,
+      "end": 482.03,
+      "en": "And finally 50 pixels on the bottom left corner then I will add transform rotate and 10 degrees just",
+      "zh": "最後左下 50px，再加上 transform: rotate(10deg)，"
+    },
+    {
+      "start": 482.03,
+      "end": 485.64,
+      "en": "to rotate it a little.",
+      "zh": "稍微旋轉。"
+    },
+    {
+      "start": 485.71,
+      "end": 491.23,
+      "en": "So now you can see the left part is now curved and rotated the exact way we want.",
+      "zh": "現在左側部分的圓弧與旋轉都符合預期。"
+    },
+    {
+      "start": 491.59,
+      "end": 495.22,
+      "en": "Now let's create the second part using the before pseudo element.",
+      "zh": "接著用 ::before 做第二部分。"
+    },
+    {
+      "start": 495.22,
+      "end": 515.27,
+      "en": "I will add muzzle calling before and I will add content empty strings position absolute width 100 percent",
+      "zh": "加入 .muzzle::before，content: 空字串、position: absolute、width: 100%，"
+    },
+    {
+      "start": 518.61,
+      "end": 523.02,
+      "en": "100 percent of course because we want it to be identical to the left part.",
+      "zh": "height 當然也是 100%，因為要和左側相同。"
+    },
+    {
+      "start": 523.08,
+      "end": 532.53,
+      "en": "So it must have the same width and height then background color our beige color and in order to position",
+      "zh": "寬高必須一致，背景使用米色；為了"
+    },
+    {
+      "start": 532.53,
+      "end": 543.61,
+      "en": "it on the right side we will add left 100 percent and we need the curves this time to be on the top right and bottom right corners.",
+      "zh": "放在右邊，加入 left: 100%，這次圓角要放在右上與右下。"
+    },
+    {
+      "start": 543.66,
+      "end": 556.74,
+      "en": "So we will add border radius zero pixels 50 pixels 50 pixels zero pixels and just like that you can",
+      "zh": "所以 border-radius 設為 0 50px 50px 0，現在"
+    },
+    {
+      "start": 556.74,
+      "end": 564.96,
+      "en": "see the right part is now created and it's rotated by minus 10 degrees along with the left part because it's the before pseudo element of it.",
+      "zh": "右側部分就完成了；這裡口述說它隨左側旋轉了 -10 度，因為它是左側的 ::before，"
+    },
+    {
+      "start": 565.11,
+      "end": 567.24,
+      "en": "So it's considered a part of it.",
+      "zh": "也就是被視為左側的一部分。"
+    },
+    {
+      "start": 567.24,
+      "end": 573.75,
+      "en": "And in order to get the shape we want we will need to rotate the right part by 20 degrees not 10 this time.",
+      "zh": "要得到想要的形狀，右側需要再旋轉 20 度，這次不是 10 度。"
+    },
+    {
+      "start": 573.75,
+      "end": 579.73,
+      "en": "So I will go here and add transform rotate 20 degrees",
+      "zh": "所以加入 transform: rotate(20deg)。"
+    },
+    {
+      "start": 582.46,
+      "end": 594.4,
+      "en": "and now you can see it's rotated by 20 degrees but because it's rotated on its center point it's giving us this shape in order to make sure it will be attached to the first part we will rotate it on its top",
+      "zh": "現在已旋轉 20 度，但因為是繞中心旋轉，會形成這樣；為了確保連接第一部分，要繞"
+    },
+    {
+      "start": 594.4,
+      "end": 598.54,
+      "en": "left corner and we can do that using the transform origin property.",
+      "zh": "左上角旋轉，可以使用 transform-origin。"
+    },
+    {
+      "start": 598.54,
+      "end": 600.64,
+      "en": "So I will add transform origin",
+      "zh": "因此加入 transform-origin，"
+    },
+    {
+      "start": 609.11,
+      "end": 617.98,
+      "en": "and just like that you can see that the right part is now attached to the left one and the overall shape of the muzzle is looking exactly the way we want.",
+      "zh": "現在右側就會連到左側，整個口鼻部形狀符合預期。"
+    },
+    {
+      "start": 617.99,
+      "end": 625.13,
+      "en": "All right folks we did a great job in this lesson creating the eyes and the muzzle of the beaver but we aren't done yet.",
+      "zh": "各位，這一堂完成海狸的眼睛與口鼻部，但還沒全部做好。"
+    },
+    {
+      "start": 625.16,
+      "end": 627.34,
+      "en": "We will continue in the next lesson.",
+      "zh": "下一堂會繼續。"
+    },
+    {
+      "start": 627.35,
+      "end": 627.95,
+      "en": "See you there.",
+      "zh": "到時見。"
+    }
+  ]
+}

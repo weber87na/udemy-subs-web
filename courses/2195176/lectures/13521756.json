@@ -1,0 +1,103 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521756",
+  "title": "What Is Extension",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3eb0c2981fc83e0c2f212eb2792ed4afc28e5913764320495df5fb744649d7db",
+  "cues": [
+    {
+      "start": 7.03,
+      "end": 18.27,
+      "en": "So before we start, let's talk about what actually the chrome extension is. Chrome extension is a small software program which customize the browsing experience of the user.",
+      "zh": "開始之前，先談什麼是 Chrome 擴充功能。它是一個小型軟體程式，用來自訂使用者的瀏覽體驗。"
+    },
+    {
+      "start": 18.31,
+      "end": 26.24,
+      "en": "We can say that it can either enhance or add new features to the browser and tailor the user experience.",
+      "zh": "可以說，它能增強瀏覽器、加入新功能，依需求調整使用體驗。"
+    },
+    {
+      "start": 26.29,
+      "end": 33.46,
+      "en": "I guess you already encountered certain extensions such as: Ad Blocker or Adobe Reader or",
+      "zh": "你可能已經用過一些擴充功能，例如 Ad Blocker、Adobe Reader，"
+    },
+    {
+      "start": 33.61,
+      "end": 39.8,
+      "en": "or JSON Viewer. All these are extensions which workswith the browser. All extensions you can see",
+      "zh": "或 JSON Viewer。它們都與瀏覽器一起運作。你可以在，"
+    },
+    {
+      "start": 39.9,
+      "end": 47.83,
+      "en": "Chrome Web Store where you can browse through many many extensions and ideas which extend this functionality",
+      "zh": "Chrome 線上應用程式商店中，瀏覽許多擴充功能與構想，延伸瀏覽器，"
+    },
+    {
+      "start": 47.83,
+      "end": 54.08,
+      "en": "of the browser. Extensions are just built with the HTML, JavaScript and CSS, there is really no magic.",
+      "zh": "的功能。擴充功能只是以 HTML、JavaScript 與 CSS 建立，沒有什麼神奇之處。"
+    },
+    {
+      "start": 54.34,
+      "end": 63.84,
+      "en": "And the idea behind the extension development is that all these different technologies should focus on fulfilling single purpose of the extension.",
+      "zh": "開發擴充功能的理念是，所有這些不同技術，都應聚焦於擴充功能的單一目的。"
+    },
+    {
+      "start": 63.88,
+      "end": 69.46000000000001,
+      "en": "It can contain multiple components but all of these should contribute to one goal.",
+      "zh": "它可以包含多個元件，但都應朝同一目標努力。"
+    },
+    {
+      "start": 69.51,
+      "end": 81.13,
+      "en": "The extension also consists of mainly four different types or mainly for different components which is: (1) the background scripts (2) content scripts (3) options page (4) and the UI elements.",
+      "zh": "擴充功能主要包含四種元件：一，背景指令碼；二，內容指令碼；三，選項頁面；四，使用者介面元素。"
+    },
+    {
+      "start": 81.13,
+      "end": 93.03999999999999,
+      "en": "All of these we'll talk in the detail in the later videos, but for now it's just good to know that it has mainly four different components. The extension or the final file which you'll be submitting to the",
+      "zh": "後面的影片會詳細介紹，目前先知道主要有四種元件就好。至於最後要提交到，"
+    },
+    {
+      "start": 93.1,
+      "end": 93.91,
+      "en": "Chrome Web Store.",
+      "zh": "Chrome 線上應用程式商店的檔案，"
+    },
+    {
+      "start": 93.94,
+      "end": 105.49000000000001,
+      "en": "It's just bundle of all HTML, CSS, JavaScript and images if you have any and it is zipped into \".crx\" file which then user downloads and installs. You distribute the extension through the",
+      "zh": "就是把 HTML、CSS、JavaScript，以及可能有的圖片集合起來，打包為 .crx 檔，讓使用者下載、安裝。你會透過，"
+    },
+    {
+      "start": 105.55,
+      "end": 115.57,
+      "en": "developer dashboard and then of course publish it to the Chrome Webstore, if you want that as well. Don't worry we will go through all of these in details, but I just",
+      "zh": "開發人員後台散布擴充功能，也能選擇發佈到 Chrome 商店。別擔心，這些都會詳細說明，我只是，"
+    },
+    {
+      "start": 115.57,
+      "end": 120.52,
+      "en": "want to give you a high level overview what you can encounter in this course and what you will go through.",
+      "zh": "先給你一個概覽，了解課程會遇到、會學到什麼。"
+    },
+    {
+      "start": 120.52,
+      "end": 124.75,
+      "en": "So now with this knowledge let's get into creating actual extension.",
+      "zh": "有了這些概念，就開始建立真正的擴充功能。"
+    }
+  ]
+}

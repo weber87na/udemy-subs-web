@@ -1,0 +1,79 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323400",
+  "title": "Subject vs Observable vs Observer",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "dda666fce66bf96d18b3fc30a693949ee59a656b3afbf31eed00f1b161d25f36",
+  "cues": [
+    {
+      "start": 1.48,
+      "end": 8.89,
+      "en": "Let's now summarize the duality of the Subject, which is an Observable and an Observer at the same time.",
+      "zh": "整理 Subject 的雙重特性，它同時是 Observable 與 Observer。"
+    },
+    {
+      "start": 9.61,
+      "end": 17.1,
+      "en": "First, the Subject is an Observable, so you can subscribe to it and use it just as you would a regular Observable.",
+      "zh": "首先，它是 Observable，因此能訂閱，像一般 Observable 一樣使用。"
+    },
+    {
+      "start": 17.47,
+      "end": 26.41,
+      "en": "Also, you can mix the Subject together with other Observables by, for example, using 'combineLatest' or flattening operators.",
+      "zh": "也能透過 combineLatest 或展平運算子，與其他 Observable 組合。"
+    },
+    {
+      "start": 27.22,
+      "end": 32.62,
+      "en": "As the Subject itself is a source of emissions, it behaves like a Hot Observable.",
+      "zh": "因為 Subject 本身就是來源，所以行為像熱 Observable。"
+    },
+    {
+      "start": 33.07,
+      "end": 39.4,
+      "en": "This means that each new Subscription will connect to the same source of emissions, which is our Subject.",
+      "zh": "表示每個新訂閱，都連到相同來源，也就是 Subject。"
+    },
+    {
+      "start": 39.67,
+      "end": 50.59,
+      "en": "So, every Subscription to the same Subject will receive the same notifications at the same time. Just as it was with the Observable created using the 'fromEvent' creation function.",
+      "zh": "所以，同一 Subject 的訂閱，會在相同時間收到相同通知，就像 fromEvent 建立的 Observable。"
+    },
+    {
+      "start": 51.71,
+      "end": 59.84,
+      "en": "OK, let's say we have some Subscriptions made to our Subject. How can we emit/multicast something to these Subscriptions?",
+      "zh": "假設已經有幾個訂閱，如何向它們發出或多播內容？"
+    },
+    {
+      "start": 60.65,
+      "end": 63.88,
+      "en": "This is what the Observer part of the Subject is for.",
+      "zh": "這就是 Subject 的 Observer 面向的用途。"
+    },
+    {
+      "start": 64.31,
+      "end": 70.43,
+      "en": "We can simply call 'next', 'error' or 'complete' methods on our Subject from anywhere in the code",
+      "zh": "可以在程式任意位置，直接對 Subject 呼叫 next、error 或 complete，"
+    },
+    {
+      "start": 70.73,
+      "end": 77.4,
+      "en": "and these notifications will get instantly multicasted to all active Subscriptions. It's as simple as that.",
+      "zh": "通知就立即多播給所有有效訂閱，就這麼簡單。"
+    },
+    {
+      "start": 78.28999999999999,
+      "end": 81.61,
+      "en": "Let's now have a look at the diagram, how that would work.",
+      "zh": "接著用圖看看如何運作。"
+    }
+  ]
+}

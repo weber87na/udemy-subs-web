@@ -1,0 +1,385 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10886340",
+  "title": "Implementing a Custom RxJs Operator - the Debug Operator",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ee20c4b7020589ce6565296f4dd66ee4353870f57e0120834764f19f81101eed",
+  "cues": [
+    {
+      "start": 4.33,
+      "end": 6.69,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.7,
+      "end": 11.5,
+      "en": "In this lesson, we are going to write our own custom rxjs operator.",
+      "zh": "這堂課要撰寫自己的 RxJS 運算子。"
+    },
+    {
+      "start": 11.53,
+      "end": 19.84,
+      "en": "The operator that we are going to be writing is a debug operator that is going to help us a lot to debug our Rxjs programs.",
+      "zh": "我們要寫的是 debug 運算子，幫助偵錯 RxJS 程式。"
+    },
+    {
+      "start": 19.84,
+      "end": 27.67,
+      "en": "So as you know, sometimes it's not easy to understand what is going on when we are applying here multiple operators.",
+      "zh": "你知道，有時套用多個運算子後，不容易理解程式到底發生什麼事。"
+    },
+    {
+      "start": 27.67,
+      "end": 33.01,
+      "en": "It's not always easy to understand what is going on just by reading the observable chain.",
+      "zh": "光是閱讀 Observable 鏈，並不總是容易理解它的行為。"
+    },
+    {
+      "start": 33.01,
+      "end": 44.35,
+      "en": "So sometimes in order to better understand the program and especially to troubleshoot a problem, we often use the tap operator for producing, debugging, logging statements.",
+      "zh": "因此，為了理解程式，尤其是排查問題，常會用 tap 運算子輸出偵錯記錄。"
+    },
+    {
+      "start": 44.35,
+      "end": 45.16,
+      "en": "For example.",
+      "zh": "例如，"
+    },
+    {
+      "start": 45.16,
+      "end": 52.93,
+      "en": "In the case of this observable, we would like to log here to the console the search value that we are receiving here in the Tab.",
+      "zh": "對這個 Observable，我們想把這裡收到的搜尋值，在 tap"
+    },
+    {
+      "start": 52.93,
+      "end": 53.56,
+      "en": "Operator.",
+      "zh": "運算子中記錄到主控台。"
+    },
+    {
+      "start": 53.56,
+      "end": 58.24,
+      "en": "So this corresponds to the search string that you type here in the type ahead.",
+      "zh": "它對應的就是即時搜尋框中輸入的字串。"
+    },
+    {
+      "start": 58.24,
+      "end": 64.73,
+      "en": "In the case of the course observable, we might want to log to the console what we are receiving from the back end.",
+      "zh": "至於 course Observable，可能想記錄後端傳回什麼。"
+    },
+    {
+      "start": 64.73,
+      "end": 74.57,
+      "en": "So we would again, using pipe, we would apply here the tap operator and we would log to the console the course that we are receiving from the back end.",
+      "zh": "所以同樣透過 pipe 套用 tap，將後端傳回的課程記錄到主控台。"
+    },
+    {
+      "start": 74.6,
+      "end": 82.37,
+      "en": "Now as our program gets more complex, we would get a lot of these tap operators throughout our observable",
+      "zh": "當程式更複雜時，Observable 鏈中就會充滿這些 tap"
+    },
+    {
+      "start": 82.37,
+      "end": 90.71000000000001,
+      "en": "chains and also we would get a lot of output in the console in order to avoid having large volumes of information in the console.",
+      "zh": "運算子，主控台也會出現大量輸出。為了避免主控台資訊過多，"
+    },
+    {
+      "start": 90.71000000000001,
+      "end": 100.85,
+      "en": "We would end up after solving the problem that we were investigating, going back and commenting out or deleting all these logging statements that we added.",
+      "zh": "問題解決後，我們往往又回去把新增的記錄敘述註解或刪除。"
+    },
+    {
+      "start": 101,
+      "end": 112.25,
+      "en": "Ideally, we would like to keep the logging statements that helped us to understand a given part of the program because we might want to use them later on, but we would like to have a way to turn them",
+      "zh": "理想上，希望保留這些協助理解程式特定部分的記錄，因為之後可能還會使用，但也希望有方法"
+    },
+    {
+      "start": 112.25,
+      "end": 119,
+      "en": "off like we do in a logging system in the back end where we have multiple logging levels.",
+      "zh": "關閉它們，就像後端的記錄系統有多種記錄層級一樣。"
+    },
+    {
+      "start": 119,
+      "end": 122.45,
+      "en": "So that's what we're going to be implementing here in Rxjs.",
+      "zh": "我們要在 RxJS 裡實作的就是這件事。"
+    },
+    {
+      "start": 122.48,
+      "end": 128.66,
+      "en": "We're going to be creating here a new operator that is going to be called the debug operator that is",
+      "zh": "我們會建立名為 debug 的新運算子，"
+    },
+    {
+      "start": 128.66,
+      "end": 139.25,
+      "en": "going to allow us to turn on and off logging statements according to a predefined logging level that could be error info, debug or trace.",
+      "zh": "依照預先設定的記錄層級，例如 error、info、debug 或 trace，開關記錄敘述。"
+    },
+    {
+      "start": 139.25,
+      "end": 143.3,
+      "en": "Let's then start defining our custom Rxjs Operator.",
+      "zh": "開始定義自訂 RxJS 運算子。"
+    },
+    {
+      "start": 143.3,
+      "end": 152.78,
+      "en": "We are going to go here to the common file and we are going to create here a debug dot ts file and inside it we are going to define our new operator.",
+      "zh": "前往 common 位置，建立 debug.ts 檔，在裡面定義新的運算子。"
+    },
+    {
+      "start": 152.78,
+      "end": 155.96,
+      "en": "Let's see what arguments this operator needs.",
+      "zh": "看看這個運算子需要哪些引數。"
+    },
+    {
+      "start": 155.96,
+      "end": 159.14,
+      "en": "So how would we use it here in our program?",
+      "zh": "我們會如何在程式裡使用它？"
+    },
+    {
+      "start": 159.14,
+      "end": 169.43,
+      "en": "Instead of tap, we would apply here the new debug operator that we are about to implement and we would start by defining here a logging level.",
+      "zh": "這裡不再套用 tap，而改用即將實作的 debug 運算子，首先指定記錄層級。"
+    },
+    {
+      "start": 169.43,
+      "end": 177.07999999999998,
+      "en": "So we would need here a constant that we would call rxjs logging level and from here we would be able",
+      "zh": "因此，需要名為 RxJsLoggingLevel 的常數，透過它"
+    },
+    {
+      "start": 177.07999999999998,
+      "end": 182.21,
+      "en": "to choose several options, such as, for example, debug trace info.",
+      "zh": "選擇 debug、trace、info 等選項。"
+    },
+    {
+      "start": 182.21,
+      "end": 188.42,
+      "en": "Let's say that, for example, this particular message we would like to log at the info level.",
+      "zh": "例如，這則特定訊息想用 INFO 層級記錄。"
+    },
+    {
+      "start": 188.42,
+      "end": 194.69,
+      "en": "The second argument of our debug call would be the string that we want to add to the log.",
+      "zh": "debug 呼叫的第二個引數，是要加入記錄的字串。"
+    },
+    {
+      "start": 194.69,
+      "end": 201.59,
+      "en": "The text in this argument is going to show up in the console, followed by the value emitted by the observable.",
+      "zh": "主控台會先顯示這個引數中的文字，接著顯示 Observable 發出的值。"
+    },
+    {
+      "start": 201.59,
+      "end": 205.43,
+      "en": "Let's see how we are going to implement this debug operator.",
+      "zh": "看看如何實作 debug 運算子。"
+    },
+    {
+      "start": 205.46,
+      "end": 209.96,
+      "en": "The first thing that we are going to do is to define here a constant debug.",
+      "zh": "首先，定義 debug 常數。"
+    },
+    {
+      "start": 209.96,
+      "end": 212.78,
+      "en": "So this will be the operator itself.",
+      "zh": "它就是運算子本身。"
+    },
+    {
+      "start": 212.78,
+      "end": 218.9,
+      "en": "We are going to be assigning to this constant a function, but it's going to be a very special type of function.",
+      "zh": "我們會把函式指定給這個常數，不過這是一種特殊的函式。"
+    },
+    {
+      "start": 218.9,
+      "end": 221.63,
+      "en": "It's going to be a higher order function.",
+      "zh": "它是高階函式。"
+    },
+    {
+      "start": 221.66,
+      "end": 225.65,
+      "en": "The operator, as we have seen, is going to take two arguments.",
+      "zh": "如先前所見，運算子接受兩個引數。"
+    },
+    {
+      "start": 225.65,
+      "end": 230.24,
+      "en": "The first is going to be the logging level, which is going to be a number.",
+      "zh": "第一個是記錄層級，型別是 number。"
+    },
+    {
+      "start": 230.27,
+      "end": 235.28,
+      "en": "The second argument is going to be the message, which is going to be a string.",
+      "zh": "第二個是訊息，型別是 string。"
+    },
+    {
+      "start": 235.28,
+      "end": 240.86,
+      "en": "This debug function that we are defining here will need to return another function.",
+      "zh": "這裡定義的 debug 函式，需要再傳回另一個函式。"
+    },
+    {
+      "start": 240.86,
+      "end": 244.43,
+      "en": "So that is why this is called a higher order function.",
+      "zh": "這就是稱它為高階函式的原因。"
+    },
+    {
+      "start": 244.43,
+      "end": 251.6,
+      "en": "It's a function that returns a function in order to understand why debug is a higher order function.",
+      "zh": "它是會傳回函式的函式。為了理解為什麼 debug 是高階函式，"
+    },
+    {
+      "start": 251.6,
+      "end": 255.47,
+      "en": "Let's go back here to the example observable chain that we have here.",
+      "zh": "回到這裡的 Observable 鏈範例。"
+    },
+    {
+      "start": 255.47,
+      "end": 266.48,
+      "en": "So as we can see at each point of the observable chain, what we are getting back here is an observable and the input of this operator is going to be another observable.",
+      "zh": "可以看到，在 Observable 鏈的每個位置，得到的都是 Observable，而運算子的輸入也是另一個 Observable。"
+    },
+    {
+      "start": 266.48,
+      "end": 274.90999999999997,
+      "en": "For example, here we have highlighted an observable that is returning here, a stream of search keywords.",
+      "zh": "例如，反白的這個 Observable，會傳回搜尋關鍵字串流。"
+    },
+    {
+      "start": 274.90999999999997,
+      "end": 282.38,
+      "en": "This observable is then going to be passed as an input to start with and start with is going to take",
+      "zh": "這個 Observable 接著會作為輸入傳給 startWith，而 startWith 會取得"
+    },
+    {
+      "start": 282.38,
+      "end": 287.42,
+      "en": "this observable highlighted and it's going to output a new observable.",
+      "zh": "這個反白的 Observable，再輸出新的 Observable。"
+    },
+    {
+      "start": 287.42,
+      "end": 294.56,
+      "en": "So the result of calling start with which I have highlighted here is also an observable.",
+      "zh": "所以，這裡反白的 startWith 呼叫結果，也是 Observable。"
+    },
+    {
+      "start": 294.56,
+      "end": 300.53,
+      "en": "So the operator is essentially a higher order function that takes as an.",
+      "zh": "因此，這個運算子本質上是高階函式，其所傳回的函式會以"
+    },
+    {
+      "start": 300.71,
+      "end": 305.48,
+      "en": "You put an observable and that gets us back another observable.",
+      "zh": "Observable 作為輸入，再傳回另一個 Observable。"
+    },
+    {
+      "start": 305.48,
+      "end": 312.23,
+      "en": "So let's annotate here the input of this function as being an observable of type any.",
+      "zh": "所以我們將這個函式的輸入註記為 Observable<any>。"
+    },
+    {
+      "start": 312.26,
+      "end": 320.48,
+      "en": "The output of this function is going to be the output of the debug operator in order to better understand",
+      "zh": "這個函式的輸出，會是 debug 運算子的輸出。為了更清楚表示"
+    },
+    {
+      "start": 320.48,
+      "end": 324.56,
+      "en": "that this is the source observable, let's rename this to source.",
+      "zh": "這是來源 Observable，把它重新命名為 source。"
+    },
+    {
+      "start": 324.56,
+      "end": 332.27,
+      "en": "So now the output of this function needs to be an observable that logs the message that we have passed",
+      "zh": "現在，這個函式需要輸出 Observable，記錄我們傳入的"
+    },
+    {
+      "start": 332.27,
+      "end": 337.55,
+      "en": "in here and that returns us back the original observable unchanged.",
+      "zh": "訊息，同時保留原始 Observable 的資料不變。"
+    },
+    {
+      "start": 337.55,
+      "end": 347.84000000000003,
+      "en": "So we are going to take this source observable and we are going to pipe it and we're going to apply here just like we were doing before the tap operator.",
+      "zh": "因此，取得 source Observable，呼叫 pipe，和先前一樣套用 tap。"
+    },
+    {
+      "start": 347.84000000000003,
+      "end": 354.14,
+      "en": "We are going to be using the tap operator for implementing our logging logic in the Tap Operator.",
+      "zh": "我們會用 tap 運算子實作記錄邏輯。在 tap 裡，"
+    },
+    {
+      "start": 354.14,
+      "end": 357.98,
+      "en": "Let's assign here a value to the emitted stream value.",
+      "zh": "為串流發出的值指定變數名稱。"
+    },
+    {
+      "start": 358.01,
+      "end": 362.91,
+      "en": "We are going to call it Val and we're going to add here our logging logic.",
+      "zh": "稱為 val，並在這裡加入記錄邏輯。"
+    },
+    {
+      "start": 362.91,
+      "end": 374.37,
+      "en": "So what we want to log to the console is the message that we have received here in the call to the debug operator, but we don't want to add only the message.",
+      "zh": "我們想在主控台記錄的是，呼叫 debug 運算子時收到的訊息，但不只要有訊息。"
+    },
+    {
+      "start": 374.37,
+      "end": 382.14,
+      "en": "What we want to do is we want to take the message and we want to concatenate that with the value emitted by the observable.",
+      "zh": "我們還要把訊息與 Observable 發出的值串接起來。"
+    },
+    {
+      "start": 382.14,
+      "end": 386.73,
+      "en": "What we have here at this stage is the skeleton of the debug operator.",
+      "zh": "目前完成的是 debug 運算子的骨架。"
+    },
+    {
+      "start": 386.73,
+      "end": 389.25,
+      "en": "Let's now implement the logging logic.",
+      "zh": "接著實作記錄邏輯。"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322356",
+  "title": "Execution Timing - Empty Observable",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7d71d17a53184e3fe86f352ba9f7a169d9b13462f0e653cec749d7be71c2d02b",
+  "cues": [
+    {
+      "start": 1.61,
+      "end": 5.49,
+      "en": "First, let's create an Observable which would not emit anything.",
+      "zh": "首先，建立不會發出任何通知的 Observable。"
+    },
+    {
+      "start": 5.87,
+      "end": 11.03,
+      "en": "So after we subscribe to it, it won't emit any notifications.",
+      "zh": "訂閱後，它不會發出任何通知。"
+    },
+    {
+      "start": 13.89,
+      "end": 25.14,
+      "en": "In this exercise, we'll create an Observable which won't emit any values. We'll simply create a new Observable using the 'new Observable' constructor and then subscribe to it.",
+      "zh": "這個練習建立不發出值的 Observable，直接使用 new Observable 建構函式，再訂閱它。"
+    },
+    {
+      "start": 25.9,
+      "end": 28.5,
+      "en": "You can pause now and try to do this on your own.",
+      "zh": "可以先暫停，自己試試。"
+    },
+    {
+      "start": 30.97,
+      "end": 31.84,
+      "en": "How did it go?",
+      "zh": "做得如何？"
+    },
+    {
+      "start": 32.65,
+      "end": 38.82,
+      "en": "Let's now do this together. We'll add plenty of console logs to really see what's going on and when.",
+      "zh": "現在一起做。我們會加入許多 console.log，觀察究竟發生什麼事，以及何時發生。"
+    },
+    {
+      "start": 39.1,
+      "end": 42.82,
+      "en": "But now let's create a const with our Observable.",
+      "zh": "先用 const 定義 Observable。"
+    },
+    {
+      "start": 44.5,
+      "end": 52.08,
+      "en": "And let's use the 'new Observable' constructor. Of course, we need to import it from RxJS.",
+      "zh": "使用 new Observable 建構函式，當然要從 RxJS 匯入。"
+    },
+    {
+      "start": 52.48,
+      "end": 54.01,
+      "en": "And let's also pass",
+      "zh": "另外傳入"
+    },
+    {
+      "start": 55.85,
+      "end": 59.09,
+      "en": "an empty function as the Observable's logic.",
+      "zh": "空函式作為 Observable 的邏輯。"
+    },
+    {
+      "start": 60.02,
+      "end": 62.3,
+      "en": "OK, we have our Observable.",
+      "zh": "現在有 Observable 了。"
+    },
+    {
+      "start": 63.78,
+      "end": 65.57,
+      "en": "Let's now subscribe to it.",
+      "zh": "接著訂閱。"
+    },
+    {
+      "start": 67.41,
+      "end": 69.96000000000001,
+      "en": "And if we run the code right now....",
+      "zh": "此時執行程式碼……"
+    },
+    {
+      "start": 71.13,
+      "end": 72.75,
+      "en": "...we wouldn't see anything interesting.",
+      "zh": "看不到任何有趣的內容。"
+    },
+    {
+      "start": 72.87,
+      "end": 77.4,
+      "en": "We are not sure what happened and we are not even sure that anything happened at all.",
+      "zh": "我們不確定發生什麼事，甚至不確定究竟有沒有發生任何事。"
+    },
+    {
+      "start": 77.73,
+      "end": 83.03,
+      "en": "So let's add a couple of console logs to have more feedback about what's happening.",
+      "zh": "因此，加入幾個 console.log，取得更多回饋。"
+    },
+    {
+      "start": 83.85,
+      "end": 88.08,
+      "en": "First, let's add a console log inside of the Observable logic.",
+      "zh": "首先，在 Observable 邏輯內加入 console.log，"
+    },
+    {
+      "start": 90.28999999999999,
+      "end": 96.68,
+      "en": "So we can see when this logic is run. Second, let's add a console log",
+      "zh": "觀察邏輯何時執行。第二個 console.log 放在"
+    },
+    {
+      "start": 98.06,
+      "end": 105.05,
+      "en": "just before we subscribe. And lastly, a console log after",
+      "zh": "訂閱之前。最後再放一個，位於"
+    },
+    {
+      "start": 106.9,
+      "end": 108.55,
+      "en": "we call the subscribe method.",
+      "zh": "呼叫 subscribe 方法之後。"
+    },
+    {
+      "start": 109.53,
+      "end": 111.68,
+      "en": "OK, let's now save and see what happens.",
+      "zh": "儲存後看看結果。"
+    },
+    {
+      "start": 112.84,
+      "end": 122.84,
+      "en": "We can see that the first console log is the one just before the subscription is made, and then the logic inside of the Observable is run.",
+      "zh": "第一則記錄是訂閱前的 console.log，接著執行 Observable 內部邏輯。"
+    },
+    {
+      "start": 122.86,
+      "end": 127.49,
+      "en": "And lastly, the console log after calling the subscribe method is shown.",
+      "zh": "最後顯示呼叫 subscribe 之後的 console.log。"
+    },
+    {
+      "start": 128.05,
+      "end": 135.18,
+      "en": "So the takeaway from this exercise is that the subscribe method immediately runs the logic inside of the Observable.",
+      "zh": "因此，這個練習的重點是 subscribe 會立即執行 Observable 內部邏輯。"
+    },
+    {
+      "start": 135.46,
+      "end": 138.85,
+      "en": "So it's not asynchronous or delayed in any way.",
+      "zh": "它本身不是非同步，也沒有任何延遲。"
+    },
+    {
+      "start": 139.82,
+      "end": 145.91,
+      "en": "Let's now move on to the next exercise where we will emit a value by using the next notification.",
+      "zh": "下一個練習會透過 next 通知發出值。"
+    }
+  ]
+}

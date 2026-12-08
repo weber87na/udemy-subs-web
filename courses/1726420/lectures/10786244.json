@@ -1,0 +1,475 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10786244",
+  "title": "What is an RxJs Observable? A Simple Explanation",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0e4a28519677152e057611d61e6f76479636510f42bfeb9a5f468065f251f5e1",
+  "cues": [
+    {
+      "start": 4.45,
+      "end": 6.81,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.82,
+      "end": 11.83,
+      "en": "In this lesson, we are going to introduce the notion of rxjs observable.",
+      "zh": "這堂課要介紹 RxJS Observable 的概念。"
+    },
+    {
+      "start": 11.83,
+      "end": 21.02,
+      "en": "In the previous lesson, we have defined a stream of values which was an interval over time that was emitting the values zero one, two, three, etcetera.",
+      "zh": "上一堂課定義了一個數值串流，以固定時間間隔發出 0、1、2、3 等值。"
+    },
+    {
+      "start": 21.04,
+      "end": 26.47,
+      "en": "Let's now create here using rxjs a definition of that stream.",
+      "zh": "現在我們用 RxJS 來建立這個串流的定義。"
+    },
+    {
+      "start": 26.47,
+      "end": 33.37,
+      "en": "Notice that it's not an instance of the stream, it's a definition of that stream, a declaration of that stream.",
+      "zh": "注意，它並不是串流的實例，而是串流的定義，也就是對串流的宣告。"
+    },
+    {
+      "start": 33.37,
+      "end": 37.93,
+      "en": "We can do that using the interval method from Rxjs.",
+      "zh": "我們可以用 RxJS 的 interval 方法來做到。"
+    },
+    {
+      "start": 37.96,
+      "end": 47.86,
+      "en": "We can call simply interval and you can specify here the interval of time that we will be using, in this case 1000 milliseconds, which is one second.",
+      "zh": "只要呼叫 interval，並指定時間間隔，這裡使用 1000 毫秒，也就是一秒。"
+    },
+    {
+      "start": 47.86,
+      "end": 59.44,
+      "en": "And we will have here as the output of this, a value that we can assign here to a variable and we are going to call that variable simply interval dollar.",
+      "zh": "它會輸出一個值，我們可以指定給變數，這裡就把變數命名為 interval$。"
+    },
+    {
+      "start": 59.44,
+      "end": 66.17,
+      "en": "So the dollar at the end means that this variable is an rxjs observable.",
+      "zh": "結尾的錢字號表示這個變數是 RxJS Observable。"
+    },
+    {
+      "start": 66.17,
+      "end": 74.96000000000001,
+      "en": "If you check this with your ID, for example here using control shift P, you're going to see that this is an observable of number.",
+      "zh": "如果用 IDE 檢查，例如這裡按 Ctrl+Shift+P，就會看到它是 Observable<number>。"
+    },
+    {
+      "start": 74.96000000000001,
+      "end": 79.1,
+      "en": "So number is the parametric type of the observable.",
+      "zh": "因此 number 是這個 Observable 的型別參數。"
+    },
+    {
+      "start": 79.1,
+      "end": 83.72,
+      "en": "It specifies what values is this observable emitting?",
+      "zh": "它指定這個 Observable 會發出什麼型別的值。"
+    },
+    {
+      "start": 83.72,
+      "end": 88.43,
+      "en": "In this case it's emitting numbers, the values zero one, two, etcetera.",
+      "zh": "這裡發出的是數字，也就是 0、1、2 等值。"
+    },
+    {
+      "start": 88.43,
+      "end": 95.06,
+      "en": "We can confirm that indeed this interval method behaves like the native set interval that we have shown",
+      "zh": "我們可以確認 interval 方法的行為，確實與上一堂示範的原生 setInterval"
+    },
+    {
+      "start": 95.06,
+      "end": 102.14,
+      "en": "in the previous lesson by checking here the Rxjs official documentation that we will be using throughout the course.",
+      "zh": "相同，方法是查看整門課都會使用的 RxJS 官方文件。"
+    },
+    {
+      "start": 102.14,
+      "end": 109.34,
+      "en": "So as you can see, when we call interval of 1000, we will have here the values zero one, two, etcetera",
+      "zh": "如你所見，呼叫 interval(1000) 後，就會有 0、1、2 等值，"
+    },
+    {
+      "start": 109.34,
+      "end": 117.89,
+      "en": "emitted at this specified interval here of one second going back to our program, if we now reload the",
+      "zh": "按照這裡指定的一秒間隔發出。回到程式，如果現在重新載入"
+    },
+    {
+      "start": 117.89,
+      "end": 126.5,
+      "en": "application and inspect the console, you might be surprised to find out that no values are getting emitted to the console.",
+      "zh": "應用程式並查看主控台，你可能會驚訝地發現，沒有任何值被輸出到主控台。"
+    },
+    {
+      "start": 126.5,
+      "end": 130.85,
+      "en": "The first thing is that we are not specifying what to do with the values.",
+      "zh": "首先，我們沒有指定要如何處理這些值。"
+    },
+    {
+      "start": 130.85,
+      "end": 138.71,
+      "en": "There is no console log here in this small program, but also this interval variable here, interval dollar.",
+      "zh": "這個小程式裡沒有 console.log。不過，這個 interval 變數，也就是 interval$，"
+    },
+    {
+      "start": 138.74,
+      "end": 142.25,
+      "en": "This is not actually a stream of values.",
+      "zh": "其實也不是數值串流。"
+    },
+    {
+      "start": 142.25,
+      "end": 145.88,
+      "en": "This is a definition for a stream of values.",
+      "zh": "它是數值串流的定義。"
+    },
+    {
+      "start": 145.88,
+      "end": 151.61,
+      "en": "It's like a blueprint for how the stream will behave if we instantiate it.",
+      "zh": "就像一張藍圖，描述建立串流實例時，它應該如何運作。"
+    },
+    {
+      "start": 151.61,
+      "end": 156.07999999999998,
+      "en": "So let's create here a couple of different interval streams.",
+      "zh": "接著我們來建立幾個不同的 interval 串流。"
+    },
+    {
+      "start": 156.07999999999998,
+      "end": 164.9,
+      "en": "An observable will only become a stream if we subscribe to it and we are going to do that using here the subscribe method.",
+      "zh": "只有訂閱 Observable 後，它才會成為串流，這裡會用 subscribe 方法來訂閱。"
+    },
+    {
+      "start": 164.9,
+      "end": 174.95,
+      "en": "Once we have subscribed to the observable, we have created a stream of values and we are receiving those values here via the subscribe method.",
+      "zh": "訂閱 Observable 後，就建立了一個數值串流，並透過 subscribe 方法接收這些值。"
+    },
+    {
+      "start": 174.95,
+      "end": 178.61,
+      "en": "So let's now log these stream values to the console.",
+      "zh": "現在把這些串流值輸出到主控台。"
+    },
+    {
+      "start": 178.61,
+      "end": 184.84,
+      "en": "We are going to call it stream one and we are going to concatenate it here, the value of the stream.",
+      "zh": "我們把它稱為 stream one，並在後面串接這個串流的值。"
+    },
+    {
+      "start": 184.84,
+      "end": 196.23,
+      "en": "So now we have defined here a stream of values because we have called subscribe on the definition of the stream that we created using Rxjs.",
+      "zh": "現在我們定義了一個數值串流，因為已對用 RxJS 建立的串流定義呼叫 subscribe。"
+    },
+    {
+      "start": 196.27,
+      "end": 199.32999999999998,
+      "en": "A definition of a stream is an observable.",
+      "zh": "串流的定義就是 Observable。"
+    },
+    {
+      "start": 199.32999999999998,
+      "end": 203.2,
+      "en": "If we now reload our program, we are going to see that.",
+      "zh": "現在重新載入程式，就會看到，"
+    },
+    {
+      "start": 203.2,
+      "end": 210.64,
+      "en": "Now we have here in the console the values one, two, three, etcetera, starting at zero actually",
+      "zh": "主控台裡有 1、2、3 等值，其實是從 0 開始，"
+    },
+    {
+      "start": 210.64,
+      "end": 218.59,
+      "en": "for stream number one, let's now go ahead and create a second stream so that we can see that indeed",
+      "zh": "這是第一個串流。接著再建立第二個串流，確認"
+    },
+    {
+      "start": 218.59,
+      "end": 227.71,
+      "en": "this interval variable, which is an observable of number, is indeed simply a template, a blueprint for creating a new stream.",
+      "zh": "這個型別為 Observable<number> 的 interval 變數，確實只是建立新串流的範本或藍圖。"
+    },
+    {
+      "start": 227.71,
+      "end": 232.48,
+      "en": "We are going to create here a new stream by copying here.",
+      "zh": "我們複製這裡的程式碼，來建立新的串流。"
+    },
+    {
+      "start": 232.48,
+      "end": 236.62,
+      "en": "This line here we are going to create here a second stream.",
+      "zh": "用這一行建立第二個串流。"
+    },
+    {
+      "start": 236.62,
+      "end": 239.35,
+      "en": "We are going to call it Stream two.",
+      "zh": "把它稱為 stream two。"
+    },
+    {
+      "start": 239.35,
+      "end": 244.55,
+      "en": "Let's now refresh our application and see what this looks like here in the console.",
+      "zh": "現在重新整理應用程式，看看主控台的結果。"
+    },
+    {
+      "start": 244.55,
+      "end": 253.34,
+      "en": "So as you can see, we have now two independent streams, each emitting its own sequence of values once per second.",
+      "zh": "如你所見，現在有兩個獨立串流，各自每秒發出自己的數值序列。"
+    },
+    {
+      "start": 253.52,
+      "end": 260.15,
+      "en": "Rxjs provides us many other functions such as interval for defining other types of streams.",
+      "zh": "RxJS 還提供許多像 interval 這樣的函式，用來定義其他類型的串流。"
+    },
+    {
+      "start": 260.15,
+      "end": 263.33,
+      "en": "Let's give another example of a different observable.",
+      "zh": "再來看另一種 Observable 的例子。"
+    },
+    {
+      "start": 263.33,
+      "end": 272.18,
+      "en": "Let's say that we want to wait initially for three seconds and only then start emitting values each second to define this observable.",
+      "zh": "假設我們一開始想等待三秒，之後才每秒發出值。要定義這個 Observable，"
+    },
+    {
+      "start": 272.18,
+      "end": 276.62,
+      "en": "Instead of calling interval, we are going to call timer instead.",
+      "zh": "就不呼叫 interval，而改呼叫 timer。"
+    },
+    {
+      "start": 276.62,
+      "end": 278.87,
+      "en": "Now Timer takes two arguments.",
+      "zh": "timer 接受兩個引數。"
+    },
+    {
+      "start": 278.87,
+      "end": 283.90999999999997,
+      "en": "The first is the initial delay that we will wait before starting the stream of values.",
+      "zh": "第一個是開始發出數值串流之前，要等待的初始延遲。"
+    },
+    {
+      "start": 283.90999999999997,
+      "end": 286.97,
+      "en": "And the second argument is the time interval.",
+      "zh": "第二個引數則是時間間隔。"
+    },
+    {
+      "start": 286.97,
+      "end": 296.87,
+      "en": "So in this case we are waiting for three seconds before emitting the first value of our stream and then we will emit a new value each second.",
+      "zh": "因此，這裡會等待三秒，才發出串流的第一個值，之後每秒再發出一個新值。"
+    },
+    {
+      "start": 296.87,
+      "end": 298.61,
+      "en": "Let's have a look at this in action.",
+      "zh": "我們來看看實際運作情形。"
+    },
+    {
+      "start": 298.61,
+      "end": 300.59,
+      "en": "We are going to refresh our application.",
+      "zh": "重新整理應用程式。"
+    },
+    {
+      "start": 300.88,
+      "end": 306,
+      "en": "Let's open the console and see that only after three seconds the stream has started.",
+      "zh": "開啟主控台，就能看到串流直到三秒後才開始。"
+    },
+    {
+      "start": 306.01,
+      "end": 309.88,
+      "en": "I'm going to refresh the application again so that we can see here the behavior.",
+      "zh": "我再重新整理一次應用程式，讓我們觀察它的行為。"
+    },
+    {
+      "start": 309.88,
+      "end": 314.98,
+      "en": "So as we can see, we have here three seconds before the emission of the first value.",
+      "zh": "如你所見，第一個值發出前，會先等三秒。"
+    },
+    {
+      "start": 314.98,
+      "end": 321.7,
+      "en": "Now let's define a new stream that we have defined before using native APIs.",
+      "zh": "接著來定義另一個串流，就是先前用原生 API 定義過的。"
+    },
+    {
+      "start": 321.7,
+      "end": 325.09,
+      "en": "We are going to define here a click stream.",
+      "zh": "我們要定義點擊串流。"
+    },
+    {
+      "start": 325.09,
+      "end": 330.67,
+      "en": "We can define a stream of clicks using the rxjs from event method.",
+      "zh": "可以使用 RxJS 的 fromEvent 方法，定義點擊串流。"
+    },
+    {
+      "start": 330.67,
+      "end": 336.34000000000003,
+      "en": "So the first argument that we need to pass to from event is going to be the source of the clicks.",
+      "zh": "傳給 fromEvent 的第一個引數是點擊的來源。"
+    },
+    {
+      "start": 336.34000000000003,
+      "end": 341.86,
+      "en": "In this case we are using the whole document, but this could be a specific button in the page.",
+      "zh": "這裡使用整份 document，但也可以是頁面上某個特定按鈕。"
+    },
+    {
+      "start": 341.86,
+      "end": 345.97,
+      "en": "And the second argument is the event that we are subscribing to.",
+      "zh": "第二個引數則是要訂閱的事件。"
+    },
+    {
+      "start": 346,
+      "end": 353.53,
+      "en": "In this case, it's going to be the native Click event again, like the case here of the interval observable.",
+      "zh": "這裡是原生的 click 事件。同樣地，就像 interval Observable 的情況，"
+    },
+    {
+      "start": 353.53,
+      "end": 357.7,
+      "en": "This returns us only the definition of a stream.",
+      "zh": "它只會傳回串流的定義。"
+    },
+    {
+      "start": 357.7,
+      "end": 365.09,
+      "en": "This is not an instance of a stream, so we are not specifying here what to do with the stream values.",
+      "zh": "這不是串流的實例，因此我們在這裡還沒指定要如何處理串流的值。"
+    },
+    {
+      "start": 365.09,
+      "end": 368.24,
+      "en": "We have not yet instantiated a stream.",
+      "zh": "我們還沒有建立串流實例。"
+    },
+    {
+      "start": 368.24,
+      "end": 374.03,
+      "en": "Let's give a name to this observable that we are getting here as the result of calling from event.",
+      "zh": "我們來為呼叫 fromEvent 得到的這個 Observable 命名。"
+    },
+    {
+      "start": 374.06,
+      "end": 376.94,
+      "en": "This is going to be called the click observable.",
+      "zh": "就稱為 click Observable。"
+    },
+    {
+      "start": 376.94,
+      "end": 379.16,
+      "en": "It's a blueprint of a stream.",
+      "zh": "它是一個串流的藍圖。"
+    },
+    {
+      "start": 379.16,
+      "end": 388.4,
+      "en": "Now if we subscribe to it, then we are going to get the values emitted by this observable, which are going to be mouse click events.",
+      "zh": "如果訂閱它，就會收到這個 Observable 發出的值，也就是滑鼠點擊事件。"
+    },
+    {
+      "start": 388.4,
+      "end": 393.17,
+      "en": "Let's confirm this by logging out these events to the console.",
+      "zh": "把這些事件輸出到主控台來確認。"
+    },
+    {
+      "start": 393.17,
+      "end": 396.26,
+      "en": "Let's now test this new version of our program.",
+      "zh": "現在測試這個新版本的程式。"
+    },
+    {
+      "start": 396.26,
+      "end": 402.53,
+      "en": "If we now open here, the console, we are going to see that we still have here this interval stream.",
+      "zh": "開啟主控台後，會看到原本的 interval 串流仍然存在。"
+    },
+    {
+      "start": 402.53,
+      "end": 404.84000000000003,
+      "en": "We have here the values once per second.",
+      "zh": "這裡每秒都有一個值。"
+    },
+    {
+      "start": 404.84000000000003,
+      "end": 412.82,
+      "en": "But now if we start clicking anywhere on the screen, we are going to see that we have here a separate stream of mouse events.",
+      "zh": "但現在，只要開始點擊畫面任何位置，就會看到另一個獨立的滑鼠事件串流。"
+    },
+    {
+      "start": 412.82,
+      "end": 422.9,
+      "en": "So we have here two active streams, one derived here from the interval observable and the other derived here from the click observable.",
+      "zh": "因此這裡有兩個作用中的串流，一個來自 interval Observable，另一個來自 click Observable。"
+    },
+    {
+      "start": 422.9,
+      "end": 426.56,
+      "en": "Click and interval are definitions of streams.",
+      "zh": "click 與 interval 是串流的定義。"
+    },
+    {
+      "start": 426.56,
+      "end": 428.27,
+      "en": "These are observables.",
+      "zh": "它們就是 Observable。"
+    },
+    {
+      "start": 428.27,
+      "end": 435.02,
+      "en": "If we check here, the type of click, we are going to see that this is an observable of a browser event.",
+      "zh": "如果檢查 click 的型別，就會看到它是瀏覽器事件的 Observable。"
+    },
+    {
+      "start": 435.05,
+      "end": 446.03,
+      "en": "Now that we have introduced the notion of observable and that we understand the difference between streams and observables, let's now introduce a couple of core rxjs concepts.",
+      "zh": "現在已介紹 Observable，也理解串流與 Observable 的差別，接著來介紹幾個 RxJS 核心概念。"
+    },
+    {
+      "start": 446.03,
+      "end": 453.74,
+      "en": "We are going to go deeper into the subscribe method and we are going to talk about stream errors and stream completion.",
+      "zh": "我們會更深入了解 subscribe 方法，並討論串流錯誤與串流完成。"
+    }
+  ]
+}

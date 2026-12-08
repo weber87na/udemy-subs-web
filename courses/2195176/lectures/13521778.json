@@ -1,0 +1,379 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521778",
+  "title": "Manifest File",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4b9bdedd55c3ae820151f0ec59de2e0500bd79c8e7ed5475c2da71c2a849c594",
+  "cues": [
+    {
+      "start": 6.7,
+      "end": 7.47,
+      "en": "Let's start.",
+      "zh": "開始吧。"
+    },
+    {
+      "start": 7.49,
+      "end": 14.35,
+      "en": "But before that, I would like to also mention if you don't already, then you should bookmark this page as we'll be going there very often.",
+      "zh": "不過，先提醒，如果還沒把這個頁面加到書籤，建議先加，因為會經常回來。"
+    },
+    {
+      "start": 14.36,
+      "end": 16.73,
+      "en": "One way to do it is just click bookmarks.",
+      "zh": "方法之一，是點 Bookmarks，"
+    },
+    {
+      "start": 16.73,
+      "end": 18.14,
+      "en": "Bookmark this page.",
+      "zh": "選 Bookmark This Page。"
+    },
+    {
+      "start": 18.94,
+      "end": 20.26,
+      "en": "And then.",
+      "zh": "然後，"
+    },
+    {
+      "start": 20.59,
+      "end": 26.91,
+      "en": "And if you still don't see it in your bookmark, you have to enable it by going through the bookmarks and show bookmark bar.",
+      "zh": "如果仍看不到書籤，就到 Bookmarks，啟用 Show Bookmarks Bar。"
+    },
+    {
+      "start": 26.92,
+      "end": 29.5,
+      "en": "So then you are able to quickly navigate there.",
+      "zh": "這樣，就能快速前往。"
+    },
+    {
+      "start": 30.4,
+      "end": 31.73,
+      "en": "Okay, let's get started.",
+      "zh": "好，開始。"
+    },
+    {
+      "start": 31.75,
+      "end": 34.97,
+      "en": "So the first step is to create a manifest file.",
+      "zh": "第一步，建立 manifest 檔。"
+    },
+    {
+      "start": 34.99,
+      "end": 40.48,
+      "en": "So we head to our project and create a new file called Manifest dot JSON.",
+      "zh": "到專案中，新增 manifest.json。"
+    },
+    {
+      "start": 41.44,
+      "end": 44.17,
+      "en": "This file tells the extension.",
+      "zh": "這個檔案描述擴充功能，"
+    },
+    {
+      "start": 44.17,
+      "end": 44.59,
+      "en": "What?",
+      "zh": "例如什麼呢？"
+    },
+    {
+      "start": 44.83,
+      "end": 46.42,
+      "en": "For example, what is the name?",
+      "zh": "像是名稱，"
+    },
+    {
+      "start": 46.42,
+      "end": 47.32,
+      "en": "What is the version?",
+      "zh": "版本，"
+    },
+    {
+      "start": 47.32,
+      "end": 49.18,
+      "en": "The description of extension.",
+      "zh": "以及擴充功能的說明。"
+    },
+    {
+      "start": 49.24,
+      "end": 52.23,
+      "en": "And there is a big documentation around it.",
+      "zh": "相關文件有很多，"
+    },
+    {
+      "start": 52.27,
+      "end": 60.49,
+      "en": "But for now, we will focus on mainly for different descriptions, manifest files, JSON file, so everything is inside an object.",
+      "zh": "但現在先聚焦四項描述。Manifest 是 JSON 檔，所以所有內容都放在物件中。"
+    },
+    {
+      "start": 60.49,
+      "end": 63.67,
+      "en": "And first we can specify a name of an extension.",
+      "zh": "首先，指定擴充功能名稱。"
+    },
+    {
+      "start": 63.67,
+      "end": 70.33,
+      "en": "So we say name and let's say my first extension.",
+      "zh": "寫 name，例如 My First Extension。"
+    },
+    {
+      "start": 71.14,
+      "end": 74.65,
+      "en": "All right, then we need to specify a version.",
+      "zh": "好，接著指定 version。"
+    },
+    {
+      "start": 75.6,
+      "end": 78.51,
+      "en": "In this case, we can just start at one.",
+      "zh": "這裡可以從 1 開始，"
+    },
+    {
+      "start": 80.58,
+      "end": 88.71000000000001,
+      "en": "And the reason for that is start with 1.0.0 is that in the future when you release a new updates, you",
+      "zh": "也就是 1.0.0。這樣做，是因為將來釋出更新，"
+    },
+    {
+      "start": 88.71000000000001,
+      "end": 94.62,
+      "en": "will have to always bump the version, either the patch, the minor or the major.",
+      "zh": "都必須提高版本號，可能是 patch、minor，或 major。"
+    },
+    {
+      "start": 94.62,
+      "end": 95.72999999999999,
+      "en": "So you have to always bump.",
+      "zh": "版本號一定要增加。"
+    },
+    {
+      "start": 95.72999999999999,
+      "end": 98.94,
+      "en": "So it's always a good idea to or good practice to start that one.",
+      "zh": "因此，從 1 開始，是個好習慣。"
+    },
+    {
+      "start": 99.81,
+      "end": 101.46000000000001,
+      "en": "The next step is the description.",
+      "zh": "下一個是 description，"
+    },
+    {
+      "start": 102.89,
+      "end": 110.9,
+      "en": "And we can say this is my very first cool extension.",
+      "zh": "可以寫 This Is My Very First Cool Extension。"
+    },
+    {
+      "start": 111.25999999999999,
+      "end": 112.00999999999999,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 112.58,
+      "end": 115.58,
+      "en": "And the last field is the manifest version.",
+      "zh": "最後一個欄位，是 manifest_version。"
+    },
+    {
+      "start": 115.82,
+      "end": 120.44,
+      "en": "The manifest version should be currently pointing to version two.",
+      "zh": "原先這裡的 manifest_version，是指向版本 2，"
+    },
+    {
+      "start": 121.29,
+      "end": 125,
+      "en": "Currently, the version two of the manifest file has been deprecated.",
+      "zh": "現在，Manifest V2 已被棄用，"
+    },
+    {
+      "start": 125.01,
+      "end": 130.95,
+      "en": "So what we are going to do instead is we are going to use the version three, which is the newest one.",
+      "zh": "所以，我們改用版本 3，也就是這段更新中採用的新版。"
+    },
+    {
+      "start": 130.95,
+      "end": 134.32,
+      "en": "So instead of number two, we will have number three here.",
+      "zh": "這裡不再填 2，而是填 3。"
+    },
+    {
+      "start": 134.34,
+      "end": 141.4,
+      "en": "This comes with new functionalities, but also some breaking changes which I will let you know throughout the course.",
+      "zh": "它帶來新功能，也有一些不相容變更，課程中會提醒你。"
+    },
+    {
+      "start": 141.42000000000002,
+      "end": 151.34,
+      "en": "I have prepared the Manifest v three migration video where I go through everything which has changed from manifest version two to manifest version three.",
+      "zh": "我準備了一支 Manifest V3 遷移影片，介紹從 V2 到 V3 的所有變更。"
+    },
+    {
+      "start": 151.35,
+      "end": 156.75,
+      "en": "So you can look at this video now or you can just continue and I will let you know if we have to change something.",
+      "zh": "可以現在先看，也可以繼續，遇到需要修改的地方，我會提醒。"
+    },
+    {
+      "start": 156.75,
+      "end": 158.16,
+      "en": "So let's continue.",
+      "zh": "繼續。"
+    },
+    {
+      "start": 158.19,
+      "end": 167.64,
+      "en": "Currently in the manifest file, it is required to specify the manifest version name of the extension and also version of the extension.",
+      "zh": "目前，manifest 檔必須指定 manifest_version、擴充功能名稱，以及擴充功能版本。"
+    },
+    {
+      "start": 167.88,
+      "end": 173.97,
+      "en": "Then there are recommended fields such as description and then the icons for our extensions.",
+      "zh": "另外，建議提供 description 與擴充功能圖示，"
+    },
+    {
+      "start": 173.97,
+      "end": 177.21,
+      "en": "But we don't have them yet, so we are not going to specify that.",
+      "zh": "但目前還沒有圖示，所以先不設定。"
+    },
+    {
+      "start": 177.21,
+      "end": 183.84,
+      "en": "Then later on you can also specify and we will specify background scripts, content, scripts, images.",
+      "zh": "之後也能指定背景指令碼、內容指令碼與圖片等，我們會再加入，"
+    },
+    {
+      "start": 183.84,
+      "end": 187.8,
+      "en": "But for now it is actually enough for you to have an extension.",
+      "zh": "但目前，這樣其實就已足夠形成一個擴充功能。"
+    },
+    {
+      "start": 187.8,
+      "end": 191.97,
+      "en": "So we just save the file, go to load unpacked.",
+      "zh": "儲存檔案，再到 Load Unpacked。"
+    },
+    {
+      "start": 192,
+      "end": 196.29,
+      "en": "If you didn't turn on the developer mode, then you will get this popups.",
+      "zh": "如果還沒啟用開發人員模式，就會出現這類提示。"
+    },
+    {
+      "start": 196.89,
+      "end": 204.87,
+      "en": "So we click load, unpack extension, navigate to the file where to the or the root directory where your extension is hit.",
+      "zh": "按 Load Unpacked Extension，找到擴充功能所在的根目錄，"
+    },
+    {
+      "start": 204.87,
+      "end": 205.56,
+      "en": "Okay.",
+      "zh": "按 OK。"
+    },
+    {
+      "start": 205.65,
+      "end": 206.45,
+      "en": "And tada.",
+      "zh": "出現了，"
+    },
+    {
+      "start": 206.52,
+      "end": 208.26,
+      "en": "You can see our first extension.",
+      "zh": "可以看到第一個擴充功能。"
+    },
+    {
+      "start": 208.26,
+      "end": 211.44,
+      "en": "You can see the name, the version and the description.",
+      "zh": "這裡有名稱、版本與說明。"
+    },
+    {
+      "start": 212.04,
+      "end": 217.17000000000002,
+      "en": "Right now the extension is enabled, but actually it's not doing anything.",
+      "zh": "目前已啟用，但其實還不會做任何事。"
+    },
+    {
+      "start": 217.17000000000002,
+      "end": 225.99,
+      "en": "So the manifest file is enough to tell the browser what your extension consists of and then you can load it and just use it.",
+      "zh": "所以，manifest 檔已足以告訴瀏覽器，擴充功能包含哪些內容，接著就能載入使用。"
+    },
+    {
+      "start": 226.5,
+      "end": 234.32999999999998,
+      "en": "If you head to the actual documentation, you will find out there are much more fields, but right now they are not needed.",
+      "zh": "如果去看正式文件，會發現還有很多欄位，但目前不需要。"
+    },
+    {
+      "start": 234.32999999999998,
+      "end": 244.59,
+      "en": "But you can specify such as home page URL, you can specify optional permissions, you can specify permissions, which we will later on.",
+      "zh": "例如可以指定 homepage_url、optional_permissions，以及 permissions，之後會介紹。"
+    },
+    {
+      "start": 245.34,
+      "end": 254.13,
+      "en": "And all of these which basically tells the browser what you can access, what your extension can do, and what also it cannot do.",
+      "zh": "這些設定會告訴瀏覽器，你能存取什麼、擴充功能能做什麼，以及不能做什麼。"
+    },
+    {
+      "start": 255.04,
+      "end": 256.3,
+      "en": "So this is it.",
+      "zh": "就是這樣，"
+    },
+    {
+      "start": 256.63,
+      "end": 257.88,
+      "en": "The manifest file.",
+      "zh": "這就是 manifest 檔。"
+    },
+    {
+      "start": 257.89,
+      "end": 264.61,
+      "en": "Someone may know it from the Android Development is very similar to the one using in the Google Chrome extensions.",
+      "zh": "做過 Android 開發的人，可能見過類似概念，和 Chrome 擴充功能用的 manifest 很相似。"
+    },
+    {
+      "start": 265.36,
+      "end": 272.32,
+      "en": "If you want, you can go through the documentation, but other than that I will cover the most important ones.",
+      "zh": "可以自行閱讀文件，不過我也會涵蓋最重要的部分。"
+    },
+    {
+      "start": 272.59000000000003,
+      "end": 273.97,
+      "en": "And the one which we'll look at.",
+      "zh": "接下來要先看的，"
+    },
+    {
+      "start": 273.97,
+      "end": 276.37,
+      "en": "The first is the called Background script.",
+      "zh": "叫背景指令碼，"
+    },
+    {
+      "start": 276.55,
+      "end": 277.84000000000003,
+      "en": "So let's take a look.",
+      "zh": "一起看看。"
+    }
+  ]
+}

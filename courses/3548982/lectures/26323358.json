@@ -1,0 +1,535 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323358",
+  "title": "catchError",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b184ab4673ced3bc8ac317275f3142941a5a5898c87f195318d55501d69af38b",
+  "cues": [
+    {
+      "start": 1.44,
+      "end": 10.81,
+      "en": "Let's now have a look at the 'catchError' operator. It can be used to provide a fallback source in case the original source fails.",
+      "zh": "接著看 catchError，可在原始來源失敗時提供備援來源。"
+    },
+    {
+      "start": 11.34,
+      "end": 16.8,
+      "en": "So, this operator won't change the emitted values and complete notifications.",
+      "zh": "它不會修改發出的值與 complete 通知，"
+    },
+    {
+      "start": 17.1,
+      "end": 21.03,
+      "en": "It will just pass them through in an unchanged form.",
+      "zh": "只會原封不動放行。"
+    },
+    {
+      "start": 21.93,
+      "end": 31.86,
+      "en": "This operator is interested in the error notifications only. 'catchError' allows us to provide a fallback Observable which will be used in case",
+      "zh": "它只關注 error。catchError 讓我們提供備援 Observable，在"
+    },
+    {
+      "start": 31.86,
+      "end": 43.11,
+      "en": "the original source emits an error. If that would happen the catchError's logic would not reemit that error, but subscribe to the provided fallback Observable",
+      "zh": "原始來源發出 error 時使用。發生時不會再次發出這個錯誤，而是訂閱提供的備援"
+    },
+    {
+      "start": 43.11,
+      "end": 43.68,
+      "en": "instead.",
+      "zh": "Observable。"
+    },
+    {
+      "start": 44.19,
+      "end": 50.82,
+      "en": "And all notifications received by this new inner Subscription will be passed to the output.",
+      "zh": "這個新的內部訂閱收到的所有通知，都會傳到輸出。"
+    },
+    {
+      "start": 51.66,
+      "end": 53.76,
+      "en": "Let's see some scenario in a diagram.",
+      "zh": "用圖看個情境。"
+    },
+    {
+      "start": 56.76,
+      "end": 63.28,
+      "en": "Let's say we have some source Observable which can emit some data and might also emit an error.",
+      "zh": "假設來源能發出資料，也可能發出 error。"
+    },
+    {
+      "start": 63.93,
+      "end": 75.55,
+      "en": "We'd like to hide this error from our Observer and provide some fallback value instead. We'll apply a 'catchError' operator here and pass a fallback Observable to it.",
+      "zh": "我們想對 Observer 隱藏錯誤，改提供備援值。在這裡套用 catchError，提供備援 Observable。"
+    },
+    {
+      "start": 76.5,
+      "end": 84.12,
+      "en": "OK, let's now see how this would work. So, as previously we subscribe. Underneath, a Subscription to the",
+      "zh": "看看如何運作。和先前一樣訂閱，底層會對"
+    },
+    {
+      "start": 84.12,
+      "end": 89.91,
+      "en": "source is made, and below we can see the output of the 'catchError' operator.",
+      "zh": "來源建立訂閱，下方是 catchError 的輸出。"
+    },
+    {
+      "start": 90.84,
+      "end": 98.1,
+      "en": "First, value 'A' is emitted by the source Observable, so it reaches the operator and 'catchError' passes it through.",
+      "zh": "來源先發出 A，抵達 catchError 後直接放行。"
+    },
+    {
+      "start": 99.84,
+      "end": 102.84,
+      "en": "The same happens for the next value 'B'.",
+      "zh": "下一個 B 也一樣。"
+    },
+    {
+      "start": 104.74000000000001,
+      "end": 116.36,
+      "en": "And now, the source Observable failed and emitted an error. This error reaches catchError's logic, and 'catchError' won't pass this error through.",
+      "zh": "現在來源失敗，發出 error。錯誤抵達 catchError，但不會被放行。"
+    },
+    {
+      "start": 116.8,
+      "end": 125.38,
+      "en": "Instead, it will use the fallback Observable we provided and create an inner Subscription to this Observable.",
+      "zh": "改為使用提供的備援 Observable，對它建立內部訂閱。"
+    },
+    {
+      "start": 126.4,
+      "end": 135.75,
+      "en": "At this point, everything that gets emitted by this fallback Observable will be passed to the output, including an error or complete notification.",
+      "zh": "這時備援發出的所有通知都會傳到輸出，包括 error 或 complete。"
+    },
+    {
+      "start": 136.36,
+      "end": 145.4,
+      "en": "So if the fallback Observable would error, it will be the final error ending the main Subscription. In this scenario",
+      "zh": "所以，如果備援也出錯，這就是結束主訂閱的最終錯誤。此情境"
+    },
+    {
+      "start": 145.42000000000002,
+      "end": 151.22,
+      "en": "let's assume that our fallback Observable will emit a value and complete immediately.",
+      "zh": "假設備援會立即發出一個值後完成。"
+    },
+    {
+      "start": 151.66,
+      "end": 157.44,
+      "en": "So these notifications will be instantly passed to the output.",
+      "zh": "這些通知會立即傳到輸出。"
+    },
+    {
+      "start": 158.38,
+      "end": 163.21,
+      "en": "Let's now have a look how 'catchError' works in action in the coding part.",
+      "zh": "接著在實作中看看 catchError。"
+    },
+    {
+      "start": 166.5,
+      "end": 175.92000000000002,
+      "en": "We'll simulate a failed HTTP request and then use 'catchError' to provide a fallback Observable so the error won't reach our Subscription.",
+      "zh": "我們模擬失敗的 HTTP 請求，再用 catchError 提供備援，避免錯誤抵達訂閱。"
+    },
+    {
+      "start": 177,
+      "end": 187.53,
+      "en": "Let's start with defining our Observable. I'll create a const 'failingHttpRequest$' and use the new Observable",
+      "zh": "先定義 Observable，建立 const failingHttpRequest$，使用 new Observable"
+    },
+    {
+      "start": 187.65,
+      "end": 190.05,
+      "en": "constructor, which we need to import.",
+      "zh": "建構函式，需要匯入。"
+    },
+    {
+      "start": 191.46,
+      "end": 194.4,
+      "en": "And let's provide the following logic.",
+      "zh": "提供以下邏輯。"
+    },
+    {
+      "start": 197.56,
+      "end": 208.87,
+      "en": "Let's use 'setTimeout' to simulate the passing time and call 'subscriber.error'... new Error... 'Timeout'...",
+      "zh": "用 setTimeout 模擬時間經過，呼叫 subscriber.error，傳入 new Error，訊息是 Timeout，"
+    },
+    {
+      "start": 209.11,
+      "end": 216.25,
+      "en": "to simulate the timeout error, for example. And let's call it after, let's say, three seconds.",
+      "zh": "模擬逾時錯誤，例如三秒後發生。"
+    },
+    {
+      "start": 216.69,
+      "end": 219.28,
+      "en": "OK, we have our Observable.",
+      "zh": "Observable 準備好了。"
+    },
+    {
+      "start": 219.8,
+      "end": 221.53,
+      "en": "Let's now subscribe to it.",
+      "zh": "現在訂閱。"
+    },
+    {
+      "start": 227.98,
+      "end": 234.76,
+      "en": "So for each value, we'll call console log and pass the value to it.",
+      "zh": "每個值都呼叫 console.log，將值傳入。"
+    },
+    {
+      "start": 235.81,
+      "end": 243.55,
+      "en": "Let's also add a console log 'App started', so we can see when the app starts.",
+      "zh": "也記錄「App started」，觀察啟動時間。"
+    },
+    {
+      "start": 244.71,
+      "end": 246.18,
+      "en": "Let's now run our app.",
+      "zh": "執行應用程式。"
+    },
+    {
+      "start": 250.94,
+      "end": 259.22,
+      "en": "And we can see that after three seconds, the app crashed as we didn't provide the handler for the error notification in our Observer.",
+      "zh": "三秒後，應用程式出錯，因為 Observer 沒有提供 error 處理函式。"
+    },
+    {
+      "start": 260.24,
+      "end": 263.76,
+      "en": "Let's say we are not interested in providing the handler for an error.",
+      "zh": "假設不想提供 error 處理函式，"
+    },
+    {
+      "start": 264.2,
+      "end": 272.74,
+      "en": "Instead, we would like to hide this error from our Observer by providing some fallback behavior within the Observable to which we subscribe.",
+      "zh": "而是想在所訂閱的 Observable 內提供備援，對 Observer 隱藏這個錯誤。"
+    },
+    {
+      "start": 273.5,
+      "end": 277.11,
+      "en": "We can achieve this by using the 'catchError' operator.",
+      "zh": "可以用 catchError 達成。"
+    },
+    {
+      "start": 277.49,
+      "end": 278.18,
+      "en": "Let's use it then.",
+      "zh": "來使用它。"
+    },
+    {
+      "start": 278.2,
+      "end": 287.96,
+      "en": "I'll call the 'pipe' method on our 'failingHttpRequest$' Observable, and inside I'll add 'catchError'",
+      "zh": "對 failingHttpRequest$ 呼叫 pipe，加入 catchError"
+    },
+    {
+      "start": 287.96,
+      "end": 291.59000000000003,
+      "en": "operator, which we need to import from 'rxjs/operators'.",
+      "zh": "運算子，需要從 rxjs/operators 匯入。"
+    },
+    {
+      "start": 292.59000000000003,
+      "end": 298.86,
+      "en": "And 'catchError' accepts a function to which the error's payload will be passed.",
+      "zh": "catchError 接受函式，錯誤攜帶的資料會傳給它。"
+    },
+    {
+      "start": 300.09,
+      "end": 308.46,
+      "en": "And this function that should return an Observable which will be used once an error reaches this 'catch Error' operator.",
+      "zh": "這個函式應傳回 Observable，當錯誤抵達 catchError，就使用它。"
+    },
+    {
+      "start": 309.3,
+      "end": 315.99,
+      "en": "So let's provide our fallback Observable here. We'll just use an Observable created using the 'of'",
+      "zh": "因此，在這裡提供備援，直接使用 of"
+    },
+    {
+      "start": 315.99,
+      "end": 321.93,
+      "en": "function which will emit 'Fallback value' and then complete.",
+      "zh": "建立 Observable，發出「Fallback value」後完成。"
+    },
+    {
+      "start": 323.82,
+      "end": 330.42,
+      "en": "Before we run this code, let's have a look at what will happen here. So, first we subscribe and the",
+      "zh": "執行前，看看會發生什麼。先訂閱，模擬的"
+    },
+    {
+      "start": 330.42,
+      "end": 336.51,
+      "en": "simulated failing HTTP request Observable starts counting three seconds.",
+      "zh": "失敗 HTTP 請求開始計算三秒。"
+    },
+    {
+      "start": 337.18,
+      "end": 343.83,
+      "en": "Then, it will emit an error which reaches the 'catchError' operator.",
+      "zh": "接著發出 error，抵達 catchError。"
+    },
+    {
+      "start": 344.67,
+      "end": 351.99,
+      "en": "The 'catchError' operator, as its name says, catches this error and runs the function which we've provided over here.",
+      "zh": "顧名思義，catchError 攔截錯誤，執行這裡提供的函式。"
+    },
+    {
+      "start": 353.36,
+      "end": 362.58,
+      "en": "Then, it subscribes to the Observable returned by this function and everything this Observable emits will be passed to the output.",
+      "zh": "接著訂閱函式傳回的 Observable，它發出的所有內容都傳到輸出。"
+    },
+    {
+      "start": 362.87,
+      "end": 372.14,
+      "en": "So in our case, the 'catchError' operator will subscribe to the Observable created using of( 'Fallback value'), over here.",
+      "zh": "在這裡，catchError 會訂閱 of('Fallback value') 建立的 Observable。"
+    },
+    {
+      "start": 373.25,
+      "end": 379.25,
+      "en": "As of this Observable returns the value and completes immediately, that's what will reach the handler",
+      "zh": "因為它立即發出值後完成，所以這些通知會抵達"
+    },
+    {
+      "start": 379.46,
+      "end": 389.1,
+      "en": "in the subscribe method over here. Summarizing, we can expect to see 'Fallback value' console logged exactly three seconds after the app starts.",
+      "zh": "subscribe 的處理函式。總結預期，啟動三秒後，就看到記錄「Fallback value」。"
+    },
+    {
+      "start": 389.39,
+      "end": 390.14,
+      "en": "Let's have a look.",
+      "zh": "來看看。"
+    },
+    {
+      "start": 396.79,
+      "end": 404.05,
+      "en": "And we can see that's exactly what happened. After three seconds instead of an error, we saw the 'Fallback value'.",
+      "zh": "確實如此，三秒後看到的是備援值，而不是錯誤。"
+    },
+    {
+      "start": 404.95,
+      "end": 410.74,
+      "en": "OK, so now we know how to provide some fallback Observable in case an error happens.",
+      "zh": "現在知道發生錯誤時，如何提供備援 Observable。"
+    },
+    {
+      "start": 411.28,
+      "end": 421.95,
+      "en": "And sometimes we don't want to provide any fallback value if something fails, but, instead, we would like to just catch the error and not show anything.",
+      "zh": "但有時失敗後不想提供備援值，只想攔截錯誤，不顯示任何內容。"
+    },
+    {
+      "start": 422.71,
+      "end": 423.77,
+      "en": "How can we do this?",
+      "zh": "要怎麼做？"
+    },
+    {
+      "start": 424.6,
+      "end": 429.27,
+      "en": "Let's have a look at another interesting Observable provided by RxJS.",
+      "zh": "來看 RxJS 提供的另一個有趣 Observable。"
+    },
+    {
+      "start": 432.34,
+      "end": 438.91,
+      "en": "Before having a look at another popular use of 'catchError', let's introduce a built-in Observable provided",
+      "zh": "介紹 catchError 的另一種常用方式前，先認識 RxJS 提供的內建"
+    },
+    {
+      "start": 438.91,
+      "end": 446.4,
+      "en": "by RxJS. It's called 'EMPTY' and this Observable is empty, as it says.",
+      "zh": "Observable，稱為 EMPTY，如其名是空的。"
+    },
+    {
+      "start": 446.77,
+      "end": 451.99,
+      "en": "So once you subscribe to it, it doesn't emit any values.",
+      "zh": "訂閱後，不發出任何值，"
+    },
+    {
+      "start": 452.40999999999997,
+      "end": 454.92,
+      "en": "It will immediately complete instead.",
+      "zh": "而是立即完成。"
+    },
+    {
+      "start": 456.01,
+      "end": 463.72,
+      "en": "This is useful if you would like to hide the error notification from your Observer, but don't want to provide any fallback values.",
+      "zh": "想對 Observer 隱藏 error，但不提供備援值時，就很有用。"
+    },
+    {
+      "start": 464.65,
+      "end": 469.45,
+      "en": "Now let's go back to the 'catchError' operator and see how can we use that.",
+      "zh": "回到 catchError，看看怎麼使用。"
+    },
+    {
+      "start": 472.76,
+      "end": 479.69,
+      "en": "Sometimes we just want to hide the error from the source so it won't cause red unhandled errors in the",
+      "zh": "有時只想隱藏來源的錯誤，避免主控台出現紅色未處理"
+    },
+    {
+      "start": 479.69,
+      "end": 486.29,
+      "en": "console. In that case, let's use EMPTY Observable as our fallback in case of an error.",
+      "zh": "錯誤，就使用 EMPTY 作為錯誤備援。"
+    },
+    {
+      "start": 487.13,
+      "end": 495.56,
+      "en": "This time, whenever an error happens, catchError's logic will subscribe to the provided EMPTY Observable.",
+      "zh": "這次每當發生 error，catchError 就訂閱 EMPTY。"
+    },
+    {
+      "start": 496.69,
+      "end": 503.85,
+      "en": "As we now know, the EMPTY Observable will immediately emit a complete notification. And this complete",
+      "zh": "我們知道，EMPTY 會立即發出 complete，這個 complete"
+    },
+    {
+      "start": 503.86,
+      "end": 514.15,
+      "en": "notification will be passed to the output, to our Observer, our Subscription, so it will gracefully finish our Subscription without any errors.",
+      "zh": "會傳到輸出、Observer 與訂閱，因此主訂閱平順結束，不發生錯誤。"
+    },
+    {
+      "start": 515.08,
+      "end": 517.87,
+      "en": "Let's go back to the coding part to try it out.",
+      "zh": "回到實作試試。"
+    },
+    {
+      "start": 521.03,
+      "end": 532.58,
+      "en": "OK, we're back to where we left. So, let's now use the EMPTY Observable, instead of the 'of' creation function. We need to import it from 'rxjs'.",
+      "zh": "接續剛才的地方，改用 EMPTY 取代 of，需要從 rxjs 匯入。"
+    },
+    {
+      "start": 533.65,
+      "end": 536.73,
+      "en": "Let's now run the code to see what happens.",
+      "zh": "執行看看。"
+    },
+    {
+      "start": 541.93,
+      "end": 549.31,
+      "en": "We can see no errors, but we are not sure whether anything happened at all. So, this EMPTY Observable",
+      "zh": "沒有錯誤，但不確定是否真的有事發生。EMPTY 是個"
+    },
+    {
+      "start": 549.55,
+      "end": 554.29,
+      "en": "is an Observable, which emits the complete notification immediately after subscribing.",
+      "zh": "訂閱後立即發出 complete 的 Observable。"
+    },
+    {
+      "start": 554.92,
+      "end": 562.36,
+      "en": "So, when the catchError's logic subscribes to this EMPTY Observable, it receives the complete notification",
+      "zh": "所以，catchError 訂閱 EMPTY 時，立即收到"
+    },
+    {
+      "start": 562.36,
+      "end": 571,
+      "en": "instantly. In the result, this complete notification reaches our Observer, which we pass to the subscribe method over here.",
+      "zh": "complete，接著傳給這裡提供給 subscribe 的 Observer。"
+    },
+    {
+      "start": 571.51,
+      "end": 576.53,
+      "en": "And the whole main Subscription is ended gracefully without any errors.",
+      "zh": "整個主訂閱就平順結束，沒有任何錯誤。"
+    },
+    {
+      "start": 577.36,
+      "end": 580.06,
+      "en": "Let's see whether it indeed works like this.",
+      "zh": "確認是否如此。"
+    },
+    {
+      "start": 580.48,
+      "end": 584.26,
+      "en": "So I'll convert this single callback into an Observer object.",
+      "zh": "把單一回呼轉成 Observer 物件。"
+    },
+    {
+      "start": 586.71,
+      "end": 598.08,
+      "en": "I'll add 'next' here and also provide a handler for the complete notification. I'll console log 'Completed',",
+      "zh": "加入 next，並提供 complete 處理函式，記錄「Completed」，"
+    },
+    {
+      "start": 598.89,
+      "end": 599.61,
+      "en": "like this.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 600.3,
+      "end": 602.21,
+      "en": "OK, let's now run this code.",
+      "zh": "執行程式。"
+    },
+    {
+      "start": 607.52,
+      "end": 614.45,
+      "en": "And we can see that the whole Subscription indeed completed in this case. In this coding part, we could",
+      "zh": "確實，整個訂閱完成。這個實作讓我們"
+    },
+    {
+      "start": 614.45,
+      "end": 620.66,
+      "en": "see how can we use the 'catchError' operator to provide some fallback Observable in case of an error.",
+      "zh": "看到如何用 catchError，在錯誤時提供備援 Observable。"
+    },
+    {
+      "start": 621.38,
+      "end": 630.99,
+      "en": "We've also learned how to use the EMPTY Observable provided by RxJS to just hide the error without emitting any values in the fallback Observable.",
+      "zh": "也學到用 RxJS 的 EMPTY，單純隱藏錯誤，備援中不發出任何值。"
+    },
+    {
+      "start": 631.82,
+      "end": 637.12,
+      "en": "Let's now have a look at the Flattening Operators, which are among my favorite RxJS features.",
+      "zh": "接著看展平運算子，這是我最喜歡的 RxJS 功能之一。"
+    },
+    {
+      "start": 637.52,
+      "end": 641.57,
+      "en": "They enable us to create way more interesting Observable streams.",
+      "zh": "它們讓我們建立有趣得多的 Observable 串流。"
+    },
+    {
+      "start": 641.99,
+      "end": 642.83,
+      "en": "See you there.",
+      "zh": "那裡見。"
+    }
+  ]
+}

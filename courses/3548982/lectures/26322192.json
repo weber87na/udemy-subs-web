@@ -1,0 +1,73 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322192",
+  "title": "Module Introduction",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "52433266adff71d731c74c68e6b8e464a46a06d18455607b56dbf5da5e0af3ca",
+  "cues": [
+    {
+      "start": 1.42,
+      "end": 12.73,
+      "en": "So far, we had a quick look at the topics which we will cover in this course. We also had the Quick Start coding part where we've touched the basics about how to use the Observables.",
+      "zh": "到目前為止，我們簡單看過課程將涵蓋的主題，也透過快速入門實作，接觸了 Observable 的使用基礎。"
+    },
+    {
+      "start": 13.54,
+      "end": 18.71,
+      "en": "In this section, we'll go into much more detail how the Observables work.",
+      "zh": "本章會更詳細介紹 Observable 如何運作。"
+    },
+    {
+      "start": 19.4,
+      "end": 26.26,
+      "en": "First, I'll talk about the concept of a stream, where the emitted values can come at various points of time.",
+      "zh": "首先，我會談串流的概念，值可能在不同時間點發出。"
+    },
+    {
+      "start": 27.13,
+      "end": 35.31,
+      "en": "This will make it easier to feel the difference between the arrays, which we are very familiar with, and streams which are used in the Observable world.",
+      "zh": "這能讓你更容易感受熟悉的陣列，與 Observable 世界所用串流之間的差異。"
+    },
+    {
+      "start": 36.01,
+      "end": 42.55,
+      "en": "You will learn here how to create a new Observable, how to make it work by subscribing to it, and",
+      "zh": "你會學習如何建立新的 Observable，如何透過訂閱讓它運作，以及"
+    },
+    {
+      "start": 42.55,
+      "end": 48.28,
+      "en": "how to provide the logic which will react to the emitted values by using an Observer.",
+      "zh": "如何使用 Observer 提供回應發出值的邏輯。"
+    },
+    {
+      "start": 49.28,
+      "end": 56.02,
+      "en": "Then I'll show you the Marble Diagrams which are widely used and which we will use in this course to",
+      "zh": "接著介紹廣泛使用的彈珠圖，課程也會用它，"
+    },
+    {
+      "start": 56.02,
+      "end": 64.85,
+      "en": "present the behavior of various Observables, operators and other related scenarios in an easy to understand graphical way.",
+      "zh": "以容易理解的圖形方式呈現各種 Observable、運算子和相關情境的行為。"
+    },
+    {
+      "start": 65.62,
+      "end": 77.11,
+      "en": "And finally, I'll tell you about the types of notifications that can be emitted by an Observable. What each type of notification can be used for, and what are the differences between them.",
+      "zh": "最後介紹 Observable 能發出的通知類型，以及各種通知的用途和差異。"
+    },
+    {
+      "start": 77.59,
+      "end": 81.16,
+      "en": "Let's begin with the introduction of the concept of a stream.",
+      "zh": "先從串流概念開始。"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28863666",
+  "title": "Angular Material Check Box",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "aaf4e92eca8d56ac44b75a79d4ce52da1fe75a3fe1d07acc95927607d2f9fea5",
+  "cues": [
+    {
+      "start": 3.99,
+      "end": 6.03,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.21,
+      "end": 17.73,
+      "en": "In this new lesson, we're going to talk about the angular material checkbooks the chequebooks is, of course, a very simple component that allows us to display a true or false Boolean flag in the form",
+      "zh": "這一堂介紹 Angular Material 核取方塊；這個簡單元件可以在表單中顯示 true 或 false 布林值。"
+    },
+    {
+      "start": 18.06,
+      "end": 20.97,
+      "en": "the particular case of the angular material chequebooks.",
+      "zh": "Angular Material 核取方塊，"
+    },
+    {
+      "start": 20.98,
+      "end": 29.94,
+      "en": "We can also display a first state, which is the indeterminate state, which is useful in some situations, as we will talk about right now.",
+      "zh": "還能顯示第三種狀態，也就是不確定狀態，在某些情境很有用，現在就會說明。"
+    },
+    {
+      "start": 30.15,
+      "end": 35.34,
+      "en": "Let's simply quickly have a checkbox here to our field and displayed on the screen.",
+      "zh": "先快速在表單加入核取方塊，顯示到畫面上。"
+    },
+    {
+      "start": 35.58,
+      "end": 38.9,
+      "en": "So we have here on this component a form.",
+      "zh": "這個元件裡有一個表單。"
+    },
+    {
+      "start": 38.95,
+      "end": 44.76,
+      "en": "It is a reactive form, and we can see here that we have a downloads, allow the flag.",
+      "zh": "它是回應式表單，其中有 downloadsAllowed 旗標。"
+    },
+    {
+      "start": 45.03,
+      "end": 52.42,
+      "en": "So this is a Boolean flag that we had initializing to false and that we are required to be true in our form.",
+      "zh": "這是布林旗標，初始值為 false，而且表單要求它必須為 true。"
+    },
+    {
+      "start": 52.44,
+      "end": 60.12,
+      "en": "So this is how you make a checkbox mandatory in an angular, reactive form using the required true validator.",
+      "zh": "使用 requiredTrue 驗證器，就能在 Angular 回應式表單中要求核取方塊必須勾選。"
+    },
+    {
+      "start": 60.33,
+      "end": 68.37,
+      "en": "Now let's go ahead and let's display the downloads allowed value flag and make it editable using a checkbox.",
+      "zh": "接著使用核取方塊顯示並編輯 downloadsAllowed 旗標。"
+    },
+    {
+      "start": 68.55,
+      "end": 77.73,
+      "en": "The checkbox is in the way C will adhere to the radio group in the sense that we don't need a material form field directive to wrap it.",
+      "zh": "核取方塊和單選按鈕群組類似，不需要使用 mat-form-field 包住它。"
+    },
+    {
+      "start": 78,
+      "end": 84.63,
+      "en": "So as you can see here, we've applied input and also here with Select the Box.",
+      "zh": "前面的輸入欄位和下拉選單，"
+    },
+    {
+      "start": 84.81,
+      "end": 89.08,
+      "en": "We needed a material form field directive to wrap our component.",
+      "zh": "都需要用 mat-form-field 包住元件。"
+    },
+    {
+      "start": 89.31,
+      "end": 97.56,
+      "en": "But that's not the case here in the case of the Material Radio Group, and that is also not the case with material checkboxes.",
+      "zh": "但 Material 單選按鈕群組不需要，Material 核取方塊也不需要。"
+    },
+    {
+      "start": 97.89,
+      "end": 104.43,
+      "en": "If we want to add a checkbox to a form, we can add it directly without a wrapping mat form fields.",
+      "zh": "可以直接在表單加入核取方塊，不用外層 mat-form-field。"
+    },
+    {
+      "start": 104.61,
+      "end": 105.99000000000001,
+      "en": "Let's give it a color.",
+      "zh": "先設定顏色。"
+    },
+    {
+      "start": 106.02000000000001,
+      "end": 113.19,
+      "en": "I'm going to give it the color primary so that it blends in well with our angular material theme.",
+      "zh": "我使用 primary，讓它融入目前的 Angular Material 主題。"
+    },
+    {
+      "start": 113.46000000000001,
+      "end": 118.71000000000001,
+      "en": "And let's link this to the form in the usual way by using the Form Control Name Directive.",
+      "zh": "接著一樣使用 formControlName 指令連到表單。"
+    },
+    {
+      "start": 118.92,
+      "end": 124.17,
+      "en": "And let's linked this here to this property downloads aloud's.",
+      "zh": "將它連到 downloadsAllowed 屬性。"
+    },
+    {
+      "start": 124.26,
+      "end": 130.08,
+      "en": "We're able to apply it here and now this checkbox is linked to that particular form of value.",
+      "zh": "在這裡套用後，核取方塊就連到那個表單值了。"
+    },
+    {
+      "start": 130.32,
+      "end": 134.31,
+      "en": "Let's go ahead, and let's f here some text linked to the checkbox.",
+      "zh": "接著加入與核取方塊連結的文字。"
+    },
+    {
+      "start": 134.55,
+      "end": 138.84,
+      "en": "And with these, the checkbox is already displayed on the screen.",
+      "zh": "這樣畫面上就會顯示核取方塊。"
+    },
+    {
+      "start": 138.99,
+      "end": 150.54,
+      "en": "If we switch here to a larger window where we can see here the full form we can see here, the checkbox, we can see that when we click it, there is this small ripple animation whenever the checkbox gets checked,",
+      "zh": "切換到較大視窗，可以看到完整表單和核取方塊；點擊勾選時，會出現小小的漣漪動畫。"
+    },
+    {
+      "start": 150.69,
+      "end": 154.26,
+      "en": "which is a nice feature of the angular material library.",
+      "zh": "這是 Angular Material 很不錯的功能。"
+    },
+    {
+      "start": 154.47,
+      "end": 158.37,
+      "en": "Now let's see what we have as customization options for the checkbox.",
+      "zh": "接著看看核取方塊有哪些自訂選項。"
+    },
+    {
+      "start": 158.49,
+      "end": 162,
+      "en": "It's a very simple component, so there are only a few options.",
+      "zh": "它是簡單的元件，所以選項不多。"
+    },
+    {
+      "start": 162.18,
+      "end": 167.97,
+      "en": "One of them is to set the checkbox to the disabled status using here this property.",
+      "zh": "其中一項是使用 disabled 屬性停用核取方塊。"
+    },
+    {
+      "start": 168.06,
+      "end": 169.87,
+      "en": "Let's quickly try measles.",
+      "zh": "快速試試看。"
+    },
+    {
+      "start": 169.98,
+      "end": 173.94,
+      "en": "So as we can see, the checkbox is disabled, we can no longer click it.",
+      "zh": "現在核取方塊已經停用，無法再點擊。"
+    },
+    {
+      "start": 174.15,
+      "end": 181.89,
+      "en": "And another interesting property of the checkbox is that we also have a third state, as I mentioned in the beginning of the lesson.",
+      "zh": "另一個有趣的屬性，就是開頭提過的第三種狀態。"
+    },
+    {
+      "start": 182.01,
+      "end": 185.71,
+      "en": "So let's remove here the disabled flag and the state.",
+      "zh": "先移除 disabled 旗標，接著設定這個狀態。"
+    },
+    {
+      "start": 186,
+      "end": 189.18,
+      "en": "Let's use here the indeterminate property.",
+      "zh": "使用 indeterminate 屬性。"
+    },
+    {
+      "start": 189.39,
+      "end": 196.92000000000002,
+      "en": "So this property, if set to true, you can pass it an expression to turn this to true in whatever condition you need.",
+      "zh": "它可以設成 true，也能傳入運算式，在需要的條件下設為 true。"
+    },
+    {
+      "start": 197.13,
+      "end": 203.28,
+      "en": "But when this property gets set to true, then the checkbox is going to be displayed in this state.",
+      "zh": "當這個屬性為 true 時，核取方塊就會顯示成這種樣子。"
+    },
+    {
+      "start": 203.57999999999998,
+      "end": 207.75,
+      "en": "So as we can see, this state is not true or false.",
+      "zh": "可以看到，它既不是 true，也不是 false。"
+    },
+    {
+      "start": 207.75,
+      "end": 209.34,
+      "en": "It's indeterminate.",
+      "zh": "而是不確定狀態。"
+    },
+    {
+      "start": 209.34,
+      "end": 212.7,
+      "en": "So if we click on it, the checkbox becomes true.",
+      "zh": "點擊後，核取方塊會變成 true。"
+    },
+    {
+      "start": 212.79,
+      "end": 215.04,
+      "en": "If we remove it, it becomes false.",
+      "zh": "再取消勾選，就變成 false。"
+    },
+    {
+      "start": 215.25,
+      "end": 220.74,
+      "en": "And here we can no longer reproduce the state indeterminate violet user interaction.",
+      "zh": "使用者操作無法再次產生不確定狀態。"
+    },
+    {
+      "start": 220.75,
+      "end": 225.87,
+      "en": "This is something that needs to be set programmatically, and it's useful in certain situations.",
+      "zh": "這必須由程式設定，在某些情況很有用。"
+    },
+    {
+      "start": 225.87,
+      "end": 234.96,
+      "en": "For example, if you have a table with a select all checkbox with many rules that you can select one by one.",
+      "zh": "例如表格中有一個全選核取方塊，同時有很多可以逐列選取的資料。"
+    },
+    {
+      "start": 235.14,
+      "end": 243.75,
+      "en": "Then, whenever you start clicking on the rows of the table, you might want to put the select all checkbox in indeterminate state.",
+      "zh": "開始點選表格中的部分資料列時，可能希望全選核取方塊呈現不確定狀態。"
+    },
+    {
+      "start": 243.93,
+      "end": 244.92,
+      "en": "And we can do this.",
+      "zh": "我們就可以這麼做。"
+    },
+    {
+      "start": 244.92,
+      "end": 250.94,
+      "en": "Just tell to the user visually that we are not sure yet if that particular value is true or false.",
+      "zh": "用視覺方式告訴使用者，目前這個值還不能確定是 true 或 false。"
+    },
+    {
+      "start": 250.95,
+      "end": 255.57,
+      "en": "Yet, as you can see, this checkbox is a very simple and straightforward component.",
+      "zh": "可以看到，核取方塊是非常簡單、直接的元件。"
+    },
+    {
+      "start": 255.57,
+      "end": 257.94,
+      "en": "We had to cover it for completeness.",
+      "zh": "為了介紹完整，我們仍然說明它。"
+    },
+    {
+      "start": 258.12,
+      "end": 263.1,
+      "en": "Let's now move on to a component with a bit more functionality, which is going to be the angular material",
+      "zh": "接下來介紹功能稍多的 Angular Material"
+    },
+    {
+      "start": 263.1,
+      "end": 273.06,
+      "en": "text area that we can set to resize automatically depending on the size of the text, and that it behaves a lot like a blame material input.",
+      "zh": "文字區域，它可以根據文字內容自動調整大小，其他行為則和一般 Material 輸入欄位很像。"
+    },
+    {
+      "start": 273.24,
+      "end": 282.72,
+      "en": "Once we have covered all the basic form controls, we are going to move on to much more complex angular material components such as, for example, the data table, angular material dialogs.",
+      "zh": "介紹完所有基本表單控制項後，會繼續說明更複雜的元件，例如資料表格和 Angular Material 對話框。"
+    },
+    {
+      "start": 282.72,
+      "end": 285.57,
+      "en": "We're going to cover drag and drop responsive design.",
+      "zh": "也會介紹拖放和響應式設計。"
+    },
+    {
+      "start": 285.81,
+      "end": 287.88,
+      "en": "The three component and much more.",
+      "zh": "還有樹狀元件等更多內容。"
+    }
+  ]
+}

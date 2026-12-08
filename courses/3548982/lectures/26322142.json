@@ -1,0 +1,235 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322142",
+  "title": "Learning Tips",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d162b560b1c2d027739e2caaa77e75f95cc1268be09992dd8e33cc4eb2fcf8f1",
+  "cues": [
+    {
+      "start": 1.47,
+      "end": 11.44,
+      "en": "We saw what topics I'll explain in this course. Now let's have a look at some ideas what can you do to get the most out of this course and learn the quickest,",
+      "zh": "我們已看過課程要解說的主題。現在來看看有哪些做法，能充分運用這門課、更快學會，"
+    },
+    {
+      "start": 11.46,
+      "end": 16.56,
+      "en": "so RxJS becomes your second nature. How to learn the fastest?",
+      "zh": "讓 RxJS 成為你的直覺。如何學得最快？"
+    },
+    {
+      "start": 17.44,
+      "end": 24.89,
+      "en": "First, watch carefully: It is important to pay attention to every detail, to understand well what's happening.",
+      "zh": "首先，仔細觀看：留意每個細節，才能充分理解發生什麼事。"
+    },
+    {
+      "start": 25.57,
+      "end": 32.59,
+      "en": "I'll do my best to explain each topic in the simplest possible way, however very often the details make the difference.",
+      "zh": "我會盡力用最簡單的方式說明，但往往細節才是關鍵。"
+    },
+    {
+      "start": 33.08,
+      "end": 35.86,
+      "en": "I'll try to emphasize the most important parts.",
+      "zh": "也會試著強調最重要的部分。"
+    },
+    {
+      "start": 37.48,
+      "end": 44.69,
+      "en": "Don't be afraid to rewind or pause. If something becomes unclear or you feel that the pace is too fast,",
+      "zh": "不要怕倒轉或暫停。如果某個地方不清楚，或覺得節奏太快，"
+    },
+    {
+      "start": 45.16,
+      "end": 49.54,
+      "en": "it's always a great idea to rewind and listen once more.",
+      "zh": "倒回去再聽一次，永遠是好方法。"
+    },
+    {
+      "start": 50.35,
+      "end": 55.18,
+      "en": "Also, some things are clarified in more detail in the coding parts.",
+      "zh": "另外，有些事情會在實作部分更詳細地解釋。"
+    },
+    {
+      "start": 56.61,
+      "end": 62.35,
+      "en": "Code along: I encourage you to code along with me during the numerous coding parts.",
+      "zh": "跟著寫程式：鼓勵你在多個實作單元中，和我一起寫。"
+    },
+    {
+      "start": 62.76,
+      "end": 65.93,
+      "en": "Try your best to understand each line that is written.",
+      "zh": "盡量理解寫下的每一行。"
+    },
+    {
+      "start": 66.24,
+      "end": 75.9,
+      "en": "So pause or rewind, if you need more time. The link to the starting point of each coding section will be included together with each coding part.",
+      "zh": "需要更多時間就暫停或倒轉。每個實作單元都會附上起始程式碼連結。"
+    },
+    {
+      "start": 77.06,
+      "end": 84.68,
+      "en": "Experiment: After each coding part, I strongly recommend to spend some more time with it, play with",
+      "zh": "實驗：每個實作單元後，強烈建議多花點時間，試著操作"
+    },
+    {
+      "start": 84.68,
+      "end": 90.44,
+      "en": "the code, experiment, change the data, change the timing, emit some additional notifications,",
+      "zh": "程式碼，改變資料、時間，發出額外通知，"
+    },
+    {
+      "start": 90.44,
+      "end": 98.05,
+      "en": "try multiple subscriptions, try to subscribe and unsubscribe at the various points of time, go crazy with the code.",
+      "zh": "嘗試多次訂閱，以及不同時間點的訂閱和取消訂閱，盡情實驗。"
+    },
+    {
+      "start": 98.45,
+      "end": 101.03,
+      "en": "In the end, practice makes perfect.",
+      "zh": "畢竟，熟能生巧。"
+    },
+    {
+      "start": 102.61,
+      "end": 111.15,
+      "en": "Projects: if you take part in some projects which use RxJS, you can look for the keywords we cover here in your project.",
+      "zh": "專案：如果你參與使用 RxJS 的專案，可以在專案裡搜尋這裡介紹的關鍵字。"
+    },
+    {
+      "start": 111.67,
+      "end": 119.31,
+      "en": "For example, if we talk about some Pipeable Operator in the course you can check whether it's used in your project and how is used.",
+      "zh": "例如，課程介紹某個可串接運算子時，可以確認專案是否有用，以及怎麼用。"
+    },
+    {
+      "start": 119.53,
+      "end": 124.54,
+      "en": "You can discuss it with your teammates to better understand the nuances of each feature.",
+      "zh": "也能和同事討論，更理解各項功能的細微差異。"
+    },
+    {
+      "start": 125.32,
+      "end": 132.7,
+      "en": "Also, try to implement new stuff using RxJS, even if you feel that you don't fully understand what's happening.",
+      "zh": "另外，即使還沒完全理解，也試著用 RxJS 實作新功能。"
+    },
+    {
+      "start": 134.39,
+      "end": 141.82999999999998,
+      "en": "Docs and Articles: there is a ton of great docs and articles on the Internet regarding RxJS",
+      "zh": "文件與文章：網路上有大量關於 RxJS"
+    },
+    {
+      "start": 141.98,
+      "end": 148.42000000000002,
+      "en": "and Observables. As you advance further in the course, you'll understand more and more from them.",
+      "zh": "與 Observable 的優質文件和文章。隨著課程進展，你會越來越看得懂。"
+    },
+    {
+      "start": 149.06,
+      "end": 159.85,
+      "en": "Actually, the point of this course is to give you a solid RxJS starting point, so you can easily understand the docs and the articles available on the Internet.",
+      "zh": "其實，課程目的就是提供紮實的 RxJS 起點，讓你輕鬆理解網路上的文件與文章。"
+    },
+    {
+      "start": 160.96,
+      "end": 171.64,
+      "en": "When reading the articles, you will see that everybody has their own style and approach to RxJS, so you can compare those different approaches and find your own style.",
+      "zh": "閱讀文章時，會看到每個人使用 RxJS 的風格和方式不同，可以比較並找到自己的風格。"
+    },
+    {
+      "start": 172.36,
+      "end": 173.27,
+      "en": "But be careful!",
+      "zh": "但要小心！"
+    },
+    {
+      "start": 173.29,
+      "end": 178.44,
+      "en": "There are many outdated articles as RxJS had many changes along the way.",
+      "zh": "RxJS 歷經許多變動，因此有很多過時文章。"
+    },
+    {
+      "start": 179.02,
+      "end": 183.34,
+      "en": "Some features change their name and behavior or were deprecated.",
+      "zh": "有些功能改了名稱或行為，或已被棄用。"
+    },
+    {
+      "start": 183.76,
+      "end": 186.75,
+      "en": "On the other hand, many things have been simplified.",
+      "zh": "另一方面，也有許多事情被簡化。"
+    },
+    {
+      "start": 187.24,
+      "end": 196.78,
+      "en": "So it's best to look for fresh articles which talk about the latest versions of RxJS, so you'll learn the most up to date practices.",
+      "zh": "因此，最好找介紹較新 RxJS 版本的新文章，學習當時最新的做法。"
+    },
+    {
+      "start": 198.49,
+      "end": 209.14,
+      "en": "Quizzes: there will be plenty of quizzes along the way in this course, so you'll be able to verify if you understand the most important aspects correctly.",
+      "zh": "測驗：課程中會有許多測驗，讓你檢查是否正確理解最重要的觀念。"
+    },
+    {
+      "start": 210.57,
+      "end": 220.59,
+      "en": "Ask questions in the Q&A section: if you got lost on any topic or have some further questions, go ahead and use the Q&A section.",
+      "zh": "在問答區提問：如果某個主題讓你困惑，或還有其他問題，就使用問答區。"
+    },
+    {
+      "start": 221.13,
+      "end": 222.26,
+      "en": "Add your questions there.",
+      "zh": "在那裡提出你的問題。"
+    },
+    {
+      "start": 222.27,
+      "end": 228.69,
+      "en": "It's also a great idea to add your answers to other students' questions.",
+      "zh": "回答其他學員的問題，也是好方法。"
+    },
+    {
+      "start": 228.9,
+      "end": 234.61,
+      "en": "They learn something from you, also, someone else can see your solution and further improve it.",
+      "zh": "他們可以向你學習，其他人也可能看到解法，再加以改善。"
+    },
+    {
+      "start": 235.14,
+      "end": 238.23,
+      "en": "This is a great way to learn and discuss topics.",
+      "zh": "這是很棒的學習與討論方式。"
+    },
+    {
+      "start": 239.26,
+      "end": 243.08,
+      "en": "As you can see, there is a lot you can do to speed up your learning pace.",
+      "zh": "如你所見，有很多方法能加快學習。"
+    },
+    {
+      "start": 243.61,
+      "end": 251.01,
+      "en": "The more you'll do, the quicker you'll understand the concepts in RxJS and using it will become your second nature.",
+      "zh": "做得越多，就越快理解 RxJS 概念，使用起來也越自然。"
+    },
+    {
+      "start": 251.8,
+      "end": 258.16,
+      "en": "Who knows, maybe you'll be teaching your team soon? Without further delay, let's start!",
+      "zh": "說不定很快就輪到你教導團隊了？不再耽擱，開始吧！"
+    }
+  ]
+}

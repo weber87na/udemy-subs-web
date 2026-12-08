@@ -1,0 +1,409 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323370",
+  "title": "Flattening Operators - Dynamic HTTP Request",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "000cc26a70a0756bac262a39e3af84baf09f188a4450cb39299d91e2390c8b87",
+  "cues": [
+    {
+      "start": 1.52,
+      "end": 8.18,
+      "en": "In this example, let's assume that everything was as it was previously, but let's change how we want",
+      "zh": "這個例子假設和先前相同，但改變"
+    },
+    {
+      "start": 8.18,
+      "end": 16.61,
+      "en": "the 'concatMap' to generate the inner Observable. In this case, for each value emitted by the source",
+      "zh": "concatMap 產生內部 Observable 的方式。針對來源"
+    },
+    {
+      "start": 16.62,
+      "end": 26.39,
+      "en": "Observable, the concatMap's logic will generate a new Observable using the 'requestData' function to which the value from the source will be passed.",
+      "zh": "每個值，透過 requestData 函式產生新 Observable，將來源值傳給函式。"
+    },
+    {
+      "start": 27.21,
+      "end": 36,
+      "en": "Let's say this 'requestData' function returns a new Observable which makes a request to the server asking for the provided value.",
+      "zh": "假設 requestData 傳回的 Observable，會向伺服器請求指定值的資料。"
+    },
+    {
+      "start": 36.75,
+      "end": 43.44,
+      "en": "So in this case, each inner Subscription made by 'concatMap' will have a different result.",
+      "zh": "因此，concatMap 建立的每個內部訂閱，都可能有不同結果。"
+    },
+    {
+      "start": 44.34,
+      "end": 45.6,
+      "en": "Let's see how this works.",
+      "zh": "看看如何運作。"
+    },
+    {
+      "start": 46.63,
+      "end": 52.9,
+      "en": "As previously, let's say the source Observable emits a value 'A' which reaches the 'concatMap' operator.",
+      "zh": "和先前一樣，來源發出 A，抵達 concatMap。"
+    },
+    {
+      "start": 53.29,
+      "end": 59.76,
+      "en": "The concatMap's logic will now generate a new Observable using the configuration we've provided.",
+      "zh": "concatMap 會依提供的設定產生新 Observable。"
+    },
+    {
+      "start": 59.92,
+      "end": 70.93,
+      "en": "So the value 'A' will be passed to the 'requestData' function and the Observable created by it will be used by 'concatMap', which will subscribe to it underneath.",
+      "zh": "因此，A 傳給 requestData，產生的 Observable 由 concatMap 在底層訂閱。"
+    },
+    {
+      "start": 71.97,
+      "end": 80.64,
+      "en": "Let's say that it emitted a response '1' and a complete notification. As previously, the response will be reemitted to the output.",
+      "zh": "假設它發出回應 1 與 complete。和先前一樣，回應會傳到輸出，"
+    },
+    {
+      "start": 81.96000000000001,
+      "end": 84.72,
+      "en": "And the complete notification won't.",
+      "zh": "complete 則不會。"
+    },
+    {
+      "start": 85.85,
+      "end": 94.52000000000001,
+      "en": "After some time, the source Observable emits value 'B'. Once again, it reaches the 'concatMap' operator, which generates",
+      "zh": "過一段時間，來源發出 B，再到 concatMap，透過 requestData，"
+    },
+    {
+      "start": 94.52000000000001,
+      "end": 100.85,
+      "en": "a new Observable based on the provided value, using the 'requestData' function, and subscribes to it.",
+      "zh": "根據提供的值產生新 Observable，並訂閱。"
+    },
+    {
+      "start": 101.68,
+      "end": 108.43,
+      "en": "This time, let's say that the server took a little longer before responding and the response value",
+      "zh": "這次假設伺服器回應稍慢，回應值"
+    },
+    {
+      "start": 108.43,
+      "end": 114.22,
+      "en": "was '5', so this value was emitted as a next notification, together with a complete notification.",
+      "zh": "是 5，所以以 next 發出，同時發出 complete。"
+    },
+    {
+      "start": 114.46000000000001,
+      "end": 121.75,
+      "en": "And once again, the next notification was passed to the output and the complete notification wasn't.",
+      "zh": "同樣，next 傳到輸出，complete 不會。"
+    },
+    {
+      "start": 122.47,
+      "end": 124.93,
+      "en": "Let's now try this in the coding section.",
+      "zh": "在實作試試。"
+    },
+    {
+      "start": 128.02,
+      "end": 133.81,
+      "en": "In this part, we'll code something nicer and less predictable than in the previous example. As",
+      "zh": "這部分會比前個例子更有趣，也較不可預測。如你"
+    },
+    {
+      "start": 133.81,
+      "end": 145.57999999999998,
+      "en": "you can see, I've prepared an input field and a 'Fetch' button. In this example, we'll query the Random Data API using an HTTP request, which we've done previously.",
+      "zh": "所見，已準備輸入框與 Fetch 按鈕，同樣會用 HTTP 查詢 Random Data API。"
+    },
+    {
+      "start": 146.07999999999998,
+      "end": 152.23,
+      "en": "However, in this case, the user will be able to provide the endpoint which will be used for this query.",
+      "zh": "但這次，使用者能提供查詢端點。"
+    },
+    {
+      "start": 152.92000000000002,
+      "end": 160.32,
+      "en": "For example, the user can type in 'food' into this input field and click 'Fetch'. In result,",
+      "zh": "例如，在輸入框填 food，按 Fetch，結果"
+    },
+    {
+      "start": 160.54,
+      "end": 172.45,
+      "en": "the app will call the 'random food' endpoint and print the response to the console. If the user would type in 'name', the endpoint for random name will be called.",
+      "zh": "會呼叫 random food 端點，將回應記錄到主控台。輸入 name，就呼叫隨機姓名端點。"
+    },
+    {
+      "start": 173.16,
+      "end": 181.82,
+      "en": "OK, without further ado, let's begin. As you can see, we have the endpoint input and 'Fetch' button available as consts at the top.",
+      "zh": "開始。最上方已經有端點輸入框與 Fetch 按鈕的常數。"
+    },
+    {
+      "start": 182.85,
+      "end": 189.39,
+      "en": "We'd like our HTTP requests to be triggered by clicking on this 'Fetch' button.",
+      "zh": "希望點 Fetch 觸發 HTTP 請求。"
+    },
+    {
+      "start": 189.6,
+      "end": 190.98,
+      "en": "So let's start with that.",
+      "zh": "從這裡開始。"
+    },
+    {
+      "start": 191.43,
+      "end": 199.14,
+      "en": "Let's use the 'fromEvent' creation function, which we need to import from 'rxjs' and use the 'Fetch'",
+      "zh": "使用 fromEvent，從 rxjs 匯入，監聽 Fetch"
+    },
+    {
+      "start": 200.37,
+      "end": 210.85,
+      "en": "button's click event. We'll now use the 'pipe' method on the Observable to apply some operators. At this point,",
+      "zh": "按鈕的 click，再用 pipe 套用運算子。此時，"
+    },
+    {
+      "start": 210.9,
+      "end": 213.9,
+      "en": "we have this click event as the value.",
+      "zh": "得到的值是 click 事件。"
+    },
+    {
+      "start": 214.32,
+      "end": 219.99,
+      "en": "What we need is the value of the endpoint input at the time of this click event.",
+      "zh": "我們需要的是點擊當時，端點輸入框的值。"
+    },
+    {
+      "start": 220.91,
+      "end": 223.47,
+      "en": "So that's actually pretty simple to get.",
+      "zh": "其實很容易取得。"
+    },
+    {
+      "start": 223.57999999999998,
+      "end": 231.23,
+      "en": "We can use the 'map' operator, which we need to import from 'rxjs/operators'. And for each emitted event",
+      "zh": "使用 map，從 rxjs/operators 匯入，將每個事件"
+    },
+    {
+      "start": 231.44,
+      "end": 236.63,
+      "en": "we'll map it to the endpoint input value, like this.",
+      "zh": "映射成端點輸入框的值，像這樣。"
+    },
+    {
+      "start": 238.47,
+      "end": 249.27,
+      "en": "As you can see, we are not even using this click event value, so we can simplify this function and just use parentheses over here, like this.",
+      "zh": "可以看到，根本沒使用 click 事件值，因此能簡化，只留下空括號。"
+    },
+    {
+      "start": 250.93,
+      "end": 262.35,
+      "en": "OK, before we move on to actually calling this Random Data API using an HTTP request, let's make sure that our code works as expected. To do so,",
+      "zh": "實際向 Random Data API 發出 HTTP 請求前，先確認程式符合預期。為此，"
+    },
+    {
+      "start": 262.36,
+      "end": 270.85,
+      "en": "we need to subscribe to our Observable here and for each emitted value, we'll console log it, like this.",
+      "zh": "需要訂閱，並記錄每個值，像這樣。"
+    },
+    {
+      "start": 272.42,
+      "end": 281.06,
+      "en": "OK, I'll save now, so we can see how it works, and type in the value 'name' and click 'Fetch'.",
+      "zh": "儲存看看，輸入 name，按 Fetch。"
+    },
+    {
+      "start": 282.5,
+      "end": 290.27,
+      "en": "We can see that once we've clicked on the 'Fetch' button, the event was emitted as a next notification, which",
+      "zh": "點擊後，事件以 next 發出，接著"
+    },
+    {
+      "start": 290.27,
+      "end": 300.32,
+      "en": "was then mapped into the endpoint input value. And finally, it was printed to the console by the next",
+      "zh": "映射成端點輸入值，最後由這裡提供的 next"
+    },
+    {
+      "start": 300.32,
+      "end": 302.76,
+      "en": "notification handler provided over here.",
+      "zh": "處理函式記錄到主控台。"
+    },
+    {
+      "start": 303.53,
+      "end": 313.82,
+      "en": "So if I would change the input's value to 'food' and click once again, we would have this click event mapped",
+      "zh": "如果改輸入 food，再點一次，click 會映射為"
+    },
+    {
+      "start": 314.33,
+      "end": 320.69,
+      "en": "into the endpoint input's value, which right now is 'food'.",
+      "zh": "當下端點輸入值，也就是 food。"
+    },
+    {
+      "start": 320.69,
+      "end": 331.4,
+      "en": "And in result, it will reach the handler, our handler, for the next notifications over here, where it will be console logged, just as we see on the right side of the screen.",
+      "zh": "結果會到達這裡的 next 處理函式，記錄在右方主控台。"
+    },
+    {
+      "start": 332.73,
+      "end": 341.15999999999997,
+      "en": "OK, so we've got this endpoint's value emitted each time the user clicks 'Fetch'. Let's now use",
+      "zh": "現在每次點 Fetch 都會發出端點值，接著使用"
+    },
+    {
+      "start": 341.15999999999997,
+      "end": 348.7,
+      "en": "it and apply the 'concatMap' operator to turn this value into a new HTTP request.",
+      "zh": "concatMap 將它轉成新的 HTTP 請求。"
+    },
+    {
+      "start": 349.29,
+      "end": 361.44,
+      "en": "So we need to import 'concatMap' from 'rxjs/operators'. And inside, for each value we'll map it to an",
+      "zh": "從 rxjs/operators 匯入 concatMap，針對每個值，映射成"
+    },
+    {
+      "start": 361.48,
+      "end": 367.59,
+      "en": "Observable created using the 'ajax' creation function, which we need to import from 'rxjs/ajax'.",
+      "zh": "用 ajax 建立的 Observable，ajax 需從 rxjs/ajax 匯入。"
+    },
+    {
+      "start": 368.32,
+      "end": 372.09,
+      "en": "And let's now pass the full URL we'd like to call.",
+      "zh": "傳入完整網址。"
+    },
+    {
+      "start": 373.41,
+      "end": 379.93,
+      "en": "As we said earlier, we'd like this call to be made to an endpoint based on the value we provide to the input.",
+      "zh": "先前說過，端點要根據輸入值決定。"
+    },
+    {
+      "start": 380.22,
+      "end": 387.9,
+      "en": "So let's use a template string here by using backticks. And the beginning will be the same for all",
+      "zh": "所以用反引號建立樣板字串，所有請求"
+    },
+    {
+      "start": 387.9,
+      "end": 395.07,
+      "en": "requests, which is 'https://random-data-api.com/api/'.",
+      "zh": "開頭相同，都是 https://random-data-api.com/api/。"
+    },
+    {
+      "start": 395.34000000000003,
+      "end": 398.21,
+      "en": "And right here let's use the value of our endpoint.",
+      "zh": "這裡放入端點值。"
+    },
+    {
+      "start": 398.85,
+      "end": 405.9,
+      "en": "To do so we need to use the dollar sign and curly braces and inside we'll use the value of the",
+      "zh": "使用錢字號與大括號，裡面放輸入"
+    },
+    {
+      "start": 405.9,
+      "end": 411.87,
+      "en": "input. Continuing, let's add slash and type in the 'random_'.",
+      "zh": "值。再加入斜線，寫下 random_，"
+    },
+    {
+      "start": 411.99,
+      "end": 419.82,
+      "en": "And let's put the value over here as well, because that's how the endpoints in the Random Data API work.",
+      "zh": "後面也放入相同值，因為 Random Data API 端點就是這個格式。"
+    },
+    {
+      "start": 421.02,
+      "end": 424.35,
+      "en": "OK, so that didn't look too hard.",
+      "zh": "看起來不難。"
+    },
+    {
+      "start": 424.86,
+      "end": 426.63,
+      "en": "Let's now see how it works.",
+      "zh": "現在看看效果。"
+    },
+    {
+      "start": 427.17,
+      "end": 435.09,
+      "en": "I'll save now. And let's type in 'food' into our endpoint input and click 'Fetch'.",
+      "zh": "儲存，輸入 food，按 Fetch。"
+    },
+    {
+      "start": 436.68,
+      "end": 438.93,
+      "en": "We've received some response, so let's have a look.",
+      "zh": "收到回應，來看看。"
+    },
+    {
+      "start": 442.14,
+      "end": 452.22,
+      "en": "We can see that the data is indeed the data from this endpoint with random food data, because we have the dish, we have some random ingredient and so on.",
+      "zh": "確實是隨機食物端點的資料，包含 dish、隨機食材等等。"
+    },
+    {
+      "start": 453.08,
+      "end": 461.06,
+      "en": "I'll now change the endpoint to 'name' and clear the console before I click fetch so we can see it better.",
+      "zh": "現在改成 name，按 Fetch 前先清空主控台，方便觀察。"
+    },
+    {
+      "start": 461.65999999999997,
+      "end": 465.08,
+      "en": "So let's now see if we'll get the random names.",
+      "zh": "看看是否得到隨機姓名。"
+    },
+    {
+      "start": 467.17,
+      "end": 476.14,
+      "en": "And as we can see, we did get the random names. Awesome! So each time the user clicks on the",
+      "zh": "確實收到了，很棒！所以，每次使用者點"
+    },
+    {
+      "start": 476.14,
+      "end": 481.4,
+      "en": "button, the 'Fetch' button, the click event gets emitted",
+      "zh": "Fetch 按鈕，click 事件就以"
+    },
+    {
+      "start": 481.44,
+      "end": 488.35,
+      "en": "as a next notification, which is then mapped into the value of the endpoint input field.",
+      "zh": "next 發出，再映射為端點輸入欄位的值。"
+    },
+    {
+      "start": 488.71,
+      "end": 494.02,
+      "en": "And then, this value is used to generate a new Ajax Observable over here,",
+      "zh": "接著，用這個值產生新的 AJAX Observable，"
+    },
+    {
+      "start": 495.18,
+      "end": 503.73,
+      "en": "to which the 'concatMap' operator subscribes underneath and passes the response to our Observer below.",
+      "zh": "concatMap 在底層訂閱它，將回應傳給下方 Observer。"
+    }
+  ]
+}

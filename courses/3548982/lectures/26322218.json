@@ -1,0 +1,289 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322218",
+  "title": "Array vs Stream",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "94d35c19d756a4f22190a8d6e0b90de73dfa53df548e0793c1cd1a496b59e192",
+  "cues": [
+    {
+      "start": 1.45,
+      "end": 8.74,
+      "en": "The Observables are based around the idea of streams, which means that the data can come at various",
+      "zh": "Observable 以串流的概念為基礎，表示資料可以在不同"
+    },
+    {
+      "start": 8.74,
+      "end": 14.52,
+      "en": "points of time and the number of emitted values might be theoretically infinite.",
+      "zh": "時間點出現，而且理論上發出的值數量可以無限。"
+    },
+    {
+      "start": 15.37,
+      "end": 22.9,
+      "en": "It can be compared to a conveyor belt situation where the items are processed one at a time.",
+      "zh": "可以把它比喻成輸送帶，一次處理一個物品。"
+    },
+    {
+      "start": 23.97,
+      "end": 30.58,
+      "en": "And most of us are used to working with arrays where all the data is already known and available to us.",
+      "zh": "我們大多習慣使用陣列，所有資料都已知，也能立即取得。"
+    },
+    {
+      "start": 30.99,
+      "end": 41.46,
+      "en": "However, in the world of Observables, which allows us to emit the values at any point of time, we have to change our approach and think in a stream-like way.",
+      "zh": "但在 Observable 的世界裡，值可以在任何時間點發出，因此必須改變思維，改用串流方式思考。"
+    },
+    {
+      "start": 42.45,
+      "end": 50.46,
+      "en": "This can be confusing, so let's try to find the differences in the approach when thinking in arrays and in streams.",
+      "zh": "這可能有點混淆，我們來找出以陣列與以串流思考的差異。"
+    },
+    {
+      "start": 53.76,
+      "end": 60.96,
+      "en": "Let's start with the arrays. When we have an array, we immediately have the access to all of the",
+      "zh": "從陣列開始。有個陣列時，立刻就能存取裡面所有"
+    },
+    {
+      "start": 60.96,
+      "end": 69.18,
+      "en": "data inside. We can see how many items does it have or, for example, what is the third item's of value.",
+      "zh": "資料。能看到有幾個項目，或例如第三個項目的值。"
+    },
+    {
+      "start": 70.22,
+      "end": 78.26,
+      "en": "In this array, we can see a few numbers, which can represent some IDs, some scores or anything else.",
+      "zh": "這個陣列裡有幾個數字，可能代表 ID、分數，或其他任何資料。"
+    },
+    {
+      "start": 78.71000000000001,
+      "end": 85.96000000000001,
+      "en": "The thing is that the data is there and we have the full access to any of these items at any time.",
+      "zh": "重點是，資料已經在那裡，隨時能完整存取其中任一項目。"
+    },
+    {
+      "start": 86.69,
+      "end": 88.13,
+      "en": "Let's see another example.",
+      "zh": "看看另一個例子。"
+    },
+    {
+      "start": 90.98,
+      "end": 99.17,
+      "en": "This time we have an array of strings. These might make a list of someone's friends or names of someone's children.",
+      "zh": "這次是字串陣列，可能是某人的朋友清單，或孩子的名字。"
+    },
+    {
+      "start": 101.65,
+      "end": 110.69,
+      "en": "Right here, we have an array of some points. They might represent some polygon or are a record of the points that the user clicked.",
+      "zh": "這裡是座標點陣列，可能代表多邊形，或使用者點選位置的記錄。"
+    },
+    {
+      "start": 113.53,
+      "end": 117.32,
+      "en": "In this case, we have a few fruits and vegetables in our array.",
+      "zh": "這個例子的陣列裡有幾種蔬果。"
+    },
+    {
+      "start": 117.82,
+      "end": 123.58,
+      "en": "This might be our shopping list or a list of things that are available at the shop nearby.",
+      "zh": "可能是購物清單，或附近商店有販售的品項。"
+    },
+    {
+      "start": 124.52,
+      "end": 132.14,
+      "en": "What is common for all arrays is that each of the values can be easily accessed and you can see how",
+      "zh": "所有陣列的共同點，是每個值都很容易取得，也能看到"
+    },
+    {
+      "start": 132.14,
+      "end": 136.76,
+      "en": "long the array is. Now, how should we approach a stream?",
+      "zh": "陣列長度。那麼，串流該如何思考？"
+    },
+    {
+      "start": 137.21,
+      "end": 138.86,
+      "en": "How can we work with them?",
+      "zh": "要怎麼使用它？"
+    },
+    {
+      "start": 142.11,
+      "end": 148.71,
+      "en": "First, the items in a stream can come at various points of time, so let's draw a timeline.",
+      "zh": "首先，串流中的項目可以在不同時間點出現，因此先畫出時間軸。"
+    },
+    {
+      "start": 149.85,
+      "end": 161.19,
+      "en": "As the time passes, some data might show up in our stream. For example, let's say we've just entered a local grocery store and we go further and see some products.",
+      "zh": "隨時間經過，串流可能出現資料。例如，我們剛走進附近雜貨店，繼續往裡走，看到一些商品。"
+    },
+    {
+      "start": 161.97,
+      "end": 164.04,
+      "en": "First, we see a lemon.",
+      "zh": "首先看到一顆檸檬。"
+    },
+    {
+      "start": 164.7,
+      "end": 167.31,
+      "en": "We can react somehow to it or not.",
+      "zh": "可以做出某種反應，也可以不做。"
+    },
+    {
+      "start": 167.61,
+      "end": 177.18,
+      "en": "For example, we can take this lemon and put it into our shopping basket, if it was on our shopping list. Then we move further, time passes,",
+      "zh": "例如，檸檬在購物清單上，就拿起來放進購物籃。接著繼續往前，時間經過，"
+    },
+    {
+      "start": 177.45,
+      "end": 181.82,
+      "en": "we see a coconut. Again, we can take it or not.",
+      "zh": "看到椰子。同樣可以拿，也可以不拿。"
+    },
+    {
+      "start": 182.07,
+      "end": 185.1,
+      "en": "We take the action at the time we see this product.",
+      "zh": "我們在看到商品的時候採取行動。"
+    },
+    {
+      "start": 186.27,
+      "end": 195.3,
+      "en": "Later, we might find an onion. Again, we can do something with it or not. And even later, we could see a mushroom.",
+      "zh": "之後可能找到洋蔥，也可以處理或不處理。更晚一些，可能看到蘑菇。"
+    },
+    {
+      "start": 195.78,
+      "end": 205.14,
+      "en": "And of course, this kind of a mushroom shouldn't be found in the store, so maybe if something like this happens, we might react to it by calling the store manager.",
+      "zh": "當然，這種蘑菇不該出現在店裡，所以如果發生這種事，可能會通知店長。"
+    },
+    {
+      "start": 206.25,
+      "end": 211.62,
+      "en": "If we would go further, there might or might not be more products that we will see.",
+      "zh": "繼續往前，可能還會看到其他商品，也可能沒有。"
+    },
+    {
+      "start": 212.43,
+      "end": 218.49,
+      "en": "And if we would like to name this particular stream, we could say it's a stream of the products which we see.",
+      "zh": "如果要為這個特定串流命名，可以稱為「我們看到的商品串流」。"
+    },
+    {
+      "start": 219.3,
+      "end": 225.3,
+      "en": "Each time we would enter the grocery store, we would notice different products at different points of time.",
+      "zh": "每次走進雜貨店，都會在不同時間點注意到不同商品。"
+    },
+    {
+      "start": 226.56,
+      "end": 235.76,
+      "en": "As you can see, the stream approach is more about reacting to the things as they show up. We don't know the next value and whether it will appear at all.",
+      "zh": "可見串流思維著重於事物出現時作出反應。我們不知道下一個值，也不知道是否真的會出現。"
+    },
+    {
+      "start": 236.25,
+      "end": 241.81,
+      "en": "We just provide some code which will react to the emitted data in case it shows up.",
+      "zh": "只要提供一些程式碼，在資料發出時回應它。"
+    },
+    {
+      "start": 242.73,
+      "end": 249.32,
+      "en": "This approach is called reactive programming, and the Observables are based around this idea.",
+      "zh": "這個做法稱為響應式程式設計，Observable 就是以這個概念為基礎。"
+    },
+    {
+      "start": 250.02,
+      "end": 256.5,
+      "en": "Actually, we've already used this approach in the Quick Start section, where we implemented the reaction",
+      "zh": "其實，快速入門已使用這種做法，在 Observer 物件中實作"
+    },
+    {
+      "start": 256.5,
+      "end": 266.58,
+      "en": "in the Observer object, which just console logged each emitted value. As we now know how to approach the streams, let's see some other example.",
+      "zh": "反應，只把每個發出的值記錄到主控台。現在知道如何思考串流，再看其他例子。"
+    },
+    {
+      "start": 269.59,
+      "end": 277.24,
+      "en": "We might have a stream, which would emit the latest mouse position every time it changes. So let's",
+      "zh": "可以有一個串流，每當滑鼠位置變更時，都發出最新位置。例如，"
+    },
+    {
+      "start": 277.24,
+      "end": 282.43,
+      "en": "say we move the mouse a little bit and a new position would be emitted by this stream.",
+      "zh": "稍微移動滑鼠，串流就發出新位置。"
+    },
+    {
+      "start": 283.33,
+      "end": 290.4,
+      "en": "If we move the mouse a tiny bit more, a new position would be emitted again. And it can go on and on.",
+      "zh": "再移動一點，又發出新位置，可以一直持續。"
+    },
+    {
+      "start": 291.58,
+      "end": 296.77,
+      "en": "We could have a stream representing the latest value of the text input data.",
+      "zh": "也可以有代表文字輸入框最新內容的串流。"
+    },
+    {
+      "start": 298.02,
+      "end": 306.48,
+      "en": "For example, at first the field might be empty, then the user might start typing, and as the time",
+      "zh": "例如，欄位一開始是空的，接著使用者開始輸入，隨著時間"
+    },
+    {
+      "start": 306.48,
+      "end": 315.3,
+      "en": "passes and the user continues to type, the value of the input data might change and the stream would keep on emitting those updated values.",
+      "zh": "經過並持續輸入，內容可能變更，串流就不斷發出更新值。"
+    },
+    {
+      "start": 316.55,
+      "end": 325.1,
+      "en": "The last example I'll show you here is an HTTP request. The HTTP request can also be represented by a stream.",
+      "zh": "最後一個例子是 HTTP 請求，它也可以用串流表示。"
+    },
+    {
+      "start": 325.91,
+      "end": 332.38,
+      "en": "When we call some server, we have to wait some time and then the response will come.",
+      "zh": "呼叫伺服器後，必須等一段時間，回應才會到。"
+    },
+    {
+      "start": 333.53,
+      "end": 343.73,
+      "en": "I've showed you all of these examples to give you an idea what kind of stream sources can we have and how will the data come to us when using the Observables.",
+      "zh": "示範這些例子，是讓你理解串流有哪些來源，以及使用 Observable 時資料如何抵達。"
+    },
+    {
+      "start": 344.24,
+      "end": 348.59000000000003,
+      "en": "It's about handling each value, each notification one by one.",
+      "zh": "重點是逐一處理每個值、每個通知。"
+    },
+    {
+      "start": 349.52,
+      "end": 354.68,
+      "en": "Let's now see how to create a new Observable and subscribe to it to make it work.",
+      "zh": "接著看看如何建立新的 Observable，並透過訂閱讓它運作。"
+    }
+  ]
+}

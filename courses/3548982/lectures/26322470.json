@@ -1,0 +1,37 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322470",
+  "title": "Module Summary",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "65d09013c7b9ac8ec592e780d7b261009a4dfd8ef2d93ebd38491f0f716f2f09",
+  "cues": [
+    {
+      "start": 1.5,
+      "end": 6.49,
+      "en": "In this section, we've learned that we can describe the Observables as Hot or Cold.",
+      "zh": "本章學到，Observable 可以描述成熱或冷。"
+    },
+    {
+      "start": 7.08,
+      "end": 10.92,
+      "en": "We saw how each of them works and compared them to see the differences.",
+      "zh": "我們看過各自如何運作，也比較了差異。"
+    },
+    {
+      "start": 11.49,
+      "end": 18.39,
+      "en": "Summarizing, the Cold Observables create a source of emissions each time we subscribe to them. And Hot",
+      "zh": "總結來說，冷 Observable 每次訂閱都會建立資料來源，熱"
+    },
+    {
+      "start": 18.39,
+      "end": 24.27,
+      "en": "Observables use an already existing source and multicast the data to each active Subscription.",
+      "zh": "Observable 則使用既有來源，把資料多播給每個有效訂閱。"
+    }
+  ]
+}

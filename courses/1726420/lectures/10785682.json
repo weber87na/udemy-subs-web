@@ -1,0 +1,361 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10785682",
+  "title": "Understanding RxJs - What are Streams?",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2f044932299bc5b977459fb2750a7d95ce6f525d18cbb196d5c937045ec20572",
+  "cues": [
+    {
+      "start": 3.43,
+      "end": 5.68,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.68,
+      "end": 11.32,
+      "en": "In this lesson, we are going to introduce one of the first core notions of rxjs.",
+      "zh": "這堂課要介紹 RxJS 最早需要理解的核心概念之一。"
+    },
+    {
+      "start": 11.35,
+      "end": 14.82,
+      "en": "It's going to be the notion of stream of values.",
+      "zh": "也就是數值串流的概念。"
+    },
+    {
+      "start": 14.83,
+      "end": 22.81,
+      "en": "Many times people dive in straight into the notion of observables without understanding the notion of stream of values first.",
+      "zh": "很多人還沒理解數值串流，就直接開始學 Observable。"
+    },
+    {
+      "start": 22.81,
+      "end": 30.88,
+      "en": "But this is the best starting point for understanding Rxjs Let's cover then what is a stream In this lesson?",
+      "zh": "不過，數值串流才是理解 RxJS 最好的起點。那麼我們來看看什麼是串流。"
+    },
+    {
+      "start": 30.88,
+      "end": 35.53,
+      "en": "We are going to give several examples of streams of values using here.",
+      "zh": "這堂課會用幾個例子來示範數值串流，使用的是"
+    },
+    {
+      "start": 35.53,
+      "end": 43.51,
+      "en": "This very simple about component which corresponds to the component that we have here with a title and the course image.",
+      "zh": "這個非常簡單的 About 元件，也就是畫面上包含標題與課程圖片的元件。"
+    },
+    {
+      "start": 43.51,
+      "end": 51.7,
+      "en": "Let's then start with maybe what is the most fundamental notion in Rxjs, which is the notion of stream of values.",
+      "zh": "我們先從 RxJS 可能最根本的概念開始，也就是數值串流。"
+    },
+    {
+      "start": 51.7,
+      "end": 55.54,
+      "en": "As you know, in a JavaScript program, everything almost is a synchronous.",
+      "zh": "你知道，在 JavaScript 程式裡，幾乎所有事情都是非同步的。"
+    },
+    {
+      "start": 55.57,
+      "end": 60.31,
+      "en": "We have requests coming from the network, bringing us new values from the backend.",
+      "zh": "網路請求會從後端帶來新的值。"
+    },
+    {
+      "start": 60.34,
+      "end": 63.17,
+      "en": "We have timeouts occurring in the front end.",
+      "zh": "前端會發生計時器逾時。"
+    },
+    {
+      "start": 63.2,
+      "end": 67.46,
+      "en": "We have user interaction with clicks and mouse over events.",
+      "zh": "使用者也會進行點擊、滑鼠移入等互動。"
+    },
+    {
+      "start": 67.46,
+      "end": 74.78,
+      "en": "All of those are asynchronous events that we need to combine in order to produce the final result of our program.",
+      "zh": "這些都是非同步事件，我們需要將它們組合起來，產生程式的最終結果。"
+    },
+    {
+      "start": 74.78,
+      "end": 76.52,
+      "en": "Let's give a couple of examples.",
+      "zh": "我們來舉幾個例子。"
+    },
+    {
+      "start": 76.52,
+      "end": 84.62,
+      "en": "For example, every click that you do in an application that will be a stream of values containing the click event.",
+      "zh": "例如，應用程式裡的每次點擊，都可以構成包含點擊事件的數值串流。"
+    },
+    {
+      "start": 84.62,
+      "end": 87.92,
+      "en": "Let's have a look at the stream of values in the console.",
+      "zh": "我們在主控台看看這個數值串流。"
+    },
+    {
+      "start": 87.92,
+      "end": 95.33,
+      "en": "Let's take, for example, a given element of this page, and we could take a particular button where we want to detect clicks.",
+      "zh": "以頁面上某個元素為例，我們可以選一個按鈕，偵測它的點擊。"
+    },
+    {
+      "start": 95.33,
+      "end": 105.38,
+      "en": "But in order to make it simple, we are going to detect here the whole document and we are going to detect here a stream of clicks anywhere on the page.",
+      "zh": "不過為了簡單起見，這裡會偵測整份 document，也就是頁面任何位置的點擊串流。"
+    },
+    {
+      "start": 105.38,
+      "end": 111.38,
+      "en": "Let's subscribe to the Click event and let's now print the event to the console.",
+      "zh": "我們訂閱 click 事件，並把事件印到主控台。"
+    },
+    {
+      "start": 111.38,
+      "end": 118.34,
+      "en": "We are going to reload our application and we are going to open the console so that we see here the stream of events.",
+      "zh": "重新載入應用程式，開啟主控台來觀察事件串流。"
+    },
+    {
+      "start": 118.34,
+      "end": 126.92,
+      "en": "So now if we click anywhere on the page, we are going to see that we have here a series of mouse events being printed out to the screen.",
+      "zh": "現在，無論點擊頁面哪裡，都會看到一連串滑鼠事件被輸出到畫面。"
+    },
+    {
+      "start": 126.92,
+      "end": 135.2,
+      "en": "So what we see here whenever we click on the mouse is an example of a stream of values that are being emitted over time.",
+      "zh": "因此，每次點擊滑鼠時看到的，就是隨時間發出值的串流範例。"
+    },
+    {
+      "start": 135.2,
+      "end": 138.23,
+      "en": "Let's give another example of a stream of values.",
+      "zh": "再來看另一個數值串流的例子。"
+    },
+    {
+      "start": 138.26,
+      "end": 144.11,
+      "en": "Another example that we often find in JavaScript programs are JavaScript intervals.",
+      "zh": "JavaScript 程式裡另一個常見例子是 interval 計時器。"
+    },
+    {
+      "start": 144.11,
+      "end": 155.87,
+      "en": "So this is code that is periodically executed by the runtime in order to perform a certain task, such as, for example, if our application is doing long polling in the background, Let's say that for example,",
+      "zh": "執行環境會定期執行這段程式碼，以完成特定工作，例如應用程式在背景進行長輪詢。假設"
+    },
+    {
+      "start": 155.87,
+      "end": 159.38,
+      "en": "we have here an interval that is emitting a new value.",
+      "zh": "這裡有一個 interval，會發出新的值。"
+    },
+    {
+      "start": 159.38,
+      "end": 163.01,
+      "en": "Each second we are going to define here a variable.",
+      "zh": "它每秒發出一次。我們先定義一個變數，"
+    },
+    {
+      "start": 163.01,
+      "end": 173.99,
+      "en": "We are going to initialize it to zero and we are going to emit a new value over time and we are going to increment the counter each time that we emit our value.",
+      "zh": "將它初始化為 0，之後隨時間發出新值，每次發出值時都遞增計數器。"
+    },
+    {
+      "start": 173.99,
+      "end": 178.19,
+      "en": "Let's have a look at what this new stream of values looks like in the console.",
+      "zh": "我們在主控台看看這個新的數值串流。"
+    },
+    {
+      "start": 178.19,
+      "end": 183.29,
+      "en": "If we now open the console, we are going to see that now we get one value per second.",
+      "zh": "開啟主控台後，就會看到現在每秒都收到一個值。"
+    },
+    {
+      "start": 183.29,
+      "end": 186.98,
+      "en": "So we have here zero, one, two, three, etcetera as expected.",
+      "zh": "因此會依預期看到 0、1、2、3 等等。"
+    },
+    {
+      "start": 186.98,
+      "end": 193.25,
+      "en": "And we also have here our second stream of values, which is the stream of mouse clicks.",
+      "zh": "這裡也有另一個數值串流，也就是滑鼠點擊的串流。"
+    },
+    {
+      "start": 193.25,
+      "end": 201.74,
+      "en": "So our program now has two independent streams of values, clicks and an interval that we might want to combine together.",
+      "zh": "因此，程式現在有兩個彼此獨立的數值串流：點擊與 interval，我們可能會想將它們組合起來。"
+    },
+    {
+      "start": 201.74,
+      "end": 212.32999999999998,
+      "en": "Let's now give a third example of a stream that is very similar to what happens in the case of an Http request, which would be calling set, timeout, set.",
+      "zh": "現在再舉第三個串流例子，它與 HTTP 請求的情況很相似，也就是呼叫 setTimeout。"
+    },
+    {
+      "start": 212.36,
+      "end": 218.66,
+      "en": "Timeout is another very common asynchronous operation that we are going to find in nearly all JavaScript",
+      "zh": "setTimeout 是另一種非常常見的非同步操作，幾乎所有 JavaScript"
+    },
+    {
+      "start": 218.66,
+      "end": 226.1,
+      "en": "programs and we might not think of this operation as a stream, but this is indeed a special type of stream.",
+      "zh": "程式都會遇到。我們可能不會把這個操作想成串流，但它確實是一種特殊的串流。"
+    },
+    {
+      "start": 226.1,
+      "end": 230.51,
+      "en": "It's a stream that only emits one value and then completes.",
+      "zh": "它只發出一個值，然後就完成。"
+    },
+    {
+      "start": 230.51,
+      "end": 241.28,
+      "en": "So let's create here a timeout that is going to be triggered after three seconds and we are going to log here simply to the console that the timeout has elapsed.",
+      "zh": "所以我們來建立一個三秒後觸發的 timeout，並在主控台輸出計時時間已到。"
+    },
+    {
+      "start": 241.28,
+      "end": 250.34,
+      "en": "So unlike the previous stream here, set interval, this stream only contains one value, even though it only emits one value.",
+      "zh": "與前面的 setInterval 串流不同，這個串流只有一個值。即使只發出一個值，"
+    },
+    {
+      "start": 250.34,
+      "end": 258.29,
+      "en": "It's still an example of a stream and in fact set timeout is very similar to a request to the backend",
+      "zh": "它仍然是串流的例子。事實上，setTimeout 非常類似向後端發出請求，"
+    },
+    {
+      "start": 258.29,
+      "end": 263.12,
+      "en": "that gives us back a value after the request has completed via a callback.",
+      "zh": "並在請求完成後透過回呼取得一個值。"
+    },
+    {
+      "start": 263.12,
+      "end": 269.51,
+      "en": "So it's really not that different from an Ajax request with the exception that it cannot go wrong.",
+      "zh": "因此，它與 Ajax 請求其實沒有太大差別，只是它不會出錯。"
+    },
+    {
+      "start": 269.51,
+      "end": 272.33,
+      "en": "There is no way that this could emit an error.",
+      "zh": "這個例子不可能發出錯誤。"
+    },
+    {
+      "start": 272.33,
+      "end": 275.48,
+      "en": "Let's now have a look at this new stream of values.",
+      "zh": "現在看看這個新的數值串流。"
+    },
+    {
+      "start": 275.48,
+      "end": 279.68,
+      "en": "We are going to open the console and we are going to see that after three seconds.",
+      "zh": "開啟主控台，可以看到三秒後，"
+    },
+    {
+      "start": 279.68,
+      "end": 288.92,
+      "en": "Indeed, we have here this value that got emitted and the stream is completed, meaning it will never emit a new value again.",
+      "zh": "這裡確實發出了一個值，而且串流已完成，表示它之後永遠不會再發出新值。"
+    },
+    {
+      "start": 288.95,
+      "end": 300.38,
+      "en": "However, the setinterval stream is still emitting values constantly and this click stream here is still active and will continue to emit clicks as we click on the page.",
+      "zh": "不過 setInterval 串流仍持續發出值，這個點擊串流也仍在作用中，會隨著我們點擊頁面繼續發出點擊事件。"
+    },
+    {
+      "start": 300.38,
+      "end": 300.5,
+      "en": "So.",
+      "zh": "所以，"
+    },
+    {
+      "start": 300.74,
+      "end": 305.39,
+      "en": "These two streams that we have defined here are multi value streams.",
+      "zh": "我們定義的這兩個串流都是多值串流。"
+    },
+    {
+      "start": 305.39,
+      "end": 310.22,
+      "en": "They continue to emit values over time and they will never complete.",
+      "zh": "它們會隨時間持續發出值，而且永遠不會完成。"
+    },
+    {
+      "start": 310.22,
+      "end": 312.23,
+      "en": "So that's an important notion.",
+      "zh": "這是一個重要概念。"
+    },
+    {
+      "start": 312.23,
+      "end": 315.77,
+      "en": "When we are talking about streams, can they be completed?",
+      "zh": "談到串流時，它是否能完成？"
+    },
+    {
+      "start": 315.77,
+      "end": 317.42,
+      "en": "When are they completed?",
+      "zh": "又會在什麼時候完成？"
+    },
+    {
+      "start": 317.42,
+      "end": 324.77,
+      "en": "This stream here emits a value and completes these ones, emit multiple values and never complete.",
+      "zh": "這個串流發出一個值便完成，另外兩個則會發出多個值，而且永不完成。"
+    },
+    {
+      "start": 324.77,
+      "end": 332.18,
+      "en": "It would be perfectly possible, for example, for a stream to emit two values or three values and then complete.",
+      "zh": "串流當然也可以發出兩個或三個值後就完成。"
+    },
+    {
+      "start": 332.21,
+      "end": 343.4,
+      "en": "It's just not the case of these examples that we have here now that we have understood the most essential notion of rxjs, which is the notion of stream of values.",
+      "zh": "只是這裡的例子並非如此。現在我們已經理解 RxJS 最重要的概念，也就是數值串流。"
+    },
+    {
+      "start": 343.4,
+      "end": 347.45,
+      "en": "Let's now introduce the Rxjs library itself.",
+      "zh": "接著來介紹 RxJS 函式庫本身。"
+    },
+    {
+      "start": 347.45,
+      "end": 353.42,
+      "en": "Let's learn why it's called Rxjs and what is its main use case?",
+      "zh": "我們來了解它為何叫做 RxJS，以及它主要的使用情境。"
+    }
+  ]
+}

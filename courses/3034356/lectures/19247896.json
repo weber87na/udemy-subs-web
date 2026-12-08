@@ -1,0 +1,253 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19247896",
+  "title": "beaver part 3",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d608828d30dc73869e948002a541c370d8309c2b39419ff5f2f3dc59462b9a78",
+  "cues": [
+    {
+      "start": 0.58,
+      "end": 1.42,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.42,
+      "end": 3.55,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.64,
+      "end": 7.28,
+      "en": "In this lesson we will continue working on the beaver drawing.",
+      "zh": "這一堂繼續製作海狸。"
+    },
+    {
+      "start": 7.48,
+      "end": 10.27,
+      "en": "We will create the nose and the teeth of the Beaver.",
+      "zh": "會做鼻子與牙齒。"
+    },
+    {
+      "start": 10.27,
+      "end": 20.01,
+      "en": "You can see the nose is just a dark brown rectangle with just some curves around the corners and the teeth are a white rectangle with a brown line in its center.",
+      "zh": "鼻子只是四角帶圓弧的深棕色長方形，牙齒則是中央有棕色線條的白色長方形。"
+    },
+    {
+      "start": 20.02,
+      "end": 21.23,
+      "en": "This will be an easy lesson.",
+      "zh": "這一堂很簡單。"
+    },
+    {
+      "start": 21.25,
+      "end": 22.95,
+      "en": "So let's start creating them.",
+      "zh": "開始製作。"
+    },
+    {
+      "start": 22.96,
+      "end": 24.54,
+      "en": "Let's start with the nose.",
+      "zh": "先做鼻子。"
+    },
+    {
+      "start": 24.55,
+      "end": 31.03,
+      "en": "I will go right here in my HMO and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 31.17,
+      "end": 43.17,
+      "en": "Give it a class of nose then I will go to my C Ss to target the div with the class of nose and inside",
+      "zh": "類別設為 nose；接著到 CSS 選取它，在裡面"
+    },
+    {
+      "start": 43.17,
+      "end": 43.4,
+      "en": "it.",
+      "zh": "加入樣式。"
+    },
+    {
+      "start": 43.41,
+      "end": 51.93,
+      "en": "I will add position absolute width 56 pixels",
+      "zh": "先加入 position: absolute、width: 56px，"
+    },
+    {
+      "start": 56.51,
+      "end": 65.66,
+      "en": "42 pixels and background color this dark brown color.",
+      "zh": "height: 42px，背景使用深棕色。"
+    },
+    {
+      "start": 65.69,
+      "end": 71.46000000000001,
+      "en": "So now you can see we have this dark brown background sitting on the top left corner of the frame.",
+      "zh": "現在 frame 左上角有一塊深棕色背景。"
+    },
+    {
+      "start": 71.51,
+      "end": 82.46000000000001,
+      "en": "So let's go back and center it above the muzzle and to do that I will add left 42 percent and top 42",
+      "zh": "回去將它放在口鼻部上方中央，加入 left: 42%、top: 42"
+    },
+    {
+      "start": 82.53,
+      "end": 85.69,
+      "en": "percent as well.",
+      "zh": "%。"
+    },
+    {
+      "start": 85.71000000000001,
+      "end": 90.33,
+      "en": "So now the nose is located in the position we want it to be in next.",
+      "zh": "現在鼻子就在需要的位置；接著，"
+    },
+    {
+      "start": 90.36,
+      "end": 94.22,
+      "en": "We need to add some curves on the corner to get the rounded shape of the nose.",
+      "zh": "替四角加入圓弧，形成鼻子圓潤的形狀。"
+    },
+    {
+      "start": 94.44,
+      "end": 104.89,
+      "en": "So I will go back here and add border radius 100 percent from the top left corner and 100 percent from",
+      "zh": "加入 border-radius，左上 100%、"
+    },
+    {
+      "start": 104.89,
+      "end": 112.03,
+      "en": "the top right corner as well then 40 percent and 40 percent at the bottom right and bottom left corners",
+      "zh": "右上也是 100%，右下與左下各為 40%。"
+    },
+    {
+      "start": 113.97999999999999,
+      "end": 119.16,
+      "en": "so here you can see the nose is now curved and looks exactly the way we want.",
+      "zh": "鼻子現在有圓弧，外觀符合預期。"
+    },
+    {
+      "start": 119.17,
+      "end": 119.7,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 119.74000000000001,
+      "end": 126.97,
+      "en": "Now let's move to the teeth if you remember the teeth are just a white background with a thin brown line in the middle.",
+      "zh": "接著做牙齒；記得只是白色背景，中間有一條棕色細線。"
+    },
+    {
+      "start": 126.97,
+      "end": 134.14,
+      "en": "So let's go again to our HCM out add a div with the class of teeth",
+      "zh": "到 HTML 加入類別為 teeth 的 div。"
+    },
+    {
+      "start": 137.07999999999998,
+      "end": 141.22,
+      "en": "then let's go to our CSF to target this div with the class of teeth",
+      "zh": "再到 CSS 選取 teeth，"
+    },
+    {
+      "start": 144.53,
+      "end": 151.39,
+      "en": "add position absolute width 44 pixels",
+      "zh": "加入 position: absolute、width: 44px，"
+    },
+    {
+      "start": 155.05,
+      "end": 166.68,
+      "en": "40 pixels background color white so here you can see we have a white background sitting in the top left",
+      "zh": "height: 40px、白色背景；現在左上角有一塊白色，"
+    },
+    {
+      "start": 166.68,
+      "end": 181.14,
+      "en": "corner and to position it I will go back here and add left 44 percent and top fifty three percent and",
+      "zh": "回去加入 left: 44%、top: 53%，進行定位，"
+    },
+    {
+      "start": 181.14,
+      "end": 192.06,
+      "en": "we need to add some small curves on the corners so I will just add border radius just five pixels.",
+      "zh": "再加入 border-radius: 5px，讓四角稍微圓潤。"
+    },
+    {
+      "start": 192.16,
+      "end": 192.8,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 192.83,
+      "end": 198.23,
+      "en": "So now the teeth are located in the center of the face under the muzzle and the nose.",
+      "zh": "牙齒現在位於臉部中央，在口鼻部與鼻子下方。"
+    },
+    {
+      "start": 198.23,
+      "end": 202.94,
+      "en": "Now the only thing left to finish the teeth is the thin brown line in the center.",
+      "zh": "只剩中央棕色細線，就能完成牙齒。"
+    },
+    {
+      "start": 202.94,
+      "end": 204.22,
+      "en": "So that's created.",
+      "zh": "開始製作。"
+    },
+    {
+      "start": 204.38,
+      "end": 217.32,
+      "en": "I will go right here and say teeth colon before and inside that I will add content empty strings position",
+      "zh": "加入 .teeth::before，content: 空字串、position:"
+    },
+    {
+      "start": 218.48,
+      "end": 229.51,
+      "en": "absolute with just two pixels because it's a thin line one hundred percent of course because it takes",
+      "zh": "absolute，width 只要 2px，因為是細線；height 為 100%，因為要占滿"
+    },
+    {
+      "start": 229.51,
+      "end": 238.6,
+      "en": "up the whole length of the teeth then background color our brown color and in order to center this line",
+      "zh": "整個牙齒高度，再設定棕色背景；為了讓它"
+    },
+    {
+      "start": 238.6,
+      "end": 250.53,
+      "en": "in the White Teeth we will add left 50 percent then transform translate X minus 50 percent",
+      "zh": "在白色牙齒中置中，加入 left: 50%、transform: translateX(-50%)。"
+    },
+    {
+      "start": 253.59,
+      "end": 259.29,
+      "en": "and just like that folks you can see we now have this thin brown line in the center of the teeth and",
+      "zh": "各位，現在牙齒中央有一條棕色細線，"
+    },
+    {
+      "start": 259.29,
+      "end": 267.79,
+      "en": "it's dividing it into two teeth instead of one which looks a lot nicer that's it for this lesson everybody and we will continue in the next one.",
+      "zh": "把一整塊分成兩顆牙齒，好看多了；這一堂到這裡，下一堂繼續。"
+    },
+    {
+      "start": 267.9,
+      "end": 268.5,
+      "en": "See you there.",
+      "zh": "到時見。"
+    }
+  ]
+}

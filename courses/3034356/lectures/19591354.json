@@ -1,0 +1,361 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19591354",
+  "title": "homer drawing part 2",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "89df5e070171313a45ca108733e94d39712aa9930c2039fdc243f70edad443e2",
+  "cues": [
+    {
+      "start": 0.65,
+      "end": 8.55,
+      "en": "Hello everyone and welcome to yet another new lesson in the course in this lesson we will continue working on Homer from The Simpsons drawing.",
+      "zh": "各位好，歡迎來到新的一堂課；這一堂繼續製作《辛普森家庭》的荷馬。"
+    },
+    {
+      "start": 8.66,
+      "end": 14.76,
+      "en": "You can see in the last lesson we created the head shape the two hairs and the eyes of the drawing.",
+      "zh": "上一堂完成頭部形狀、兩根頭髮與眼睛。"
+    },
+    {
+      "start": 14.81,
+      "end": 19.22,
+      "en": "And in this one we will continue working so we will continue working on the face.",
+      "zh": "這一堂繼續做臉部，"
+    },
+    {
+      "start": 19.25,
+      "end": 25.58,
+      "en": "And we will create the nose so if we change the colors of the face parts we added.",
+      "zh": "也會製作鼻子；如果把臉部各部分換成不同顏色，"
+    },
+    {
+      "start": 25.58,
+      "end": 29.96,
+      "en": "You can see we've added two different parts to create this face shape.",
+      "zh": "可以看到，我們會用兩個不同部分組成臉形。"
+    },
+    {
+      "start": 29.96,
+      "end": 33.41,
+      "en": "So I will be adding two divs to create these two parts.",
+      "zh": "所以要加入兩個 div 製作。"
+    },
+    {
+      "start": 33.41,
+      "end": 37.07,
+      "en": "And of course we will add another div that creates the nose shape.",
+      "zh": "當然也會再加一個 div 形成鼻子。"
+    },
+    {
+      "start": 37.07,
+      "end": 38.87,
+      "en": "So let's get started.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 38.9,
+      "end": 44.36,
+      "en": "I will go here in my HMO and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 44.48,
+      "end": 46.13,
+      "en": "Give it a class of f..",
+      "zh": "類別設為 f-"
+    },
+    {
+      "start": 46.19,
+      "end": 51.86,
+      "en": "Side 1 so this will be the first part or side of the face.",
+      "zh": "side1，這是臉部第一部分或第一側。"
+    },
+    {
+      "start": 51.96,
+      "end": 55.25,
+      "en": "Then I will add another div.",
+      "zh": "再加入另一個 div，"
+    },
+    {
+      "start": 55.39,
+      "end": 60.58,
+      "en": "Give it a class of f side to and for the nose shape.",
+      "zh": "類別設為 f-side2；至於鼻子，"
+    },
+    {
+      "start": 60.58,
+      "end": 65.37,
+      "en": "I will add a third div with the class of nose of course.",
+      "zh": "當然用第三個類別為 nose 的 div。"
+    },
+    {
+      "start": 66.07,
+      "end": 66.44,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 66.61,
+      "end": 75.01,
+      "en": "Now after adding the H TMM markup I will go to my C Ss and target the div with the class of f.",
+      "zh": "HTML 加好後，到 CSS 選取 f-"
+    },
+    {
+      "start": 75.07,
+      "end": 85.24,
+      "en": "Side 1 then I will add position absolute width one hundred and forty pixels",
+      "zh": "side1，加入 position: absolute、width: 140px，"
+    },
+    {
+      "start": 88.86,
+      "end": 95.53,
+      "en": "sixty pixels then background color red for now",
+      "zh": "height: 60px，背景暫時用 red。"
+    },
+    {
+      "start": 98.28,
+      "end": 104.08,
+      "en": "so here you can see we have a red rectangle that sits in the top left corner of the drawing.",
+      "zh": "現在圖案左上角有紅色長方形。"
+    },
+    {
+      "start": 104.16,
+      "end": 106.5,
+      "en": "So let's go back and position it correctly.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 108.28999999999999,
+      "end": 113.75999999999999,
+      "en": "I will go here and add top one hundred and eighty five pixels",
+      "zh": "加入 top: 185px，"
+    },
+    {
+      "start": 116.97999999999999,
+      "end": 117.88,
+      "en": "thirty pixels",
+      "zh": "另一個定位值是 30px。"
+    },
+    {
+      "start": 122,
+      "end": 132.89,
+      "en": "and just like that you can see the red rectangle is now positioned in exactly the place we want it to be all right now let's target the second part that creates the face shape.",
+      "zh": "紅色長方形現在正是需要的位置；接著選取臉形的第二部分。"
+    },
+    {
+      "start": 133.25,
+      "end": 142.24,
+      "en": "I will go below the first part and I will target the div with the class of f side to and inside it I",
+      "zh": "在第一部分下面選取 f-side2，裡面"
+    },
+    {
+      "start": 142.24,
+      "end": 149.31,
+      "en": "will add position absolute width forty pixels",
+      "zh": "加入 position: absolute、width: 40px，"
+    },
+    {
+      "start": 152.82999999999998,
+      "end": 159.29,
+      "en": "sixty pixels and background color blue for now",
+      "zh": "height: 60px，背景暫時用 blue。"
+    },
+    {
+      "start": 162.39,
+      "end": 169.86,
+      "en": "so you can see we just have a blue background that sits in the top left corner and we need to position it in the place we want.",
+      "zh": "左上角有藍色背景，需要移到想要的位置。"
+    },
+    {
+      "start": 169.86,
+      "end": 185.4,
+      "en": "So I will go back here and add top one hundred sixty five pixels and left twenty two pixels.",
+      "zh": "加入 top: 165px、left: 22px。"
+    },
+    {
+      "start": 185.45,
+      "end": 191.09,
+      "en": "So now you can see the blue background sits in this new position and we just need to rotate it a little",
+      "zh": "藍色背景現在移到新位置，只要稍微"
+    },
+    {
+      "start": 191.09,
+      "end": 203.15,
+      "en": "counterclockwise so it forms the next shape so I will go back here and add transform rotate just minus",
+      "zh": "逆時針旋轉，形成這一段輪廓；回去加入 transform: rotate(-"
+    },
+    {
+      "start": 203.19,
+      "end": 204.14,
+      "en": "eleven degrees",
+      "zh": "11deg)。"
+    },
+    {
+      "start": 207.5,
+      "end": 209.6,
+      "en": "and I will also add water left",
+      "zh": "也加入 border-left，"
+    },
+    {
+      "start": 213.04,
+      "end": 215.45,
+      "en": "one pixel solid",
+      "zh": "設為 1px solid。"
+    },
+    {
+      "start": 222.73,
+      "end": 227.47,
+      "en": "and just like that you can see the blue background is now rotated and looks pretty good.",
+      "zh": "藍色背景現在已旋轉，看起來很好。"
+    },
+    {
+      "start": 228.01,
+      "end": 231.32,
+      "en": "And now we just need to change the color of the two parts to yellow.",
+      "zh": "接著把兩部分都改為黃色。"
+    },
+    {
+      "start": 231.55,
+      "end": 238.8,
+      "en": "So I will go back here and change this red to yellow and I will also change this blue to yellow.",
+      "zh": "將這個紅色改成黃色，藍色也改成黃色。"
+    },
+    {
+      "start": 241.36,
+      "end": 246.51,
+      "en": "And now you can see the two parts are now yellow and they form the face shape together.",
+      "zh": "兩部分現在都是黃色，一起組成臉形。"
+    },
+    {
+      "start": 246.51,
+      "end": 252.33,
+      "en": "But if you take a closer look you can see that the first part is covering a little part of the left eye.",
+      "zh": "但仔細看，第一部分蓋住了左眼一小塊。"
+    },
+    {
+      "start": 252.66,
+      "end": 260.02,
+      "en": "So in order to fix this problem we can simply move this part above the eyes and our team out so that the eyes will cover it.",
+      "zh": "要修正，只要在 HTML 把這部分移到眼睛前面，讓眼睛蓋在它上方。"
+    },
+    {
+      "start": 260.07,
+      "end": 263.84,
+      "en": "So I will go to my HDMI out copy this part",
+      "zh": "回到 HTML，複製這一部分，"
+    },
+    {
+      "start": 266.68,
+      "end": 269.92,
+      "en": "and move it to the top above the eye selector",
+      "zh": "移到眼睛元素上面。"
+    },
+    {
+      "start": 273.31,
+      "end": 279.03,
+      "en": "and now you can see the eyes are just sitting on top of the first part and our shape is looking amazing.",
+      "zh": "現在眼睛蓋在第一部分上，形狀很好看。"
+    },
+    {
+      "start": 279.04,
+      "end": 282.18,
+      "en": "Now let's move to the nose and see how we can create it.",
+      "zh": "接著製作鼻子。"
+    },
+    {
+      "start": 282.19,
+      "end": 295.62,
+      "en": "I will go back to my SS target the div with the class of nose and inside that I will add position absolute",
+      "zh": "到 CSS 選取 nose，裡面加入 position: absolute，"
+    },
+    {
+      "start": 297.07,
+      "end": 299.8,
+      "en": "width 60 pixels",
+      "zh": "width: 60px，"
+    },
+    {
+      "start": 303.85,
+      "end": 311.15,
+      "en": "32 pixels background color red for now.",
+      "zh": "height: 32px，背景暫時用 red。"
+    },
+    {
+      "start": 311.5,
+      "end": 321.55,
+      "en": "And in order to position it I will add top one hundred and seventy five pixels.",
+      "zh": "為了定位，加入 top: 175px，"
+    },
+    {
+      "start": 321.76,
+      "end": 323.2,
+      "en": "One hundred and thirty pixels",
+      "zh": "另一個定位值是 130px。"
+    },
+    {
+      "start": 326.84,
+      "end": 333.02,
+      "en": "and now you can see we have this small red rectangle positioned in the nose position but in order to",
+      "zh": "現在鼻子位置有小紅色長方形，但為了"
+    },
+    {
+      "start": 333.02,
+      "end": 339.83,
+      "en": "look exactly like the nose it needs some more work we need to add some curves to the top right and bottom",
+      "zh": "更像鼻子，還要替右上和右下"
+    },
+    {
+      "start": 339.83,
+      "end": 348.95,
+      "en": "right corners and we will also need to add some thin borders to the top right and bottom sides in order to make it look exactly like the nose.",
+      "zh": "加入圓角，以及上、右、下三邊的細邊框。"
+    },
+    {
+      "start": 349.1,
+      "end": 358.73,
+      "en": "So I will go back here and add Border top right radius 20 pixels and border.",
+      "zh": "加入 border-top-right-radius: 20px，以及 border-"
+    },
+    {
+      "start": 358.74,
+      "end": 376.31,
+      "en": "Bottom right radius 20 pixels as well then I will add Border top one pixel solid black border bottom",
+      "zh": "bottom-right-radius: 20px，再加入 border-top: 1px solid black、border-bottom:"
+    },
+    {
+      "start": 378.3,
+      "end": 391.55,
+      "en": "one pixel solid black as well and finally border right one pixel solid",
+      "zh": "1px solid black，最後 border-right: 1px solid。"
+    },
+    {
+      "start": 395.04,
+      "end": 399.94,
+      "en": "and let's also change the color of our nose to our yellow color.",
+      "zh": "也將鼻子改成黃色。"
+    },
+    {
+      "start": 400.2,
+      "end": 402.93,
+      "en": "I will go up here and change this red to yellow",
+      "zh": "回去把 red 改成黃色。"
+    },
+    {
+      "start": 406.15999999999997,
+      "end": 411.71,
+      "en": "and just like that you can see the nose is now looking exactly the way we want it has curves on the",
+      "zh": "鼻子現在符合預期，右上與右下"
+    },
+    {
+      "start": 411.71,
+      "end": 421.13,
+      "en": "top and bottom right corners and it also has some nice borders and this is it everybody for this lesson and we will continue working on our drawing in the next one.",
+      "zh": "有圓弧，也有漂亮的邊框；這一堂就到這裡，下一堂繼續製作。"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "courseId": "2195176",
+  "lectureId": "20363013",
+  "title": "Lectures overview",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "034f15c8fcfc961929ff102fd8fc210d6bcc5ffae82afed56f0e367aeb0b4f2c",
+  "cues": [
+    {
+      "start": 2.08,
+      "end": 8.04,
+      "en": "And before we start programming, let me explain what we will be doing and what is the flow of the videos?",
+      "zh": "開始寫程式之前，先說明我們要做什麼，以及影片的安排。"
+    },
+    {
+      "start": 8.34,
+      "end": 11.04,
+      "en": "First, we have the fundamentalist concept section.",
+      "zh": "首先，是基礎概念章節，"
+    },
+    {
+      "start": 11.13,
+      "end": 17.22,
+      "en": "And in this section will be building kind of a dark moat extension for YouTube, which will be super",
+      "zh": "這一章會做一個 YouTube 深色模式擴充功能，"
+    },
+    {
+      "start": 17.22,
+      "end": 23.51,
+      "en": "simple because the point is to go through the fundamentals and teach you them so you can start right away.",
+      "zh": "非常簡單，因為重點是介紹基礎，讓你能立刻上手。"
+    },
+    {
+      "start": 23.88,
+      "end": 31.2,
+      "en": "So we'll cover all the necessary topics to create your own extension and even be able to publish it to your Chrome store.",
+      "zh": "我們會涵蓋建立擴充功能的必要主題，甚至能把它發佈到 Chrome 商店。"
+    },
+    {
+      "start": 31.29,
+      "end": 35.13,
+      "en": "So after this section, you'll be able to do that in this section does.",
+      "zh": "完成這章後，你就能做到。所以，這個章節，"
+    },
+    {
+      "start": 35.4,
+      "end": 41.85,
+      "en": "I highly recommend to work in the order as they appear in the next section, which covers more extensive",
+      "zh": "我強烈建議依照排列順序學習。下一章則會介紹更深入的，"
+    },
+    {
+      "start": 41.85,
+      "end": 51.21,
+      "en": "things such as purchasing data and storage message, balancing between the scripts, making external API calls or localizing your extension.",
+      "zh": "內容，例如把資料持續存入儲存空間、指令碼之間的訊息傳遞、呼叫外部 API，以及擴充功能在地化。"
+    },
+    {
+      "start": 51.48,
+      "end": 53.79,
+      "en": "I see these as more advanced topics.",
+      "zh": "我把這些看作比較進階的主題。"
+    },
+    {
+      "start": 53.88,
+      "end": 58.65,
+      "en": "So these videos will be, of course, adding up to the extension, which we already built.",
+      "zh": "當然，這些影片會在已經建立的擴充功能上，繼續加入功能，"
+    },
+    {
+      "start": 58.8,
+      "end": 61.86,
+      "en": "But I believe you can watch them in order you want.",
+      "zh": "但我認為，你可以依自己想要的順序觀看。"
+    },
+    {
+      "start": 61.98,
+      "end": 65.31,
+      "en": "Of course, makes sense if you watch them in the order as they appear here.",
+      "zh": "不過，照這裡的順序看，也是合理的。"
+    },
+    {
+      "start": 65.52,
+      "end": 68.19,
+      "en": "So I just want to make clear what we'll be going through.",
+      "zh": "我只是想先說清楚，我們會學到哪些內容。"
+    },
+    {
+      "start": 68.22,
+      "end": 76.92,
+      "en": "So, again, if you want to creator or an extension and don't have any experience with the Chrome extension development, the fundamental concept section is necessary.",
+      "zh": "再強調一次，如果你想建立擴充功能，卻沒有 Chrome 擴充功能開發經驗，基礎概念章節是必要的，"
+    },
+    {
+      "start": 76.98,
+      "end": 77.55,
+      "en": "A must.",
+      "zh": "一定要看。"
+    },
+    {
+      "start": 77.67,
+      "end": 83.13,
+      "en": "And then if you want to take it a step further than you can look at more advanced techniques, those which are here.",
+      "zh": "之後想再進一步，就可以看這裡的進階技巧。"
+    },
+    {
+      "start": 83.25,
+      "end": 84.6,
+      "en": "So now do we have an overview?",
+      "zh": "現在，有了整體概念，"
+    },
+    {
+      "start": 84.63,
+      "end": 85.92,
+      "en": "We can start developing.",
+      "zh": "就能開始開發。"
+    }
+  ]
+}

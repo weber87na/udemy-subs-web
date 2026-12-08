@@ -1,0 +1,253 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19591964",
+  "title": "homer drawing part 5",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9a14557c0180f85c8b4b5744d056cc0cc87c7c1064fcbd41aedcc2bafb04fe98",
+  "cues": [
+    {
+      "start": 0.85,
+      "end": 1.75,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.75,
+      "end": 4.24,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 4.24,
+      "end": 11.66,
+      "en": "In this lesson we will finish our Homer drawing if you remember we've created everything in the last few lessons.",
+      "zh": "這一堂完成荷馬圖案，前幾堂已經做好大部分內容。"
+    },
+    {
+      "start": 11.71,
+      "end": 15.09,
+      "en": "The only thing left to create is just this ear right here.",
+      "zh": "只剩這裡的耳朵。"
+    },
+    {
+      "start": 15.28,
+      "end": 18.02,
+      "en": "So let's see how we can do that.",
+      "zh": "看看如何製作。"
+    },
+    {
+      "start": 18.04,
+      "end": 23.24,
+      "en": "I will go here in my HDMI out and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 23.45,
+      "end": 24.98,
+      "en": "Give it a class of ear",
+      "zh": "類別設為 ear。"
+    },
+    {
+      "start": 28.05,
+      "end": 29.1,
+      "en": "and inside it.",
+      "zh": "在裡面"
+    },
+    {
+      "start": 29.13,
+      "end": 32.12,
+      "en": "I will add another div.",
+      "zh": "再加入 div，"
+    },
+    {
+      "start": 32.29,
+      "end": 40.61,
+      "en": "Give it a class of ear one and also inside the div with the class of ear one.",
+      "zh": "類別設為 ear1，再在 ear1 裡"
+    },
+    {
+      "start": 40.75,
+      "end": 44.07,
+      "en": "I will add a third div.",
+      "zh": "加入第三個 div，"
+    },
+    {
+      "start": 44.19,
+      "end": 52.66,
+      "en": "Give it a class of ear to then I will go to my C Ss to start creating the ear shape we want.",
+      "zh": "類別設為 ear2；接著到 CSS 製作需要的耳朵形狀。"
+    },
+    {
+      "start": 52.77,
+      "end": 60.04,
+      "en": "I will target the div with the class of ear and I will add position absolute",
+      "zh": "選取 ear，加入 position: absolute，"
+    },
+    {
+      "start": 63.05,
+      "end": 64.28,
+      "en": "32 pixels",
+      "zh": "一個尺寸為 32px，"
+    },
+    {
+      "start": 67.82,
+      "end": 73.94,
+      "en": "37 pixels background red.",
+      "zh": "另一個為 37px，背景暫時用 red。"
+    },
+    {
+      "start": 73.94,
+      "end": 81.39,
+      "en": "For now and in order to position it I will add top 200 pixels",
+      "zh": "為了定位，加入 top: 200px，"
+    },
+    {
+      "start": 84.9,
+      "end": 85.77,
+      "en": "10 pixels",
+      "zh": "另一個定位值為 10px。"
+    },
+    {
+      "start": 89.41,
+      "end": 96.11,
+      "en": "so here you can see we just have a red background sitting in this position and this will be the ear.",
+      "zh": "這裡的紅色背景就會是耳朵。"
+    },
+    {
+      "start": 96.19,
+      "end": 99.42,
+      "en": "So let's go back here and add border radius",
+      "zh": "回去加入 border-radius，"
+    },
+    {
+      "start": 101.97999999999999,
+      "end": 106.32,
+      "en": "50 percent then transform",
+      "zh": "設為 50%，再加 transform，"
+    },
+    {
+      "start": 108.72,
+      "end": 111.3,
+      "en": "rotate 10 degrees",
+      "zh": "使用 rotate(10deg)，"
+    },
+    {
+      "start": 113.81,
+      "end": 119.41,
+      "en": "and border one pixel solid",
+      "zh": "以及 border: 1px solid。"
+    },
+    {
+      "start": 123.33,
+      "end": 131.05,
+      "en": "then I will just change the background color to our yellow color and just like that you can see the",
+      "zh": "再把背景改成黃色，現在可以看到，"
+    },
+    {
+      "start": 131.05,
+      "end": 137.74,
+      "en": "ear is now circle shaped and rotated a little which makes it look nice then in order to make it look",
+      "zh": "耳朵變圓，也稍微旋轉，看起來很好；為了"
+    },
+    {
+      "start": 137.74,
+      "end": 146.98,
+      "en": "more realistic we will need to add thin black lines inside it like these here in our demo Oh right.",
+      "zh": "更真實，還要加入細黑線，就像示範裡這些。"
+    },
+    {
+      "start": 147.07,
+      "end": 153.7,
+      "en": "We will do that using the two divs we added inside the ear so I will target the div with the class of",
+      "zh": "使用耳朵裡的兩個 div，先選取"
+    },
+    {
+      "start": 153.79,
+      "end": 164.56,
+      "en": "ear one and I will add position absolute width 15 pixels",
+      "zh": "ear1，加入 position: absolute、width: 15px，"
+    },
+    {
+      "start": 167.84,
+      "end": 168.98,
+      "en": "15 pixels",
+      "zh": "另一個尺寸為 15px，"
+    },
+    {
+      "start": 172.79,
+      "end": 173.63,
+      "en": "eight pixels",
+      "zh": "一個定位值為 8px，"
+    },
+    {
+      "start": 176.91,
+      "end": 184.81,
+      "en": "eight pixels border left one pixel solid",
+      "zh": "另一個為 8px，再加入 border-left: 1px solid。"
+    },
+    {
+      "start": 188.49,
+      "end": 189.06,
+      "en": "border.",
+      "zh": "接著加入 border-"
+    },
+    {
+      "start": 189.06,
+      "end": 193.58,
+      "en": "Top left radius 50 percent",
+      "zh": "top-left-radius: 50%，"
+    },
+    {
+      "start": 197.91,
+      "end": 200.28,
+      "en": "and border bottom left radius",
+      "zh": "以及 border-bottom-left-radius，"
+    },
+    {
+      "start": 204.47,
+      "end": 205.28,
+      "en": "50 percent",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 209.17000000000002,
+      "end": 218.26,
+      "en": "so here you can see we have this thin black line so let's also add another one I will target the div with the class of year to",
+      "zh": "現在有這條黑色細線，再加另一條，選取 ear2，"
+    },
+    {
+      "start": 222.62,
+      "end": 229.43,
+      "en": "and I will add position absolute width 8 pixels",
+      "zh": "加入 position: absolute、width: 8px，"
+    },
+    {
+      "start": 232.94,
+      "end": 233.69,
+      "en": "8 pixels",
+      "zh": "另一個尺寸為 8px，"
+    },
+    {
+      "start": 237.32999999999998,
+      "end": 245.92,
+      "en": "minus three pixels border bottom one pixel solid",
+      "zh": "定位值為 -3px，再加入 border-bottom: 1px solid。"
+    },
+    {
+      "start": 252.43,
+      "end": 258.97,
+      "en": "and just like that everyone the ear is now finished and by doing that we've just finished the whole",
+      "zh": "各位，耳朵完成了，這樣也完成整個"
+    },
+    {
+      "start": 258.97,
+      "end": 264.55,
+      "en": "drawing which I think looks really cool I really enjoyed these lessons and I hope you did too.",
+      "zh": "圖案；我覺得很好看，也很享受這幾堂，希望你也一樣。"
+    }
+  ]
+}

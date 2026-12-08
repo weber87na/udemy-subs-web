@@ -1,0 +1,379 @@
+{
+  "courseId": "3034356",
+  "lectureId": "21791910",
+  "title": "react logo",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "68943b03670251da7b7de47f4ea73e6cfee37908164db43bcf71b0ae77037d86",
+  "cues": [
+    {
+      "start": 0.57,
+      "end": 7.86,
+      "en": "Hello, everyone, welcome to this new lesson in the course, we are going to learn how to create the react logo.",
+      "zh": "各位好，歡迎來到新的一堂課，我們要學習製作 React 標誌。"
+    },
+    {
+      "start": 8.46,
+      "end": 14.22,
+      "en": "For those of you who don't know what react is, it's a popular JavaScript framework.",
+      "zh": "如果你還不知道 React，講師在這裡將它介紹為熱門的 JavaScript 框架。"
+    },
+    {
+      "start": 14.4,
+      "end": 18.81,
+      "en": "So you can see it consists of three identical ovals.",
+      "zh": "可以看到標誌由三個相同橢圓組成。"
+    },
+    {
+      "start": 18.99,
+      "end": 26.13,
+      "en": "One of them is horizontal and the other two are rotated by 60 degrees in different directions.",
+      "zh": "其中一個水平，另外兩個分別朝不同方向旋轉 60 度。"
+    },
+    {
+      "start": 26.49,
+      "end": 30.03,
+      "en": "And it also has this solid circle in the center.",
+      "zh": "中央還有一個實心圓。"
+    },
+    {
+      "start": 30.33,
+      "end": 32.06,
+      "en": "It should be an easy lesson.",
+      "zh": "這一堂應該很簡單。"
+    },
+    {
+      "start": 32.28,
+      "end": 34.7,
+      "en": "So let's see how we can do that.",
+      "zh": "看看如何製作。"
+    },
+    {
+      "start": 35.43,
+      "end": 40.08,
+      "en": "I will go right here in my HTML and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 41.75,
+      "end": 43.94,
+      "en": "Give it a class of react.",
+      "zh": "類別設為 react。"
+    },
+    {
+      "start": 45.97,
+      "end": 49.24,
+      "en": "Then inside that, I will add another div.",
+      "zh": "再在裡面加入 div，"
+    },
+    {
+      "start": 50.54,
+      "end": 52.82,
+      "en": "And give it a class of circle.",
+      "zh": "類別設為 circle。"
+    },
+    {
+      "start": 54.61,
+      "end": 62.62,
+      "en": "Then I will go to my success to start creating the logo, I will target the div with the class of react.",
+      "zh": "接著到 CSS 製作標誌，先選取 react。"
+    },
+    {
+      "start": 64.98,
+      "end": 66.78,
+      "en": "And I will add with.",
+      "zh": "加入 width，"
+    },
+    {
+      "start": 69.18,
+      "end": 70.56,
+      "en": "300 pixels.",
+      "zh": "設為 300px。"
+    },
+    {
+      "start": 75.03,
+      "end": 76.42,
+      "en": "One hundred pixels.",
+      "zh": "高度設為 100px。"
+    },
+    {
+      "start": 79.86,
+      "end": 80.91,
+      "en": "Three pixels.",
+      "zh": "邊框使用 3px，"
+    },
+    {
+      "start": 83.6,
+      "end": 85.61,
+      "en": "And this light blue color.",
+      "zh": "以及這個淺藍色。"
+    },
+    {
+      "start": 86.53,
+      "end": 88.24,
+      "en": "Then border radius.",
+      "zh": "再加入 border-radius，"
+    },
+    {
+      "start": 90.95,
+      "end": 97.94,
+      "en": "Fifty percent to get the oval shape and finally, I will add position relative.",
+      "zh": "設為 50%，形成橢圓，最後 position: relative。"
+    },
+    {
+      "start": 101.44,
+      "end": 109.50999999999999,
+      "en": "And now you can see we had this oval shape because the width is larger than the height and it has this blue border around it.",
+      "zh": "現在有了橢圓，因為寬度大於高度，而且周圍有藍色邊框。"
+    },
+    {
+      "start": 110.22999999999999,
+      "end": 110.68,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 110.86,
+      "end": 113.32,
+      "en": "Now let's create the other two ovals.",
+      "zh": "接著做另外兩個橢圓。"
+    },
+    {
+      "start": 113.56,
+      "end": 117.87,
+      "en": "I will create them using the before and after pseudo elements.",
+      "zh": "使用 ::before 和 ::after 偽元素。"
+    },
+    {
+      "start": 117.88,
+      "end": 121.24,
+      "en": "So I will go right here and say React.",
+      "zh": "加入 react"
+    },
+    {
+      "start": 123.02,
+      "end": 124.28,
+      "en": "Colon before.",
+      "zh": "的 ::before，"
+    },
+    {
+      "start": 127.93,
+      "end": 130.81,
+      "en": "And inside that, I will add content.",
+      "zh": "在裡面設定 content，"
+    },
+    {
+      "start": 132.3,
+      "end": 133.44,
+      "en": "Empty strings.",
+      "zh": "使用空字串。"
+    },
+    {
+      "start": 141.03,
+      "end": 142.29,
+      "en": "Zero pixels.",
+      "zh": "定位值是 0px，"
+    },
+    {
+      "start": 146.39,
+      "end": 149.42000000000002,
+      "en": "Zero pixels as well with.",
+      "zh": "另一個也是 0px，接著設定 width，"
+    },
+    {
+      "start": 151.42000000000002,
+      "end": 152.56,
+      "en": "100 percent.",
+      "zh": "值為 100%。"
+    },
+    {
+      "start": 156.45,
+      "end": 160.65,
+      "en": "One hundred percent as well, then I will add border.",
+      "zh": "height 也是 100%，再加入 border，"
+    },
+    {
+      "start": 162.35,
+      "end": 164.72,
+      "en": "Three pixels solid.",
+      "zh": "設為 3px solid，"
+    },
+    {
+      "start": 165.84,
+      "end": 170.31,
+      "en": "And the light blue color, then finally border radius.",
+      "zh": "使用淺藍色，最後 border-radius，"
+    },
+    {
+      "start": 172.65,
+      "end": 173.61,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 176.09,
+      "end": 178.62,
+      "en": "And now you can see nothing changes.",
+      "zh": "現在畫面沒有變化。"
+    },
+    {
+      "start": 178.94,
+      "end": 184.93,
+      "en": "This is because the before pseudo element is sitting on top of the div with the class of react.",
+      "zh": "因為 ::before 正好蓋在 react 這個 div 上。"
+    },
+    {
+      "start": 185.36,
+      "end": 187.64,
+      "en": "So let's go back and rotate it.",
+      "zh": "回去將它旋轉。"
+    },
+    {
+      "start": 188.03,
+      "end": 190.91,
+      "en": "I will go right here and add transform.",
+      "zh": "加入 transform: rotate，"
+    },
+    {
+      "start": 195.05,
+      "end": 196.07,
+      "en": "Sixty degrees.",
+      "zh": "旋轉 60 度。"
+    },
+    {
+      "start": 199.35,
+      "end": 206.25,
+      "en": "And now you can see the before pseudo element is now rotated and we have to oval's out of our three.",
+      "zh": "現在 ::before 已旋轉，三個橢圓完成了兩個。"
+    },
+    {
+      "start": 207.09,
+      "end": 215.37,
+      "en": "Let's quickly create the third oval, we will use the after pseudo element to create that, I will copy the before pseudo element.",
+      "zh": "快速製作第三個，使用 ::after；先複製 ::before，"
+    },
+    {
+      "start": 217.71,
+      "end": 221.46,
+      "en": "Taste it again and change before to after.",
+      "zh": "再貼上，把 before 改成 after。"
+    },
+    {
+      "start": 222.62,
+      "end": 232.01,
+      "en": "Then I will also change the rotation degrees to negative 60 degrees instead of 60 so that it will rotate in the other direction.",
+      "zh": "旋轉角度從 60 度改成 -60 度，讓它往另一個方向旋轉。"
+    },
+    {
+      "start": 232.81,
+      "end": 243.71,
+      "en": "And here you can see the three ovals are now looking exactly the way we want, and the only thing left to finish the logo is the inner circle centered inside the logo.",
+      "zh": "三個橢圓已經符合預期，最後只剩標誌中央的小圓形。"
+    },
+    {
+      "start": 243.91,
+      "end": 245.74,
+      "en": "So let's quickly create that.",
+      "zh": "快速製作。"
+    },
+    {
+      "start": 245.89,
+      "end": 249.13,
+      "en": "I will target the div with the class of circle.",
+      "zh": "選取 circle，"
+    },
+    {
+      "start": 251.44,
+      "end": 253.27,
+      "en": "And I will add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 258.66,
+      "end": 259.89,
+      "en": "Sixty pixels.",
+      "zh": "寬度 60px，"
+    },
+    {
+      "start": 263.15,
+      "end": 264.29,
+      "en": "Sixty pixels.",
+      "zh": "高度 60px。"
+    },
+    {
+      "start": 265.32,
+      "end": 266.58,
+      "en": "Background, color.",
+      "zh": "設定 background-color，"
+    },
+    {
+      "start": 268.06,
+      "end": 269.5,
+      "en": "Our light blue color.",
+      "zh": "使用淺藍色。"
+    },
+    {
+      "start": 270.73,
+      "end": 271.9,
+      "en": "Border radius.",
+      "zh": "再加入 border-radius，"
+    },
+    {
+      "start": 274.06,
+      "end": 275.02,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 278.65,
+      "end": 286.27,
+      "en": "And now you can see the circle is now located in the top left corner of the react device because we didn't position it.",
+      "zh": "因為還沒有定位，圓形現在位於 react 容器左上角。"
+    },
+    {
+      "start": 286.51,
+      "end": 288.03,
+      "en": "So let's do that.",
+      "zh": "接著處理。"
+    },
+    {
+      "start": 288.19,
+      "end": 290.59000000000003,
+      "en": "I will go back here and add top.",
+      "zh": "回去加入 top，"
+    },
+    {
+      "start": 291.61,
+      "end": 292.57,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 295.03,
+      "end": 295.99,
+      "en": "Fifty percent.",
+      "zh": "另一個定位值也是 50%。"
+    },
+    {
+      "start": 297.1,
+      "end": 298.3,
+      "en": "And transform.",
+      "zh": "再加上 transform: translate，"
+    },
+    {
+      "start": 302.62,
+      "end": 306.67,
+      "en": "Negative 50 percent and negative 50 percent.",
+      "zh": "使用 -50%、-50%。"
+    },
+    {
+      "start": 309.22,
+      "end": 320.26,
+      "en": "And just like that, you can see the circle is now exactly centered inside the three ovals and the logo is finished and it looks exactly the way we want.",
+      "zh": "圓形現在正好位於三個橢圓中央，標誌完成了，外觀符合預期。"
+    }
+  ]
+}

@@ -1,0 +1,937 @@
+{
+  "courseId": "2195176",
+  "lectureId": "14285742",
+  "title": "Persisting data in a storage",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3e6bf6d8176af35be62764336a65004ad2fec66232545854f15aad64327da875",
+  "cues": [
+    {
+      "start": 6.74,
+      "end": 9.18,
+      "en": "Hello and welcome to the next video.",
+      "zh": "你好，歡迎來到下一支影片。"
+    },
+    {
+      "start": 9.35,
+      "end": 18.94,
+      "en": "In this video we'll be talking about the chrome storage chrome storage is a store or a place where you can store and persist a data you can store.",
+      "zh": "這支影片要談 chrome.storage。它是一個可以存放、持續保存資料的空間，"
+    },
+    {
+      "start": 18.94,
+      "end": 29.69,
+      "en": "There are simply the data which you need such as extensions setting or whatever you think is convenient for a user to simplify the user experience of using your chrome extension.",
+      "zh": "能存放需要的資料，例如擴充功能設定，或任何能方便使用者、簡化體驗的內容。"
+    },
+    {
+      "start": 29.69,
+      "end": 41.42,
+      "en": "The documentation for the Chrome storage you can find at the developer chrome dot com and the API is very similar to the one used by Google Chrome called local storage which you can find a developer Mozilla",
+      "zh": "Chrome Storage 文件可以在 developer.chrome.com 找到。它的 API 與瀏覽器的 localStorage 很相似，後者的文件可在 developer.mozilla，"
+    },
+    {
+      "start": 41.45,
+      "end": 48.57,
+      "en": "Oracle Web site the Google Chrome storage can perform async operations such as read and write.",
+      "zh": ".org 找到。Chrome Storage 可以非同步讀取與寫入。"
+    },
+    {
+      "start": 48.74,
+      "end": 51.65,
+      "en": "The data are stored as a key value pair.",
+      "zh": "資料以索引鍵、值的配對方式儲存。"
+    },
+    {
+      "start": 51.86,
+      "end": 57.68,
+      "en": "So let's actually take a look on how the storage works and how can you can read data enterprise data to it.",
+      "zh": "實際看看儲存空間怎麼運作，以及如何讀取、寫入資料。"
+    },
+    {
+      "start": 58.64,
+      "end": 66.85,
+      "en": "As you remember we have the extension which is enabling a derrick mode for the YouTube as we can see we have the button here.",
+      "zh": "還記得，我們的擴充功能能替 YouTube 啟用深色模式，按鈕就在這裡。"
+    },
+    {
+      "start": 66.88,
+      "end": 73.16,
+      "en": "But sometimes it might be inconvenient to you for a user to press it every time he visit the website.",
+      "zh": "但每次造訪網站都要按，可能不太方便。"
+    },
+    {
+      "start": 73.51,
+      "end": 82.73,
+      "en": "So if you press it now the background turns to black but if you refresh the page we can see the background is still white.",
+      "zh": "現在按下，背景會變黑；重新整理後，卻又變白。"
+    },
+    {
+      "start": 82.84,
+      "end": 90.73,
+      "en": "Let's say we would like to have an option for a user to specify whether the page should be automatically changed to dark mode or not.",
+      "zh": "假設想提供一個選項，讓使用者決定是否自動套用深色模式，"
+    },
+    {
+      "start": 90.73,
+      "end": 95.02000000000001,
+      "en": "And then he doesn't need to do it manually but it will be remembered for him.",
+      "zh": "就不用手動按，而是替他記住設定。"
+    },
+    {
+      "start": 95.05,
+      "end": 97.22999999999999,
+      "en": "So let's actually start this setting.",
+      "zh": "來把這個設定存起來。"
+    },
+    {
+      "start": 97.24000000000001,
+      "end": 107.35,
+      "en": "So the first step we go to our project and had to manifest file we need to give a permission to access the storage and we do it inside the permissions.",
+      "zh": "首先，到專案的 manifest 檔，加入存取 storage 的權限，在 permissions 中設定，"
+    },
+    {
+      "start": 107.35,
+      "end": 110.68,
+      "en": "So we add a new one which is called Storage.",
+      "zh": "新增 storage。"
+    },
+    {
+      "start": 110.68,
+      "end": 117.7,
+      "en": "Now we have access it is also worth to mention that there are two different types of storage this one",
+      "zh": "現在就能存取。另外，值得一提的是，有兩種儲存方式，"
+    },
+    {
+      "start": 117.78999999999999,
+      "end": 125.06,
+      "en": "called local storage and one called sync storage the local storage is only stored locally.",
+      "zh": "local 與 sync。Local 只存在本機，"
+    },
+    {
+      "start": 125.11,
+      "end": 130.96,
+      "en": "That means when you log in to another browser you're setting for that extensions will not be stored",
+      "zh": "所以，在其他瀏覽器登入時，不會帶過去這個擴充功能的設定。"
+    },
+    {
+      "start": 131.29,
+      "end": 139.26,
+      "en": "if he was the sync story then your setting will be seeing when you log in to another Chrome browser on a different device.",
+      "zh": "如果使用 sync，則在其他裝置的 Chrome 登入後，設定會同步過去。"
+    },
+    {
+      "start": 139.27,
+      "end": 144.97,
+      "en": "This has advantages and disadvantages which I describe later but it's good for you to know that that",
+      "zh": "這有優點也有缺點，稍後會解釋，但先知道，"
+    },
+    {
+      "start": 144.97,
+      "end": 152.8,
+      "en": "there exist two different types of storage is the sync storage though only work if we have sync enabled on your account.",
+      "zh": "有這兩種儲存方式。Sync 只有在帳號啟用同步時，才會作用。"
+    },
+    {
+      "start": 152.86,
+      "end": 157.9,
+      "en": "So if you had your account you can see whether or not you have the sync turned on.",
+      "zh": "到帳號設定，就能看到是否開啟同步，"
+    },
+    {
+      "start": 157.9,
+      "end": 160.64,
+      "en": "If you do then the sync storage will work.",
+      "zh": "有開啟，sync 儲存空間就會運作，"
+    },
+    {
+      "start": 160.75,
+      "end": 165.04,
+      "en": "Otherwise it will act as a normal local storage.",
+      "zh": "否則，會像一般本機儲存空間一樣。"
+    },
+    {
+      "start": 165.04,
+      "end": 168.31,
+      "en": "We save the file we go to content script.",
+      "zh": "儲存檔案，進到內容指令碼。"
+    },
+    {
+      "start": 168.64,
+      "end": 171.65,
+      "en": "So one way to do it is we can create a checkbox.",
+      "zh": "一種做法，是建立核取方塊，"
+    },
+    {
+      "start": 171.85,
+      "end": 178.95,
+      "en": "This checkbox would be checked or unchecked and it will reflect the settings stored in the storage.",
+      "zh": "勾選或取消勾選，都會反映儲存空間中的設定。"
+    },
+    {
+      "start": 178.99,
+      "end": 181.5,
+      "en": "So let's create that element called input.",
+      "zh": "建立一個 input 元素。"
+    },
+    {
+      "start": 181.51,
+      "end": 194.32,
+      "en": "Let's just call it like this and we create a new element input and let's give it the type such as input.",
+      "zh": "先取個名稱，再建立 input，並設定 input 的 type，"
+    },
+    {
+      "start": 194.48,
+      "end": 204.43,
+      "en": "We want it to be checkbox so we give it the checkbook step and we also want to give it an I.D. so we",
+      "zh": "我們要 checkbox 類型。另外，也得給它一個 ID，"
+    },
+    {
+      "start": 204.43,
+      "end": 206.76,
+      "en": "can access it let's say dark.",
+      "zh": "方便存取，例如 dark，"
+    },
+    {
+      "start": 206.93,
+      "end": 213.22,
+      "en": "So I and we also need to the type over here.",
+      "zh": "設定的 ID。這裡也需要指定 type。"
+    },
+    {
+      "start": 213.22,
+      "end": 216.55,
+      "en": "All right so we have the input now what we can do.",
+      "zh": "好，input 已經有了，接著可以，"
+    },
+    {
+      "start": 216.55,
+      "end": 219.03,
+      "en": "Let's close this one up.",
+      "zh": "先把這段收起來，"
+    },
+    {
+      "start": 219.07,
+      "end": 221.22,
+      "en": "We can actually append it.",
+      "zh": "把它加入頁面。"
+    },
+    {
+      "start": 221.74,
+      "end": 223.1,
+      "en": "We just copy paste.",
+      "zh": "直接複製貼上，"
+    },
+    {
+      "start": 223.15,
+      "end": 224.82,
+      "en": "Take this one out.",
+      "zh": "把這部分取出，"
+    },
+    {
+      "start": 224.82,
+      "end": 228.87,
+      "en": "Paste it at the end so we can append the bottom.",
+      "zh": "貼到最後，先加入按鈕，"
+    },
+    {
+      "start": 228.88,
+      "end": 231.63,
+      "en": "After that we can append the input.",
+      "zh": "再加入 input。"
+    },
+    {
+      "start": 231.7,
+      "end": 239.38,
+      "en": "So what will happen now if we save go back to extension refresh it refresh the YouTube we can't see",
+      "zh": "儲存後，回擴充功能頁面重新載入，再重新整理 YouTube，可以看到，"
+    },
+    {
+      "start": 239.38,
+      "end": 244.53,
+      "en": "the checkbox is appended but let's say we'd like to add their a text describing what is it.",
+      "zh": "核取方塊已經加入，但希望再加段文字，說明這是什麼。"
+    },
+    {
+      "start": 244.54,
+      "end": 249.58,
+      "en": "So we can add another extra text which is out to apply.",
+      "zh": "所以，再加入 Auto Apply 這段文字。"
+    },
+    {
+      "start": 250.15,
+      "end": 256.54,
+      "en": "So what am I doing in this selector is to then spending three different elements the first one is the",
+      "zh": "在這個選取區塊中，我依序加入三個元素：第一個，"
+    },
+    {
+      "start": 256.67,
+      "end": 266.78,
+      "en": "button which would created over here the next one is the input the checkbox and then I'm just applying text element which is called out to apply.",
+      "zh": "是先前建立的按鈕，接著是 input 核取方塊，再來是 Auto Apply 文字元素。"
+    },
+    {
+      "start": 266.98,
+      "end": 270.57,
+      "en": "So the elements will be appended in this order.",
+      "zh": "它們會依這個順序加入。"
+    },
+    {
+      "start": 270.64,
+      "end": 279.7,
+      "en": "So if we go ahead refresh and reload we have the button and we have already the checkbox to apply so",
+      "zh": "重新載入、重新整理後，有按鈕，也有 Auto Apply 核取方塊。"
+    },
+    {
+      "start": 279.7,
+      "end": 283.78,
+      "en": "we would like to on the click or on the checking the box.",
+      "zh": "我們希望按下，或勾選方塊時，"
+    },
+    {
+      "start": 283.81,
+      "end": 292.9,
+      "en": "We would like to store the setting inside chrome storage so we can do it easily by adding a listener to that input field.",
+      "zh": "把設定存進 Chrome Storage。可以替 input 加一個 listener，輕鬆做到。"
+    },
+    {
+      "start": 293.38,
+      "end": 301.99,
+      "en": "So let's add the listener which we will call on the click and we'll execute a method which will store our settings.",
+      "zh": "加上 click listener，執行一個儲存設定的方法，"
+    },
+    {
+      "start": 301.99,
+      "end": 303.82,
+      "en": "So that's a store.",
+      "zh": "就叫 store，"
+    },
+    {
+      "start": 303.82,
+      "end": 313.32,
+      "en": "So I think the next thing to do is to create a function called store setting and this function will",
+      "zh": "Setting。接著建立 storeSetting 函式，它會，"
+    },
+    {
+      "start": 313.32,
+      "end": 317.61,
+      "en": "be storing our setting in the chrome storage in here.",
+      "zh": "把設定存進 Chrome Storage。在這裡，"
+    },
+    {
+      "start": 317.64,
+      "end": 324.05,
+      "en": "We would like to get a state whether the checkbox is selected or not on the line 8.",
+      "zh": "我們想知道核取方塊是否已勾選。第八行，"
+    },
+    {
+      "start": 324.06,
+      "end": 325.88,
+      "en": "We gave it a D dark setting.",
+      "zh": "已經給了它 dark setting 這個 ID。"
+    },
+    {
+      "start": 325.89,
+      "end": 328.62,
+      "en": "So right now we can get the value of the checkbooks.",
+      "zh": "現在，就能取得核取方塊的值。"
+    },
+    {
+      "start": 328.62,
+      "end": 330.27,
+      "en": "So let's do it here.",
+      "zh": "來做吧。"
+    },
+    {
+      "start": 330.33,
+      "end": 340.77,
+      "en": "Let's call it is enabled and we get the value of the checkbox just by calling the document and then get element by I.D..",
+      "zh": "先用 isEnabled 這個變數，透過 document.getElementById，取得核取方塊，"
+    },
+    {
+      "start": 341.15999999999997,
+      "end": 345.35,
+      "en": "And we use the idea which we used up there which is called dark setting.",
+      "zh": "使用上面指定的 ID，也就是 dark setting。"
+    },
+    {
+      "start": 346.23,
+      "end": 356.38,
+      "en": "Now we have the element and in order to get the value whether this checked or not we can just call it dot checked and this will give us the value of the check above.",
+      "zh": "現在有了元素，要知道是否勾選，只要讀 .checked，就能取得核取方塊的值。"
+    },
+    {
+      "start": 356.55,
+      "end": 363.74,
+      "en": "This means it will be either through if checked false if not and would like to store this setting.",
+      "zh": "勾選是 True，沒勾是 False，我們要把它存起來。"
+    },
+    {
+      "start": 363.84,
+      "end": 367.53,
+      "en": "So let's create the object which will be stored let's call this object.",
+      "zh": "建立要儲存的物件，叫，"
+    },
+    {
+      "start": 367.68,
+      "end": 370.83,
+      "en": "So I think this can be any name.",
+      "zh": "setting。名稱可以自己決定，"
+    },
+    {
+      "start": 370.92,
+      "end": 373.2,
+      "en": "And inside will store the value.",
+      "zh": "裡面放入這個值。"
+    },
+    {
+      "start": 373.2,
+      "end": 375.25,
+      "en": "This must be key value pair.",
+      "zh": "必須是索引鍵、值的配對。"
+    },
+    {
+      "start": 375.27,
+      "end": 386.06,
+      "en": "Let's give you the key code enabled and the value will be is enabled so this is any key value pair such",
+      "zh": "索引鍵叫 enabled，值則是 isEnabled。這就是一組鍵值，"
+    },
+    {
+      "start": 386.06,
+      "end": 386.82,
+      "en": "as it could be.",
+      "zh": "例如，也能是，"
+    },
+    {
+      "start": 386.83,
+      "end": 390.19,
+      "en": "Name and value.",
+      "zh": "name，值是，"
+    },
+    {
+      "start": 390.22,
+      "end": 392.86,
+      "en": "John it is in this format.",
+      "zh": "John。就是這種格式。"
+    },
+    {
+      "start": 392.98,
+      "end": 397.14,
+      "en": "Now we have the value and we would like to store it.",
+      "zh": "現在有了值，要把它存起來，"
+    },
+    {
+      "start": 397.18,
+      "end": 404.04,
+      "en": "So let's call the storage we call the storage by typing the chrome storage.",
+      "zh": "透過輸入 chrome.storage，存取儲存空間。"
+    },
+    {
+      "start": 404.04,
+      "end": 409.71,
+      "en": "And for this purpose we will use the local storage by the process for sync storage is exactly the same.",
+      "zh": "這裡使用 local，但 sync 的流程完全一樣，"
+    },
+    {
+      "start": 409.81,
+      "end": 415.90999999999997,
+      "en": "You just call your local or sync or just call local.",
+      "zh": "只要選 local 或 sync，這裡選 local。"
+    },
+    {
+      "start": 416.07,
+      "end": 424.47,
+      "en": "And we are going to set some value let's call set and this method accepts the object with the key value",
+      "zh": "接著，呼叫 set 設定數值。這個方法接受一個，"
+    },
+    {
+      "start": 424.48,
+      "end": 433.72,
+      "en": "pairs and it's a setting and then the callback we can just simply console log what was stored let's",
+      "zh": "包含鍵值配對的物件，也就是 setting，再加上 callback。我們可以用 console.log，顯示存了什麼，例如，"
+    },
+    {
+      "start": 433.72,
+      "end": 435.6,
+      "en": "say store.",
+      "zh": "Stored，"
+    },
+    {
+      "start": 435.82,
+      "end": 444.82,
+      "en": "And then just give me the setting so let's see what this does to extension on the refresh and open the terminal.",
+      "zh": "再輸出 setting。看看效果。重新載入擴充功能，再開啟終端視窗，"
+    },
+    {
+      "start": 444.9,
+      "end": 446.18,
+      "en": "Then we can see Oracle also.",
+      "zh": "也就是主控台，"
+    },
+    {
+      "start": 446.19,
+      "end": 449.73,
+      "en": "And if I hit the checkbox now we have error.",
+      "zh": "現在按核取方塊，卻有錯誤，"
+    },
+    {
+      "start": 449.73,
+      "end": 453.2,
+      "en": "Console is not a function it must be console look.",
+      "zh": "Console Is Not a Function，應該是 console.log。"
+    },
+    {
+      "start": 453.24,
+      "end": 460.59000000000003,
+      "en": "Yeah we try again game and we can see that we actually stored the enabled which is set to true but now",
+      "zh": "再試一次，可以看到，enabled 已儲存為 True。"
+    },
+    {
+      "start": 460.83,
+      "end": 466.83,
+      "en": "when we successfully store the value in the storage it is there it will be there even when we refresh.",
+      "zh": "資料成功存進儲存空間後，即使重新整理，仍然會存在，"
+    },
+    {
+      "start": 466.83,
+      "end": 471.23,
+      "en": "But what we can see the value is not actually reflected here.",
+      "zh": "但現在，畫面沒有反映這個值。"
+    },
+    {
+      "start": 471.3,
+      "end": 481.26,
+      "en": "And the reason is we are not reading from the storage we can on the page load read the storage value and they are reflected in the checkbox here.",
+      "zh": "原因是，還沒讀取儲存空間。我們可以在頁面載入時讀值，再反映到核取方塊。"
+    },
+    {
+      "start": 481.26,
+      "end": 488.91,
+      "en": "So we can go ahead to the page on load and after everything has been set up we can check the setting",
+      "zh": "到頁面的 onload，等所有東西建立完成後，檢查設定，"
+    },
+    {
+      "start": 489.81,
+      "end": 496.98,
+      "en": "the check setting the method which we defined just below here we look at the value from the chrome storage",
+      "zh": "使用下面要定義的 checkSetting 方法，從 Chrome Storage 讀值，"
+    },
+    {
+      "start": 497.34,
+      "end": 506.73,
+      "en": "and then appropriately check the checkbook and also unable to track what what we will do is to access exactly the same chrome storage.",
+      "zh": "再適當勾選方塊、啟用深色模式。做法是存取同一個 chrome.storage，"
+    },
+    {
+      "start": 506.73,
+      "end": 511.96,
+      "en": "Local 1 do not mix local glancing either use the local or sink.",
+      "zh": ".local，不要混用 local 與 sync，要選定其中一種。"
+    },
+    {
+      "start": 512.16,
+      "end": 519,
+      "en": "And then we get the value the parameter which is accept is an array of the keys which you want to access.",
+      "zh": "再呼叫 get，它接受的參數是想讀取的索引鍵陣列。"
+    },
+    {
+      "start": 519.06,
+      "end": 528.75,
+      "en": "In this case because we started this enabled we need to access the enabled key and then it gives us back to resolve.",
+      "zh": "這裡存的是 enabled，所以，要讀 enabled 這個鍵，再取得回傳結果。"
+    },
+    {
+      "start": 528.84,
+      "end": 540.63,
+      "en": "So for now we're just console log the result the result is an object we will have access to the key which we are looking for which is in this case enabled.",
+      "zh": "目前先用 console.log 輸出 result。它是物件，裡面就能取得我們要的 enabled。"
+    },
+    {
+      "start": 540.63,
+      "end": 545.52,
+      "en": "As you can see we have stored the object with the property enabled.",
+      "zh": "如你所見，我們儲存了包含 enabled 屬性的物件，"
+    },
+    {
+      "start": 545.58,
+      "end": 551.48,
+      "en": "Therefore we need to look for that key in the object then we can access it over here.",
+      "zh": "所以，要在回傳物件中找這個鍵，再在這裡取出。"
+    },
+    {
+      "start": 551.55,
+      "end": 553.66,
+      "en": "So let's go ahead save this.",
+      "zh": "儲存。"
+    },
+    {
+      "start": 553.68,
+      "end": 555.94,
+      "en": "Go through it you refresh.",
+      "zh": "重新整理 YouTube，"
+    },
+    {
+      "start": 555.96,
+      "end": 563.19,
+      "en": "And now when we hit checkbox we can see that the store is set through and it was also retrieved as a true click.",
+      "zh": "現在，勾選後可以看到存成 True，也成功讀回 True。"
+    },
+    {
+      "start": 563.19,
+      "end": 566.28,
+      "en": "Little more and we can see we are changing the value.",
+      "zh": "再多按幾次，值也會跟著變。"
+    },
+    {
+      "start": 566.28,
+      "end": 571.95,
+      "en": "So if we do not enable it it is not checked the value is set to false.",
+      "zh": "不啟用，也就是沒勾選時，值就是 False。"
+    },
+    {
+      "start": 571.95,
+      "end": 583.37,
+      "en": "So when we refresh the page we can see that the value is indeed retrieved as a false in case we save it and refresh the value from the storage is true.",
+      "zh": "重新整理，可以看到確實讀回 False。如果勾選、儲存，再重新整理，就會讀回 True，"
+    },
+    {
+      "start": 583.4,
+      "end": 587.28,
+      "en": "But the checkbox is not enabled and the dark mode is not dark.",
+      "zh": "但核取方塊沒被勾起來，深色模式也沒啟用，"
+    },
+    {
+      "start": 587.28,
+      "end": 588.06,
+      "en": "Why is that.",
+      "zh": "為什麼？"
+    },
+    {
+      "start": 588.06,
+      "end": 589.72,
+      "en": "Well it will need to set it.",
+      "zh": "因為還得主動設定它。"
+    },
+    {
+      "start": 589.74,
+      "end": 594.96,
+      "en": "You must remember that Chrome storage local get and set is asynchronous.",
+      "zh": "記得，chrome.storage.local 的 get 與 set 都是非同步的，"
+    },
+    {
+      "start": 594.96,
+      "end": 597.72,
+      "en": "So you need to do the function and behavior inside.",
+      "zh": "所以，相關函式與行為，要寫在 callback 裡。"
+    },
+    {
+      "start": 597.74,
+      "end": 599.48,
+      "en": "So we can do it just right.",
+      "zh": "我們可以這樣做，"
+    },
+    {
+      "start": 599.49,
+      "end": 602.22,
+      "en": "Let's say we will get again the checkbook.",
+      "zh": "再次取得核取方塊，"
+    },
+    {
+      "start": 602.22,
+      "end": 603.64,
+      "en": "The dark setting.",
+      "zh": "也就是 dark setting，"
+    },
+    {
+      "start": 603.78,
+      "end": 612.09,
+      "en": "And now we will set that check of value to whatever was set to True or false will be passed the checkbook.",
+      "zh": "再把 .checked，設成儲存的 True 或 False，把值傳給核取方塊。"
+    },
+    {
+      "start": 612.09,
+      "end": 618.46,
+      "en": "So let's save refresh gain and we can see it was retrieved as true.",
+      "zh": "儲存、重新整理，可以看到讀回 True，"
+    },
+    {
+      "start": 618.48,
+      "end": 626.94,
+      "en": "And also the checkbox was checked if we and check it reload a page we can see that it was false retrieved",
+      "zh": "而且核取方塊也勾選了。如果取消勾選，再載入頁面，就會讀到 False，"
+    },
+    {
+      "start": 627.75,
+      "end": 630,
+      "en": "and indeed the checkbook is not a check.",
+      "zh": "核取方塊也確實沒勾。"
+    },
+    {
+      "start": 630.48,
+      "end": 640.79,
+      "en": "So now the only thing is that if the result was enabled then what we'll do will just enable the dark.",
+      "zh": "最後，只要結果為 enabled，就啟用深色，"
+    },
+    {
+      "start": 640.81,
+      "end": 641.41,
+      "en": "Right.",
+      "zh": "模式。"
+    },
+    {
+      "start": 641.5,
+      "end": 647.77,
+      "en": "So enable the dark mode if it wasn't enabled we will just not do anything.",
+      "zh": "如果沒有啟用，就不做任何事。"
+    },
+    {
+      "start": 648.82,
+      "end": 655.99,
+      "en": "So let's actually start this in the variable which is is enabled just so we don't have the repetition",
+      "zh": "先把這個值存到 isEnabled 變數，避免重複，"
+    },
+    {
+      "start": 656.02,
+      "end": 664.19,
+      "en": "and then replace it over here replace it over here and replace it over here just for readability.",
+      "zh": "再把這幾個地方都換掉，讓程式更容易閱讀。"
+    },
+    {
+      "start": 664.21,
+      "end": 671.55,
+      "en": "Now we save it and as you can see when I saved the code was reformatted because I'm using the preacher extension.",
+      "zh": "現在儲存，你會看到程式碼自動排版，因為我用了 Prettier 擴充功能。"
+    },
+    {
+      "start": 671.77,
+      "end": 676.33,
+      "en": "These extensions you can do from the store and it's called prettier.",
+      "zh": "可以從商店取得，名字叫 Prettier，"
+    },
+    {
+      "start": 676.33,
+      "end": 679.93,
+      "en": "So every time you save the code it will just reformat it nicely.",
+      "zh": "每次儲存，都會替程式碼整理格式。"
+    },
+    {
+      "start": 679.93,
+      "end": 681.26,
+      "en": "Just a small thing.",
+      "zh": "這只是個小提醒。"
+    },
+    {
+      "start": 681.28,
+      "end": 682.09,
+      "en": "So let's try.",
+      "zh": "來試試。"
+    },
+    {
+      "start": 682.09,
+      "end": 688.97,
+      "en": "Now Refresh refresh and as we can see it is not checked.",
+      "zh": "重新載入、重新整理，目前沒有勾選。"
+    },
+    {
+      "start": 689.37,
+      "end": 694.57,
+      "en": "We check it start enabled or set to true.",
+      "zh": "勾選，把 enabled 存成 True，"
+    },
+    {
+      "start": 694.61,
+      "end": 703.61,
+      "en": "That means when we refreshed it will be retrieved as a through the check mark will be set checked and dark mode will be applied.",
+      "zh": "代表重新整理後，會讀回 True、勾起核取方塊，並套用深色模式。"
+    },
+    {
+      "start": 703.73,
+      "end": 709.8,
+      "en": "Let's refresh and we can see the dark wallet was indeed applied.",
+      "zh": "重新整理，可以看到，深色模式確實套用了。"
+    },
+    {
+      "start": 709.82,
+      "end": 711.88,
+      "en": "So let's summarize what we just did.",
+      "zh": "總結剛才做的事。"
+    },
+    {
+      "start": 711.92,
+      "end": 717.82,
+      "en": "We did create a new input file which is the checkbox which we can see over here.",
+      "zh": "我們建立了一個新的 input，也就是這裡看到的核取方塊，"
+    },
+    {
+      "start": 717.83,
+      "end": 719.02,
+      "en": "I would just make it smaller.",
+      "zh": "先把它縮小一點，"
+    },
+    {
+      "start": 719.03,
+      "end": 725.29,
+      "en": "The checkbox which we can see over here then we have appended the input after the button.",
+      "zh": "這個核取方塊，在按鈕後面加入頁面。"
+    },
+    {
+      "start": 725.33,
+      "end": 727.95,
+      "en": "Then we have hooked up the event listener.",
+      "zh": "接著掛上事件 listener，"
+    },
+    {
+      "start": 728,
+      "end": 734.62,
+      "en": "So whenever we click on the checkbook we will perform actions store setting the store setting method.",
+      "zh": "每次按核取方塊，就執行 storeSetting，"
+    },
+    {
+      "start": 734.63,
+      "end": 739.61,
+      "en": "We have defined down below where we are getting the value from the input field.",
+      "zh": "函式定義在下方，會取得 input 的值，"
+    },
+    {
+      "start": 739.61,
+      "end": 746.35,
+      "en": "Then we are creating a setting object which we will store in the chrome story we stored by the key enable.",
+      "zh": "建立 setting 物件，存進 Chrome Storage，索引鍵叫 enabled，"
+    },
+    {
+      "start": 746.36,
+      "end": 754.25,
+      "en": "It's just arbitrary name and then the value to order the checkbox value is we are calling chrome local storage.",
+      "zh": "這只是任意取的名稱，值則是核取方塊的值。我們呼叫 Chrome 的 local storage，"
+    },
+    {
+      "start": 754.25,
+      "end": 761.26,
+      "en": "We are passing it the object and after it has been set we just console look to whether what the value was set.",
+      "zh": "傳入物件，設定完成後，用 console.log 顯示存入的值。"
+    },
+    {
+      "start": 761.27,
+      "end": 764.2,
+      "en": "Remember this is asynchronous method.",
+      "zh": "記得，這是非同步方法。"
+    },
+    {
+      "start": 764.21,
+      "end": 775.53,
+      "en": "The next thing which we did was after everything on load was set up we are checking the settings because we would like to know whether the checkbox is set or not.",
+      "zh": "接著，在 onload 完成所有設定後，檢查儲存的設定，因為想知道方塊該不該勾選。"
+    },
+    {
+      "start": 775.58,
+      "end": 784.47,
+      "en": "We do this by again calling the local storage get the method for the key which we stored after we retrieve the result.",
+      "zh": "一樣呼叫 local storage 的 get，讀取先前儲存的索引鍵。拿到結果後，"
+    },
+    {
+      "start": 785,
+      "end": 793.01,
+      "en": "We are accessing exactly same property and then again getting the checkbox and setting the value of",
+      "zh": "取得相同的屬性，再找到核取方塊，把，"
+    },
+    {
+      "start": 793.01,
+      "end": 801.01,
+      "en": "the checkbox to what was retrieved from the storage in case it was unable to value us through we enabled the dark mode.",
+      "zh": ".checked 設為從儲存空間讀回的值。如果 enabled 是 True，就啟用深色模式，"
+    },
+    {
+      "start": 801.14,
+      "end": 803.16,
+      "en": "Otherwise we are not doing anything.",
+      "zh": "否則不做任何事。"
+    },
+    {
+      "start": 803.18,
+      "end": 809.87,
+      "en": "It is important to note that the storage isn't encrypted so you should not store any confidential data.",
+      "zh": "注意，儲存空間沒有加密，所以不應存放機密資料。"
+    },
+    {
+      "start": 809.9,
+      "end": 817.13,
+      "en": "It is also worth mentioning that the storage has of course its limitation especially if you are using the sync storage.",
+      "zh": "另外，儲存空間當然有限制，尤其使用 sync 時，"
+    },
+    {
+      "start": 817.13,
+      "end": 825.32,
+      "en": "The maximum amount of data which you can store is only 102 kilobytes maximum of right operations per minute is a hundred twenty.",
+      "zh": "這段錄製中說，最多只能存 102 KB，每分鐘最多寫入 120 次。"
+    },
+    {
+      "start": 825.41,
+      "end": 831.49,
+      "en": "The local storage has around 5000 kilobytes which is five megabytes but remember tried to store the",
+      "zh": "Local 則大約有 5,000 KB，也就是 5 MB。不過，請盡量存放，"
+    },
+    {
+      "start": 831.5,
+      "end": 837.8,
+      "en": "lightweight data in order to use the storage you have to define the permission in the manifest file",
+      "zh": "輕量資料。要使用 storage，得在 manifest 檔指定權限，"
+    },
+    {
+      "start": 837.92,
+      "end": 845.33,
+      "en": "and then you just access the storage from content script just by calling chrome storage and then whether",
+      "zh": "接著，在內容指令碼呼叫 chrome.storage，再選擇，"
+    },
+    {
+      "start": 845.33,
+      "end": 856.02,
+      "en": "it is local or sync and you get the data by getting the key and you are setting the data by storing the key value pair in an object.",
+      "zh": "local 或 sync。讀取時指定鍵，寫入則把鍵值配對放在物件裡。"
+    },
+    {
+      "start": 856.04,
+      "end": 866.69,
+      "en": "So in order if you would like to store let's say a color the value purple we can do this and then access it in the here just like this.",
+      "zh": "如果想存一個顏色，值為 purple，可以像這樣做，再在這裡取得，"
+    },
+    {
+      "start": 866.84,
+      "end": 868.91,
+      "en": "And this would yield purple.",
+      "zh": "就會得到 purple。"
+    },
+    {
+      "start": 868.91,
+      "end": 871.04,
+      "en": "We also have to request it over here.",
+      "zh": "這裡也得要求讀取那個鍵，"
+    },
+    {
+      "start": 871.04,
+      "end": 880.35,
+      "en": "So we called Color refers the extension refers the page changed to setting because we get undefined",
+      "zh": "也就是 color。重新載入擴充功能、重新整理頁面，再改變設定；一開始是 undefined，"
+    },
+    {
+      "start": 880.35,
+      "end": 887.67,
+      "en": "in the beginning because it does not start it now it will start we can see the color purple in the beginning",
+      "zh": "因為還沒存過。現在存入，就能看到 purple，"
+    },
+    {
+      "start": 887.79,
+      "end": 895.72,
+      "en": "it was not stored before but we are searching for that value but if we refresh now and we can see purple is indeed.",
+      "zh": "先前雖然在查詢，但還沒存那個值；現在重新整理，確實就能取得 purple。"
+    },
+    {
+      "start": 895.95,
+      "end": 899.88,
+      "en": "So remember to request the keys which you want to access to.",
+      "zh": "所以，記得要求讀取你想存取的鍵。"
+    }
+  ]
+}

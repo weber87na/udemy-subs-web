@@ -1,0 +1,223 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521802",
+  "title": "Fundamentals summary",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fa80f2a68023bc28ca4406003baaea52a699b36c0ea1b6bd08ceee55b23d351e",
+  "cues": [
+    {
+      "start": 7.03,
+      "end": 12.91,
+      "en": "We have our background scripts, which is not persistent and points to our \"background.js\" file.",
+      "zh": "我們有背景指令碼，不持續常駐，並指向 background.js。"
+    },
+    {
+      "start": 12.91,
+      "end": 19.17,
+      "en": "If we take a look at what is inside, we can see that we are just listening on 2 events: \"onInstalled\"",
+      "zh": "看看裡面的內容，只監聽兩個事件：onInstalled，"
+    },
+    {
+      "start": 19.39,
+      "end": 32.71,
+      "en": "where we just console log the \"extension have been successfully installed\" and then when user will bookmark",
+      "zh": "在那裡用 console.log 輸出擴充功能成功安裝；另一個是使用者替，"
+    },
+    {
+      "start": 32.71,
+      "end": 35.38,
+      "en": "some page we also alert that the bookmark was saved.",
+      "zh": "網頁加書籤時，用 alert 提醒已儲存。"
+    },
+    {
+      "start": 35.38,
+      "end": 38.52,
+      "en": "These are just the only two browser events we are listening for.",
+      "zh": "我們只監聽這兩個瀏覽器事件，"
+    },
+    {
+      "start": 38.56,
+      "end": 47.98,
+      "en": "But you can listen for much more, just by going to \"chrome.\" and you will have access to all the other API's. Alright, back to manifest file.",
+      "zh": "但還能監聽更多，只要輸入 chrome.，就能存取其他 API。好，回到 manifest 檔。"
+    },
+    {
+      "start": 48.04,
+      "end": 50.18,
+      "en": "Then we have specified the content script.",
+      "zh": "接著，設定了內容指令碼，"
+    },
+    {
+      "start": 50.2,
+      "end": 60.79,
+      "en": "This content script is executed or injected only on anything \"*.youtube.com\" except \"youtube.com/watch\" anything. It runs",
+      "zh": "只會在符合 *.youtube.com、但排除 youtube.com/watch 相關網址時執行或注入。執行時間，"
+    },
+    {
+      "start": 60.79,
+      "end": 69.25,
+      "en": "when document finish the rendering. When you look at the content script, then we can see that we are hooking",
+      "zh": "是文件完成呈現時。看內容指令碼，可以看到我們掛上，"
+    },
+    {
+      "start": 69.25,
+      "end": 74.68,
+      "en": "up to \"window.onload\" and when the window is loaded we create the button first.",
+      "zh": "window.onload，視窗載入時，先建立按鈕。"
+    },
+    {
+      "start": 74.77,
+      "end": 84.69,
+      "en": "And when we go to YouTube we are searching for the icons bar which tagged with id end (#end) and we are prepending the button which we have created over here.",
+      "zh": "到 YouTube 後，找到 ID 為 end，也就是 #end 的圖示列，把剛建立的按鈕插到最前面。"
+    },
+    {
+      "start": 84.7,
+      "end": 93.64,
+      "en": "We have the id dark button and the text content \"Do it dark\" We're also adding up an event listener which executes enable the dark mode.",
+      "zh": "按鈕有 dark button 這個 ID，文字是 Do It Dark，也加上事件 listener，執行深色模式啟用函式。"
+    },
+    {
+      "start": 93.67,
+      "end": 99.24000000000001,
+      "en": "And here we are just selecting the YouTube body app and setting color to the black.",
+      "zh": "函式只是選取 YouTube 的 ytd-app，並把背景設成黑色。"
+    },
+    {
+      "start": 99.25,
+      "end": 108.38,
+      "en": "So when we click the background has changed to the black. Next up, because we are hooking up to event when the bookmark was created.",
+      "zh": "所以，按下後，背景就變黑。接著，因為還監聽了書籤建立事件，"
+    },
+    {
+      "start": 108.38,
+      "end": 114.08,
+      "en": "We also have the permissions array where we specify all the permissions they extension require.",
+      "zh": "所以有 permissions 陣列，列出擴充功能要求的所有權限，"
+    },
+    {
+      "start": 114.08,
+      "end": 118.32,
+      "en": "This can be bookmarks, downloads, active tab or many more.",
+      "zh": "可以是 bookmarks、downloads、activeTab 等。"
+    },
+    {
+      "start": 118.34,
+      "end": 124.76,
+      "en": "Next, we have looked on the icon of our extension, which is in two places, over here in the extension page",
+      "zh": "我們也看過擴充功能圖示，有兩個地方：擴充功能頁面，"
+    },
+    {
+      "start": 124.85,
+      "end": 131.56,
+      "en": "and also in the extension pane. You can specify different sizes of the icons, such as here 16, 48, 128",
+      "zh": "以及工具列。可以指定不同尺寸，例如 16、48、128，"
+    },
+    {
+      "start": 131.62,
+      "end": 139.01,
+      "en": "and then you can give the appropriate sizes of the picture, such as this and the Google Chrome",
+      "zh": "並提供對應尺寸的圖片，Chrome，"
+    },
+    {
+      "start": 139.01,
+      "end": 144.04,
+      "en": "will pick the most appropriate to the browser DPI, which the user is currently using.",
+      "zh": "會選擇最適合使用者目前瀏覽器 DPI 的版本。"
+    },
+    {
+      "start": 144.05,
+      "end": 148.09,
+      "en": "But in this case, we just set all of them to one same size icon.",
+      "zh": "但這個例子，全部都指定成同一張、相同尺寸的圖示。"
+    },
+    {
+      "start": 148.1,
+      "end": 153.87,
+      "en": "Next we talked about the browser action and more specifically about the default title, which means when",
+      "zh": "接著談到 browser_action，尤其是 default_title，也就是，"
+    },
+    {
+      "start": 153.92000000000002,
+      "end": 163.43,
+      "en": "user hover over our icon we just said \"created by Thomas enjoy\" and we also talked about the default popup which points to the HTML file.",
+      "zh": "游標移到圖示時，顯示 Created by Thomas, Enjoy；也談了指向 HTML 檔的 default_popup。"
+    },
+    {
+      "start": 163.43,
+      "end": 167,
+      "en": "This pop up is shown when the user clicks the extension icon.",
+      "zh": "使用者按擴充功能圖示時，就會顯示這個彈出視窗。"
+    },
+    {
+      "start": 167,
+      "end": 176.42000000000002,
+      "en": "Over here, we can see the popup HTML, which we specified here and this is just a mini page which is displayed in this pop up.",
+      "zh": "這裡是我們指定的 popup HTML，只是在彈出視窗中顯示的一個小網頁。"
+    },
+    {
+      "start": 176.45,
+      "end": 183.77,
+      "en": "It accepts HTML such as image, text, buttons, anchor links as well as scripts.",
+      "zh": "它接受 HTML，例如圖片、文字、按鈕、連結，也能加入指令碼。"
+    },
+    {
+      "start": 183.77,
+      "end": 190.19,
+      "en": "Just remember you should open the pages in the blank target or basically new window. The pop up can be",
+      "zh": "記得，開啟網頁要使用 _blank 目標，基本上就是新視窗。彈出視窗也能，"
+    },
+    {
+      "start": 190.19,
+      "end": 196.82,
+      "en": "used for show extra information or how to use extension or do any authorization if you require.",
+      "zh": "提供額外資訊、使用方法，或執行必要的身分驗證。"
+    },
+    {
+      "start": 196.82,
+      "end": 203.25,
+      "en": "You can open a log-in page for example or design log-in page in the pop up. And that's it.",
+      "zh": "例如開啟登入頁，或在彈出視窗設計登入畫面，就是這樣。"
+    },
+    {
+      "start": 203.25,
+      "end": 206.14,
+      "en": "Those were the fundamentals of how to create an extension.",
+      "zh": "這些就是建立擴充功能的基礎。"
+    },
+    {
+      "start": 206.25,
+      "end": 209.51,
+      "en": "So with all this knowledge you can just go ahead and try it.",
+      "zh": "有了這些知識，可以自己試試。"
+    },
+    {
+      "start": 209.55,
+      "end": 212.8,
+      "en": "Or if you have been following my tutorial that's just great.",
+      "zh": "如果一路跟著教學完成，那很好，"
+    },
+    {
+      "start": 212.97,
+      "end": 217.26,
+      "en": "But I believe that you will always learn the most, when you try on your own.",
+      "zh": "但我相信，自己動手嘗試，總是能學到最多。"
+    },
+    {
+      "start": 217.26,
+      "end": 223.94,
+      "en": "So if you like the tutorial please leave a review or send me a message in my email and I will try to answer all your questions.",
+      "zh": "如果喜歡這門教學，請留下評論，或寄信給我，我會盡量回答問題。"
+    },
+    {
+      "start": 223.95,
+      "end": 226.38,
+      "en": "I hope you liked it and Thomas signing off.",
+      "zh": "希望你喜歡。我是 Thomas，這次就到這裡。"
+    }
+  ]
+}

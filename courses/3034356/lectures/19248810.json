@@ -1,0 +1,523 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19248810",
+  "title": "part 3",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3f704d82d7af3eb982bae6bceeaf1b676948de65fabb17b4b1fec9d347eeb3f8",
+  "cues": [
+    {
+      "start": 0.42,
+      "end": 1.35,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.35,
+      "end": 3.51,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.6,
+      "end": 6.9,
+      "en": "In this lesson we're going to finish our illustration.",
+      "zh": "這一堂完成我們的插畫。"
+    },
+    {
+      "start": 6.9,
+      "end": 14.83,
+      "en": "If you remember we've created the clock and the three books in the last two videos and in this lesson we will continue where we left off.",
+      "zh": "前兩堂做了時鐘與三本書，這一堂接著繼續。"
+    },
+    {
+      "start": 14.88,
+      "end": 23.86,
+      "en": "We will create this little cactus plant so if you look at this plant you can see it consists of a pot with two plants inside it.",
+      "zh": "要製作這盆小仙人掌，它由花盆與裡面的兩株植物組成。"
+    },
+    {
+      "start": 24,
+      "end": 26.63,
+      "en": "The pot has a bottom part and a top part.",
+      "zh": "花盆有上半部與下半部。"
+    },
+    {
+      "start": 27.21,
+      "end": 29.29,
+      "en": "So let's start creating that.",
+      "zh": "開始製作。"
+    },
+    {
+      "start": 29.52,
+      "end": 31.39,
+      "en": "I will go here in my team.",
+      "zh": "到 HTML，"
+    },
+    {
+      "start": 31.98,
+      "end": 34.38,
+      "en": "I will add the markup for this cactus plant.",
+      "zh": "加入仙人掌的標記。"
+    },
+    {
+      "start": 35.04,
+      "end": 40.27,
+      "en": "I will add a div and give it a class of cactus.",
+      "zh": "新增 div，類別設為 cactus。"
+    },
+    {
+      "start": 40.27,
+      "end": 44.65,
+      "en": "That will be the div that contains all the parts of the plant and inside it.",
+      "zh": "它會包含植物的所有部分，在裡面"
+    },
+    {
+      "start": 44.68,
+      "end": 48.88,
+      "en": "I will add another div give it a class of pot",
+      "zh": "加入 div，類別設為 pot。"
+    },
+    {
+      "start": 51.98,
+      "end": 53.63,
+      "en": "and inside that pot Dave.",
+      "zh": "在 pot 裡，"
+    },
+    {
+      "start": 53.66,
+      "end": 59.12,
+      "en": "We will add two divs one for the top part of the pot and the other for the bottom part.",
+      "zh": "加入兩個 div，一個是花盆頂部，另一個是底部。"
+    },
+    {
+      "start": 59.12,
+      "end": 63.86,
+      "en": "So I will add a div given a class of pot top",
+      "zh": "先加入類別為 pot-top 的 div，"
+    },
+    {
+      "start": 66.81,
+      "end": 72.07,
+      "en": "and below that I will add another div and give it a class of pot.",
+      "zh": "下面再加入 div，類別設為 pot-"
+    },
+    {
+      "start": 72.11,
+      "end": 80.93,
+      "en": "Bottom then below the pot Div I will add it is with the class of plant left",
+      "zh": "bottom；pot 下方再新增類別為 plant-left 的 div，"
+    },
+    {
+      "start": 84.08,
+      "end": 85.01,
+      "en": "and another one",
+      "zh": "以及另一個，"
+    },
+    {
+      "start": 87.84,
+      "end": 89.7,
+      "en": "with the class of plant right",
+      "zh": "類別設為 plant-right。"
+    },
+    {
+      "start": 92.62,
+      "end": 93.12,
+      "en": "now.",
+      "zh": "接著，"
+    },
+    {
+      "start": 93.16,
+      "end": 99.58,
+      "en": "After adding all the parts I will go to my CSX target the div with the class of cactus that contains",
+      "zh": "所有零件加入後，到 CSS 選取包含"
+    },
+    {
+      "start": 99.61,
+      "end": 105.27000000000001,
+      "en": "all the parts add width one hundred pixels",
+      "zh": "全部內容的 cactus，加入 width: 100px，"
+    },
+    {
+      "start": 109,
+      "end": 117.18,
+      "en": "180 pixels then we will add a temporary background so that we can just see where our cactus is located",
+      "zh": "height: 180px；再加入暫時背景，方便看到仙人掌的位置。"
+    },
+    {
+      "start": 117.6,
+      "end": 126.04,
+      "en": "we will make it red then to position it next to the books at the end of the shelf we will add position",
+      "zh": "使用紅色；為了放在架子末端、書本旁邊，加入 position，"
+    },
+    {
+      "start": 127.14,
+      "end": 127.89,
+      "en": "absolute",
+      "zh": "設為 absolute，"
+    },
+    {
+      "start": 130.67,
+      "end": 141.55,
+      "en": "three hundred and eighty pixels and top minus 180 pixels to make it sit on top of the shelf so you can",
+      "zh": "水平定位值為 380px，top: -180px，讓它站在架子上；現在可以"
+    },
+    {
+      "start": 141.55,
+      "end": 145.09,
+      "en": "see we've just got a red background that sits next to the books.",
+      "zh": "看到書本旁的紅色背景。"
+    },
+    {
+      "start": 145.24,
+      "end": 151.06,
+      "en": "All right let's keep going and we'll go back and target the div with the class of pot that contains",
+      "zh": "接著繼續，選取 pot，它包含"
+    },
+    {
+      "start": 151.06,
+      "end": 157.87,
+      "en": "the top and bottom parts of the pot and I will said it's with two 100 percent so it will take up the",
+      "zh": "花盆上半部與下半部；width 設為 100%，占滿"
+    },
+    {
+      "start": 157.87,
+      "end": 164.56,
+      "en": "whole width of the cactus and I will set its height to 50 percent so it will take up half of the height",
+      "zh": "cactus 的寬度，height 設為 50%，占 cactus"
+    },
+    {
+      "start": 164.74,
+      "end": 172.27,
+      "en": "of the cactus then we want it to be located at the bottom of the cactus so we will add position absolute",
+      "zh": "高度一半；希望它在 cactus 底部，所以加入 position: absolute，"
+    },
+    {
+      "start": 172.99,
+      "end": 181.67,
+      "en": "and bottom zero then in order to help us visualize it we will also add a temporary blue background",
+      "zh": "以及 bottom: 0，為了容易看出位置，也暫時加入藍色背景。"
+    },
+    {
+      "start": 186.04,
+      "end": 193.44,
+      "en": "All right so you can see the blue background takes up 50 percent of the height of the red background and sits at the bottom.",
+      "zh": "藍色背景占紅色高度的 50%，位於底下。"
+    },
+    {
+      "start": 193.44,
+      "end": 198.35,
+      "en": "So this will be the pot meaning it will contain the top and bottom parts of the pot.",
+      "zh": "這會是花盆容器，包含頂部與底部。"
+    },
+    {
+      "start": 198.39,
+      "end": 204.14,
+      "en": "So let's go back in style those parts I will target the div with the class of pot.",
+      "zh": "回去設定這些部分，選取 pot-"
+    },
+    {
+      "start": 204.18,
+      "end": 204.63,
+      "en": "Bottom",
+      "zh": "bottom，"
+    },
+    {
+      "start": 207.85,
+      "end": 223.69,
+      "en": "and I will add with 100 percent and height 70 percent then background color this brown color then as",
+      "zh": "width 設為 100%、height 設為 70%，背景使用棕色；因為"
+    },
+    {
+      "start": 223.69,
+      "end": 228.4,
+      "en": "this is the bottom part of the part we want to center it in the bottom of the pot of course.",
+      "zh": "這是花盆底部，當然要放在 pot 底下。"
+    },
+    {
+      "start": 228.46,
+      "end": 235.46,
+      "en": "So I will add position absolute and bottom Zero",
+      "zh": "所以加入 position: absolute、bottom: 0。"
+    },
+    {
+      "start": 238.34,
+      "end": 239.22,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 239.27,
+      "end": 247.67,
+      "en": "So now you can see we have the brown background and it's taking up 70 percent of the pot height and leaving the other 30 percent at the top here.",
+      "zh": "現在棕色背景占花盆高度 70%，上方留下另外 30%。"
+    },
+    {
+      "start": 247.85,
+      "end": 249.08,
+      "en": "You can see the blue part.",
+      "zh": "這裡可以看到藍色，"
+    },
+    {
+      "start": 249.08,
+      "end": 251.2,
+      "en": "Here is the 30 percent that's left over.",
+      "zh": "就是剩下的 30%。"
+    },
+    {
+      "start": 251.33,
+      "end": 254.38,
+      "en": "And this 30 percent will be the top part of the pot.",
+      "zh": "這 30% 會是花盆頂部。"
+    },
+    {
+      "start": 254.42,
+      "end": 257.66,
+      "en": "So let's go back and target this top part.",
+      "zh": "回去選取頂部。"
+    },
+    {
+      "start": 257.66,
+      "end": 259.16,
+      "en": "I will say pot top",
+      "zh": "使用 pot-top，"
+    },
+    {
+      "start": 261.89,
+      "end": 263.73,
+      "en": "and I will add width.",
+      "zh": "加入 width，"
+    },
+    {
+      "start": 263.96,
+      "end": 271.15,
+      "en": "One hundred and forty percent because it's width is bigger than the parts width then height as we just",
+      "zh": "設為 140%，因為它比花盆寬；height 如剛才"
+    },
+    {
+      "start": 271.15,
+      "end": 278.05,
+      "en": "said 30 percent background color this darker brown color.",
+      "zh": "所說，設為 30%，背景使用較深棕色。"
+    },
+    {
+      "start": 278.17,
+      "end": 283.94,
+      "en": "And in order to position it on the top of the pot we will add position absolute",
+      "zh": "為了放在花盆頂端，加入 position: absolute，"
+    },
+    {
+      "start": 286.99,
+      "end": 287.59000000000003,
+      "en": "zero",
+      "zh": "頂部定位值為 0。"
+    },
+    {
+      "start": 290.82,
+      "end": 293.47,
+      "en": "so you can see the top part is now visible.",
+      "zh": "現在頂部可見。"
+    },
+    {
+      "start": 293.52,
+      "end": 298.74,
+      "en": "And it's kind of exceeding the pot because it's with is bigger by 40 percent.",
+      "zh": "因為寬度多了 40%，所以超出花盆。"
+    },
+    {
+      "start": 298.74,
+      "end": 303.66,
+      "en": "So in order to center it in the pot we need to shift it back by 20 percent.",
+      "zh": "要在花盆中置中，就必須移回 20%。"
+    },
+    {
+      "start": 303.66,
+      "end": 305.3,
+      "en": "So I will go back to do that.",
+      "zh": "回去處理。"
+    },
+    {
+      "start": 305.37,
+      "end": 308.65,
+      "en": "I will add left minus 20 percent",
+      "zh": "加入 left: -20%。"
+    },
+    {
+      "start": 311.9,
+      "end": 312.4,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 312.41,
+      "end": 317.9,
+      "en": "So now the top part is positioned properly at the center and our pot is now finished.",
+      "zh": "頂部現在正確置中，花盆完成。"
+    },
+    {
+      "start": 317.96,
+      "end": 325.12,
+      "en": "Now the only thing left to do to finish our illustration is the plant itself meaning the left plant and the right plant.",
+      "zh": "最後只剩植物本身，也就是左邊與右邊兩株，就能完成插畫。"
+    },
+    {
+      "start": 325.13,
+      "end": 326.61,
+      "en": "Let's start with the left one.",
+      "zh": "先從左邊開始。"
+    },
+    {
+      "start": 326.72,
+      "end": 331.52,
+      "en": "I will go back to my SS and target the div with the class of plant left",
+      "zh": "回到 CSS 選取 plant-left，"
+    },
+    {
+      "start": 335.8,
+      "end": 339.31,
+      "en": "and I will add with 45 percent",
+      "zh": "加入 width: 45%。"
+    },
+    {
+      "start": 342.65999999999997,
+      "end": 348.53,
+      "en": "the Let's plant is a little shorter than the right one so we will make it take 35 percent of the cactus",
+      "zh": "左邊比右邊稍矮，所以 height 設為 cactus"
+    },
+    {
+      "start": 348.53,
+      "end": 358.65,
+      "en": "height then background color this green color so here you can see we have this green background sitting",
+      "zh": "高度的 35%，背景使用綠色；現在有綠色背景，位於"
+    },
+    {
+      "start": 358.65,
+      "end": 366.07,
+      "en": "in the top left corner of the cactus div it has a with the forty five percent and a height of thirty five percent.",
+      "zh": "cactus 左上角，寬度 45%、高度 35%。"
+    },
+    {
+      "start": 366.15,
+      "end": 375.01,
+      "en": "Now right now we want to position it properly so I will go back here and add position absolute then",
+      "zh": "接著正確定位，加入 position: absolute，"
+    },
+    {
+      "start": 375.01,
+      "end": 378.2,
+      "en": "bottom 50 percent.",
+      "zh": "bottom: 50%。"
+    },
+    {
+      "start": 378.34,
+      "end": 388.84,
+      "en": "This will make the plant start growing from 50 percent of the cactus height from the bottom which is where we wanted to start growing from then we want to shift the plant a little inward so we will add",
+      "zh": "這讓植物從 cactus 底部往上 50% 的位置開始生長，符合預期；還想稍微往內移，加入"
+    },
+    {
+      "start": 388.84,
+      "end": 399.04,
+      "en": "left 5 percent so here you can see the green plant is positioned properly and it's pushed a little inward to the left.",
+      "zh": "left: 5%；綠色植物現在位置正確，這裡口述為往左稍微內移。"
+    },
+    {
+      "start": 399.04,
+      "end": 404.02,
+      "en": "The only thing left is adding some border radius to the top left and top right corners.",
+      "zh": "只剩替左上與右上加入圓角。"
+    },
+    {
+      "start": 404.02,
+      "end": 405.34000000000003,
+      "en": "So it will look nicer.",
+      "zh": "讓它更好看。"
+    },
+    {
+      "start": 405.46,
+      "end": 413.83,
+      "en": "We can do that really quick by going here and adding border radius 50 pixels from the top left corner",
+      "zh": "快速加入 border-radius，左上 50px，"
+    },
+    {
+      "start": 414.55,
+      "end": 422.68,
+      "en": "and 50 pixels from the top right corner then zero and zero at the bottom right and bottom left corners",
+      "zh": "右上也為 50px，右下和左下都是 0。"
+    },
+    {
+      "start": 423.72,
+      "end": 424.44,
+      "en": "all right.",
+      "zh": "好。"
+    },
+    {
+      "start": 424.44,
+      "end": 429.39,
+      "en": "So here you can see the plant now has curves that look much nicer than before.",
+      "zh": "植物現在有圓弧，比剛才好看。"
+    },
+    {
+      "start": 429.42,
+      "end": 429.82,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 430.2,
+      "end": 435.98,
+      "en": "Let's also create the right plant so that we can finish this cactus and we'll just go back here.",
+      "zh": "也製作右邊，完成仙人掌；回去"
+    },
+    {
+      "start": 436.05,
+      "end": 445.97,
+      "en": "Copy this plant left code pasted and change left to right then I will change the height to 50 percent",
+      "zh": "複製 plant-left 的程式碼，貼上後改為 plant-right，height 改為 50%，"
+    },
+    {
+      "start": 446.27,
+      "end": 452.36,
+      "en": "because we want it to be a little taller than the left one and we will also change left here to right",
+      "zh": "因為希望比左邊稍高；也把定位的 left 改為 right，"
+    },
+    {
+      "start": 452.72,
+      "end": 463.03,
+      "en": "because we want to position it on the right of course and now you can see the right plant sits next to the left one and the cactus plant is now finished.",
+      "zh": "當然是為了放在右邊。現在右邊植物就在左邊旁邊，仙人掌完成了。"
+    },
+    {
+      "start": 463.05,
+      "end": 467.4,
+      "en": "The only thing left is just removing this red background which I will do now",
+      "zh": "只剩移除這塊紅色背景，現在就刪掉。"
+    },
+    {
+      "start": 474.14,
+      "end": 475.95,
+      "en": "so everyone.",
+      "zh": "各位，"
+    },
+    {
+      "start": 476.09000000000003,
+      "end": 478.89,
+      "en": "After three lessons here it is.",
+      "zh": "經過三堂課，完成了。"
+    },
+    {
+      "start": 479.06,
+      "end": 487.7,
+      "en": "The plant is finished and by finishing that we have also finished our illustration of the clock books and a cactus plant.",
+      "zh": "植物已經做好，也完成時鐘、書本與仙人掌的整幅插畫。"
+    },
+    {
+      "start": 487.73,
+      "end": 494.22,
+      "en": "It was a very interesting CSF drawing in my opinion and I hope you've enjoyed creating this as much as I did.",
+      "zh": "我覺得這是很有趣的 CSS 繪圖，希望你和我一樣享受製作過程。"
+    }
+  ]
+}

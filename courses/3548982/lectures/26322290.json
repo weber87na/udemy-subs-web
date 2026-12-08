@@ -1,0 +1,73 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322290",
+  "title": "Marbles - Incorrect Scenarios",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "87abb1e9b72571391856ef1f5cce8e81cbace911cad8e0238e9cf2fb62e8644c",
+  "cues": [
+    {
+      "start": 1.46,
+      "end": 11.03,
+      "en": "You might wonder what would happen if we tried to emit some more notifications after a complete or error notification.",
+      "zh": "你可能想知道，在 complete 或 error 通知之後，試圖再發出通知會怎樣。"
+    },
+    {
+      "start": 11.98,
+      "end": 17.74,
+      "en": "For example, we might want to inform the Observer about an error and then keep on emitting next values.",
+      "zh": "例如，想通知 Observer 發生錯誤，之後卻繼續發出 next 值。"
+    },
+    {
+      "start": 18.55,
+      "end": 22.26,
+      "en": "Or, we'd like to emit a complete notification after an error.",
+      "zh": "或是在 error 後發出 complete。"
+    },
+    {
+      "start": 23.49,
+      "end": 33.17,
+      "en": "All of these scenarios are invalid in the Observables world. Error means that the Observable says something bad happened and I'm no longer able to",
+      "zh": "這些情境在 Observable 世界都是無效的。error 表示發生問題，已無法繼續"
+    },
+    {
+      "start": 33.33,
+      "end": 37.95,
+      "en": "emit values and complete means that there are no more values to be emitted.",
+      "zh": "發出值；complete 則表示沒有其他值要發出。"
+    },
+    {
+      "start": 38.98,
+      "end": 46.09,
+      "en": "So it's incorrect to emit anything after an error or complete notification. Even if you would try hard",
+      "zh": "因此，在 error 或 complete 之後再發出任何通知都不正確。即使硬是"
+    },
+    {
+      "start": 46.09,
+      "end": 57.2,
+      "en": "and code something like this, like the scenarios we just saw, RxJS wouldn't deliver those extra notifications to the Observer as the Subscription would have already been closed.",
+      "zh": "寫出剛才這些情況，RxJS 也不會將額外通知傳給 Observer，因為訂閱早已關閉。"
+    },
+    {
+      "start": 57.76,
+      "end": 61.87,
+      "en": "So in the first case, the actual outcome would look like this.",
+      "zh": "所以，第一個情況實際結果會像這樣。"
+    },
+    {
+      "start": 63.18,
+      "end": 67.23,
+      "en": "This will happen in the second case, and this for the third.",
+      "zh": "第二個情況是這樣，第三個則是這樣。"
+    },
+    {
+      "start": 68.38,
+      "end": 74.77,
+      "en": "As you can see, once the error or complete notification has been emitted, it's the end of the Subscription.",
+      "zh": "可見，一旦發出 error 或 complete，訂閱就結束了。"
+    }
+  ]
+}

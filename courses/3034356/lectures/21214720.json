@@ -1,0 +1,499 @@
+{
+  "courseId": "3034356",
+  "lectureId": "21214720",
+  "title": "figma logo",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3028ef52b9a6c7c15436c0469b7d23806215cbbf4c4e46821603f04cdc345a8c",
+  "cues": [
+    {
+      "start": 1.18,
+      "end": 1.99,
+      "en": "Hello, everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 2.11,
+      "end": 3.58,
+      "en": "Welcome to this new lesson.",
+      "zh": "歡迎來到新的一堂。"
+    },
+    {
+      "start": 3.61,
+      "end": 8.38,
+      "en": "In the course, in this lesson, we are going to create this nice figure, my logo.",
+      "zh": "這一堂製作漂亮的 Figma 標誌。"
+    },
+    {
+      "start": 8.95,
+      "end": 12.01,
+      "en": "You can see it's just a simple, colorful logo.",
+      "zh": "這是簡單、色彩繽紛的標誌。"
+    },
+    {
+      "start": 12.1,
+      "end": 14.26,
+      "en": "And it consists of five parts.",
+      "zh": "由五個部分組成。"
+    },
+    {
+      "start": 14.38,
+      "end": 17.98,
+      "en": "Two at the top, two in the middle and one at the bottom.",
+      "zh": "上面兩個，中間兩個，下面一個。"
+    },
+    {
+      "start": 18.61,
+      "end": 21.52,
+      "en": "The five parts have the same width and height.",
+      "zh": "五個部分的寬高相同。"
+    },
+    {
+      "start": 21.85,
+      "end": 24.22,
+      "en": "The only difference is the curves that they have.",
+      "zh": "差別只有圓角。"
+    },
+    {
+      "start": 24.55,
+      "end": 30.7,
+      "en": "For example, the first part on the top left corner has some curves around the top left and bottom left",
+      "zh": "例如左上角的第一部分，左上和左下"
+    },
+    {
+      "start": 30.7,
+      "end": 36.71,
+      "en": "corners, while the second part has those curves around the top right and bottom right corners.",
+      "zh": "有圓角；第二部分則是右上和右下有圓角。"
+    },
+    {
+      "start": 37.48,
+      "end": 39.58,
+      "en": "The light blue part here is just the circle.",
+      "zh": "淺藍色部分是圓形。"
+    },
+    {
+      "start": 39.61,
+      "end": 42.85,
+      "en": "So it has curves all around the corners and so on.",
+      "zh": "所以四個角都有圓角，依此類推。"
+    },
+    {
+      "start": 43.03,
+      "end": 45.82,
+      "en": "So let's see how we will create that logo.",
+      "zh": "看看如何製作這個標誌。"
+    },
+    {
+      "start": 46.36,
+      "end": 50.35,
+      "en": "I will go here in my H.T. demo and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 51.74,
+      "end": 53.33,
+      "en": "Give it a class of logo.",
+      "zh": "類別設為 logo。"
+    },
+    {
+      "start": 53.6,
+      "end": 61.7,
+      "en": "So this will be the outer container that holds all the five parts inside it, then inside that I will add another div.",
+      "zh": "這是容納五個部分的外層容器，再在裡面加入 div，"
+    },
+    {
+      "start": 62.93,
+      "end": 64.58,
+      "en": "Give it a class of part.",
+      "zh": "類別設為 part，"
+    },
+    {
+      "start": 65.82,
+      "end": 68.13,
+      "en": "And also a class of part one.",
+      "zh": "並另外加上 part1。"
+    },
+    {
+      "start": 69,
+      "end": 72.51,
+      "en": "So obviously this will be the first part of our logo.",
+      "zh": "它顯然就是標誌第一部分。"
+    },
+    {
+      "start": 73.35,
+      "end": 75.21000000000001,
+      "en": "Then I will copy this div.",
+      "zh": "複製這個 div，"
+    },
+    {
+      "start": 76.18,
+      "end": 78.13,
+      "en": "Pasted again four times.",
+      "zh": "再貼上四次。"
+    },
+    {
+      "start": 79.75,
+      "end": 84.13,
+      "en": "Then change the number right here for each div to target each div individually.",
+      "zh": "修改各個 div 的編號，方便分別選取。"
+    },
+    {
+      "start": 86.49,
+      "end": 91.41,
+      "en": "All right, now, I will go tonight CSX to start creating our logo.",
+      "zh": "接著到 CSS 開始製作標誌。"
+    },
+    {
+      "start": 91.68,
+      "end": 96.39,
+      "en": "First of all, I will target the Container d'Hiv that has the class of logo.",
+      "zh": "先選取 logo 這個容器。"
+    },
+    {
+      "start": 98.33,
+      "end": 99.89,
+      "en": "And I will add Whit's.",
+      "zh": "加入 width，"
+    },
+    {
+      "start": 101.31,
+      "end": 102.91,
+      "en": "One hundred eighty pixels.",
+      "zh": "設為 180px。"
+    },
+    {
+      "start": 103.6,
+      "end": 104.05,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 105.64,
+      "end": 107.22,
+      "en": "270 pixels.",
+      "zh": "設為 270px。"
+    },
+    {
+      "start": 110.45,
+      "end": 113.39,
+      "en": "Then I will add a temporary background of blue.",
+      "zh": "再暫時加入藍色背景。"
+    },
+    {
+      "start": 118.72999999999999,
+      "end": 123.41,
+      "en": "So now you can see we just have a blue background sitting in our browser.",
+      "zh": "現在瀏覽器裡只有藍色背景。"
+    },
+    {
+      "start": 123.77,
+      "end": 126.38,
+      "en": "All right, let's work on the five parts of the logo.",
+      "zh": "接著製作標誌的五個部分。"
+    },
+    {
+      "start": 126.74,
+      "end": 129.41,
+      "en": "I will target the div with the class of part.",
+      "zh": "選取 part，"
+    },
+    {
+      "start": 131.69,
+      "end": 135.35,
+      "en": "Then I will add width 90 pixels.",
+      "zh": "加入 width: 90px。"
+    },
+    {
+      "start": 138.85,
+      "end": 140.53,
+      "en": "Ninety pixels as well.",
+      "zh": "height 也是 90px。"
+    },
+    {
+      "start": 141.43,
+      "end": 147.61,
+      "en": "Then in order to see all the parts, clearly, we will target each part and add a different background to them.",
+      "zh": "為了清楚看出所有部分，分別選取並設定不同背景色。"
+    },
+    {
+      "start": 147.91,
+      "end": 153.49,
+      "en": "So what I will do is I will target the first part that has the class of part one.",
+      "zh": "先選取類別為 part1 的第一個部分，"
+    },
+    {
+      "start": 156.64,
+      "end": 158.44,
+      "en": "And I will add background color.",
+      "zh": "加入 background-color，"
+    },
+    {
+      "start": 160.07,
+      "end": 167.96,
+      "en": "This nice reddish color, then I will pause the video and just do the same for all four of the other divs.",
+      "zh": "使用這個漂亮的偏紅色；接著暫停影片，替其餘四個 div 做相同處理。"
+    },
+    {
+      "start": 173.67000000000002,
+      "end": 180.75,
+      "en": "All right, so now you can see that the five parts are sitting below each other because they are divs and divs are block elements.",
+      "zh": "現在五個部分上下排列，因為 div 是區塊元素。"
+    },
+    {
+      "start": 180.84,
+      "end": 183.45,
+      "en": "So they sit below each other by default.",
+      "zh": "所以預設會上下排列。"
+    },
+    {
+      "start": 184.11,
+      "end": 187.23,
+      "en": "Now, in order to make their layout look the way we want.",
+      "zh": "要讓版面符合需要，"
+    },
+    {
+      "start": 187.68,
+      "end": 192.78,
+      "en": "If you remember, we had two parts at the first line and then two parts below that.",
+      "zh": "還記得第一列有兩個部分，第二列也有兩個，"
+    },
+    {
+      "start": 192.87,
+      "end": 194.94,
+      "en": "And then one part on the last line.",
+      "zh": "最後一列則只有一個。"
+    },
+    {
+      "start": 195.63,
+      "end": 199.02,
+      "en": "We can easily achieve this layout using flex box.",
+      "zh": "使用 Flexbox，很容易做出這種版面。"
+    },
+    {
+      "start": 199.29,
+      "end": 208.8,
+      "en": "So I will just go here inside the container div that has the class of logo and I will add display flex.",
+      "zh": "到 logo 容器加入 display: flex。"
+    },
+    {
+      "start": 212.01,
+      "end": 219.84,
+      "en": "So now you can see the five divs are now sitting side by side and they shrink to fit into the container div.",
+      "zh": "現在五個 div 會並排，並縮小以塞進容器。"
+    },
+    {
+      "start": 220.02,
+      "end": 221.85,
+      "en": "But we don't want them to do that.",
+      "zh": "但我們不希望這樣。"
+    },
+    {
+      "start": 222.12,
+      "end": 228.3,
+      "en": "We want each div to have its default width, which is 90 pixels half of the container width.",
+      "zh": "希望每個 div 保持原本 90px 寬，也就是容器寬度的一半。"
+    },
+    {
+      "start": 228.69,
+      "end": 239.38,
+      "en": "So that the first line will have only two divs because together their width will be one hundred eighty pixels, which is the container width, and then the second two parts will have no space left.",
+      "zh": "第一列只會有兩個 div，因為加起來是容器寬度 180px；接下來兩個就沒有空間，"
+    },
+    {
+      "start": 239.57999999999998,
+      "end": 241.2,
+      "en": "And they will sit in the next line.",
+      "zh": "必須放到下一列。"
+    },
+    {
+      "start": 241.62,
+      "end": 243.96,
+      "en": "Then the last part will sit on the last line.",
+      "zh": "最後一個則位於最後一列。"
+    },
+    {
+      "start": 244.44,
+      "end": 252.48,
+      "en": "So how can we tell the browser not to shrink the five divs and instead make them sit side by side until there's no free space?",
+      "zh": "要如何告訴瀏覽器不要縮小五個 div，而是持續並排，直到沒有空間，"
+    },
+    {
+      "start": 252.99,
+      "end": 256.98,
+      "en": "And when there's no free space, the remaining part should move to the next line?",
+      "zh": "再讓剩下的部分移到下一列？"
+    },
+    {
+      "start": 257.49,
+      "end": 264.8,
+      "en": "Well, we can do that easily by going right here inside the container div and adding flex wrap.",
+      "zh": "很簡單，在容器加入 flex-wrap: wrap。"
+    },
+    {
+      "start": 270.27,
+      "end": 275.61,
+      "en": "And just like that, you can see the five parts are now sitting exactly the way we want.",
+      "zh": "五個部分就會如預期排列。"
+    },
+    {
+      "start": 275.82,
+      "end": 279.33,
+      "en": "And the only thing left is to add different curves to each one of them.",
+      "zh": "只剩替各個部分加上不同圓角。"
+    },
+    {
+      "start": 279.96,
+      "end": 285.15,
+      "en": "So I will go here inside the first div that has the class of part one.",
+      "zh": "到第一個 part1，"
+    },
+    {
+      "start": 285.72,
+      "end": 288.87,
+      "en": "And I will add border top left radius.",
+      "zh": "加入 border-top-left-radius，"
+    },
+    {
+      "start": 290.53,
+      "end": 291.4,
+      "en": "Fifty percent.",
+      "zh": "設成 50%。"
+    },
+    {
+      "start": 292.58,
+      "end": 294.86,
+      "en": "And border bottom left radius.",
+      "zh": "以及 border-bottom-left-radius，"
+    },
+    {
+      "start": 296.48,
+      "end": 298.04,
+      "en": "Fifty percent as well.",
+      "zh": "也設成 50%。"
+    },
+    {
+      "start": 301.61,
+      "end": 306.98,
+      "en": "Then below that, inside the second part, I will add border top right radius.",
+      "zh": "第二個部分則加入 border-top-right-radius，"
+    },
+    {
+      "start": 311.22,
+      "end": 313.5,
+      "en": "And border bottom right radius.",
+      "zh": "還有 border-bottom-right-radius，"
+    },
+    {
+      "start": 315.88,
+      "end": 317.5,
+      "en": "Fifty percent as well.",
+      "zh": "同樣都是 50%。"
+    },
+    {
+      "start": 319.71,
+      "end": 323.52,
+      "en": "Then for the third part, it will have curves similar to the first part.",
+      "zh": "第三個部分的圓角和第一個相同。"
+    },
+    {
+      "start": 323.79,
+      "end": 329.79,
+      "en": "So I will copy the code from the first part and pasted inside the third part.",
+      "zh": "所以複製第一部分的程式碼，貼到第三部分。"
+    },
+    {
+      "start": 332.81,
+      "end": 335.06,
+      "en": "Then the forest part will be a circle.",
+      "zh": "第四部分是圓形。"
+    },
+    {
+      "start": 335.27,
+      "end": 337.52,
+      "en": "So I will just add border radius.",
+      "zh": "因此只要加入 border-radius，"
+    },
+    {
+      "start": 338.98,
+      "end": 339.90999999999997,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 342.79,
+      "end": 347.53,
+      "en": "And finally, for the fifth part, I will add border top left radius.",
+      "zh": "最後第五部分加入 border-top-left-radius，"
+    },
+    {
+      "start": 350.22,
+      "end": 351.12,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 352.35,
+      "end": 354.39,
+      "en": "And border bottom left radius.",
+      "zh": "再加入 border-bottom-left-radius，"
+    },
+    {
+      "start": 357.63,
+      "end": 358.40999999999997,
+      "en": "Fifty percent.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 359.82,
+      "end": 362.58,
+      "en": "Then finally, border bottom right radius.",
+      "zh": "最後 border-bottom-right-radius，"
+    },
+    {
+      "start": 365.64,
+      "end": 367.2,
+      "en": "Fifty percent as well.",
+      "zh": "也設成 50%。"
+    },
+    {
+      "start": 370.01,
+      "end": 375.56,
+      "en": "And just like that, everyone you can see all five parts are looking exactly the way we want.",
+      "zh": "各位，現在五個部分都呈現想要的樣子。"
+    },
+    {
+      "start": 375.8,
+      "end": 380.81,
+      "en": "And together they create the logo and the only thing left is this blue background here.",
+      "zh": "它們一起形成標誌，只剩這塊藍色背景。"
+    },
+    {
+      "start": 381.26,
+      "end": 382.25,
+      "en": "We want to remove it.",
+      "zh": "我們要移除它。"
+    },
+    {
+      "start": 382.4,
+      "end": 385.73,
+      "en": "So I will go inside the div with the class of logo.",
+      "zh": "到 logo 這個 div，"
+    },
+    {
+      "start": 386.69,
+      "end": 388.67,
+      "en": "And I will remove this background.",
+      "zh": "移除背景。"
+    },
+    {
+      "start": 392.47,
+      "end": 398.67,
+      "en": "And just like that, everybody, we have finished creating this nice, colorful flat logo that looks really good.",
+      "zh": "各位，這樣就完成漂亮、色彩繽紛的扁平標誌，看起來很好。"
+    }
+  ]
+}

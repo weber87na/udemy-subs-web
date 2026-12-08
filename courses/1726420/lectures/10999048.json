@@ -1,0 +1,229 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10999048",
+  "title": "AsyncSubject and ReplaySubject - Learn the Differences",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d85e338d1a67c5f053246f3c59a7d963df9daf1fb5b95d36ce6664b3382f0f15",
+  "cues": [
+    {
+      "start": 4.45,
+      "end": 6.75,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.76,
+      "end": 10.39,
+      "en": "In this lesson, we are going to talk about two new types of subjects.",
+      "zh": "這堂課要談兩種新的 Subject。"
+    },
+    {
+      "start": 10.39,
+      "end": 14.59,
+      "en": "We are going to talk about async subjects and replace subjects.",
+      "zh": "也就是 AsyncSubject 與 ReplaySubject。"
+    },
+    {
+      "start": 14.59,
+      "end": 25.78,
+      "en": "The async subject is ideal for using with long running calculations where we have here an observable that is emitting here a lot of intermediate calculation values.",
+      "zh": "AsyncSubject 適合長時間計算，Observable 在過程中會發出許多中間計算值。"
+    },
+    {
+      "start": 25.78,
+      "end": 34.48,
+      "en": "Let's say that a calculation is ongoing and we are progressively reporting here the latest most up to date value of that calculation.",
+      "zh": "假設計算仍在進行，我們逐步回報目前最新的計算值。"
+    },
+    {
+      "start": 34.48,
+      "end": 38.17,
+      "en": "But the calculation has not finished yet.",
+      "zh": "但計算還沒結束。"
+    },
+    {
+      "start": 38.2,
+      "end": 46.18,
+      "en": "When the calculation is finished, then the last value of the subject is going to be emitted and then the subject is going to be completed.",
+      "zh": "計算完成時，才發出 Subject 的最後一個值，然後讓 Subject 完成。"
+    },
+    {
+      "start": 46.18,
+      "end": 52.54,
+      "en": "In this scenario, we really don't want to receive the intermediate values of the calculation.",
+      "zh": "這種情境中，我們其實不想收到中間計算值。"
+    },
+    {
+      "start": 52.54,
+      "end": 59.47,
+      "en": "Instead, what we would like to receive is the last value that got emitted just before completion.",
+      "zh": "而是只想收到完成前最後發出的值。"
+    },
+    {
+      "start": 59.47,
+      "end": 62.54,
+      "en": "So that's the final value of the calculation.",
+      "zh": "也就是計算的最終結果。"
+    },
+    {
+      "start": 62.54,
+      "end": 69.17,
+      "en": "In order to implement that use case, we can use the async subject from Rxjs.",
+      "zh": "要實作這個情境，可以使用 RxJS 的 AsyncSubject。"
+    },
+    {
+      "start": 69.2,
+      "end": 77.27,
+      "en": "Async subject will wait for observable completion before emitting any of the values to the multiple subscribers.",
+      "zh": "AsyncSubject 會先等到 Observable 完成，才向多個訂閱者發出值。"
+    },
+    {
+      "start": 77.27,
+      "end": 80.56,
+      "en": "The value emitted is going to be the last value.",
+      "zh": "發出的會是最後一個值。"
+    },
+    {
+      "start": 80.57,
+      "end": 83.6,
+      "en": "Let's then see how async subject behaves.",
+      "zh": "來看看 AsyncSubject 的行為。"
+    },
+    {
+      "start": 83.6,
+      "end": 89.28999999999999,
+      "en": "If we switch here to the console, we are going to see that this subscriber here, even though it's",
+      "zh": "切到主控台，可以看到這個訂閱者，雖然"
+    },
+    {
+      "start": 89.3,
+      "end": 96.14,
+      "en": "subscribed early to this observable, it did not receive the intermediate values one and two.",
+      "zh": "很早就訂閱 Observable，但沒有收到中間值 1 與 2。"
+    },
+    {
+      "start": 96.25999999999999,
+      "end": 101.36,
+      "en": "Our first subscriber only received the last value three as expected.",
+      "zh": "第一個訂閱者如預期只收到最後的值 3。"
+    },
+    {
+      "start": 101.36,
+      "end": 111.25999999999999,
+      "en": "And notice that if we comment out here the completion of the subject, we are going to see that no value gets received here by this subscriber.",
+      "zh": "注意，如果將 Subject 的 complete 呼叫註解掉，這個訂閱者就收不到任何值。"
+    },
+    {
+      "start": 111.25999999999999,
+      "end": 117.8,
+      "en": "So completion is essential before emitting the final result of the long running calculation.",
+      "zh": "因此，完成這件事，是發出長時間計算最終結果的必要條件。"
+    },
+    {
+      "start": 117.8,
+      "end": 127.01,
+      "en": "Let's now see what happens if we add here a second late subscriber, we are going to do that using setTimeout just like we did before.",
+      "zh": "現在看看加入第二個晚訂閱者會如何，和先前一樣使用 setTimeout。"
+    },
+    {
+      "start": 127.01,
+      "end": 135.47,
+      "en": "So let's say that we are going to wait for three seconds and then we are going to subscribe here using a second subscriber.",
+      "zh": "例如，等三秒後，再由第二個訂閱者訂閱。"
+    },
+    {
+      "start": 135.47,
+      "end": 138.44,
+      "en": "Let's see how the program behaves this time.",
+      "zh": "看看這次程式的行為。"
+    },
+    {
+      "start": 138.44,
+      "end": 149.06,
+      "en": "So what we would expect here is that both the first and the second subscriber receive the last value of the calculation, which is what happens.",
+      "zh": "我們預期兩個訂閱者都收到計算最後的值，而結果確實如此。"
+    },
+    {
+      "start": 149.06,
+      "end": 157.7,
+      "en": "As we can see, the async subject is ideal for handling long running calculations where we really want only to receive the last value.",
+      "zh": "可見 AsyncSubject 適合只需要最後結果的長時間計算。"
+    },
+    {
+      "start": 157.7,
+      "end": 165.23,
+      "en": "There are other situations, however, where late subscribers want to receive the complete stream from the beginning.",
+      "zh": "不過，還有其他情況，較晚訂閱者想從頭收到完整串流。"
+    },
+    {
+      "start": 165.23,
+      "end": 172.19,
+      "en": "So here our second subscriber might potentially be interested not only in the last value that would",
+      "zh": "這裡第二個訂閱者可能不只想收到最後的值，講師將它和"
+    },
+    {
+      "start": 172.19,
+      "end": 180.71,
+      "en": "be provided by behavior subject, but this second subscriber might also want here to receive all the intermediate values himself.",
+      "zh": "BehaviorSubject 提供的最近值相比，也可能希望收到所有中間值。"
+    },
+    {
+      "start": 180.71,
+      "end": 188.63,
+      "en": "So in order to enable that, we can use instead of the async subject, the replace subject, the replace",
+      "zh": "為了做到這點，可以改用 ReplaySubject 取代 AsyncSubject。Replay"
+    },
+    {
+      "start": 188.63,
+      "end": 196.34,
+      "en": "subject, like the name suggests, is going to replace the complete observable to all late subscribers.",
+      "zh": "Subject 顧名思義，會將完整 Observable 的值重播給所有較晚的訂閱者。"
+    },
+    {
+      "start": 196.34,
+      "end": 203.9,
+      "en": "And notice that this logic is not linked to observable completion so we don't have to wait for the observable",
+      "zh": "注意，這個邏輯與 Observable 是否完成無關，所以不必等待 Observable"
+    },
+    {
+      "start": 203.93,
+      "end": 212.51,
+      "en": "to complete for late subscribers to have all the values replayed back to them after the second subscription.",
+      "zh": "完成，較晚的訂閱者就能在訂閱後收到所有重播的值。"
+    },
+    {
+      "start": 212.51,
+      "end": 224.42000000000002,
+      "en": "If a new value gets emitted, let's say that we emit here value number four, then this value is going to be broadcasted to both subscribers, just like the case of a normal subject.",
+      "zh": "如果之後又發出新值，例如 4，就會像一般 Subject 一樣，將它廣播給兩個訂閱者。"
+    },
+    {
+      "start": 224.42000000000002,
+      "end": 232.97,
+      "en": "So as you can see, after the emission of value number four, the first subscriber and the second subscriber received this new value.",
+      "zh": "因此，發出 4 之後，第一個與第二個訂閱者都收到新值。"
+    },
+    {
+      "start": 232.97,
+      "end": 236.45,
+      "en": "And with this, we have covered several different types of subjects.",
+      "zh": "至此，我們介紹了幾種不同的 Subject。"
+    },
+    {
+      "start": 236.45,
+      "end": 239.87,
+      "en": "Let's now start implementing our custom store solution.",
+      "zh": "接著開始實作自訂 Store 解決方案。"
+    },
+    {
+      "start": 239.87,
+      "end": 243.44,
+      "en": "Let's start by deciding what subject do we need to use.",
+      "zh": "先決定需要使用哪一種 Subject。"
+    }
+  ]
+}

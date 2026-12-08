@@ -1,0 +1,403 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10998838",
+  "title": "What are RxJs Subjects? A Simple Explanation",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "53a1817a05eb8fad7f7e475f080c8296b1285d90ad4e6049e77d606c4cf3d43b",
+  "cues": [
+    {
+      "start": 4.15,
+      "end": 6.58,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.61,
+      "end": 11.26,
+      "en": "In this lesson, we're going to be introducing the notion of Rxjs subject.",
+      "zh": "這堂課要介紹 RxJS Subject 的概念。"
+    },
+    {
+      "start": 11.29,
+      "end": 19,
+      "en": "We have kept this notion to the end of the course because the notion of subject might easily be misused.",
+      "zh": "我們把這個概念留到課程最後，因為 Subject 很容易被誤用。"
+    },
+    {
+      "start": 19.03,
+      "end": 26.92,
+      "en": "It's better to, as much as possible, create our observables using, for example, observable dot create",
+      "zh": "比較好的方式，是盡可能使用例如 Observable.create 來建立 Observable，"
+    },
+    {
+      "start": 26.92,
+      "end": 34.81,
+      "en": "like we have done here in our Http observable or by using some of the many methods available in Rxjs",
+      "zh": "就像這裡的 HTTP Observable，或使用 RxJS 提供的許多方法，"
+    },
+    {
+      "start": 34.81,
+      "end": 44.29,
+      "en": "such as, for example, from promise and other methods like of that allow us to create an observable directly from a source.",
+      "zh": "例如 fromPromise、of 等，直接從來源建立 Observable。"
+    },
+    {
+      "start": 44.29,
+      "end": 51.73,
+      "en": "However, if some of those methods are not convenient, or if we run into a source of data that is not",
+      "zh": "不過，如果這些方法不方便使用，或遇到某個資料來源，"
+    },
+    {
+      "start": 51.73,
+      "end": 60.25,
+      "en": "easily transformable into an observable, or if we are doing multicasting of one value to multiple separate",
+      "zh": "不容易轉成 Observable，或是要將一個值多播給多個獨立的"
+    },
+    {
+      "start": 60.25,
+      "end": 65.36,
+      "en": "observable consumers, then we might want to look into the notion of subject.",
+      "zh": "Observable 使用者，就可以考慮 Subject。"
+    },
+    {
+      "start": 65.36,
+      "end": 73.03999999999999,
+      "en": "So here in our Http observable, we have here a very clear separation between the observable that is",
+      "zh": "這裡的 HTTP Observable，清楚區分了 Observable，"
+    },
+    {
+      "start": 73.03999999999999,
+      "end": 79.13,
+      "en": "getting returned here by the create method and the observer, which is this parameter here that allows",
+      "zh": "也就是 create 方法傳回的物件，以及 Observer，也就是這個參數，讓"
+    },
+    {
+      "start": 79.13,
+      "end": 86.39,
+      "en": "us to either emit a new value using next or complete or error out the observable.",
+      "zh": "我們能用 next 發出新值，或讓 Observable 完成或以錯誤結束。"
+    },
+    {
+      "start": 86.39,
+      "end": 93.22999999999999,
+      "en": "In this way of creating observables, there is a very clear separation between the observable and the observer.",
+      "zh": "這種建立 Observable 的方式，讓 Observable 與 Observer 清楚分離。"
+    },
+    {
+      "start": 93.25999999999999,
+      "end": 104.78,
+      "en": "But there are many situations where this is not a very convenient way of creating an observable, and in those situations we can resort to the use of a subject.",
+      "zh": "但許多情況下，這種建立方式不太方便，這時就能使用 Subject。"
+    },
+    {
+      "start": 104.81,
+      "end": 110.87,
+      "en": "A subject is at the same time an observer and an observable.",
+      "zh": "Subject 同時是 Observer 與 Observable。"
+    },
+    {
+      "start": 110.87,
+      "end": 116.12,
+      "en": "Let's switch here to the about component and quickly create a new subject.",
+      "zh": "切到 About 元件，快速建立一個 Subject。"
+    },
+    {
+      "start": 116.12,
+      "end": 119.3,
+      "en": "We are going to define here a variable called subject.",
+      "zh": "定義名為 subject 的變數。"
+    },
+    {
+      "start": 119.3,
+      "end": 123.65,
+      "en": "And we are going to assign it a new subject that we are going to instantiate.",
+      "zh": "指定一個新建立的 Subject 實例給它。"
+    },
+    {
+      "start": 123.68,
+      "end": 128.09,
+      "en": "Now let's have a look at the API of this subject.",
+      "zh": "看看 Subject 的 API。"
+    },
+    {
+      "start": 128.12,
+      "end": 134.27,
+      "en": "We have here the same methods that we had in the case of an observable we have here.",
+      "zh": "這裡有剛才看到的那些方法，"
+    },
+    {
+      "start": 134.27,
+      "end": 141.5,
+      "en": "The next method we have here the error method and we have here the complete method as well.",
+      "zh": "包括 next、error，以及 complete。"
+    },
+    {
+      "start": 141.53,
+      "end": 146.15,
+      "en": "But we have more than these three observer specific methods.",
+      "zh": "但不只這三個 Observer 專屬的方法。"
+    },
+    {
+      "start": 146.15,
+      "end": 155.42000000000002,
+      "en": "We have also here the pipe function call so we can pipe this subject together with any rxjs operator.",
+      "zh": "也有 pipe 函式，所以能把 Subject 與任何 RxJS 運算子串接。"
+    },
+    {
+      "start": 155.42000000000002,
+      "end": 161.78,
+      "en": "So a subject, it looks like it's simultaneously an observable and an observer.",
+      "zh": "因此，Subject 看起來同時是 Observable 與 Observer。"
+    },
+    {
+      "start": 161.78,
+      "end": 167.66,
+      "en": "We can directly emit values with it, but we can also combine it with other observables.",
+      "zh": "可以直接用它發出值，也能將它與其他 Observable 組合。"
+    },
+    {
+      "start": 167.66,
+      "end": 178.91,
+      "en": "Although we could use a subject here as a public member variable, for example, of this component and share it directly with other components of the application, that is usually not a good idea.",
+      "zh": "雖然可以把 Subject 當成例如這個元件的公開成員變數，直接分享給其他元件，但通常不是好主意。"
+    },
+    {
+      "start": 178.94,
+      "end": 185.57,
+      "en": "The subject is meant to be private to the part of the application that is emitting a given set of data,",
+      "zh": "Subject 應該保留在發出特定資料的那部分程式內部，"
+    },
+    {
+      "start": 185.6,
+      "end": 194.48,
+      "en": "the same way that here in our Http observable, we wouldn't want other parts of the program to get access here to this observer.",
+      "zh": "就像在 HTTP Observable 裡，不希望程式其他部分能取得這個 Observer。"
+    },
+    {
+      "start": 194.51,
+      "end": 203.3,
+      "en": "Only this part of the program can emit errors, complete the Http observable or emit the back end response.",
+      "zh": "只有這部分程式能發出錯誤、讓 HTTP Observable 完成，或發出後端回應。"
+    },
+    {
+      "start": 203.3,
+      "end": 210.25,
+      "en": "It would not be a very good idea to share this observer outside of this method.",
+      "zh": "把 Observer 分享到這個方法之外，並不是好主意。"
+    },
+    {
+      "start": 210.26,
+      "end": 219.11,
+      "en": "Going back here to the about component, we can quickly derive an observable from the subject by using the following method.",
+      "zh": "回到 About 元件，可以透過以下方法，輕鬆從 Subject 衍生 Observable。"
+    },
+    {
+      "start": 219.11,
+      "end": 222.23,
+      "en": "We are going to do subject as observable.",
+      "zh": "呼叫 subject.asObservable。"
+    },
+    {
+      "start": 222.23,
+      "end": 229.91,
+      "en": "This is going to get us back an observable that we can assign here to a variable that we are going to call simply series one.",
+      "zh": "它會傳回 Observable，我們把它指定給變數，簡單稱為 series one。"
+    },
+    {
+      "start": 229.91,
+      "end": 235.67000000000002,
+      "en": "So this observable here is emitting the values of the subject.",
+      "zh": "這個 Observable 會發出 Subject 的值。"
+    },
+    {
+      "start": 235.67000000000002,
+      "end": 245.87,
+      "en": "This means that if we do subject dot next and we issue here a couple of values, let's say we are going to issue the values one, two and three.",
+      "zh": "這表示，如果呼叫 subject.next，發出幾個值，例如 1、2、3，"
+    },
+    {
+      "start": 245.9,
+      "end": 254.15,
+      "en": "These values that are getting emitted here via this subject are also being emitted here in its derived observable.",
+      "zh": "透過 Subject 發出的這些值，也會由衍生的 Observable 發出。"
+    },
+    {
+      "start": 254.15,
+      "end": 261.5,
+      "en": "It's okay to share here the series observable with other parts of the application because unlike here,",
+      "zh": "可以將 series Observable 分享給應用程式其他部分，因為它不像"
+    },
+    {
+      "start": 261.5,
+      "end": 269.6,
+      "en": "the subject we don't have here the next or error or complete methods that we have in case of the subject.",
+      "zh": "Subject，沒有 Subject 擁有的 next、error 或 complete 方法。"
+    },
+    {
+      "start": 269.6,
+      "end": 276.92,
+      "en": "So other parts of the application will only be able to subscribe to the values emitted by this observable.",
+      "zh": "因此，應用程式其他部分只能訂閱這個 Observable 發出的值。"
+    },
+    {
+      "start": 276.95,
+      "end": 288.53,
+      "en": "But they will not be able to emit values on behalf of the observable itself in order to see that this series observable behaves like any other observable.",
+      "zh": "但不能代替 Observable 本身發出值。為了確認 series Observable 的行為與其他 Observable 相同，"
+    },
+    {
+      "start": 288.53,
+      "end": 289.73,
+      "en": "Let's do the following.",
+      "zh": "我們做以下操作。"
+    },
+    {
+      "start": 289.73,
+      "end": 293.99,
+      "en": "We are going to move it here and we are going to define it next.",
+      "zh": "把它移到這裡，接著定義它。"
+    },
+    {
+      "start": 293.99,
+      "end": 300.32,
+      "en": "We are going to immediately subscribe to it, so we are going to subscribe and log the.",
+      "zh": "然後立即訂閱，並將"
+    },
+    {
+      "start": 300.34,
+      "end": 303.58,
+      "en": "Values here to the console using console dot log.",
+      "zh": "值透過 console.log 記錄到主控台。"
+    },
+    {
+      "start": 303.58,
+      "end": 311.98,
+      "en": "Next, we are going to emit three values for this observable and we're going to go ahead and call complete on it.",
+      "zh": "接著，為這個 Observable 發出三個值，再呼叫 complete。"
+    },
+    {
+      "start": 312.01,
+      "end": 321.94,
+      "en": "The idea here is to demonstrate that we have just used the subject to produce a custom observable let's see this observable in action.",
+      "zh": "目的是示範，我們剛才用 Subject 產生了自訂 Observable。看看實際運作。"
+    },
+    {
+      "start": 321.94,
+      "end": 329.32,
+      "en": "If we check here the console, we're going to see that we have here the values one, two, three, defined as expected.",
+      "zh": "查看主控台，會看到如預期出現 1、2、3。"
+    },
+    {
+      "start": 329.32,
+      "end": 334.69,
+      "en": "As we can see, a subject is a very convenient way of creating a custom observable.",
+      "zh": "可見 Subject 是建立自訂 Observable 很方便的方式。"
+    },
+    {
+      "start": 334.69,
+      "end": 340.09000000000003,
+      "en": "What we have here is much easier to understand than using observable dot create.",
+      "zh": "這個寫法比使用 Observable.create 更容易理解。"
+    },
+    {
+      "start": 340.12,
+      "end": 342.01,
+      "en": "There are a couple of differences though.",
+      "zh": "不過也有幾個差異。"
+    },
+    {
+      "start": 342.04,
+      "end": 349.96,
+      "en": "We don't have any way of providing unsubscribe logic to our observable that gets derived here from this subject.",
+      "zh": "對於這個從 Subject 衍生的 Observable，我們沒有提供取消訂閱邏輯的方式。"
+    },
+    {
+      "start": 349.96,
+      "end": 356.40999999999997,
+      "en": "And we also run the risk of sharing accidentally the subject with other parts of the application, which",
+      "zh": "也有可能不小心把 Subject 分享給應用程式其他部分，"
+    },
+    {
+      "start": 356.40999999999997,
+      "end": 362.65,
+      "en": "means that those other parts of the application could potentially take over the behavior of the observable",
+      "zh": "代表它們可能直接接管 Observable 的行為，"
+    },
+    {
+      "start": 362.68,
+      "end": 368.62,
+      "en": "by directly calling next complete or error on the subject, which is not intended.",
+      "zh": "對 Subject 呼叫 next、complete 或 error，而這不是原本的意圖。"
+    },
+    {
+      "start": 368.65,
+      "end": 372.49,
+      "en": "By this reason, we should try to use subjects as little as possible.",
+      "zh": "因此，應盡量少用 Subject。"
+    },
+    {
+      "start": 372.49,
+      "end": 379.72,
+      "en": "Instead, we should try to derive our observables directly from the source as much as possible, using",
+      "zh": "相反地，盡可能直接從來源衍生 Observable，使用"
+    },
+    {
+      "start": 379.72,
+      "end": 386.92,
+      "en": "methods such as, for example, from promise to derive an observable from a promise or simply the from",
+      "zh": "例如 fromPromise，從 Promise 衍生 Observable；或直接使用 from"
+    },
+    {
+      "start": 386.92,
+      "end": 393.34000000000003,
+      "en": "method that allows us to derive an observable directly from a browser event, for example.",
+      "zh": "方法。講師在這裡以從瀏覽器事件衍生 Observable 作為例子。"
+    },
+    {
+      "start": 393.34000000000003,
+      "end": 401.65,
+      "en": "So these are the preferred ways for creating our own observable by using this rxjs utility methods.",
+      "zh": "因此，優先使用這些 RxJS 工具方法，建立自己的 Observable。"
+    },
+    {
+      "start": 401.65,
+      "end": 411.55,
+      "en": "However, if by some reason that is not practical or even possible, then using a subject is a great way of creating a custom observable.",
+      "zh": "不過，如果因某種原因不實際，甚至做不到，Subject 就是建立自訂 Observable 的好方法。"
+    },
+    {
+      "start": 411.55,
+      "end": 417.13,
+      "en": "Notice that another very common use case for a rxjs subjects is multicasting.",
+      "zh": "注意，RxJS Subject 另一個常見使用情境是多播。"
+    },
+    {
+      "start": 417.13,
+      "end": 427.66,
+      "en": "In the case of multicasting, we want to take one value from one observable stream and re-emit that into multiple separate output streams.",
+      "zh": "多播時，我們從一個 Observable 串流取得值，重新發到多個獨立的輸出串流。"
+    },
+    {
+      "start": 427.69,
+      "end": 434.38,
+      "en": "As we will see, the notion of subject is going to be essential for us to implement our own custom store solution.",
+      "zh": "稍後會看到，Subject 對於實作自訂 Store 解決方案非常重要。"
+    },
+    {
+      "start": 434.38,
+      "end": 436.33,
+      "en": "Let's then learn more about subjects.",
+      "zh": "接著更深入認識 Subject。"
+    },
+    {
+      "start": 436.33,
+      "end": 440.44,
+      "en": "Let's cover what are the multiple different types of subjects.",
+      "zh": "我們來介紹各種不同類型的 Subject。"
+    }
+  ]
+}

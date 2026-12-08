@@ -1,0 +1,919 @@
+{
+  "courseId": "3034356",
+  "lectureId": "42430302",
+  "title": "koala drawing",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0411c9b326aa4133cd0a867f4e73710add195e9cb2a750765bf3b919af2b5f0d",
+  "cues": [
+    {
+      "start": 0.77,
+      "end": 4.31,
+      "en": "Hey there everyone, welcome to this new lesson in the course.",
+      "zh": "嗨，各位，歡迎來到新的一堂課。"
+    },
+    {
+      "start": 4.31,
+      "end": 7.94,
+      "en": "In this lesson we are going to create this cool koala drawing.",
+      "zh": "這一堂製作很棒的無尾熊圖案。"
+    },
+    {
+      "start": 7.94,
+      "end": 16.04,
+      "en": "You can see it consists of simple shapes, basically a bunch of circles with different sizes that are positioned to compose this drawing.",
+      "zh": "它由簡單形狀組成，基本上就是不同尺寸的圓形，定位後組合成圖案。"
+    },
+    {
+      "start": 16.04,
+      "end": 18.2,
+      "en": "We have the bigger circle as the head.",
+      "zh": "最大的圓形是頭。"
+    },
+    {
+      "start": 18.29,
+      "end": 25.55,
+      "en": "Then each ear also consists of two circles, an outer circle and an inner one, then the eyes and the nose.",
+      "zh": "每隻耳朵也由內外兩個圓形組成，另外還有眼睛與鼻子。"
+    },
+    {
+      "start": 25.55,
+      "end": 26.3,
+      "en": "Great!",
+      "zh": "很好。"
+    },
+    {
+      "start": 26.3,
+      "end": 28.55,
+      "en": "Let's start creating our HTML.",
+      "zh": "開始建立 HTML。"
+    },
+    {
+      "start": 28.55,
+      "end": 30.47,
+      "en": "I will go here and add a div.",
+      "zh": "加入 div，"
+    },
+    {
+      "start": 31.17,
+      "end": 34.92,
+      "en": "With a class of container to wrap all of our parts inside it.",
+      "zh": "類別設為 container，將所有零件包在裡面。"
+    },
+    {
+      "start": 35.52,
+      "end": 39.78,
+      "en": "Then inside that I will add a new div with a class of head.",
+      "zh": "再在裡面加入 div，類別設為 head。"
+    },
+    {
+      "start": 40.41,
+      "end": 44.34,
+      "en": "All right, let's go to our CSS and target the container div.",
+      "zh": "到 CSS 選取 container。"
+    },
+    {
+      "start": 47.39,
+      "end": 48.83,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 49.42,
+      "end": 53.65,
+      "en": "Relative width 600 pixels.",
+      "zh": "設為 relative，width: 600px。"
+    },
+    {
+      "start": 54.01,
+      "end": 54.67,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 55.57,
+      "end": 60.31,
+      "en": "420 pixels, then background color red.",
+      "zh": "設為 420px，再把背景設為紅色。"
+    },
+    {
+      "start": 61.08,
+      "end": 67.05,
+      "en": "So as you can see, we have this red background that we will use as a background canvas for our drawing.",
+      "zh": "這個紅色背景會當作繪圖畫布。"
+    },
+    {
+      "start": 67.47,
+      "end": 71.01,
+      "en": "Then below that I will target the div with the class of head.",
+      "zh": "下面選取 head。"
+    },
+    {
+      "start": 71.4,
+      "end": 77.07,
+      "en": "Then add position absolute in order to position it relative to the red background.",
+      "zh": "加入 position: absolute，讓它相對紅色背景定位。"
+    },
+    {
+      "start": 77.31,
+      "end": 84.69,
+      "en": "Then add width 300 pixels and add height 285 pixels.",
+      "zh": "width 設為 300px，height 設為 285px。"
+    },
+    {
+      "start": 85.55,
+      "end": 85.91,
+      "en": "Then.",
+      "zh": "接著"
+    },
+    {
+      "start": 85.91,
+      "end": 86.78,
+      "en": "Background.",
+      "zh": "設定 background，"
+    },
+    {
+      "start": 87.56,
+      "end": 89.18,
+      "en": "This light blue color.",
+      "zh": "使用淺藍色。"
+    },
+    {
+      "start": 90.92,
+      "end": 95,
+      "en": "I will also add border radius 50%.",
+      "zh": "也加入 border-radius: 50%。"
+    },
+    {
+      "start": 95.15,
+      "end": 100.94,
+      "en": "Then to position it in the center, I will go here inside the container div and add display.",
+      "zh": "為了置中，到 container 加入 display，"
+    },
+    {
+      "start": 101.64,
+      "end": 109.65,
+      "en": "Flex, justify Content Center and Align Items Center as well.",
+      "zh": "設為 flex，再加上 justify-content: center、align-items: center。"
+    },
+    {
+      "start": 109.68,
+      "end": 112.5,
+      "en": "And now we have this circle here in the center.",
+      "zh": "圓形現在就在中央。"
+    },
+    {
+      "start": 112.65,
+      "end": 113.25,
+      "en": "Great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 113.25,
+      "end": 114.72,
+      "en": "Let's add the ears.",
+      "zh": "接著做耳朵。"
+    },
+    {
+      "start": 114.75,
+      "end": 118.14,
+      "en": "I will go to our HTML and add a new div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 118.62,
+      "end": 123.33,
+      "en": "Give it a class of ear and another class of ear left.",
+      "zh": "類別設為 ear，再加上 ear-left。"
+    },
+    {
+      "start": 125.43,
+      "end": 130.26,
+      "en": "And inside it I will add another div with a class of inner ear.",
+      "zh": "裡面再加入類別為 inner-ear 的 div。"
+    },
+    {
+      "start": 132.53,
+      "end": 134.03,
+      "en": "Then I'll duplicate that.",
+      "zh": "複製這段，"
+    },
+    {
+      "start": 134.69,
+      "end": 136.79,
+      "en": "And change ere left to ere.",
+      "zh": "將 ear-left 改為 ear-"
+    },
+    {
+      "start": 136.79,
+      "end": 138.8,
+      "en": "Right to target the right ear.",
+      "zh": "right，作為右耳。"
+    },
+    {
+      "start": 139.16,
+      "end": 139.73,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 139.73,
+      "end": 143.6,
+      "en": "I will go to my CSS and target the div with the class of ear.",
+      "zh": "到 CSS 選取 ear。"
+    },
+    {
+      "start": 144.68,
+      "end": 153.95,
+      "en": "Then I'll add position absolute to position it relative to the head, then width 180 pixels, height",
+      "zh": "加入 position: absolute，相對於 head 定位，再加入 width: 180px，height"
+    },
+    {
+      "start": 154.46,
+      "end": 159.05,
+      "en": "185 pixels, then background blue for now.",
+      "zh": "設為 185px，背景暫時用藍色。"
+    },
+    {
+      "start": 159.65,
+      "end": 164.45,
+      "en": "And to make it a circle, I will add border radius 50%.",
+      "zh": "加入 border-radius: 50%，讓它變成圓形。"
+    },
+    {
+      "start": 164.45,
+      "end": 167.03,
+      "en": "Then I want to shift it towards the bottom a little.",
+      "zh": "再稍微向下移。"
+    },
+    {
+      "start": 167.03,
+      "end": 170.32999999999998,
+      "en": "So I will add top 15 pixels.",
+      "zh": "加入 top: 15px。"
+    },
+    {
+      "start": 170.32999999999998,
+      "end": 173.78,
+      "en": "And as you can see we have this blue circle on the left.",
+      "zh": "現在左邊有個藍色圓形。"
+    },
+    {
+      "start": 173.78,
+      "end": 177.05,
+      "en": "It's actually two circles because we added two divs.",
+      "zh": "其實有兩個，因為加入了兩個 div。"
+    },
+    {
+      "start": 177.05,
+      "end": 178.19,
+      "en": "Let's position them.",
+      "zh": "接著定位。"
+    },
+    {
+      "start": 178.19,
+      "end": 181.16,
+      "en": "I will target the div with a class of ear left.",
+      "zh": "選取 ear-left，"
+    },
+    {
+      "start": 182.5,
+      "end": 185.56,
+      "en": "And add left -60 pixels.",
+      "zh": "加入 left: -60px。"
+    },
+    {
+      "start": 185.86,
+      "end": 188.23,
+      "en": "Then I'll target the ear right div.",
+      "zh": "再選取 ear-right，"
+    },
+    {
+      "start": 191.41,
+      "end": 192.64,
+      "en": "And add, right?",
+      "zh": "加入 right，"
+    },
+    {
+      "start": 193.15,
+      "end": 194.8,
+      "en": "-60 pixels.",
+      "zh": "設為 -60px。"
+    },
+    {
+      "start": 195.13,
+      "end": 199.6,
+      "en": "As you can see, we have these two circles, one on the left and the other on the right.",
+      "zh": "現在有兩個圓形，左右各一個。"
+    },
+    {
+      "start": 199.84,
+      "end": 201.31,
+      "en": "Let's add the inner ears.",
+      "zh": "接著做內耳。"
+    },
+    {
+      "start": 201.31,
+      "end": 204.85,
+      "en": "It will be a smaller circle centered inside those two circles.",
+      "zh": "它會是置中於這兩個圓形裡的小圓形。"
+    },
+    {
+      "start": 204.85,
+      "end": 207.79,
+      "en": "I will target the div with the class of inner ear.",
+      "zh": "選取 inner-ear，"
+    },
+    {
+      "start": 210.96,
+      "end": 212.37,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 212.91,
+      "end": 214.77,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 215.44,
+      "end": 220.45,
+      "en": "80% of the ear width, then height 80% as well.",
+      "zh": "為外耳寬度的 80%，height 也是 80%。"
+    },
+    {
+      "start": 220.78,
+      "end": 223.75,
+      "en": "Then background this light blue color.",
+      "zh": "背景使用這個淺藍色。"
+    },
+    {
+      "start": 225.74,
+      "end": 226.7,
+      "en": "And finally.",
+      "zh": "最後"
+    },
+    {
+      "start": 226.7,
+      "end": 229.61,
+      "en": "Border radius 50%.",
+      "zh": "加入 border-radius: 50%。"
+    },
+    {
+      "start": 230.43,
+      "end": 236.55,
+      "en": "And in order to center the inner ear horizontally and vertically, I will go here inside its container",
+      "zh": "為了將內耳水平與垂直置中，到容器，也就是"
+    },
+    {
+      "start": 236.55,
+      "end": 245.64,
+      "en": "the ear div and add display, flex, justify content center, align items center as well.",
+      "zh": "ear，加入 display: flex、justify-content: center、align-items: center。"
+    },
+    {
+      "start": 245.88,
+      "end": 248.28,
+      "en": "And now you can see we have finished them.",
+      "zh": "現在就完成了。"
+    },
+    {
+      "start": 248.28,
+      "end": 254.25,
+      "en": "But let's just change the background color of the ear div to a light blue color instead of this color.",
+      "zh": "不過將外耳 ear 的背景換成另一個淺藍色。"
+    },
+    {
+      "start": 256.56,
+      "end": 262.2,
+      "en": "But as you can see, the ears are positioned on top of or in front of the head circle.",
+      "zh": "但耳朵目前蓋在頭部圓形前面。"
+    },
+    {
+      "start": 262.2,
+      "end": 268.71,
+      "en": "We want the head div to cover up the ears, but since the ear divs are children of the head div, they appear in front of it.",
+      "zh": "希望 head 能蓋住耳朵，但 ear 是 head 的子元素，所以會出現在前方。"
+    },
+    {
+      "start": 268.71,
+      "end": 276.15,
+      "en": "So in order to do that, we can go back to our HTML and inside the head div above the ear I will add a new div.",
+      "zh": "為了解決這點，回到 HTML，在 head 裡、耳朵上面加入 div，"
+    },
+    {
+      "start": 276.51,
+      "end": 278.76,
+      "en": "Give it a class of head copy.",
+      "zh": "類別設為 head-copy。"
+    },
+    {
+      "start": 280.17,
+      "end": 283.40999999999997,
+      "en": "Then I'll go to my CSS and target that div.",
+      "zh": "到 CSS 選取它。"
+    },
+    {
+      "start": 287.15999999999997,
+      "end": 293.07,
+      "en": "Then we want it to be a duplicate of the head div, so it will look exactly like the head div.",
+      "zh": "希望它是 head 的副本，外觀完全相同。"
+    },
+    {
+      "start": 293.07,
+      "end": 297.03,
+      "en": "So I will add position absolute width.",
+      "zh": "所以加入 position: absolute，width"
+    },
+    {
+      "start": 297.54,
+      "end": 300.81,
+      "en": "100% of the head div height.",
+      "zh": "設為 head 的 100%，height"
+    },
+    {
+      "start": 301.44,
+      "end": 303.21,
+      "en": "100% as well.",
+      "zh": "也是 100%。"
+    },
+    {
+      "start": 303.21,
+      "end": 306.48,
+      "en": "Then background the same color as the head.",
+      "zh": "背景使用和 head 相同的顏色。"
+    },
+    {
+      "start": 306.51,
+      "end": 309.72,
+      "en": "Border radius 50%.",
+      "zh": "border-radius: 50%。"
+    },
+    {
+      "start": 309.72,
+      "end": 317.4,
+      "en": "And in order to make this div appear on top of the ears or in front of them, I will add z index two.",
+      "zh": "為了顯示在耳朵上方或前面，加入 z-index: 2。"
+    },
+    {
+      "start": 317.61,
+      "end": 321.81,
+      "en": "And as you can see, we are getting the same shape we want.",
+      "zh": "現在就得到想要的形狀。"
+    },
+    {
+      "start": 321.84,
+      "end": 323.82,
+      "en": "Let's add the eyes of the koala.",
+      "zh": "接著加入無尾熊的眼睛。"
+    },
+    {
+      "start": 323.85,
+      "end": 332.4,
+      "en": "Now I will go to the HTML file and add a new div with a class of eye and I left.",
+      "zh": "到 HTML 加入 div，類別為 eye 和 eye-left。"
+    },
+    {
+      "start": 333.01,
+      "end": 337.33,
+      "en": "Then inside it I will add another one with a class of pupil.",
+      "zh": "裡面再加入類別為 pupil 的 div。"
+    },
+    {
+      "start": 338.64,
+      "end": 340.38,
+      "en": "Then I'll duplicate that.",
+      "zh": "複製這段，"
+    },
+    {
+      "start": 341.9,
+      "end": 344.9,
+      "en": "And target the right eye instead of the left.",
+      "zh": "改成右眼，而不是左眼。"
+    },
+    {
+      "start": 345.44,
+      "end": 349.97,
+      "en": "Then I'll go to my CS and target the div with the class of eye.",
+      "zh": "到 CSS 選取 eye。"
+    },
+    {
+      "start": 352.44,
+      "end": 354.03,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 354.45,
+      "end": 356.67,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 357.35,
+      "end": 358.58,
+      "en": "90 pixels.",
+      "zh": "設為 90px。"
+    },
+    {
+      "start": 359.2,
+      "end": 361.75,
+      "en": "Height 95 pixels.",
+      "zh": "height: 95px。"
+    },
+    {
+      "start": 362.23,
+      "end": 364.72,
+      "en": "Background color white.",
+      "zh": "background-color: white。"
+    },
+    {
+      "start": 365.58,
+      "end": 372.87,
+      "en": "And in order to see it, I will add z index three to have a higher value than the head copy diff.",
+      "zh": "為了看得到，加入 z-index: 3，比 head-copy 更高。"
+    },
+    {
+      "start": 372.9,
+      "end": 380.94,
+      "en": "Then to move it to the bottom, I will add top 25% and finally border radius 50%.",
+      "zh": "再加上 top: 25%，向下移，最後 border-radius: 50%。"
+    },
+    {
+      "start": 381.36,
+      "end": 384.45,
+      "en": "As you can see, we have these white circles on the left.",
+      "zh": "現在左側有這些白色圓形。"
+    },
+    {
+      "start": 384.45,
+      "end": 386.31,
+      "en": "Let's move them to their positions.",
+      "zh": "將它們移到正確位置。"
+    },
+    {
+      "start": 386.31,
+      "end": 388.02,
+      "en": "I will target the left eye.",
+      "zh": "選取左眼，"
+    },
+    {
+      "start": 391.03,
+      "end": 394.39,
+      "en": "Then add left 21%.",
+      "zh": "加入 left: 21%。"
+    },
+    {
+      "start": 394.42,
+      "end": 396.49,
+      "en": "Let's also move the one on the right.",
+      "zh": "右眼也移動。"
+    },
+    {
+      "start": 396.49,
+      "end": 398.26,
+      "en": "I will target the I right.",
+      "zh": "選取 eye-right，"
+    },
+    {
+      "start": 400.13,
+      "end": 403.43,
+      "en": "And add right 21%.",
+      "zh": "加入 right: 21%。"
+    },
+    {
+      "start": 403.7,
+      "end": 408.2,
+      "en": "As you can see, we have these two white eyes added into their positions.",
+      "zh": "兩隻白色眼睛現在都在需要的位置。"
+    },
+    {
+      "start": 408.35,
+      "end": 414.38,
+      "en": "Then I'll target the pupil div, which is the dark circle inside the eyes and add position.",
+      "zh": "接著選取 pupil，也就是眼睛裡的深色圓形，加入 position，"
+    },
+    {
+      "start": 415.49,
+      "end": 417.5,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 418.03,
+      "end": 419.59000000000003,
+      "en": "25 pixels.",
+      "zh": "設為 25px。"
+    },
+    {
+      "start": 420.51,
+      "end": 421.41,
+      "en": "Then height.",
+      "zh": "再加入 height，"
+    },
+    {
+      "start": 421.96,
+      "end": 423.58,
+      "en": "29 pixels.",
+      "zh": "設為 29px。"
+    },
+    {
+      "start": 423.91,
+      "end": 424.93,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 425.85,
+      "end": 429.3,
+      "en": "This dark navy color, then top.",
+      "zh": "使用這個深藍色，接著 top"
+    },
+    {
+      "start": 430.19,
+      "end": 432.83,
+      "en": "35% left.",
+      "zh": "設為 35%，left"
+    },
+    {
+      "start": 433.18,
+      "end": 438.61,
+      "en": "36% and finally border radius 50%.",
+      "zh": "設為 36%，最後 border-radius: 50%。"
+    },
+    {
+      "start": 438.61,
+      "end": 442.72,
+      "en": "And as you can see, the eyes look exactly the way we want.",
+      "zh": "眼睛現在正是想要的樣子。"
+    },
+    {
+      "start": 442.75,
+      "end": 445.63,
+      "en": "Okay, let's create the nose.",
+      "zh": "接著做鼻子。"
+    },
+    {
+      "start": 445.66,
+      "end": 449.11,
+      "en": "I will go to the HTML file and add a new div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 451.43,
+      "end": 453.26,
+      "en": "With a class of nos.",
+      "zh": "類別設為 nose。"
+    },
+    {
+      "start": 454.6,
+      "end": 457.12,
+      "en": "Then go back to CSS and target it.",
+      "zh": "回到 CSS 選取它。"
+    },
+    {
+      "start": 462.15,
+      "end": 463.65,
+      "en": "Win at position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 464.78,
+      "end": 466.94,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 467.39,
+      "end": 469.1,
+      "en": "75 pixels.",
+      "zh": "設為 75px。"
+    },
+    {
+      "start": 469.34000000000003,
+      "end": 470.06,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 470.88,
+      "end": 476.58,
+      "en": "120 pixels, then background this light brown color.",
+      "zh": "設為 120px，背景使用淺棕色。"
+    },
+    {
+      "start": 478.14,
+      "end": 482.37,
+      "en": "As you can see, we have this brown part at the top left corner of the head.",
+      "zh": "現在頭部左上角有這塊棕色部分。"
+    },
+    {
+      "start": 482.4,
+      "end": 487.2,
+      "en": "In order to make it appear in front of the head, I will add a z index.",
+      "zh": "為了顯示在頭部前面，加入 z-index，"
+    },
+    {
+      "start": 487.89,
+      "end": 488.85,
+      "en": "For.",
+      "zh": "設為 4。"
+    },
+    {
+      "start": 489.12,
+      "end": 501.03,
+      "en": "I will also add left 37%, then top 45% and finally border radius 50 pixels to get some curves on the",
+      "zh": "也加入 left: 37%、top: 45%，最後 border-radius: 50px，讓"
+    },
+    {
+      "start": 501.03,
+      "end": 501.75,
+      "en": "corners.",
+      "zh": "角落帶圓弧。"
+    },
+    {
+      "start": 501.93,
+      "end": 505.59,
+      "en": "And as you can see, we get this nose that looks like a koala nose.",
+      "zh": "現在這個鼻子看起來就像無尾熊鼻子。"
+    },
+    {
+      "start": 505.98,
+      "end": 508.86,
+      "en": "Finally, let's add a little fur here at the top.",
+      "zh": "最後在頭頂加一點毛。"
+    },
+    {
+      "start": 508.86,
+      "end": 510.51,
+      "en": "But you know, let's call it hair.",
+      "zh": "不過就叫它頭髮吧。"
+    },
+    {
+      "start": 510.54,
+      "end": 516.81,
+      "en": "I will go to my HTML and add a new div with a class of hair left.",
+      "zh": "到 HTML 加入 div，類別設為 hair-left。"
+    },
+    {
+      "start": 518.22,
+      "end": 522.18,
+      "en": "Then duplicate it and change hair left to hair right.",
+      "zh": "複製後，將 hair-left 改為 hair-right。"
+    },
+    {
+      "start": 522.39,
+      "end": 526.08,
+      "en": "Then I'll go to my CSS and target the hair left div.",
+      "zh": "到 CSS 選取 hair-left。"
+    },
+    {
+      "start": 529.74,
+      "end": 531.21,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 531.81,
+      "end": 534.03,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 534.66,
+      "end": 535.89,
+      "en": "60 pixels.",
+      "zh": "設為 60px。"
+    },
+    {
+      "start": 536.46,
+      "end": 537.12,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 537.98,
+      "end": 539.54,
+      "en": "57 pixels.",
+      "zh": "設為 57px。"
+    },
+    {
+      "start": 539.81,
+      "end": 540.83,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 541.7,
+      "end": 543.5,
+      "en": "The same color as the head.",
+      "zh": "使用和頭部相同的顏色。"
+    },
+    {
+      "start": 544.43,
+      "end": 546.86,
+      "en": "Then we want to convert it to a triangle.",
+      "zh": "接著要將它變成三角形。"
+    },
+    {
+      "start": 546.86,
+      "end": 551.69,
+      "en": "So we'll go to this website that helps us generate a clip path property for our elements.",
+      "zh": "所以到這個可以協助產生 clip-path 的網站。"
+    },
+    {
+      "start": 551.69,
+      "end": 555.53,
+      "en": "And I will select the triangle shape copy its code.",
+      "zh": "選取三角形，複製程式碼。"
+    },
+    {
+      "start": 557.29,
+      "end": 559.66,
+      "en": "Then go back and paste it here.",
+      "zh": "回來貼在這裡。"
+    },
+    {
+      "start": 560.11,
+      "end": 564.94,
+      "en": "And as you can see, the left hair div is converted to this triangle shape.",
+      "zh": "hair-left 就會變成三角形。"
+    },
+    {
+      "start": 564.94,
+      "end": 566.5,
+      "en": "Let's change its position.",
+      "zh": "接著改變位置。"
+    },
+    {
+      "start": 566.5,
+      "end": 573.67,
+      "en": "I will add top -8% to shift it to the top, then left 30%.",
+      "zh": "加入 top: -8%，往上移，再加入 left: 30%。"
+    },
+    {
+      "start": 573.94,
+      "end": 577.96,
+      "en": "And as you can see, we have this small triangle at the top of the head.",
+      "zh": "頭頂現在就有這個小三角形。"
+    },
+    {
+      "start": 577.96,
+      "end": 580.18,
+      "en": "Let's quickly add the second part.",
+      "zh": "快速加入第二部分。"
+    },
+    {
+      "start": 580.18,
+      "end": 585.4,
+      "en": "I will quickly duplicate that code block and target hair right div.",
+      "zh": "複製這個程式碼區塊，選取 hair-right。"
+    },
+    {
+      "start": 585.91,
+      "end": 591.67,
+      "en": "Then change top to -4% and left to 48%.",
+      "zh": "把 top 改為 -4%，left 改為 48%。"
+    },
+    {
+      "start": 591.94,
+      "end": 595.87,
+      "en": "And as you can see we have this second part here on the right.",
+      "zh": "右邊就有第二部分。"
+    },
+    {
+      "start": 595.87,
+      "end": 598.39,
+      "en": "Let's go up here inside the container div.",
+      "zh": "回到上方的 container，"
+    },
+    {
+      "start": 599.7,
+      "end": 601.68,
+      "en": "And remove this red background.",
+      "zh": "移除紅色背景。"
+    },
+    {
+      "start": 601.68,
+      "end": 606.33,
+      "en": "And with that, everyone you can see we have finished our fun little koala drawing.",
+      "zh": "各位，這樣就完成有趣的小無尾熊圖案。"
+    },
+    {
+      "start": 606.33,
+      "end": 607.71,
+      "en": "I really enjoyed this one.",
+      "zh": "我很喜歡這個範例。"
+    },
+    {
+      "start": 607.71,
+      "end": 611.07,
+      "en": "I hope you liked it and I will see you in the next one.",
+      "zh": "希望你也喜歡，下一堂見。"
+    }
+  ]
+}

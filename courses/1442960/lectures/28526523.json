@@ -1,0 +1,337 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28526523",
+  "title": "Angular Material Tab Groups",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5c0e99105c36dc56fedb9563cadb19b9e5549b55fa61534660e37bc17b47aa64",
+  "cues": [
+    {
+      "start": 3.78,
+      "end": 5.95,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.97,
+      "end": 14.52,
+      "en": "India's new lesson, we're going to continue to explore the container components of angular material by building the main screen of our application.",
+      "zh": "這堂透過建立主要畫面，繼續探索 Material 容器元件。"
+    },
+    {
+      "start": 14.7,
+      "end": 19.46,
+      "en": "The home screen for which you can see here an initial version displayed on the screen.",
+      "zh": "這是首頁，目前畫面有初始版本。"
+    },
+    {
+      "start": 19.47,
+      "end": 25.71,
+      "en": "So the home component, you're going to be able to find it here in your project and the home folder.",
+      "zh": "可以在專案的 home 資料夾找到 Home 元件。"
+    },
+    {
+      "start": 25.86,
+      "end": 32.46,
+      "en": "So here is the home component that we see here displayed on the main router outlet of our application.",
+      "zh": "它顯示在應用程式主要的 router-outlet。"
+    },
+    {
+      "start": 32.76,
+      "end": 40.83,
+      "en": "We can see here that all courses title and we can see here a simple button, which is known as a fab button.",
+      "zh": "可以看到 All courses 標題，以及稱為 FAB 的按鈕。"
+    },
+    {
+      "start": 40.95,
+      "end": 50.76,
+      "en": "So a fab button is this typical circular button from the material design specification that you might be familiar with in Android user interfaces.",
+      "zh": "FAB 是 Material Design 典型圓形按鈕，在 Android 介面應該很熟悉。"
+    },
+    {
+      "start": 51.03,
+      "end": 59.46,
+      "en": "This is a mini fab, because if you want a slightly larger button, you can using a fab button and the fab button.",
+      "zh": "這是 mini FAB，如果想稍大，可以使用一般 FAB。"
+    },
+    {
+      "start": 59.46,
+      "end": 63.99,
+      "en": "As you can see by refreshing here, the base is significantly larger.",
+      "zh": "重新整理後，可以看到它明顯較大。"
+    },
+    {
+      "start": 64.17,
+      "end": 70.53,
+      "en": "So in our case, we're going to be using the mini fab button, which is better suited for our application.",
+      "zh": "這裡會用 mini FAB，比較適合這個應用程式。"
+    },
+    {
+      "start": 70.8,
+      "end": 82.68,
+      "en": "Now let's talk about the content of the home components, so we're going to display here and Material Tab Group that is going to have two different tabs, one for beginner courses and the other for advanced",
+      "zh": "接著談 Home 內容，會顯示 Material Tab Group，分成兩個 tab，一個初學、一個進階"
+    },
+    {
+      "start": 82.68,
+      "end": 84.64,
+      "en": "courses inside each there.",
+      "zh": "課程。每個 tab 裡，"
+    },
+    {
+      "start": 84.68,
+      "end": 91.05,
+      "en": "We're going to display a list of material cards, which is a very typical material design element.",
+      "zh": "顯示一份 Material Card 清單，這是典型設計元素。"
+    },
+    {
+      "start": 91.23,
+      "end": 101.72999999999999,
+      "en": "Whenever we want to highlight something in our page like a menu, a graphic inside a dashboard, etc., we put it inside a material card.",
+      "zh": "要凸顯選單、儀表板圖表等頁面內容，就能放在 Card。"
+    },
+    {
+      "start": 101.82,
+      "end": 111.61,
+      "en": "This is going to give the element a shadow that is going to make the element stand out from the other elements on the screen in order to display on the screen.",
+      "zh": "會為元素加上陰影，與其他內容區分。要顯示"
+    },
+    {
+      "start": 111.63,
+      "end": 117,
+      "en": "These two list of courses, the beginner courses and the advanced courses, we're going to need some data.",
+      "zh": "初學與進階這兩份課程清單，需要資料。"
+    },
+    {
+      "start": 117.33,
+      "end": 121.59,
+      "en": "That data is already being fetched here in our home components.",
+      "zh": "Home 已經會取得資料。"
+    },
+    {
+      "start": 121.74,
+      "end": 130.41,
+      "en": "So we already have here a very simple component logic implemented so that we can focus exclusively on the angular material library.",
+      "zh": "事先實作了簡單邏輯，讓我們能專注 Material。"
+    },
+    {
+      "start": 130.5,
+      "end": 132.99,
+      "en": "So as you can see, this component is very simple.",
+      "zh": "可以看到元件很簡單。"
+    },
+    {
+      "start": 133.14,
+      "end": 135.15,
+      "en": "It's a very standard, angular component.",
+      "zh": "很標準的 Angular 元件。"
+    },
+    {
+      "start": 135.15,
+      "end": 136.98,
+      "en": "There is nothing special about it.",
+      "zh": "沒有特別的內容。"
+    },
+    {
+      "start": 137.16,
+      "end": 143.88,
+      "en": "We have here defined two observable one for the beginner courses and the other for the advanced courses.",
+      "zh": "定義兩個 Observable，一個初學、一個進階。"
+    },
+    {
+      "start": 144.09,
+      "end": 149.61,
+      "en": "And here we are, filling in these observables by wearing at courses service.",
+      "zh": "透過 CoursesService 填入這些 Observable。"
+    },
+    {
+      "start": 149.85,
+      "end": 152.64,
+      "en": "So we're going to call here, find courses.",
+      "zh": "呼叫 findAllCourses。"
+    },
+    {
+      "start": 152.91,
+      "end": 163.41,
+      "en": "This is going to do an atypical to our HTP backend that we are running locally using node on the second terminal using the command npm run server.",
+      "zh": "它向本機 HTTP 後端發 API 請求，後端用 Node，在第二個終端機以 npm run server 執行。"
+    },
+    {
+      "start": 163.68,
+      "end": 167.95,
+      "en": "We're going to start the server later on in this course in order to test the screen.",
+      "zh": "稍後啟動伺服器，測試畫面。"
+    },
+    {
+      "start": 168.15,
+      "end": 175.77,
+      "en": "If you check the content here of find all courses, you're going to see that this is a plain call to our HTP backend.",
+      "zh": "查看 findAllCourses，只是一般 HTTP 呼叫。"
+    },
+    {
+      "start": 175.77,
+      "end": 178.23,
+      "en": "So nothing special about this service.",
+      "zh": "服務沒有特別之處。"
+    },
+    {
+      "start": 178.5,
+      "end": 182.61,
+      "en": "Just a simple, plain angular, step based service.",
+      "zh": "就是簡單的 Angular HTTP 服務。"
+    },
+    {
+      "start": 182.85,
+      "end": 186.27,
+      "en": "We added using it to grab all the courses from the backend.",
+      "zh": "用來從後端取得全部課程。"
+    },
+    {
+      "start": 186.57,
+      "end": 194.91,
+      "en": "And here we define here the beginner courses and the advanced courses observable simply by using here the map.",
+      "zh": "這裡透過 map，定義初學與進階 Observable。"
+    },
+    {
+      "start": 195.12,
+      "end": 202.82999999999998,
+      "en": "Our next guest operate that, so we take the input that we get from the backend, which is a list containing all the courses.",
+      "zh": "也就是 RxJS 運算子。輸入是後端提供的所有課程清單。"
+    },
+    {
+      "start": 203.01,
+      "end": 211.5,
+      "en": "And here we are, going to be applying the array filter in order to filter the courses that have only one category.",
+      "zh": "接著用陣列 filter，篩出單一類別課程。"
+    },
+    {
+      "start": 211.71,
+      "end": 218.85,
+      "en": "So notice that we are using our largest map operator to map one list of a race into another.",
+      "zh": "注意 RxJS map 把一個陣列映射成另一個。"
+    },
+    {
+      "start": 219.06,
+      "end": 225.32999999999998,
+      "en": "And we are doing that mapping operation using the filter operator from the array API.",
+      "zh": "而映射內部使用 Array API 的 filter。"
+    },
+    {
+      "start": 225.51,
+      "end": 229.15,
+      "en": "So this is not the filter operated from our Argus.",
+      "zh": "不是 RxJS 的 filter。"
+    },
+    {
+      "start": 229.35,
+      "end": 236.61,
+      "en": "This is the filter from the Blade JavaScript array API that we have used to produce here and the array",
+      "zh": "而是一般 JavaScript 陣列 API 的 filter，產生"
+    },
+    {
+      "start": 236.61,
+      "end": 241.53,
+      "en": "containing only the beginner courses or only the advanced courses.",
+      "zh": "只含初學或進階課程的陣列。"
+    },
+    {
+      "start": 241.74,
+      "end": 244.95,
+      "en": "So this is very simple, very standard angular code.",
+      "zh": "所以很簡單，是標準 Angular 程式。"
+    },
+    {
+      "start": 245.16,
+      "end": 256.32,
+      "en": "It creates here a couple of data observables that we are then going to be able to consume in our template now that we leave a review of the implementation of the home component.",
+      "zh": "建立幾個資料 Observable，之後範本能使用。回顧完 Home 的實作，"
+    },
+    {
+      "start": 256.35,
+      "end": 265.65,
+      "en": "Let's go ahead and let's implement the first part of the component, which is going to be that material type group that is going to contain the two lists of courses.",
+      "zh": "接著實作第一部分，也就是包含兩份課程清單的 Tab Group。"
+    },
+    {
+      "start": 265.86,
+      "end": 274.65,
+      "en": "So let's start by adding here in our home component template material tab group container element inside",
+      "zh": "先在 Home 範本加入 mat-tab-group 容器，裡面"
+    },
+    {
+      "start": 274.65,
+      "end": 278.69,
+      "en": "it, we are going to be defining here a couple of material tabs.",
+      "zh": "定義幾個 mat-tab。"
+    },
+    {
+      "start": 278.7,
+      "end": 280.86,
+      "en": "Let's add here two tabs.",
+      "zh": "加入兩個 tab。"
+    },
+    {
+      "start": 281.13,
+      "end": 283.93,
+      "en": "So one is going to be the Beginners tab.",
+      "zh": "一個是 Beginners。"
+    },
+    {
+      "start": 283.95,
+      "end": 286.92,
+      "en": "So let's add here a label to identify it.",
+      "zh": "設定 label 識別。"
+    },
+    {
+      "start": 287.1,
+      "end": 293.15999999999997,
+      "en": "And the second is going to be the advanced courses inside each tab.",
+      "zh": "另一個是進階課程，每個 tab"
+    },
+    {
+      "start": 293.15999999999997,
+      "end": 297.90999999999997,
+      "en": "We're going to be displaying a list of courses before going any further.",
+      "zh": "都顯示課程清單。繼續之前，"
+    },
+    {
+      "start": 297.93,
+      "end": 299.82,
+      "en": "Let's first confirm that this.",
+      "zh": "先確認這部分"
+    },
+    {
+      "start": 299.98,
+      "end": 303.64,
+      "en": "Part of our component is working correctly, as expected.",
+      "zh": "依預期運作。"
+    },
+    {
+      "start": 303.88,
+      "end": 311.95,
+      "en": "Let's refresh here the application, and as we can see, we get here the Material Tab Group component working correctly as expected.",
+      "zh": "重新整理，可以看到 Tab Group 正常。"
+    },
+    {
+      "start": 312.07,
+      "end": 319,
+      "en": "So in our next lesson, we're going to learn how to display a list of courses as material design cards",
+      "zh": "下一堂學如何以 Material Card 顯示課程清單。"
+    },
+    {
+      "start": 319.21,
+      "end": 328.3,
+      "en": "and material care is a very common user interface design pattern for displaying data that is useful in almost any application that you build.",
+      "zh": "Card 是很常見的資料呈現模式，幾乎任何應用程式都能用。"
+    },
+    {
+      "start": 328.45,
+      "end": 333.82,
+      "en": "So we're going to cover how to implement it in detail using angular material in our next lesson.",
+      "zh": "下一堂詳細介紹 Material 的實作方式。"
+    }
+  ]
+}

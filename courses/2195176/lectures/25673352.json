@@ -1,0 +1,805 @@
+{
+  "courseId": "2195176",
+  "lectureId": "25673352",
+  "title": "Manifest V3 migration",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c982e6f33ead86f0f3d3bd9053ce6cd0bc34c9047b6782a3d83b049a6b14b6c4",
+  "cues": [
+    {
+      "start": 1.81,
+      "end": 10.02,
+      "en": "In this video, we are going to look at the big changes coming to Chrome extension development, and that's the introduction of manifest version of three.",
+      "zh": "這支影片要看 Chrome 擴充功能開發的重要變更，也就是 Manifest V3 的推出。"
+    },
+    {
+      "start": 10.36,
+      "end": 15.34,
+      "en": "So maybe you get the question, what is actually the manifest version and do I need to care about it?",
+      "zh": "你可能會問，manifest version 究竟是什麼，為什麼需要在意？"
+    },
+    {
+      "start": 16,
+      "end": 24.9,
+      "en": "Well, if you look at the code and if you remember the very first lecture where we have been building the manifest file, we have specified something called the manifest version.",
+      "zh": "看看程式碼，還記得第一堂建立 manifest 檔時，指定了 manifest_version，"
+    },
+    {
+      "start": 24.91,
+      "end": 28.51,
+      "en": "And we set it to version to the manifest version.",
+      "zh": "當時設為版本 2。Manifest Version，"
+    },
+    {
+      "start": 28.51,
+      "end": 35.05,
+      "en": "Basically tells the Google Chrome how to treat the extension and gives you access to certain APIs,",
+      "zh": "基本上，告訴 Chrome 如何處理這個擴充功能，讓你使用某些 API，"
+    },
+    {
+      "start": 35.23,
+      "end": 40.87,
+      "en": "allows you to call some functions and basically provides you with some features, but also restrictions.",
+      "zh": "呼叫函式、取得功能，同時也有一些限制。"
+    },
+    {
+      "start": 41.68,
+      "end": 51.45,
+      "en": "So now there have been a version three introduced the version, all three introduces breaking changes, and it's currently available from the January 2021.",
+      "zh": "現在推出了版本 3，帶來不相容變更，從 2021 年 1 月起提供使用。"
+    },
+    {
+      "start": 51.61,
+      "end": 55.96,
+      "en": "So you can already start using it and basically start migrating your extension.",
+      "zh": "所以，已經能開始使用，也能開始遷移擴充功能。"
+    },
+    {
+      "start": 56.56,
+      "end": 63.13,
+      "en": "The deprecation date, or basically when the version two will be no longer available is not yet known.",
+      "zh": "這支影片錄製時，版本 2 停用日期，還沒確定，"
+    },
+    {
+      "start": 63.34,
+      "end": 69.25,
+      "en": "But it's expected that it will be end of the year, 2021 or the beginning of 2022.",
+      "zh": "講師預估，可能是 2021 年底，或 2022 年初，"
+    },
+    {
+      "start": 69.55,
+      "end": 71.42,
+      "en": "But the date is not yet confirmed.",
+      "zh": "但當時尚未確認。"
+    },
+    {
+      "start": 71.59,
+      "end": 74.77,
+      "en": "So I think it's a good idea to actually start the migration.",
+      "zh": "因此，我認為可以開始遷移，"
+    },
+    {
+      "start": 74.77,
+      "end": 78.01,
+      "en": "If you have small extension, then it shouldn't be that hard.",
+      "zh": "小型擴充功能，應該不會太困難；"
+    },
+    {
+      "start": 78.01,
+      "end": 83.41,
+      "en": "And if you have a bigger one, then it's good to take a look at what is being changed in this case.",
+      "zh": "大型的，就更應該先了解變更。這次，"
+    },
+    {
+      "start": 83.41,
+      "end": 86.6,
+      "en": "We are going to migrate our own extension to Manifest Version three.",
+      "zh": "我們會把自己的擴充功能遷移到 Manifest V3。"
+    },
+    {
+      "start": 87.64,
+      "end": 95.59,
+      "en": "There has been different changes and you can see that all the changes on this link are also added to the resources so you can access it.",
+      "zh": "各項變更可以在這個連結查看，我也附在資源中，"
+    },
+    {
+      "start": 95.59,
+      "end": 98.44,
+      "en": "And there has been many types of different changes.",
+      "zh": "有很多不同類型的變更，"
+    },
+    {
+      "start": 98.44,
+      "end": 101.02000000000001,
+      "en": "But I will boil it down to the ones which we need.",
+      "zh": "但我會聚焦我們需要的部分。"
+    },
+    {
+      "start": 101.65,
+      "end": 103.57,
+      "en": "And you might also think that, OK, cool.",
+      "zh": "你可能想，好，"
+    },
+    {
+      "start": 103.61,
+      "end": 109.57,
+      "en": "So basically I'll just go to the manifest file, change the version 2.0, version three, compile my",
+      "zh": "只要到 manifest，把版本 2 改成 3，再用 npm run build，"
+    },
+    {
+      "start": 109.57,
+      "end": 119.21000000000001,
+      "en": "project with MBM around, build it, compiles, write it builds and then I go to my extension file and then load unpeg extension.",
+      "zh": "編譯專案。建置成功後，到擴充功能頁面，選 Load Unpacked，"
+    },
+    {
+      "start": 119.65,
+      "end": 129.82,
+      "en": "So I got my extension and boom, we actually got an error because it's using the manifest version three and some things, some functions are deprecated.",
+      "zh": "載入擴充功能。結果，哎，出錯了，因為使用 V3 後，有些東西與函式已經棄用。"
+    },
+    {
+      "start": 130.3,
+      "end": 137.14,
+      "en": "For example, now there is no background scripts, but there is background service workers and we have to do this migration, which would take a look.",
+      "zh": "例如，現在不再用 background scripts，而改用 background service worker，必須做相應遷移，稍後就看。"
+    },
+    {
+      "start": 137.14,
+      "end": 143.59,
+      "en": "Now, it's also good to know that currently of the manifest version two, we are if you look at the",
+      "zh": "另外，先理解一下，目前圖中的 Manifest V2，"
+    },
+    {
+      "start": 143.59,
+      "end": 150.04,
+      "en": "map in this blue section that we have the extensions which are fundamentally secure, they are based on the web.",
+      "zh": "藍色區域，代表擴充功能原本的安全基礎，以及建立在 Web 技術上，"
+    },
+    {
+      "start": 150.55,
+      "end": 158.14,
+      "en": "But the vision of Manifest Version three is actually heading this direction, that there is enhanced security, privacy, performance.",
+      "zh": "但 Manifest V3 的方向，是強化安全、隱私與效能，"
+    },
+    {
+      "start": 158.59,
+      "end": 165.19,
+      "en": "And basically the manifest version three is kind of build on the three pillars of the privacy, security and performance.",
+      "zh": "基本上，建立在隱私、安全與效能三個支柱上。"
+    },
+    {
+      "start": 166.12,
+      "end": 168.84,
+      "en": "So does the whole mentality of the manifest version.",
+      "zh": "這就是 Manifest Version，"
+    },
+    {
+      "start": 168.85,
+      "end": 173.38,
+      "en": "Three, we can also take a look at the main features, which has been changed.",
+      "zh": "3 的理念。也看看主要變更功能，"
+    },
+    {
+      "start": 173.86,
+      "end": 180.19,
+      "en": "And here are the main ones that the background pages which we created have now been replaced with the service workers.",
+      "zh": "這裡列出主要項目：我們建立的背景頁面，改由 Service Worker 取代，"
+    },
+    {
+      "start": 180.49,
+      "end": 188.53,
+      "en": "There has been a network request modification which is now handled by new declarative and that request API remotely hosted code is no longer allowed.",
+      "zh": "網路請求修改改用 declarativeNetRequest API，且不再允許遠端託管程式碼。"
+    },
+    {
+      "start": 188.95,
+      "end": 196.93,
+      "en": "There has been added the promised support and there has been some minor feature changes, some functional applications or new function introduced.",
+      "zh": "也新增 Promise 支援，以及一些小功能變更、棄用與新函式。"
+    },
+    {
+      "start": 197.14,
+      "end": 208.15,
+      "en": "So we will go ahead and convert our extension Step-By-Step to Manifest Version three, so then you can use it as a stepping stone to learn about the migration or just use it to migrate your own extension.",
+      "zh": "我們會一步步把擴充功能改成 V3，讓你當作學習遷移的起點，或用來遷移自己的功能。"
+    },
+    {
+      "start": 208.81,
+      "end": 214.12,
+      "en": "So the first step, the important one is to actually use the manifest version number three.",
+      "zh": "第一個重要步驟，是使用 manifest_version 3，"
+    },
+    {
+      "start": 214.12,
+      "end": 225.31,
+      "en": "So basically you change the manifest version two to manifest versions three, which we already did in our code, which is here, that allows Google to use the new and your extension to use your new API.",
+      "zh": "也就是把 2 改成 3，我們在這裡已經做了，讓 Chrome 與擴充功能採用新 API。"
+    },
+    {
+      "start": 226.31,
+      "end": 236.21,
+      "en": "The next step, which we need to do, is about the whole permissions missions, so if you remember in our extension, we have the permissions variable where we specify what permissions we want to access,",
+      "zh": "下一步，是權限。如果還記得，我們的 permissions，指定想存取的權限，"
+    },
+    {
+      "start": 236.21,
+      "end": 238.36,
+      "en": "such as top storage bookmarks.",
+      "zh": "例如 tabs、storage、bookmarks，"
+    },
+    {
+      "start": 238.37,
+      "end": 240.38,
+      "en": "But we also have the URL, right.",
+      "zh": "但裡面也有 URL，"
+    },
+    {
+      "start": 241.1,
+      "end": 249.8,
+      "en": "If you look at the manifest file inside the permissions, we can see that we have been making calls to the GitHub API and we have specified it inside the permissions.",
+      "zh": "看看 manifest，之前呼叫 GitHub API，也把網址放進 permissions。"
+    },
+    {
+      "start": 250.22,
+      "end": 260.48,
+      "en": "But the thing is, now that all these remote hosts we will take out from the permissions and they will be specified inside the host permissions.",
+      "zh": "現在，所有這類遠端主機，都要從 permissions 取出，改放 host_permissions。"
+    },
+    {
+      "start": 260.72,
+      "end": 265.06,
+      "en": "So all the IRS, which are within the permissions, will move to host permissions.",
+      "zh": "所以，permissions 裡的 URL，都移到 host_permissions，"
+    },
+    {
+      "start": 265.25,
+      "end": 269.74,
+      "en": "So we go and do that inside or we can do it under the permissions.",
+      "zh": "現在就來做，可以放在 permissions 下面，"
+    },
+    {
+      "start": 269.75,
+      "end": 272.9,
+      "en": "We'll specify the host, the host permissions.",
+      "zh": "指定 host_permissions，"
+    },
+    {
+      "start": 273.05,
+      "end": 274.43,
+      "en": "We can delete this example.",
+      "zh": "把這個範例刪掉，"
+    },
+    {
+      "start": 274.43,
+      "end": 278.63,
+      "en": "And inside we are going to put our you are L to the GitHub API.",
+      "zh": "再放入 GitHub API 的 URL。"
+    },
+    {
+      "start": 278.96,
+      "end": 284.88,
+      "en": "So from permissions you take the issue or else and put it inside the host permissions and save it.",
+      "zh": "也就是把 permissions 中的網址移過來，再儲存。"
+    },
+    {
+      "start": 285.11,
+      "end": 294.36,
+      "en": "Remember, every time you want to test something, you have to rebuild the code with the NPM run build because now we are using typescript but we are not going to test it yet.",
+      "zh": "記得，現在使用 TypeScript，每次測試前，都得用 npm run build 重新建置。不過，我們還不測試，"
+    },
+    {
+      "start": 294.38,
+      "end": 297.97,
+      "en": "We just changed the permissions URL to the host permissions.",
+      "zh": "剛才只是把 URL 權限移到 host_permissions，"
+    },
+    {
+      "start": 298.22,
+      "end": 299.33,
+      "en": "That was the second step.",
+      "zh": "這是第二步。"
+    },
+    {
+      "start": 299.99,
+      "end": 304.63,
+      "en": "The next change which affects us is basically action API unification.",
+      "zh": "下一個影響我們的變更，是 Action API 統一。"
+    },
+    {
+      "start": 305.24,
+      "end": 315.91,
+      "en": "If you look at the manifest version two example inside the manifest, Jason, we have the browser actions and page actions, if you remember, and we can also inside our voice code.",
+      "zh": "Manifest V2 的 manifest.json 中，有 browser_action 與 page_action。也可以在 VS Code 中，"
+    },
+    {
+      "start": 315.92,
+      "end": 323.49,
+      "en": "Look, if we are using any of them and we are actually using the browser action, we define the default title or default popup.",
+      "zh": "搜尋是否使用它們。我們確實用 browser_action，指定 default_title 與 default_popup。"
+    },
+    {
+      "start": 323.51,
+      "end": 329.81,
+      "en": "So this now needs to be unified, both of these if you have this unified action.",
+      "zh": "現在，這兩種都統一成 action，"
+    },
+    {
+      "start": 330.41,
+      "end": 336.2,
+      "en": "So basically in our case, we can actually just rename this to Action the browser action to action.",
+      "zh": "所以，這裡把 browser_action 改名為 action 即可，"
+    },
+    {
+      "start": 336.5,
+      "end": 337.61,
+      "en": "But that is not all.",
+      "zh": "不過，還沒完。"
+    },
+    {
+      "start": 337.61,
+      "end": 343.88,
+      "en": "It's also says that any calls from the Chrome, the browser action or Chrome, that page action has",
+      "zh": "所有 chrome.browserAction，或 chrome.pageAction 的呼叫，"
+    },
+    {
+      "start": 343.88,
+      "end": 350.45,
+      "en": "been changed to Chrome dot action so we can search if we are using any of these in our code.",
+      "zh": "也都改成 chrome.action，因此，搜尋程式碼中是否有使用。"
+    },
+    {
+      "start": 350.62,
+      "end": 355.34000000000003,
+      "en": "If control shift F, you can just delete these files to include.",
+      "zh": "按 Ctrl+Shift+F，可以先清掉 Files to Include 的篩選，"
+    },
+    {
+      "start": 356.33,
+      "end": 362.11,
+      "en": "And we can see that our background typescript fell, we are actually using the Chrome browser action.",
+      "zh": "就能看到 background.ts 裡，確實有 chrome.browserAction。"
+    },
+    {
+      "start": 362.93,
+      "end": 368.16,
+      "en": "This will be deprecated and we need to change it to chrome that action instead.",
+      "zh": "它會被棄用，要改成 chrome.action，"
+    },
+    {
+      "start": 368.54,
+      "end": 375.11,
+      "en": "So that means we rename the Chrome, the the browser action to Carondelet action in case you have it underlined.",
+      "zh": "也就是重新命名。如果和我一樣，出現底線錯誤，"
+    },
+    {
+      "start": 375.11,
+      "end": 379.51,
+      "en": "Like me, that means we are probably using outdated types package.",
+      "zh": "可能是型別套件太舊。"
+    },
+    {
+      "start": 379.54,
+      "end": 387.44,
+      "en": "Difficult because the chase and we can see I'm using type chrome and zero zero seventy five and the latest is zero zero hundred thirty three.",
+      "zh": "到 package.json，我用的 @types/chrome 是 0.0.75，錄製時最新版是 0.0.133，"
+    },
+    {
+      "start": 387.95,
+      "end": 397.82,
+      "en": "So I can just update, I can write npm install types dash chrome at and I write latest budget install",
+      "zh": "所以，可以更新，執行 npm install @types/chrome@latest，"
+    },
+    {
+      "start": 397.82,
+      "end": 401.42,
+      "en": "and then I have updated the types from this, just a typescript thing.",
+      "zh": "安裝後，Chrome 型別就更新了，這只是 TypeScript 型別的問題。"
+    },
+    {
+      "start": 401.87,
+      "end": 403.4,
+      "en": "Let's see if it solves the problem.",
+      "zh": "看看是否解決。"
+    },
+    {
+      "start": 403.79,
+      "end": 414.18,
+      "en": "And now we can see it has been solved because they know that in the manifest version three, there will be the chrome dot action and they already solved it inside their library.",
+      "zh": "現在已經解決，因為新的型別套件知道 Manifest V3 有 chrome.action，已經加入定義。"
+    },
+    {
+      "start": 414.40999999999997,
+      "end": 416.18,
+      "en": "So back to the migration now.",
+      "zh": "回到遷移，"
+    },
+    {
+      "start": 416.18,
+      "end": 420.56,
+      "en": "We need to check also if we are using the Chromebook page section in our code.",
+      "zh": "也得檢查是否有使用 chrome.pageAction，"
+    },
+    {
+      "start": 421.13,
+      "end": 430.99,
+      "en": "So we just search for Carondelet Page action and we see we are not using in case you would, then you just rename Carondelet Page action to Chrome DOT action as well.",
+      "zh": "搜尋後，可以看到沒有。如果有，同樣改成 chrome.action。"
+    },
+    {
+      "start": 431.54,
+      "end": 432.38,
+      "en": "So that's it.",
+      "zh": "好。"
+    },
+    {
+      "start": 432.38,
+      "end": 437.69,
+      "en": "We are done with the step and now we are coming to the biggest change in the manifest version.",
+      "zh": "這個步驟完成，現在來到 Manifest Version，"
+    },
+    {
+      "start": 437.69,
+      "end": 440.59,
+      "en": "Three, convert the manifest version to that.",
+      "zh": "3 最大的變更，也就是轉換原本 V2 的背景部分，"
+    },
+    {
+      "start": 440.64,
+      "end": 445.25,
+      "en": "The background pages have been replaced by the service workers.",
+      "zh": "背景頁面改由 Service Worker 取代。"
+    },
+    {
+      "start": 445.37,
+      "end": 447.92,
+      "en": "So what is service worker in this context?",
+      "zh": "這裡的 Service Worker 是什麼？"
+    },
+    {
+      "start": 448.07,
+      "end": 457.43,
+      "en": "Service worker is a script that their browser runs in the background, which is separate from the Web page and it does not have access to the DOM similar s from the background page.",
+      "zh": "它是瀏覽器在背景執行、與網頁分離的指令碼，不能直接存取網頁 DOM。和先前背景頁面的分工類似，"
+    },
+    {
+      "start": 457.82,
+      "end": 459.59000000000003,
+      "en": "You could only modify it to Dom.",
+      "zh": "如果要修改網頁 DOM，"
+    },
+    {
+      "start": 459.59000000000003,
+      "end": 461.5,
+      "en": "You do it from the content scripts.",
+      "zh": "要從內容指令碼執行。"
+    },
+    {
+      "start": 461.65999999999997,
+      "end": 465.74,
+      "en": "So service workers here were inspired by the background page.",
+      "zh": "這裡的 Service Worker，也受到背景頁面概念啟發。"
+    },
+    {
+      "start": 466.13,
+      "end": 478.05,
+      "en": "Service workers are also event based and the biggest difference between the background page is that they can be terminated and you don't know when they will be terminated and when they will be run again.",
+      "zh": "它同樣是事件驅動，最大的差異，是可能被終止，而且你不知道何時終止、何時再執行。"
+    },
+    {
+      "start": 478.22,
+      "end": 483.5,
+      "en": "So if you take a look at the service workers in this article, which is very nice diagram, it's showing",
+      "zh": "看看這篇文章中的圖，畫得很好，"
+    },
+    {
+      "start": 483.5,
+      "end": 493.02,
+      "en": "that when the service worker is installed and basically activated, the life cycles are between idle furch messages and terminated.",
+      "zh": "Service Worker 安裝、啟用後，生命週期會在閒置、處理 fetch 或訊息，以及終止等狀態之間變化。"
+    },
+    {
+      "start": 493.55,
+      "end": 496.04,
+      "en": "So this is how the service worker operates.",
+      "zh": "它就是這樣運作。"
+    },
+    {
+      "start": 496.58,
+      "end": 504.14,
+      "en": "What is most important to us is that the knowledge that now the background scripts are pages, how they",
+      "zh": "對我們最重要的，是知道原先稱為背景指令碼或背景頁面的東西，"
+    },
+    {
+      "start": 504.14,
+      "end": 508.9,
+      "en": "were called before, but now they are service workers, then they can be terminated.",
+      "zh": "現在是 Service Worker，而且可能被終止。"
+    },
+    {
+      "start": 509.24,
+      "end": 518.81,
+      "en": "That means we should not have any global variables inside the service workers and rely on them, because when the service is terminated, they run again.",
+      "zh": "所以，不應依賴 Service Worker 中的全域變數，因為終止後再次執行時，"
+    },
+    {
+      "start": 518.98,
+      "end": 521.29,
+      "en": "Well, the global variable is research basically.",
+      "zh": "全域變數會重設。"
+    },
+    {
+      "start": 521.45,
+      "end": 522.93,
+      "en": "So does the points to remember.",
+      "zh": "這是要記住的重點。"
+    },
+    {
+      "start": 523.31,
+      "end": 526.63,
+      "en": "So let's take a look at our manifest file, how we can migrate.",
+      "zh": "來看 manifest，如何遷移。"
+    },
+    {
+      "start": 526.64,
+      "end": 532.91,
+      "en": "So here we had the background scripts registered, right, with an array and we said for resistant to false.",
+      "zh": "這裡原本用陣列註冊 background.scripts，並把 persistent 設為 false。"
+    },
+    {
+      "start": 533.06,
+      "end": 535.61,
+      "en": "So the first step is to remove the persistent.",
+      "zh": "第一步，移除 persistent，"
+    },
+    {
+      "start": 535.61,
+      "end": 536.87,
+      "en": "We are not going to use it.",
+      "zh": "不再使用它。"
+    },
+    {
+      "start": 537.17,
+      "end": 543.86,
+      "en": "The second is that instead of scripts now, we will use a variable called service worker.",
+      "zh": "第二步，不再用 scripts，而是 service_worker，"
+    },
+    {
+      "start": 544.31,
+      "end": 548.72,
+      "en": "And this service worker takes a single, basically takes a string.",
+      "zh": "它接受單一字串。"
+    },
+    {
+      "start": 548.72,
+      "end": 551.84,
+      "en": "Currently, documentation is now being still updated.",
+      "zh": "錄製時，相關文件還在更新，"
+    },
+    {
+      "start": 552.14,
+      "end": 563.21,
+      "en": "But what we can do is take this array, remove it, have a single script called background checks, remove the background messaging script.",
+      "zh": "我們可以移除原陣列，只留一個 background.js，把 background-messaging.js 從這裡拿掉。"
+    },
+    {
+      "start": 563.51,
+      "end": 571.7,
+      "en": "So we'll end up with just one single service worker and we will take the content of the background messaging, which is this.",
+      "zh": "最後只會有一個 Service Worker，再把 background-messaging 的內容，"
+    },
+    {
+      "start": 571.85,
+      "end": 576.83,
+      "en": "We copy paste it, put it inside the background underneath here.",
+      "zh": "複製到 background 下面，"
+    },
+    {
+      "start": 576.86,
+      "end": 585.23,
+      "en": "So we'll just end up with one background service worker, which basically does all what we want, and then we can just delete the macro messaging.",
+      "zh": "整合成一個背景 Service Worker，完成所有需要的事。之後，就能刪除 background-messaging，"
+    },
+    {
+      "start": 586.72,
+      "end": 587.66,
+      "en": "Just like so.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 587.71,
+      "end": 598.84,
+      "en": "So now what we can do, we can just rebuild our project, go to our browser, go to extension's low-down fact, point to your distribution file, select the folder.",
+      "zh": "現在，重新建置，到瀏覽器擴充功能頁面，選 Load Unpacked，指向 dist，再選資料夾，"
+    },
+    {
+      "start": 598.96,
+      "end": 601.84,
+      "en": "And now we can see that it actually got installed.",
+      "zh": "就可以看到，已經安裝成功。"
+    },
+    {
+      "start": 601.93,
+      "end": 607.54,
+      "en": "And as we can see instead, if you remember, here was the background page, but now it's running the",
+      "zh": "還記得，先前這裡是 Background Page，現在執行的是，"
+    },
+    {
+      "start": 607.54,
+      "end": 614.92,
+      "en": "service worker so we can actually open it and we can see that this is our string, our console, which we are doing.",
+      "zh": "Service Worker。可以打開，看到我們用 console 輸出的字串。"
+    },
+    {
+      "start": 615.47,
+      "end": 619.12,
+      "en": "We can also go to the YouTube and see if it still works.",
+      "zh": "再到 YouTube，看看能不能運作。"
+    },
+    {
+      "start": 619.12,
+      "end": 621.13,
+      "en": "And we can see the communication.",
+      "zh": "可以看到通訊，"
+    },
+    {
+      "start": 621.13,
+      "end": 623.49,
+      "en": "The messages are still working.",
+      "zh": "訊息傳遞仍然正常。"
+    },
+    {
+      "start": 623.5,
+      "end": 624.96,
+      "en": "Can we change also the background?",
+      "zh": "背景顏色也能改嗎？"
+    },
+    {
+      "start": 624.97,
+      "end": 625.57,
+      "en": "Let's see.",
+      "zh": "看看，"
+    },
+    {
+      "start": 625.84,
+      "end": 626.65,
+      "en": "Yeah, we can.",
+      "zh": "可以。"
+    },
+    {
+      "start": 626.95,
+      "end": 631.59,
+      "en": "So basically, our migration has been successful to the manifest version three.",
+      "zh": "基本上，Manifest V3 遷移成功。"
+    },
+    {
+      "start": 631.66,
+      "end": 636.1,
+      "en": "Let's go back to the extension and see that we have the service worker here.",
+      "zh": "回到擴充功能頁面，這裡有 Service Worker，"
+    },
+    {
+      "start": 636.46,
+      "end": 640.15,
+      "en": "But after some time, the service worker become inactive.",
+      "zh": "但過一段時間，就會變成 Inactive，"
+    },
+    {
+      "start": 640.15,
+      "end": 645,
+      "en": "It goes just to the Idol stage, if you remember from the chart now it's here.",
+      "zh": "也就是進入圖中的閒置階段，現在就在這裡。"
+    },
+    {
+      "start": 645.07,
+      "end": 650.74,
+      "en": "So basically these states are being handled by the Google, whether it's terminated, idle and active.",
+      "zh": "這些狀態由 Chrome 管理，包括終止、閒置與啟用，"
+    },
+    {
+      "start": 650.75,
+      "end": 654.67,
+      "en": "So you get it as it's needed, but you should not worry about it.",
+      "zh": "需要時會再次啟動，不必自行操心，"
+    },
+    {
+      "start": 654.83,
+      "end": 655.81,
+      "en": "It does work.",
+      "zh": "它會正常運作。"
+    },
+    {
+      "start": 655.87,
+      "end": 657.91,
+      "en": "So let's recap our migration.",
+      "zh": "總結這次遷移。"
+    },
+    {
+      "start": 658.24,
+      "end": 670.12,
+      "en": "The first we change the manifest version to manifest the version number three, then any API calls, which we are making and we're in the permissions over here, we move them to the host permissions,",
+      "zh": "首先，把 manifest_version 改成 3，再把 permissions 中用於 API 呼叫的網址，移到 host_permissions，"
+    },
+    {
+      "start": 670.45,
+      "end": 673.18,
+      "en": "such as the call to the API, giddap next.",
+      "zh": "例如 GitHub API。"
+    },
+    {
+      "start": 673.51,
+      "end": 682.3,
+      "en": "Browser actions and page actions were renamed just to action and also our corresponding function shows the browser action renamed to action.",
+      "zh": "接著，browser_action 與 page_action 改名為 action，對應函式 chrome.browserAction，也改成 chrome.action。"
+    },
+    {
+      "start": 682.75,
+      "end": 688.93,
+      "en": "We also installed updates our library for Chrome types so we don't get the typescript errors.",
+      "zh": "我們還更新了 Chrome 型別程式庫，避免 TypeScript 錯誤。"
+    },
+    {
+      "start": 689.14,
+      "end": 695.9,
+      "en": "And then mostly the biggest change was with the background scripts, which now uses the service workers.",
+      "zh": "最大的變更，是背景指令碼改成使用 Service Worker，"
+    },
+    {
+      "start": 696.31,
+      "end": 701.82,
+      "en": "So we removed the array that was just a single string or rename the scripts the service worker.",
+      "zh": "所以，移除陣列，改成單一字串，把 scripts 改名為 service_worker，"
+    },
+    {
+      "start": 702.01,
+      "end": 711.4,
+      "en": "We remove the persistent variable which was below, and we merged our background and background messaging and scripts into single one.",
+      "zh": "移除下方 persistent，並把 background 與 background-messaging 整合成一個指令碼。"
+    },
+    {
+      "start": 711.58,
+      "end": 721.09,
+      "en": "So in this video, I try to cover basically what's the essential how to move for a manifest version to the manifest version three again, which is available from January 2021.",
+      "zh": "這支影片介紹，如何從 Manifest V2 遷移到從 2021 年 1 月推出的 V3。"
+    },
+    {
+      "start": 721.78,
+      "end": 729.61,
+      "en": "The deprecation date is not clear, but my guess is that could be end of 2021 or beginning of 2022.",
+      "zh": "錄製時，停用日期尚未確定，講師猜測可能是 2021 年底或 2022 年初，"
+    },
+    {
+      "start": 730.21,
+      "end": 734.47,
+      "en": "And there are many other methods and functions which are being deprecated.",
+      "zh": "另外，也有很多方法與函式被棄用，"
+    },
+    {
+      "start": 734.71,
+      "end": 736.56,
+      "en": "You can see them all here.",
+      "zh": "都可以在這裡看到。"
+    },
+    {
+      "start": 737.05,
+      "end": 743.44,
+      "en": "So if you are using any of them, you can just look up this documentation and check what is specifically for you.",
+      "zh": "如果有使用，就查看文件，確認與自己有關的部分，"
+    },
+    {
+      "start": 743.86,
+      "end": 746.47,
+      "en": "But I try to cover the most important ones.",
+      "zh": "我在這裡先涵蓋最重要的內容。"
+    },
+    {
+      "start": 746.62,
+      "end": 751.87,
+      "en": "So this way you can be always up to date and keep you on top of the game with the Google Chrome extensions.",
+      "zh": "這樣，就能跟上 Chrome 擴充功能的更新與發展。"
+    }
+  ]
+}

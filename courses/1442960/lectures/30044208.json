@@ -1,0 +1,751 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30044208",
+  "title": "The Angular Material Responsive Breakpoint Observer Service",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1789d8fc7edafb0e7c4377fb8cf4462a965288e52a81ebe8c16fc27300425ebf",
+  "cues": [
+    {
+      "start": 3.75,
+      "end": 15.54,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to demonstrate how to do responsive design with angular material without having to write our own thesis media queries.",
+      "zh": "各位好，歡迎回來；這一堂示範如何不自行撰寫 CSS 媒體查詢，也能用 Angular Material 製作響應式設計。"
+    },
+    {
+      "start": 15.93,
+      "end": 23.28,
+      "en": "So the key ingredient in order to achieve this is the breakpoint observer service from angular material.",
+      "zh": "關鍵就是 Angular Material 的 BreakpointObserver 服務。"
+    },
+    {
+      "start": 23.37,
+      "end": 33.51,
+      "en": "This is a service that we can simply inject here in our constructor that will allow us to determine what form factor our screen is using.",
+      "zh": "只要在建構函式注入，就能判斷目前畫面的裝置格式。"
+    },
+    {
+      "start": 33.78,
+      "end": 39.12,
+      "en": "So I'm going to name it responsive, and let's up here the correct type.",
+      "zh": "我把這個參數命名為 responsive，並加上正確型別。"
+    },
+    {
+      "start": 39.12,
+      "end": 47.4,
+      "en": "So this is the breakpoint observer service from the Angular Component Development Kit, which is part of angular material.",
+      "zh": "這是 Angular Component Development Kit 的 BreakpointObserver，屬於 Angular Material 使用的工具。"
+    },
+    {
+      "start": 47.52,
+      "end": 50.85,
+      "en": "Let's then learn how the breakpoint observer service works.",
+      "zh": "接著了解這個服務如何運作。"
+    },
+    {
+      "start": 51.15,
+      "end": 57.54,
+      "en": "So if we shake here the public API of the service, we're going to see that we have here in the observable",
+      "zh": "查看它的公開 API，可以看到"
+    },
+    {
+      "start": 57.54,
+      "end": 63.8,
+      "en": "beast EPA so we can observe here certain screen break points.",
+      "zh": "以 Observable 為基礎的介面，用來觀察畫面中斷點。"
+    },
+    {
+      "start": 63.81,
+      "end": 69.78,
+      "en": "So this is the separation between, for example, a mobile tablet screen and a desktop screen.",
+      "zh": "也就是區分手機、平板和桌面畫面的界線。"
+    },
+    {
+      "start": 69.78,
+      "end": 74.64,
+      "en": "We can observe these break points by providing here at media query.",
+      "zh": "提供媒體查詢，就能觀察這些中斷點。"
+    },
+    {
+      "start": 74.91,
+      "end": 86.31,
+      "en": "And from here, we can subscribe to these observable and get back here, a value that says if we are matching here, one of our media queries.",
+      "zh": "訂閱回傳的 Observable，會取得表示目前是否符合查詢的值。"
+    },
+    {
+      "start": 86.58,
+      "end": 94.11,
+      "en": "So, for example, we can observe here a concrete breakpoint, and let's make these devices with maximum",
+      "zh": "例如觀察一個具體中斷點，選取最大"
+    },
+    {
+      "start": 94.11,
+      "end": 98.7,
+      "en": "width of, let's see, nine hundred and fifty nine pixels.",
+      "zh": "寬度為 959px 的裝置。"
+    },
+    {
+      "start": 98.91,
+      "end": 109.53,
+      "en": "You might be wondering what is the advantage of using this service if we still have two right here, our media queries and going to ask you for you to bear with me on that for a moment?",
+      "zh": "你可能會想，既然還要寫媒體查詢，使用這個服務有什麼好處？請先稍等。"
+    },
+    {
+      "start": 109.59,
+      "end": 115.5,
+      "en": "We're going to see in a moment why we usually don't need to specify here our media queries.",
+      "zh": "等一下就會看到，平常為什麼不需要自行指定媒體查詢。"
+    },
+    {
+      "start": 115.83,
+      "end": 125.49,
+      "en": "Right now, let's focus on learning how these observable Bayes Depay works by logging out here to the console, the values emitted by these observable.",
+      "zh": "現在先專注在 Observable API 的運作，把發出的值記錄到主控台。"
+    },
+    {
+      "start": 125.85,
+      "end": 129.09,
+      "en": "Let's try out this code here in the letter window.",
+      "zh": "切換到較大視窗，測試這段程式。"
+    },
+    {
+      "start": 129.27,
+      "end": 137.85,
+      "en": "So if we activate here the device of the dev tools, we're going to see that we get here a series of valleys emitted here to the console.",
+      "zh": "開啟開發人員工具的裝置模式，就會看到主控台發出一系列值。"
+    },
+    {
+      "start": 138.24,
+      "end": 144.84,
+      "en": "So as we can see, our breakpoint observer service is emitting here multiple values and we are getting",
+      "zh": "BreakpointObserver 會發出多個值，回傳"
+    },
+    {
+      "start": 144.84,
+      "end": 155.55,
+      "en": "here breakpoint state objects with a match's property, seeing if the current screen matches one of the media queries that we are observing.",
+      "zh": "BreakpointState 物件，其中 matches 表示目前畫面是否符合其中一個正在觀察的查詢。"
+    },
+    {
+      "start": 155.76,
+      "end": 164.67000000000002,
+      "en": "And we also get here a breakpoints property containing the matching media queries that are currently active in this form factor.",
+      "zh": "另外還有 breakpoints 屬性，包含目前這種裝置格式中啟用的媒體查詢及其比對狀態。"
+    },
+    {
+      "start": 165.03,
+      "end": 176.07,
+      "en": "If we now try out, for example, to disable here the device mode, we are going to see that if we toggle back again, the observer is going to emit again multiple values.",
+      "zh": "關閉裝置模式再重新啟用，會看到觀察者再次發出多個值。"
+    },
+    {
+      "start": 176.28,
+      "end": 184.95,
+      "en": "So these observable is going to emit the latest values that correspond to the current screen that the user is using.",
+      "zh": "所以這個 Observable 會發出對應使用者目前畫面的最新狀態。"
+    },
+    {
+      "start": 185.07,
+      "end": 192.39,
+      "en": "Going back here to our code screen, this means that we can grab here the matching breakpoint state",
+      "zh": "回到程式碼，我們可以取得訂閱收到的"
+    },
+    {
+      "start": 192.42,
+      "end": 200.03,
+      "en": "object that we are receiving here via this subscription, and we can use it to determine what features the screen should have.",
+      "zh": "BreakpointState 物件，用來決定畫面要具備哪些特性。"
+    },
+    {
+      "start": 200.04,
+      "end": 206.73,
+      "en": "So we can use this to determine if we are on the phone, on a tablet, on landscape or portrait mode.",
+      "zh": "例如判斷目前是手機、平板、橫向還是直向。"
+    },
+    {
+      "start": 206.91,
+      "end": 215.07,
+      "en": "And depending on that, we can modify here properties in our component that will change the look and feel of the component.",
+      "zh": "再依此修改元件屬性，改變元件的外觀。"
+    },
+    {
+      "start": 215.4,
+      "end": 226.86,
+      "en": "Now you are probably wondering if there is that much of an advantage of using this service instead of writing the media queries ourselves, because in the end, we are writing them here under the form of",
+      "zh": "你可能仍然覺得，這和自行撰寫媒體查詢有多大差別？因為最後只是把查詢寫成"
+    },
+    {
+      "start": 226.86,
+      "end": 230.79,
+      "en": "a string instead of adding the media queries to our CIUSSS file.",
+      "zh": "字串，而不是放在 CSS 檔裡。"
+    },
+    {
+      "start": 230.91,
+      "end": 235.47,
+      "en": "Well, usually we don't right here our own media queries.",
+      "zh": "其實通常不會在這裡自行撰寫媒體查詢。"
+    },
+    {
+      "start": 235.5,
+      "end": 243.21,
+      "en": "This was just an example to understand how the breakpoint observer service works instead of writing our own media queries.",
+      "zh": "剛才只是示範 BreakpointObserver 如何運作；實際上，"
+    },
+    {
+      "start": 243.42,
+      "end": 251.94,
+      "en": "What we usually do is we bus here to the observe method, a predefined list of break points that we",
+      "zh": "通常會將預先定義的中斷點清單傳給 observe，"
+    },
+    {
+      "start": 251.94,
+      "end": 257.4,
+      "en": "can grab here using the break points utility from the angular Sidiqi.",
+      "zh": "它們可透過 Angular CDK 的 Breakpoints 工具取得。"
+    },
+    {
+      "start": 257.58,
+      "end": 265.32,
+      "en": "So if we check here in our dropdown, we have here several pre-built break points we can detect.",
+      "zh": "在下拉清單裡，可以看到好幾個內建中斷點。"
+    },
+    {
+      "start": 265.32,
+      "end": 275.22,
+      "en": "For example, if a device is on a tablet on portrait or landscape mode, we can detect if we are currently",
+      "zh": "例如偵測平板直向或橫向模式，也能偵測目前"
+    },
+    {
+      "start": 275.22,
+      "end": 277.26,
+      "en": "in an handset device.",
+      "zh": "是否為手機裝置。"
+    },
+    {
+      "start": 277.47,
+      "end": 285.63,
+      "en": "So a phone either on landscape or portrait, we can detect desktop screens, etc. So these are the break",
+      "zh": "包含手機橫向或直向，也能偵測桌面螢幕等等；這些就是"
+    },
+    {
+      "start": 285.63,
+      "end": 291.84000000000003,
+      "en": "points that we are going to be using that they are predefined the part of the angular material library.",
+      "zh": "我們會使用的預定義中斷點，已包含在 Angular Material 中。"
+    },
+    {
+      "start": 292.14,
+      "end": 293.34000000000003,
+      "en": "They are standard.",
+      "zh": "它們是標準的、"
+    },
+    {
+      "start": 293.52,
+      "end": 294.65999999999997,
+      "en": "They are well known.",
+      "zh": "廣為人知的"
+    },
+    {
+      "start": 294.65999999999997,
+      "end": 298.40999999999997,
+      "en": "Break points that target a large range of devices.",
+      "zh": "中斷點，涵蓋大量裝置。"
+    },
+    {
+      "start": 298.62,
+      "end": 299.58,
+      "en": "So, for example.",
+      "zh": "例如，"
+    },
+    {
+      "start": 299.92,
+      "end": 309.07,
+      "en": "Let's say that in the concrete case of our screen, we would like to detect if the screen is, for example, in tablet portrait mode.",
+      "zh": "以目前畫面而言，希望偵測平板直向模式。"
+    },
+    {
+      "start": 309.1,
+      "end": 315.91,
+      "en": "We would also like to add here some special logic to the case when we are in tablet landscape mode.",
+      "zh": "也希望在平板橫向時加入特殊邏輯。"
+    },
+    {
+      "start": 316.06,
+      "end": 320.17,
+      "en": "Let's see what other break points our concrete screen needs.",
+      "zh": "再看看這個畫面還需要哪些中斷點。"
+    },
+    {
+      "start": 320.38,
+      "end": 326.11,
+      "en": "We are also going to be using here, for example, the handset portrait mode.",
+      "zh": "也會使用 HandsetPortrait。"
+    },
+    {
+      "start": 326.32,
+      "end": 330.37,
+      "en": "So we want to detect if we are using a phone in portrait mode.",
+      "zh": "也就是偵測手機直向模式。"
+    },
+    {
+      "start": 330.4,
+      "end": 333.31,
+      "en": "This is the most restrictive format of all.",
+      "zh": "這是所有格式中限制最多的一種。"
+    },
+    {
+      "start": 333.43,
+      "end": 340.36,
+      "en": "And finally, we would also like to know if we are using a handset in landscape mode.",
+      "zh": "最後，也想知道是否為手機橫向模式。"
+    },
+    {
+      "start": 340.42,
+      "end": 347.71,
+      "en": "So all of these pre-defined queries are going to give us here and match at the level of our subscription.",
+      "zh": "這些預定義查詢，都會在訂閱結果中提供比對狀態。"
+    },
+    {
+      "start": 347.86,
+      "end": 355.72,
+      "en": "Let's then grab here the result that is getting emitted by these observable and depending on the matches",
+      "zh": "取得 Observable 發出的結果，再根據"
+    },
+    {
+      "start": 355.72,
+      "end": 362.14,
+      "en": "that we have here with the multiple break points, we are going to be changing the behavior of our component.",
+      "zh": "各個中斷點的比對狀態，改變元件行為。"
+    },
+    {
+      "start": 362.47,
+      "end": 374.29,
+      "en": "For example, here in the concrete case of the course catalyst component, we would like to be changing here the number of colons of our matched grid, least depending on the form factor of the screen.",
+      "zh": "例如 CoursesCardList，要根據裝置格式改變 mat-grid-list 的欄數。"
+    },
+    {
+      "start": 374.56,
+      "end": 385.72,
+      "en": "And we would also like to change here the value of the row height in order to do so instead of hard coding here, the values of the Coles property and the row height property.",
+      "zh": "也要修改 rowHeight；因此不再把 cols 和 rowHeight 的值寫死。"
+    },
+    {
+      "start": 385.99,
+      "end": 392.2,
+      "en": "Let's go ahead, and let's assign here some component member variables that we are about to create.",
+      "zh": "改綁定到即將建立的元件成員變數。"
+    },
+    {
+      "start": 392.44,
+      "end": 400.3,
+      "en": "So here, instead of 500 pixels, let's create a new component variable that what we call a row height.",
+      "zh": "例如這裡不再直接寫 500px，而是使用新的 rowHeight 變數。"
+    },
+    {
+      "start": 400.61,
+      "end": 405.22,
+      "en": "And let's go ahead, and let's add these member variables here in our component.",
+      "zh": "接著在元件建立這些成員變數。"
+    },
+    {
+      "start": 405.37,
+      "end": 408.57,
+      "en": "So first, we have here the Coles member variable.",
+      "zh": "首先是 cols。"
+    },
+    {
+      "start": 408.57,
+      "end": 412.56,
+      "en": "Well, let's make these by default to have three columns.",
+      "zh": "預設設成三欄。"
+    },
+    {
+      "start": 412.57,
+      "end": 417.22,
+      "en": "So that's the desktop format that we are using here by default.",
+      "zh": "也就是目前預設採用的桌面格式。"
+    },
+    {
+      "start": 417.49,
+      "end": 426.1,
+      "en": "And next, let's specify here the row height of our component that by default is going to be 500 pixels.",
+      "zh": "再設定 rowHeight，預設為 500px。"
+    },
+    {
+      "start": 426.25,
+      "end": 435.76,
+      "en": "So now what we want to do is we want to change these default values of these two variables depending on the matching break point.",
+      "zh": "接著要依符合的中斷點，修改這兩個變數的預設值。"
+    },
+    {
+      "start": 435.78,
+      "end": 443.65,
+      "en": "So depending on the screen that we are on currently, let's then go ahead and let's grab here from the result.",
+      "zh": "也就是根據目前畫面格式；先從結果中取得"
+    },
+    {
+      "start": 443.71,
+      "end": 448.69,
+      "en": "The matching break points, let's define here and new variable.",
+      "zh": "中斷點比對資訊，建立新變數。"
+    },
+    {
+      "start": 448.7,
+      "end": 458.62,
+      "en": "We're going to call it break points and we are going to assign here the resulting break points that we got here in the value emitted by the observable.",
+      "zh": "叫 breakpoints，將 Observable 發出結果中的 breakpoints 指定給它。"
+    },
+    {
+      "start": 458.68,
+      "end": 466.64,
+      "en": "Now let's test for the presence of certain matching break points here in our breakpoints member variable.",
+      "zh": "接著檢查這個 breakpoints 變數中，哪些中斷點符合。"
+    },
+    {
+      "start": 466.65999999999997,
+      "end": 474.14,
+      "en": "Let's start, for example, by shaking if we're in the tablet, in portrait mode, we can do so in the following way.",
+      "zh": "例如先確認是否為平板直向，可以這樣做。"
+    },
+    {
+      "start": 474.18,
+      "end": 476.47,
+      "en": "We have here an if condition.",
+      "zh": "加入 if 條件。"
+    },
+    {
+      "start": 476.71,
+      "end": 479.26,
+      "en": "Let's axis here the breakpoints map.",
+      "zh": "存取 breakpoints 對照表。"
+    },
+    {
+      "start": 479.27,
+      "end": 485.83,
+      "en": "So this is a map with several matching keys, and let's check if this map is here.",
+      "zh": "它是包含多個比對鍵值的對照表，先確認其中是否"
+    },
+    {
+      "start": 485.83,
+      "end": 490.12,
+      "en": "A match for the tablet portrayed predefined breakpoint.",
+      "zh": "符合預定義的 TabletPortrait 中斷點。"
+    },
+    {
+      "start": 490.18,
+      "end": 497.44,
+      "en": "So if that's the case, if we are on a tablet on portrait mode, we can go ahead and we can set here",
+      "zh": "如果符合，也就是平板直向，就可以把"
+    },
+    {
+      "start": 497.47,
+      "end": 507.79,
+      "en": "the number of columns to one instead of free, and we can do something very similar to the other potentially matching break points here in our results.",
+      "zh": "欄數從三欄改成一欄；其他可能符合的中斷點也能類似處理。"
+    },
+    {
+      "start": 508.06,
+      "end": 510.76,
+      "en": "So let's grab here this condition.",
+      "zh": "複製這個條件。"
+    },
+    {
+      "start": 511.09,
+      "end": 512.86,
+      "en": "Let's paste it here.",
+      "zh": "貼在這裡。"
+    },
+    {
+      "start": 512.86,
+      "end": 518.44,
+      "en": "And now let's check here for a matching handset portrait.",
+      "zh": "接著檢查是否符合 HandsetPortrait。"
+    },
+    {
+      "start": 518.47,
+      "end": 529.48,
+      "en": "So this is for a phone that is currently in portrait mode and before defining here the values for the variables for this particular screen size.",
+      "zh": "也就是手機目前為直向；定義這種尺寸的變數值之前，"
+    },
+    {
+      "start": 529.72,
+      "end": 536.41,
+      "en": "Let's go ahead and let's create here that if conditions for other potentially matching break points",
+      "zh": "先替其他可能符合的中斷點建立 if 條件。"
+    },
+    {
+      "start": 536.77,
+      "end": 546.28,
+      "en": "so besides hence set in portrait mode, we also want to change our variables depending if we're on landscape mode.",
+      "zh": "除了手機直向，還要根據手機橫向修改變數。"
+    },
+    {
+      "start": 546.64,
+      "end": 555.76,
+      "en": "And let's have here our final breakpoint match that is going to be four tablets in landscape mode.",
+      "zh": "最後加入平板橫向的中斷點。"
+    },
+    {
+      "start": 555.85,
+      "end": 559.21,
+      "en": "So this is the one that is missing here from our list.",
+      "zh": "這就是清單中剩下的一個。"
+    },
+    {
+      "start": 559.48,
+      "end": 564.28,
+      "en": "So now we have here a branch for each matching breakpoint.",
+      "zh": "現在每個中斷點都有對應分支。"
+    },
+    {
+      "start": 564.55,
+      "end": 569.08,
+      "en": "So only one of these break points is going to be matching at the time.",
+      "zh": "一次只會符合其中一個中斷點。"
+    },
+    {
+      "start": 569.29,
+      "end": 573.34,
+      "en": "So that is why we are using here the elseif syntax.",
+      "zh": "因此使用 else if 語法。"
+    },
+    {
+      "start": 573.55,
+      "end": 584.66,
+      "en": "And now let's go ahead and let's define how our components should behave in the multiple screen form factors if we are on the handset on portrait mode.",
+      "zh": "接著定義不同裝置格式下的元件行為；如果是手機直向，"
+    },
+    {
+      "start": 584.68,
+      "end": 587.95,
+      "en": "Let's go ahead and let's define here the number of columns.",
+      "zh": "先定義欄數。"
+    },
+    {
+      "start": 588.22,
+      "end": 590.44,
+      "en": "So this is also going to be one.",
+      "zh": "同樣設為一欄。"
+    },
+    {
+      "start": 590.53,
+      "end": 595.51,
+      "en": "But in this particular case, we also want to change the row height.",
+      "zh": "不過這種情況也要修改列高。"
+    },
+    {
+      "start": 595.75,
+      "end": 599.47,
+      "en": "So let's set this, for example, to four hundred and forty.",
+      "zh": "例如設成 440px。"
+    },
+    {
+      "start": 599.84,
+      "end": 605.72,
+      "en": "Souls, now let's adhere the logic for the headset in landscape mode.",
+      "zh": "接著加入手機橫向模式的邏輯。"
+    },
+    {
+      "start": 605.9,
+      "end": 614.39,
+      "en": "So we are going to sit here the number of columns also to one and at last, let's adhere the logic for",
+      "zh": "欄數同樣設為一欄；最後則是"
+    },
+    {
+      "start": 614.57,
+      "end": 617.97,
+      "en": "the tablet in landscape mode breakpoint.",
+      "zh": "平板橫向中斷點的邏輯。"
+    },
+    {
+      "start": 618.41,
+      "end": 625.28,
+      "en": "So in this particular form factor, we want to be able to use two columns instead of free.",
+      "zh": "這種格式希望顯示兩欄，而不是三欄。"
+    },
+    {
+      "start": 625.43,
+      "end": 631.78,
+      "en": "Now you might notice that some of the foreign factors that we have here have identical behavior.",
+      "zh": "你可能注意到，某些格式的行為完全相同。"
+    },
+    {
+      "start": 631.79,
+      "end": 639.23,
+      "en": "For example, the behavior of tablet portrait is exactly the same as, for example, hence it on landscape mode.",
+      "zh": "例如平板直向和手機橫向的行為一樣。"
+    },
+    {
+      "start": 639.5,
+      "end": 648.08,
+      "en": "That might be the case here in this very simple example, but in most cases, these two form factors would have different behaviors.",
+      "zh": "這個簡單範例是如此，但多數情況下，這兩種格式會有不同的行為。"
+    },
+    {
+      "start": 648.26,
+      "end": 654.26,
+      "en": "So I advise you to keep a separate else if Brent for each matching break point.",
+      "zh": "因此我建議替每個中斷點保留獨立的 else if 分支。"
+    },
+    {
+      "start": 654.47,
+      "end": 663.19,
+      "en": "This is going to be the most maintainable approach in the long run, as eventually all your branches are going to differ slightly.",
+      "zh": "長期來看最容易維護，因為各分支最終可能會稍微不同。"
+    },
+    {
+      "start": 663.2,
+      "end": 672.89,
+      "en": "There will be slight differences in the behavior of the screen, depending on which form factor we are on, as we have seen earlier in this lesson.",
+      "zh": "畫面行為會依裝置格式有細微差異；如前面所說，"
+    },
+    {
+      "start": 672.95,
+      "end": 680.48,
+      "en": "These are observable here might emit multiple values over time, so we want to make sure that if none",
+      "zh": "這個 Observable 會隨時間發出多個值，所以必須確保"
+    },
+    {
+      "start": 680.48,
+      "end": 685.58,
+      "en": "of these form factors are being matched, that we sit here the default values.",
+      "zh": "沒有符合任何裝置格式時，會設定預設值。"
+    },
+    {
+      "start": 685.85,
+      "end": 688.91,
+      "en": "So let's go ahead and set here the default values.",
+      "zh": "在這裡設定預設值。"
+    },
+    {
+      "start": 689.27,
+      "end": 691.82,
+      "en": "The default number of columns is free.",
+      "zh": "預設欄數是三欄。"
+    },
+    {
+      "start": 692.06,
+      "end": 697.07,
+      "en": "And here the default rule height is going to be 500 pixels.",
+      "zh": "預設列高是 500px。"
+    },
+    {
+      "start": 697.37,
+      "end": 706.88,
+      "en": "And with these, we have written the responsive logic for our courses card list component without writing a single CIUSSS media query ourselves.",
+      "zh": "這樣就完成 CoursesCardList 的響應式邏輯，而且完全沒有自行撰寫 CSS 媒體查詢。"
+    },
+    {
+      "start": 707.03,
+      "end": 708.53,
+      "en": "Let's have a look at these in action.",
+      "zh": "看看實際效果。"
+    },
+    {
+      "start": 708.74,
+      "end": 717.86,
+      "en": "I'm going to switch here to a larger window and as we can see in desktop mode, we get here three different columns, as expected.",
+      "zh": "切換到較大視窗，桌面模式如預期顯示三欄。"
+    },
+    {
+      "start": 717.98,
+      "end": 726.41,
+      "en": "Let's now turn on here the device mode of the dev tools and see what this looks like in other types of screens.",
+      "zh": "開啟開發人員工具的裝置模式，看看其他畫面格式。"
+    },
+    {
+      "start": 726.68,
+      "end": 730.46,
+      "en": "So we have here, hence it in portrait mode.",
+      "zh": "這裡是手機直向。"
+    },
+    {
+      "start": 730.46,
+      "end": 732.68,
+      "en": "So this is the most restrictive format.",
+      "zh": "也是限制最多的格式。"
+    },
+    {
+      "start": 732.71,
+      "end": 737,
+      "en": "Here we can see that we only have one column as expected.",
+      "zh": "可以看到，如預期只有一欄。"
+    },
+    {
+      "start": 737.15,
+      "end": 741.14,
+      "en": "Let's go ahead and let's switch this to landscape mode.",
+      "zh": "切換到橫向。"
+    },
+    {
+      "start": 741.38,
+      "end": 745.13,
+      "en": "And again, we only have here one colon.",
+      "zh": "仍然只有一欄。"
+    },
+    {
+      "start": 745.22,
+      "end": 747.44,
+      "en": "Now let's go ahead and let's try here.",
+      "zh": "接著測試"
+    },
+    {
+      "start": 747.45,
+      "end": 753.9,
+      "en": "A tablet, for example, this one here, as we can see, we only have one call as expected.",
+      "zh": "平板，例如這一款，同樣如預期只有一欄。"
+    },
+    {
+      "start": 753.92,
+      "end": 762.83,
+      "en": "But if we now switch here to landscape mode, we now have two columns just like we had defined in our component.",
+      "zh": "但切換成橫向後，就會依元件設定顯示兩欄。"
+    },
+    {
+      "start": 762.89,
+      "end": 771.14,
+      "en": "So as you can see, the behavior of our component is being adapted to the screen size as expected,",
+      "zh": "因此元件行為已根據螢幕尺寸調整，"
+    },
+    {
+      "start": 771.29,
+      "end": 775.23,
+      "en": "and we didn't have to write any specific queries for that.",
+      "zh": "而且不需要自行撰寫特定查詢。"
+    },
+    {
+      "start": 775.25,
+      "end": 781.79,
+      "en": "We did this all in plain English, using angular material and the breakpoint observer service.",
+      "zh": "全部透過 Angular、Angular Material 和 BreakpointObserver 完成。"
+    },
+    {
+      "start": 781.97,
+      "end": 787.43,
+      "en": "So now we understand the basics of how to do responsive design with angular material.",
+      "zh": "現在已經了解 Angular Material 響應式設計的基本概念。"
+    },
+    {
+      "start": 787.43,
+      "end": 790.59,
+      "en": "In the next lesson, we're going to take this a step further.",
+      "zh": "下一堂會更進一步。"
+    },
+    {
+      "start": 790.61,
+      "end": 799.49,
+      "en": "We're going to learn how to add or remove certain styles to certain components, depending on the form factor of our screen.",
+      "zh": "學習如何根據裝置格式，替元件加上或移除某些樣式。"
+    },
+    {
+      "start": 799.52,
+      "end": 802.46,
+      "en": "So this is coming right up in our next lesson.",
+      "zh": "下一堂就會介紹。"
+    }
+  ]
+}

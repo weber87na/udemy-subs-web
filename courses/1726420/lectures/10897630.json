@@ -1,0 +1,331 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10897630",
+  "title": "RxJs In Practice Course Helicopter View",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f84c40ce207eb570a3a5f85869fa5612c892073240912a46c927a95395c183f8",
+  "cues": [
+    {
+      "start": 3.8,
+      "end": 8.54,
+      "en": "Hello everyone, and welcome to the Rxjs in practice course.",
+      "zh": "大家好，歡迎來到 RxJS 實務課程。"
+    },
+    {
+      "start": 8.57,
+      "end": 14.24,
+      "en": "I'm Vasco from the Angular University and I will be your instructor for this course.",
+      "zh": "我是 Angular University 的 Vasco，也是這門課的講師。"
+    },
+    {
+      "start": 14.27,
+      "end": 19.61,
+      "en": "With this course, you are going to be able to learn and apply it immediately.",
+      "zh": "透過這門課，你將能學會並立即實際運用。"
+    },
+    {
+      "start": 19.64,
+      "end": 27.47,
+      "en": "We are going to learn the observable pattern and we are going to learn numerous rxjs operators via practical examples.",
+      "zh": "我們會學習 Observable 模式，並透過實例學習許多 RxJS 運算子。"
+    },
+    {
+      "start": 27.47,
+      "end": 32.15,
+      "en": "This course is a complete practical guide for the Rxjs Library.",
+      "zh": "這門課是 RxJS 函式庫的完整實務指南。"
+    },
+    {
+      "start": 32.15,
+      "end": 39.05,
+      "en": "If you are an Angular developer, just getting started with the Angular ecosystem, probably the part",
+      "zh": "如果你是剛開始接觸 Angular 生態系的 Angular 開發者，可能"
+    },
+    {
+      "start": 39.05,
+      "end": 44.72,
+      "en": "that you have the hardest time to wrap your head around is rxjs and reactive programming.",
+      "zh": "最難理解的部分就是 RxJS 與響應式程式設計。"
+    },
+    {
+      "start": 44.72,
+      "end": 56.06,
+      "en": "And this is because Rxjs and reactive programming have a steep learning curve that makes it very hard to just jump into an existing program and just start learning things by example.",
+      "zh": "這是因為 RxJS 與響應式程式設計的學習曲線很陡，很難直接跳進既有程式，只靠範例就學會。"
+    },
+    {
+      "start": 56.15,
+      "end": 60.78,
+      "en": "In the case of Rxjs, that approach will simply not work.",
+      "zh": "對 RxJS 而言，這種做法是行不通的。"
+    },
+    {
+      "start": 60.81,
+      "end": 67.02,
+      "en": "What we need to do with Rxjs is we need to first introduce a couple of baseline concepts.",
+      "zh": "學習 RxJS 時，我們必須先介紹幾個基礎概念。"
+    },
+    {
+      "start": 67.02,
+      "end": 70.62,
+      "en": "So that's what we will be doing in the beginning of this course.",
+      "zh": "因此這門課一開始就會先做這件事。"
+    },
+    {
+      "start": 70.62,
+      "end": 75.57,
+      "en": "We are going to cover in detail the notions of streams and observables.",
+      "zh": "我們會詳細說明串流與 Observable 的概念。"
+    },
+    {
+      "start": 75.57,
+      "end": 80.91,
+      "en": "We are going to start by answering common questions such as What is a rxjs?",
+      "zh": "首先會回答常見問題，例如：RxJS 是什麼？"
+    },
+    {
+      "start": 80.94,
+      "end": 82.77,
+      "en": "Why is it named like that?",
+      "zh": "為什麼取這個名字？"
+    },
+    {
+      "start": 82.8,
+      "end": 85.05,
+      "en": "When should we use it and why?",
+      "zh": "什麼時候應該使用它，為什麼？"
+    },
+    {
+      "start": 85.05,
+      "end": 96.15,
+      "en": "And what problems does it solve in order to make sure that we understand rxjs from the beginning, we are going to start by implementing our own custom Http observable.",
+      "zh": "它解決哪些問題？為了確保從頭理解 RxJS，我們會先實作自己的 HTTP Observable。"
+    },
+    {
+      "start": 96.18,
+      "end": 106.59,
+      "en": "These Http observable is going to be used throughout the course to build our sample application and it's going to support features such as error handling and cancellation.",
+      "zh": "這個 HTTP Observable 將貫穿整門課，用來建置範例應用程式，並支援錯誤處理與取消等功能。"
+    },
+    {
+      "start": 106.59,
+      "end": 114.53999999999999,
+      "en": "After this quick introduction to the Rxjs base concepts, we are then going to dive deep into our operator catalog.",
+      "zh": "簡單介紹 RxJS 的基本概念之後，我們就會深入學習各種運算子。"
+    },
+    {
+      "start": 114.53999999999999,
+      "end": 125.01,
+      "en": "We are going to be introducing a very wide variety of rxjs operators that in practice will serve all your daily needs for reactive programming.",
+      "zh": "我們會介紹非常多種 RxJS 運算子，足以應付日常響應式程式設計的實際需求。"
+    },
+    {
+      "start": 125.01,
+      "end": 129.87,
+      "en": "We are going to cover these rxjs operators in great detail.",
+      "zh": "我們會非常詳細地講解這些 RxJS 運算子。"
+    },
+    {
+      "start": 129.87,
+      "end": 137.52,
+      "en": "We are going to explain everything step by step and then we are going to complement that explanation with a practical example.",
+      "zh": "所有內容都會逐步解釋，再搭配實際範例。"
+    },
+    {
+      "start": 137.52,
+      "end": 146.07,
+      "en": "In our sample application, we are going to start our observable catalog by covering the baseline operators map and filter.",
+      "zh": "在範例應用程式中，我們會從基本的 map 與 filter 運算子開始介紹。"
+    },
+    {
+      "start": 146.07,
+      "end": 150.93,
+      "en": "We are going to move on quickly to more advanced observable combination strategies.",
+      "zh": "接著很快就會進入更進階的 Observable 組合策略。"
+    },
+    {
+      "start": 150.93,
+      "end": 158.91,
+      "en": "We are going to cover in detail the merge switch concat and exhaust observable combination strategies.",
+      "zh": "我們會詳細說明 merge、switch、concat 與 exhaust 這幾種 Observable 組合策略。"
+    },
+    {
+      "start": 158.94,
+      "end": 162.93,
+      "en": "We will cover in detail the corresponding map operators.",
+      "zh": "也會詳細講解對應的映射運算子。"
+    },
+    {
+      "start": 162.93,
+      "end": 168.57,
+      "en": "Switch map Concatmap merge map and exhaust map for each of these operators.",
+      "zh": "包括 switchMap、concatMap、mergeMap 與 exhaustMap。針對每個運算子，"
+    },
+    {
+      "start": 168.57,
+      "end": 175.62,
+      "en": "We are going to provide practical examples based on save backend requests or search type aheads.",
+      "zh": "我們都會提供實際範例，例如儲存資料的後端請求，或搜尋時的即時提示。"
+    },
+    {
+      "start": 175.62,
+      "end": 182.61,
+      "en": "After this initial mapping operator section, we are then going to cover Rxjs error handling in detail.",
+      "zh": "完成最初的映射運算子章節後，我們會詳細介紹 RxJS 的錯誤處理。"
+    },
+    {
+      "start": 182.61,
+      "end": 191.76,
+      "en": "We are going to cover several rxjs error handling strategies such as catch and recover, catch and rethrow and retry.",
+      "zh": "我們會講解幾種 RxJS 錯誤處理策略，例如攔截後復原、攔截後重新拋出，以及重試。"
+    },
+    {
+      "start": 191.79,
+      "end": 198.93,
+      "en": "After that, we are going to continue to expand our Rxjs operator catalog by covering some very commonly",
+      "zh": "之後會繼續擴充 RxJS 運算子的介紹，涵蓋一些非常常用的"
+    },
+    {
+      "start": 198.93,
+      "end": 208.53,
+      "en": "needed operators, such as Start with Forkjoin and very commonly used operations such as throttling and debouncing.",
+      "zh": "運算子，例如 startWith、forkJoin，以及節流與防抖等常見操作。"
+    },
+    {
+      "start": 208.56,
+      "end": 217.71,
+      "en": "At the end of this operator catalog section, we are going to be creating our own custom rxjs operator from scratch from first principles.",
+      "zh": "在運算子介紹章節的最後，我們會從基本原理出發，從零打造自己的 RxJS 運算子。"
+    },
+    {
+      "start": 217.71,
+      "end": 224.7,
+      "en": "We are going to be creating a debug operator that is going to allow us to troubleshoot our Rxjs programs.",
+      "zh": "我們會建立 debug 運算子，協助排查 RxJS 程式的問題。"
+    },
+    {
+      "start": 224.7,
+      "end": 228.66,
+      "en": "So this is going to be very useful in your daily development.",
+      "zh": "這對日常開發會非常實用。"
+    },
+    {
+      "start": 228.69,
+      "end": 237.78,
+      "en": "This operator will allow to output to the console messages that will help us to understand the program and the messages will have different logging levels.",
+      "zh": "這個運算子能在主控台輸出訊息，協助理解程式，而且訊息具有不同的記錄層級。"
+    },
+    {
+      "start": 237.78,
+      "end": 241.41,
+      "en": "This could be info, error, debug or trace.",
+      "zh": "例如 info、error、debug 或 trace。"
+    },
+    {
+      "start": 241.44,
+      "end": 246.18,
+      "en": "We are then going to dedicate a whole section to our rxjs subjects.",
+      "zh": "接著，我們會用一整個章節來介紹 RxJS 的 Subject。"
+    },
+    {
+      "start": 246.18,
+      "end": 253.44,
+      "en": "We are going to cover the core notion of subject, the base plane, subject class and then more specialized",
+      "zh": "我們會講解 Subject 的核心概念、最基本的 Subject 類別，以及更專門的"
+    },
+    {
+      "start": 253.44,
+      "end": 258.42,
+      "en": "subjects such as behavior, subject, async subject and replace subject.",
+      "zh": "Subject，例如 BehaviorSubject、AsyncSubject 與 ReplaySubject。"
+    },
+    {
+      "start": 258.42,
+      "end": 265.8,
+      "en": "We are going to learn exactly when to use our rxjs subjects and why we are going to take one of these",
+      "zh": "我們會明確學會何時該使用 RxJS 的 Subject，以及原因。我們會選用其中一種"
+    },
+    {
+      "start": 265.8,
+      "end": 274.8,
+      "en": "specialized subjects and we are going to use it to implement a very common reactive design pattern in the last section of our course.",
+      "zh": "專門的 Subject，在課程最後一個章節，用來實作非常常見的響應式設計模式。"
+    },
+    {
+      "start": 274.8,
+      "end": 278.34000000000003,
+      "en": "That is going to be the centralized store pattern.",
+      "zh": "那就是集中式 Store 模式。"
+    },
+    {
+      "start": 278.34000000000003,
+      "end": 288.3,
+      "en": "We are going to implement a store from scratch using subjects and we are going to refactor our existing application to use the centralized store pattern.",
+      "zh": "我們會使用 Subject 從零實作 Store，並重構現有應用程式，改用集中式 Store 模式。"
+    },
+    {
+      "start": 288.3,
+      "end": 291.18,
+      "en": "We are going to learn about some of its advantages.",
+      "zh": "也會了解它的一些優點。"
+    },
+    {
+      "start": 291.18,
+      "end": 299.82,
+      "en": "After that, we are going to introduce a few more rxjs operators that came very handy for dealing with long running observable.",
+      "zh": "之後我們會再介紹幾個 RxJS 運算子，它們很適合處理長時間執行的 Observable。"
+    },
+    {
+      "start": 300.06,
+      "end": 302.97,
+      "en": "Such as, for example, the store observable.",
+      "zh": "例如 Store 的 Observable。"
+    },
+    {
+      "start": 302.97,
+      "end": 310.26,
+      "en": "So we will be covering operators such as, for example, with latest from or operators that force observable",
+      "zh": "因此我們會講解 withLatestFrom 等運算子，以及能強制 Observable"
+    },
+    {
+      "start": 310.26,
+      "end": 318.18,
+      "en": "completion such as first and take at the end of this course, you will have gained a lot of practical knowledge about rxjs.",
+      "zh": "完成的 first 與 take 等運算子。完成這門課時，你將累積許多 RxJS 實務知識。"
+    },
+    {
+      "start": 318.21,
+      "end": 322.32,
+      "en": "You will know how to use it to build applications in reactive style.",
+      "zh": "你會知道如何用它來建置響應式風格的應用程式。"
+    },
+    {
+      "start": 322.32,
+      "end": 333.48,
+      "en": "You will be familiar with the core set of concepts that surround Rxjs and this includes observers, observables, subjects and streams.",
+      "zh": "你也會熟悉 RxJS 的核心概念，包括 Observer、Observable、Subject 與串流。"
+    },
+    {
+      "start": 333.48,
+      "end": 342.6,
+      "en": "You will also be familiar with an extended catalog of rxjs operators that in practice are going to cover all your daily development needs.",
+      "zh": "你還會熟悉一整套 RxJS 運算子，實際上足以涵蓋日常開發需求。"
+    },
+    {
+      "start": 342.6,
+      "end": 349.40999999999997,
+      "en": "So without further ado, let's get started learning Rxjs together in a practical and fun way.",
+      "zh": "那就不多說了，讓我們一起用實用又有趣的方式開始學習 RxJS。"
+    },
+    {
+      "start": 349.40999999999997,
+      "end": 353.13,
+      "en": "I want to thank you for watching and I will see you inside the course.",
+      "zh": "感謝收看，我們課程裡見。"
+    }
+  ]
+}

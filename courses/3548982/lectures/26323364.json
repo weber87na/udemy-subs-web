@@ -1,0 +1,151 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323364",
+  "title": "Flattening Operators",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9bb77d947911f2d7819ce9b238830cbdabd2c8d101f527c4e4953bbffade6a7c",
+  "cues": [
+    {
+      "start": 1.45,
+      "end": 9.34,
+      "en": "The 'catchError' operator allowed us to provide a fallback Observable which was used when an error was emitted by the source.",
+      "zh": "catchError 讓我們提供備援 Observable，在來源發出 error 時使用。"
+    },
+    {
+      "start": 10.06,
+      "end": 14.29,
+      "en": "In this lesson, we'll learn about Flattening Operators.",
+      "zh": "這堂課學展平運算子。"
+    },
+    {
+      "start": 14.86,
+      "end": 25.3,
+      "en": "They work like 'catchError', which subscribed to the provided Observable when an error happened. The Flattening Operators do something like this",
+      "zh": "它們像 catchError 一樣，會訂閱提供的 Observable，只是 catchError 在錯誤時執行，展平運算子則"
+    },
+    {
+      "start": 25.3,
+      "end": 28.69,
+      "en": "but for each emitted value, each next notification.",
+      "zh": "針對每個發出的值，也就是每個 next 執行。"
+    },
+    {
+      "start": 29.47,
+      "end": 36.49,
+      "en": "This can be useful if we want to, for example, query the server each time the user changes the input values.",
+      "zh": "例如，每次使用者更改輸入就查詢伺服器，這時很有用。"
+    },
+    {
+      "start": 37.41,
+      "end": 45.54,
+      "en": "There are a few Flattening Operators available in RxJS: concatMap, switchMap, mergeMap and",
+      "zh": "RxJS 有幾個展平運算子：concatMap、switchMap、mergeMap，"
+    },
+    {
+      "start": 45.54,
+      "end": 50.42,
+      "en": "exhaustMap. They differ in the way how they handle concurrency.",
+      "zh": "以及 exhaustMap，差別在處理並行的方式。"
+    },
+    {
+      "start": 50.85,
+      "end": 57.63,
+      "en": "However, the general idea is the same. We'll focus on the 'concatMap' variant as it's the safest choice",
+      "zh": "不過基本概念相同。我們先聚焦 concatMap，講師認為不確定選擇時，"
+    },
+    {
+      "start": 57.84,
+      "end": 63.96,
+      "en": "if you are not sure which one to choose. However, will also talk about 'switchMap' and 'mergeMap' at",
+      "zh": "它是最保守的選擇。但這部分最後也會談 switchMap 與 mergeMap，"
+    },
+    {
+      "start": 63.96,
+      "end": 72.12,
+      "en": "the end of this part, as they are also quite widely used. And we'll also compare the differences between them side by side.",
+      "zh": "因為也很常用，並會並排比較差異。"
+    },
+    {
+      "start": 72.84,
+      "end": 74.61,
+      "en": "Now let's have a look at the diagram.",
+      "zh": "看看圖。"
+    },
+    {
+      "start": 74.76,
+      "end": 81,
+      "en": "How does a Flattening Operator react to each notification type emitted by the source Observable?",
+      "zh": "展平運算子如何回應來源各種通知？"
+    },
+    {
+      "start": 84.21000000000001,
+      "end": 91.56,
+      "en": "The Flattening Operators create new inner Subscriptions to the provided Observables generated based",
+      "zh": "它會根據來源收到的 next，產生提供的 Observable，對它建立新的內部"
+    },
+    {
+      "start": 91.56,
+      "end": 101.14,
+      "en": "on the next notifications received from the source. Then, they pass the emitted values from those inner Subscriptions to the output.",
+      "zh": "訂閱，再把內部訂閱發出的值傳到輸出。"
+    },
+    {
+      "start": 101.75999999999999,
+      "end": 110.91,
+      "en": "In other words, the Flattening Operator will react to a next notification by creating a new inner Subscription",
+      "zh": "換句話說，收到 next 時，建立新的內部訂閱，"
+    },
+    {
+      "start": 110.91,
+      "end": 112.56,
+      "en": "to the provided Observable.",
+      "zh": "訂閱提供的 Observable。"
+    },
+    {
+      "start": 113.34,
+      "end": 121.05,
+      "en": "The great thing is that as long as the source Observable keeps emitting the values, the Flattening",
+      "zh": "很棒的是，只要來源持續發出值，展平"
+    },
+    {
+      "start": 121.05,
+      "end": 126.06,
+      "en": "Operator will keep on subscribing to the provided Observable for each value.",
+      "zh": "運算子就會持續針對每個值訂閱提供的 Observable。"
+    },
+    {
+      "start": 126.84,
+      "end": 132.93,
+      "en": "To provide an example here, the source Observable might be the search query input emitting the text",
+      "zh": "舉例，來源可能是發出文字值的搜尋"
+    },
+    {
+      "start": 132.93,
+      "end": 140.49,
+      "en": "value, and every time the user changes it, the Flattening Operator will send a request to the server",
+      "zh": "輸入框，每次變更，就用該查詢向伺服器發出請求，"
+    },
+    {
+      "start": 140.49,
+      "end": 146.75,
+      "en": "with that query and the response will be emitted to the output. To make this diagram complete,",
+      "zh": "把回應發到輸出。為了讓圖完整，"
+    },
+    {
+      "start": 146.91,
+      "end": 154.29,
+      "en": "if the source Observable emits an error or complete notification, it will be reemitted to the output.",
+      "zh": "講師在此概括說明，來源的 error 或 complete 也會傳到輸出。"
+    },
+    {
+      "start": 156.32999999999998,
+      "end": 161.31,
+      "en": "Let's now have a look at the simplest scenario to get started with the Flattening Operators.",
+      "zh": "接著看最簡單的情境，開始使用展平運算子。"
+    }
+  ]
+}

@@ -1,0 +1,697 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521790",
+  "title": "Content Scripts",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6e22b1c3802afa47a136b2c89219b025d3566d644ee8a074495fd9b8edc84458",
+  "cues": [
+    {
+      "start": 7.18,
+      "end": 12.85,
+      "en": "The last time we talked about the background script and now we are going to take a look at the content",
+      "zh": "上次談過背景指令碼，現在來看內容，"
+    },
+    {
+      "start": 12.85,
+      "end": 20.44,
+      "en": "scripts. Background and content scripts, usually go hand in hand, whereas the background script is responsible",
+      "zh": "指令碼。背景與內容指令碼通常相互配合，背景指令碼負責，"
+    },
+    {
+      "start": 20.44,
+      "end": 24.94,
+      "en": "for reacting to events and adding listeners for specific events.",
+      "zh": "回應事件，以及為特定事件加入 listener。"
+    },
+    {
+      "start": 24.94,
+      "end": 36.65,
+      "en": "The content script runs in the context of the web pages. They are able to read the details of the web page you visit, but also make changes and pass information to the background script.",
+      "zh": "內容指令碼則在網頁情境中執行，能讀取造訪網頁的資訊，也能修改網頁，並把資訊傳給背景指令碼。"
+    },
+    {
+      "start": 36.67,
+      "end": 44.47,
+      "en": "The first thing to do if you want to create a content script, we have to head to the manifest file and add a property called content scripts.",
+      "zh": "要建立內容指令碼，首先到 manifest 檔，加入 content_scripts 屬性，"
+    },
+    {
+      "start": 47.16,
+      "end": 54.24,
+      "en": "Which takes an array of the objects of the content scripts. The object mainly takes three arguments.",
+      "zh": "值是內容指令碼物件的陣列。物件主要有三項設定，"
+    },
+    {
+      "start": 54.33,
+      "end": 56.77,
+      "en": "Matches, CSS and JavaScript file.",
+      "zh": "matches、CSS，以及 JavaScript 檔。"
+    },
+    {
+      "start": 56.85,
+      "end": 65.83,
+      "en": "For now let's just start with the JavaScript file which also takes an array of the scripts and lets just call it \"content.js\"",
+      "zh": "目前，先從 JavaScript 檔開始，它也是指令碼陣列，先把檔案叫 content.js。"
+    },
+    {
+      "start": 65.86,
+      "end": 69.4,
+      "en": "Next we are going to create the file called \"content.js\"",
+      "zh": "接著建立 content.js，"
+    },
+    {
+      "start": 72.75,
+      "end": 75.15,
+      "en": "and here we are going to write the code.",
+      "zh": "在這裡寫程式碼。"
+    },
+    {
+      "start": 75.15,
+      "end": 79.6,
+      "en": "Let's say we want to add additional button on the YouTube website.",
+      "zh": "假設想在 YouTube 網站多放一個按鈕，"
+    },
+    {
+      "start": 79.62,
+      "end": 90.05,
+      "en": "So whenever we visit the website we want to add a button over here and we want that button to change the background to black, to kind of apply a dark mode.",
+      "zh": "每次造訪時，就在這裡加入按鈕，按下後把背景改黑，類似深色模式。"
+    },
+    {
+      "start": 90.06,
+      "end": 92.75,
+      "en": "We want to do that, when the website loads.",
+      "zh": "我們希望網頁載入時執行，"
+    },
+    {
+      "start": 92.75999999999999,
+      "end": 95.87,
+      "en": "So we call \"window.onload\" method.",
+      "zh": "所以使用 window.onload，"
+    },
+    {
+      "start": 97.64,
+      "end": 100.88,
+      "en": "And assign a function to it.",
+      "zh": "並指定一個函式。"
+    },
+    {
+      "start": 100.88,
+      "end": 107.53999999999999,
+      "en": "So basically now we have to \"querySelect\" specific buttons and append the new element there.",
+      "zh": "基本上，現在要選取特定按鈕區塊，再把新元素加進去。"
+    },
+    {
+      "start": 107.53999999999999,
+      "end": 116.33,
+      "en": "So as we can see, if we select the search button, we can see that all buttons are inside the div with id - end.",
+      "zh": "如果選取搜尋按鈕，可以看到這些按鈕都在 ID 為 end 的 div 中。"
+    },
+    {
+      "start": 116.33,
+      "end": 121.55,
+      "en": "So we can just \"querySelect\" this one and prepend a new button to it.",
+      "zh": "所以，選取這個區塊，再把新按鈕放到最前面。"
+    },
+    {
+      "start": 121.55,
+      "end": 123.39,
+      "en": "So let's just try it in the console.",
+      "zh": "先在主控台試試。"
+    },
+    {
+      "start": 124.29,
+      "end": 133.73,
+      "en": "We say \"document.querySelector\" and we pass the id which was \"end\" but the id we have to",
+      "zh": "寫 document.querySelector，傳入 ID，也就是 end，但 ID 前面，"
+    },
+    {
+      "start": 133.73,
+      "end": 136.4,
+      "en": "pass with the hash tag (#). We can close it.",
+      "zh": "要加井字號 #。關閉括號。"
+    },
+    {
+      "start": 136.42000000000002,
+      "end": 139.84,
+      "en": "And as we can see we already have the selected buttons.",
+      "zh": "可以看到，已選到按鈕區塊。"
+    },
+    {
+      "start": 139.85,
+      "end": 147.73,
+      "en": "So before you actually write the JQuery in the code, you can always test it in the console and see if you are selecting the correct elements.",
+      "zh": "所以，真正把選取程式碼寫進專案前，可以先在主控台測試，確認選對元素。"
+    },
+    {
+      "start": 147.82999999999998,
+      "end": 152.13,
+      "en": "Now we can try it right now and prepend a text.",
+      "zh": "現在就能試著在前面加入文字，"
+    },
+    {
+      "start": 152.25,
+      "end": 155.88,
+      "en": "Let's say dark mode and see what it does.",
+      "zh": "例如 Dark Mode，看看結果。"
+    },
+    {
+      "start": 155.95,
+      "end": 166.62,
+      "en": "Let's just select it, and as we can see it actually pretended the text. Of course is not clickable but now we have a way to select and insert a text directly.",
+      "zh": "選取後，可以看到，文字確實加在前面。當然，還不能按，但已經能直接選取並插入文字。"
+    },
+    {
+      "start": 166.64,
+      "end": 169.99,
+      "en": "So let's go ahead and do it in our script.",
+      "zh": "把這段放進指令碼。"
+    },
+    {
+      "start": 170.51,
+      "end": 175.26,
+      "en": "Save the file go to the extensions, refresh.",
+      "zh": "儲存，到擴充功能頁面，重新整理。"
+    },
+    {
+      "start": 175.26,
+      "end": 175.98,
+      "en": "Ah-ha!",
+      "zh": "啊，"
+    },
+    {
+      "start": 175.98,
+      "end": 178.8,
+      "en": "And we see, we didn't specify the matches.",
+      "zh": "原來沒有指定 matches。"
+    },
+    {
+      "start": 179.04,
+      "end": 186.63,
+      "en": "So we go ahead back to the \"manifest.json\" file and specify the next key which is - matches. And",
+      "zh": "回到 manifest.json，指定下一個索引鍵，也就是 matches。"
+    },
+    {
+      "start": 186.63,
+      "end": 193.4,
+      "en": "the matches, is a property which tells the contents scripts when to inject the JavaScript file.",
+      "zh": "matches 用來告訴內容指令碼，何時注入 JavaScript 檔。"
+    },
+    {
+      "start": 193.41,
+      "end": 195.33,
+      "en": "This takes a \"glob pattern\".",
+      "zh": "它使用講師這裡所稱的 glob 模式，"
+    },
+    {
+      "start": 195.36,
+      "end": 203.19,
+      "en": "If you've never heard about that, you can just google: \"glob pattern\" and there are a lot of websites describing how it does.",
+      "zh": "如果沒聽過，可以搜尋 glob pattern，有很多網站會解釋，"
+    },
+    {
+      "start": 203.19,
+      "end": 204.9,
+      "en": "But I can show you the basics.",
+      "zh": "不過，我可以先示範基礎。"
+    },
+    {
+      "start": 204.9,
+      "end": 206.73,
+      "en": "So let's go ahead and do that.",
+      "zh": "現在來做。"
+    },
+    {
+      "start": 206.76,
+      "end": 217.46,
+      "en": "So because we want to do this only for the YouTube, we can say that we want to execute this script on any \"youtube.com\" website.",
+      "zh": "因為只要對 YouTube 生效，就指定在 youtube.com 的頁面執行指令碼，"
+    },
+    {
+      "start": 217.47,
+      "end": 218.79,
+      "en": "Also with the \"/\".",
+      "zh": "也要包含斜線後面的部分，"
+    },
+    {
+      "start": 218.97,
+      "end": 226.02,
+      "en": "So this means, this script will run when we can be on any directory of YouTube.",
+      "zh": "表示 YouTube 任意路徑下，都會執行，"
+    },
+    {
+      "start": 226.01,
+      "end": 226.68,
+      "en": "It doesn't matter.",
+      "zh": "不論是哪一個。"
+    },
+    {
+      "start": 226.82999999999998,
+      "end": 233.22,
+      "en": "So any website which satisfy this condition, contains basically the \"youtube.com\" will run the script.",
+      "zh": "任何符合這項條件，基本上包含 youtube.com 的網址，都會執行指令碼。"
+    },
+    {
+      "start": 233.25,
+      "end": 239.56,
+      "en": "So if we save, go ahead back to extensions refresh. Turn it on.",
+      "zh": "儲存，回擴充功能頁面，重新整理，再啟用。"
+    },
+    {
+      "start": 239.63,
+      "end": 244.91,
+      "en": "So we have to specify also whether it is \"http\" or \"https\".",
+      "zh": "還得指定是 http，還是 https，"
+    },
+    {
+      "start": 244.91,
+      "end": 247.81,
+      "en": "In this case the YouTube is https.",
+      "zh": "YouTube 這裡是 https。"
+    },
+    {
+      "start": 248,
+      "end": 254.69,
+      "en": "So this will run on any \"https://*.youtube.com/*\"",
+      "zh": "所以，會套用到 https://*.youtube.com/*。"
+    },
+    {
+      "start": 254.69,
+      "end": 260.54,
+      "en": "If we go ahead retry reload, come back here, run the script.",
+      "zh": "重新載入，再回到這裡執行指令碼，"
+    },
+    {
+      "start": 260.54,
+      "end": 266.16,
+      "en": "We can actually see that it was injected and we have now here the button dark mode.",
+      "zh": "可以看到，它確實已注入，這裡也出現 Dark Mode 按鈕文字。"
+    },
+    {
+      "start": 266.3,
+      "end": 275.83,
+      "en": "If we go ahead to the console, inspect, go back to sources and press \"CTRL+O\" and search for content.",
+      "zh": "到主控台檢查，再到 Sources，按 Ctrl+O，搜尋 content，"
+    },
+    {
+      "start": 276.14,
+      "end": 281.71,
+      "en": "We can actually see our script here, which run when the website was loaded.",
+      "zh": "就能看到我們的指令碼，它在網站載入時執行。"
+    },
+    {
+      "start": 281.72,
+      "end": 287.40999999999997,
+      "en": "If we try and go to Google.com we can see that our script didn't run.",
+      "zh": "如果到 google.com，就會發現指令碼沒有執行。"
+    },
+    {
+      "start": 288.94,
+      "end": 295.68,
+      "en": "If we go ahead and inspect the page, go to sources, try to search for a \"content.js\".",
+      "zh": "檢查頁面，到 Sources，試著搜尋 content.js，"
+    },
+    {
+      "start": 295.78,
+      "end": 303.52,
+      "en": "We actually don't have any files. That means the script was not injected because it didn't matches our pattern.",
+      "zh": "不會找到檔案，表示沒有注入，因為不符合設定的模式。"
+    },
+    {
+      "start": 303.52,
+      "end": 309.63,
+      "en": "So this will get only injected to the website with this specific pattern. The matches",
+      "zh": "所以，只會注入符合特定模式的網頁。matches，"
+    },
+    {
+      "start": 309.68,
+      "end": 318.38,
+      "en": "also its counterpart, which is exclude the matches. The exclude matches, takes also an array and these matches",
+      "zh": "還有相對的 exclude_matches，同樣接受陣列，裡面的模式，"
+    },
+    {
+      "start": 318.38,
+      "end": 321.69,
+      "en": "will be excluded from already included matches.",
+      "zh": "會從原本已符合的 matches 中排除。"
+    },
+    {
+      "start": 321.74,
+      "end": 333.40999999999997,
+      "en": "That means let's say we have the YouTube.com / anything and we really want anything, but we don't want to include any \"/dirt\" for example - links.",
+      "zh": "假設有 youtube.com 後面的所有路徑，我們想要全部，但不要包含例如 /dirt 的連結，"
+    },
+    {
+      "start": 333.56,
+      "end": 339.32,
+      "en": "We can do that by specifying again https and now we want anything.",
+      "zh": "就能再次指定 https，再指定任意，"
+    },
+    {
+      "start": 339.35,
+      "end": 346.82,
+      "en": "YouTube.com/* but now excluding - the /dirt",
+      "zh": "youtube.com/*，但排除 /dirt，"
+    },
+    {
+      "start": 350,
+      "end": 359.45,
+      "en": "that means, it will match any URLs without the /dirt keywords. For example when we don't want",
+      "zh": "表示符合不含 /dirt 關鍵字的網址。例如，不希望，"
+    },
+    {
+      "start": 359.45,
+      "end": 367.09,
+      "en": "to include this group when we are watching the video, we can do that by simply typing a /watch here, because",
+      "zh": "看影片時執行這個指令碼，就能在這裡填 /watch，因為，"
+    },
+    {
+      "start": 367.09,
+      "end": 374.61,
+      "en": "we know when we open the video it has the /watch and now if we save and refresh, so we can see",
+      "zh": "我們知道，開啟影片時會有 /watch。儲存並重新整理後，可以看到，"
+    },
+    {
+      "start": 374.62,
+      "end": 382.9,
+      "en": "on the home page we have injected the script, but as long as we go to some /watch we don't have the script.",
+      "zh": "首頁有注入指令碼，但前往 /watch 時，就不會注入。"
+    },
+    {
+      "start": 382.9,
+      "end": 387.22,
+      "en": "The thing is that the script gets injected as soon as we visit the website.",
+      "zh": "不過，指令碼是在造訪網頁時注入的，"
+    },
+    {
+      "start": 387.25,
+      "end": 398.53,
+      "en": "So that means, because we visited the home page website, we have the script injected, but when we move to another video, as we can see we still have the dark mode here.",
+      "zh": "所以，先到首頁，指令碼已經注入；之後再切到影片，仍然會看到 Dark Mode。"
+    },
+    {
+      "start": 398.53,
+      "end": 403.37,
+      "en": "The reason is, we are not hooking up to we are not watching for the URL changes.",
+      "zh": "原因是，我們沒有掛上 URL 變更的監聽，"
+    },
+    {
+      "start": 403.39,
+      "end": 403.89,
+      "en": "That's why.",
+      "zh": "就是這樣。"
+    },
+    {
+      "start": 403.99,
+      "end": 409.3,
+      "en": "But as long as we refresh, the script is not matched.",
+      "zh": "但只要重新整理，指令碼就不符合模式，"
+    },
+    {
+      "start": 410.07,
+      "end": 411.51,
+      "en": "It's not executed.",
+      "zh": "也不會執行。"
+    },
+    {
+      "start": 411.51,
+      "end": 415.08,
+      "en": "So let's go ahead and give the content some functionality.",
+      "zh": "接著，替內容指令碼加上功能。"
+    },
+    {
+      "start": 415.17,
+      "end": 417.77,
+      "en": "So currently we are just prepending a text.",
+      "zh": "目前，只是在前面加入文字，"
+    },
+    {
+      "start": 417.87,
+      "end": 425.12,
+      "en": "Let's make it a bit more interesting and create the button, which will be: let's create an element",
+      "zh": "來做得更有意思，建立真正的按鈕，也就是建立元素，"
+    },
+    {
+      "start": 426,
+      "end": 438.69,
+      "en": "and we also have to give it some id \"button.id\" equals dark mode button.",
+      "zh": "並給它 ID，button.id 設為 dark-mode-button。"
+    },
+    {
+      "start": 439.28,
+      "end": 445.73,
+      "en": "Let's go ahead save it, refresh and as we can see we still see the dark mode.",
+      "zh": "儲存、重新整理，還是只看到 Dark Mode。"
+    },
+    {
+      "start": 445.91,
+      "end": 452.06,
+      "en": "The reason for that is, we have to first of all append the button.",
+      "zh": "原因是，首先，得把按鈕加入頁面，"
+    },
+    {
+      "start": 452.15,
+      "end": 457.72,
+      "en": "But second of all, we have to always save and refresh the extension over here.",
+      "zh": "其次，也必須儲存後，在這裡重新載入擴充功能，"
+    },
+    {
+      "start": 457.76,
+      "end": 460.89,
+      "en": "Then the new code will be pulled.",
+      "zh": "才會載入新程式碼。"
+    },
+    {
+      "start": 461.08,
+      "end": 463.9,
+      "en": "And as we can see now, we can actually see the button.",
+      "zh": "現在，可以看到真正的按鈕了。"
+    },
+    {
+      "start": 463.94,
+      "end": 471.32,
+      "en": "So we just need to give it some text - \"textContent\" equal Do it dark.",
+      "zh": "再給它文字，textContent 等於 Do It Dark。"
+    },
+    {
+      "start": 472.61,
+      "end": 480.37,
+      "en": "Let's save, go ahead, refresh the extension, refresh the chrome and we can actually see the button.",
+      "zh": "儲存，重新載入擴充功能，再重新整理頁面，就能看到按鈕。"
+    },
+    {
+      "start": 480.43,
+      "end": 489.37,
+      "en": "So to make it functional let's add the button and event listener and let's say on the click, we want to",
+      "zh": "要讓它有作用，替按鈕加上事件 listener，當 click 時，"
+    },
+    {
+      "start": 489.37,
+      "end": 498.07,
+      "en": "execute some function and this function let's call it enable dark mode.",
+      "zh": "執行一個函式，叫 enableDarkMode。"
+    },
+    {
+      "start": 498.07,
+      "end": 501.7,
+      "en": "And let's go ahead and create a function.",
+      "zh": "接著建立這個函式。"
+    },
+    {
+      "start": 501.7,
+      "end": 508.99,
+      "en": "So what we are going to do is to go check the code and check which one is taking the space.",
+      "zh": "我們要檢查網頁程式碼，看看哪個元素占據整個區域。"
+    },
+    {
+      "start": 508.99,
+      "end": 512.02,
+      "en": "So it's actually not the body, it's \"ytd-app\"",
+      "zh": "其實不是 body，而是 ytd-app。"
+    },
+    {
+      "start": 512.08,
+      "end": 522.28,
+      "en": "So we should be able to get it, by query selecting or in this case \"getElementsByTagName\". We specify",
+      "zh": "所以，可以用 querySelector，或這裡的 getElementsByTagName，取得它，"
+    },
+    {
+      "start": 522.31,
+      "end": 527.98,
+      "en": "it's called \"ytd-app\" But first let's check it out.",
+      "zh": "指定 ytd-app。但先看看，"
+    },
+    {
+      "start": 528.01,
+      "end": 531.45,
+      "en": "What we are selecting in the in the console.",
+      "zh": "主控台究竟選到了什麼。"
+    },
+    {
+      "start": 531.69,
+      "end": 533.24,
+      "en": "Let's go head back to YouTube.",
+      "zh": "回到 YouTube，"
+    },
+    {
+      "start": 533.26,
+      "end": 536.64,
+      "en": "Select, so we can see it's actually HTML collection.",
+      "zh": "選取後，可以看到它其實是 HTMLCollection，"
+    },
+    {
+      "start": 536.67,
+      "end": 544.73,
+      "en": "That means we have to select the first, one which in this case is \"ytd-app\" Now we have access to it and then we should be able to style it. Right, yes.",
+      "zh": "所以，要取得第一個元素，也就是這裡的 ytd-app。現在就能存取它，並設定樣式。"
+    },
+    {
+      "start": 544.74,
+      "end": 559.42,
+      "en": "Now we can. We copy paste this and then call \"style.backgroundColor\" equals black.",
+      "zh": "把這段複製過來，設定 style.backgroundColor 等於 black。"
+    },
+    {
+      "start": 559.48,
+      "end": 561.66,
+      "en": "Now we go back to extensions, refresh.",
+      "zh": "回到擴充功能頁面，重新載入，"
+    },
+    {
+      "start": 561.67,
+      "end": 569.84,
+      "en": "Check out the YouTube, refresh and hopefully when we press \"do it dark\" we get it dark.",
+      "zh": "再重新整理 YouTube，按 Do It Dark，希望就會變黑。"
+    },
+    {
+      "start": 570.45,
+      "end": 581.55,
+      "en": "So of course this dark mode is not ideal, as you can see there is a lot of things which, could be improved and the text could be also inverted, text colors, but this is the basics, to give you an idea how",
+      "zh": "當然，這不是理想的深色模式，還有很多可改進，例如反轉文字顏色等。但這個基本例子，是讓你理解，"
+    },
+    {
+      "start": 581.55,
+      "end": 583.5,
+      "en": "the content scripts work.",
+      "zh": "內容指令碼如何運作。"
+    },
+    {
+      "start": 583.53,
+      "end": 587.1,
+      "en": "There is also one more parameter, which you should be familiar with.",
+      "zh": "還有一個你應該熟悉的參數，"
+    },
+    {
+      "start": 587.1,
+      "end": 589.11,
+      "en": "And that's called a \"run at\".",
+      "zh": "叫 run_at。"
+    },
+    {
+      "start": 589.32,
+      "end": 592.42,
+      "en": "You can, but you also don't have to specify it.",
+      "zh": "可以指定，也可以不指定，"
+    },
+    {
+      "start": 592.44,
+      "end": 600.87,
+      "en": "This can be specified as when the script should be executed such as documents start or document end or when the document is idle.",
+      "zh": "用來設定何時執行指令碼，例如 document_start、document_end，或 document_idle。"
+    },
+    {
+      "start": 600.87,
+      "end": 607.89,
+      "en": "So for this purpose, we can set it to the document end and the script will be executed when the rendering is finished.",
+      "zh": "這裡先設為 document_end，照講師的說明，會在文件完成呈現時執行。"
+    },
+    {
+      "start": 608.55,
+      "end": 613.23,
+      "en": "So if we go ahead refresh, we can see the button is here.",
+      "zh": "重新整理後，可以看到按鈕，"
+    },
+    {
+      "start": 613.23,
+      "end": 615.69,
+      "en": "Do it dark, we get it dark.",
+      "zh": "按 Do It Dark，就變黑了。"
+    },
+    {
+      "start": 615.69,
+      "end": 627.15,
+      "en": "It's also important to note, that while the script is running in isolated world, which gives you a bit of layer protection, you should always try to communicate if you're communicating outside through the",
+      "zh": "另外，雖然指令碼在隔離世界中執行，提供一層保護，但若要與外部通訊，仍應使用，"
+    },
+    {
+      "start": 627.15,
+      "end": 638.43,
+      "en": "HTTPS And also if you are receiving any request, to filter for a cross site scripting attacks, before you are going to inject any end results into the page.",
+      "zh": "HTTPS。如果接收外部資料，在把任何結果注入頁面前，也應過濾跨網站指令碼攻擊。"
+    },
+    {
+      "start": 638.43,
+      "end": 639.43,
+      "en": "So let's summarize.",
+      "zh": "總結一下。"
+    },
+    {
+      "start": 639.45,
+      "end": 645.35,
+      "en": "You create a content script. Yhe content strips consists of the javascript file, the matches.",
+      "zh": "建立內容指令碼，包含 JavaScript 檔與 matches，"
+    },
+    {
+      "start": 645.42,
+      "end": 649.92,
+      "en": "These are very important when the script will be injected. Exclude matches.",
+      "zh": "matches 很重要，決定何時注入。也有 exclude_matches，"
+    },
+    {
+      "start": 649.92,
+      "end": 653.28,
+      "en": "If you want any and run at that's also optional.",
+      "zh": "需要時再指定；run_at 也是選用的。"
+    },
+    {
+      "start": 653.28,
+      "end": 657.64,
+      "en": "Then when you finish specifying these you had back to create the new file.",
+      "zh": "這些設定完成後，回去建立新檔案，"
+    },
+    {
+      "start": 657.69,
+      "end": 666.27,
+      "en": "In this case \"content.js\" and here we specify any functions or any modification, which we want our scripts to perform.",
+      "zh": "這裡就是 content.js，再指定想執行的函式或網頁修改。"
+    },
+    {
+      "start": 666.27,
+      "end": 672.47,
+      "en": "This is just basic javascript file and this would mostly consist of selecting the elements modifying",
+      "zh": "這只是基本的 JavaScript 檔，通常會選取元素，修改，"
+    },
+    {
+      "start": 672.47,
+      "end": 682.68,
+      "en": "them creating the new one, appending, changing colors, styles. Any visual requirements, or any client side requirements, which you need to do.",
+      "zh": "或建立、加入新元素、變更色彩與樣式，處理各種視覺或用戶端需求。"
+    },
+    {
+      "start": 682.68,
+      "end": 693.16,
+      "en": "So those are the content scripts. Modifying the page or changing the visual appearance and being executed when necessary. When the specified match or the URL.",
+      "zh": "這就是內容指令碼：修改網頁、改變外觀，並在符合指定模式或 URL 時執行。"
+    },
+    {
+      "start": 693.18,
+      "end": 694.02,
+      "en": "That's pretty much it.",
+      "zh": "大致就是這樣。"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322456",
+  "title": "Module Introduction",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1815f3cc0910f6f7bcf373a5d94575444f4822a0745d93d66a11461017752f2c",
+  "cues": [
+    {
+      "start": 2.87,
+      "end": 12.74,
+      "en": "Let's now talk about the types of the Observables, depending on the source of emissions. So far, we had Observables which generated some notifications",
+      "zh": "接著依照發出值的來源，討論 Observable 的類型。到目前為止，遇到的 Observable 都在"
+    },
+    {
+      "start": 13.07,
+      "end": 21.41,
+      "en": "every time we subscribed to them. For example, we've implemented a few Observables which always returned to the same set of values.",
+      "zh": "每次訂閱時產生通知，例如一些總是傳回相同值集合的 Observable。"
+    },
+    {
+      "start": 21.74,
+      "end": 29.36,
+      "en": "And we also saw an Observable which started a new interval and then produced the values based on the interval triggers.",
+      "zh": "也看到啟動新 interval，再依計時器觸發產生值的 Observable。"
+    },
+    {
+      "start": 29.87,
+      "end": 35.96,
+      "en": "In these cases, for each new Subscription, the Observable produced a new set of values.",
+      "zh": "這些例子中，每個新訂閱都讓 Observable 產生新的一組值。"
+    },
+    {
+      "start": 36.59,
+      "end": 41.12,
+      "en": "The Observables which work this way are described as Cold Observables.",
+      "zh": "這種運作方式稱為冷 Observable。"
+    },
+    {
+      "start": 41.96,
+      "end": 53.09,
+      "en": "And on the other hand, we can have Hot Observables, where the Observable's logic connects to some common, shared source, for example, a DOM event like a click on a",
+      "zh": "另一方面，也有熱 Observable，其邏輯會連接某個共同、共享的來源，例如 DOM 事件，像是點擊"
+    },
+    {
+      "start": 53.09,
+      "end": 53.62,
+      "en": "button.",
+      "zh": "按鈕。"
+    },
+    {
+      "start": 54.02,
+      "end": 61.67,
+      "en": "So if we would have multiple Subscriptions to the same Observable, each active Subscription would receive the same values at the same time.",
+      "zh": "因此，如果多次訂閱相同 Observable，每個有效訂閱會在同一時間收到相同的值。"
+    },
+    {
+      "start": 62.42,
+      "end": 67.82,
+      "en": "In this section we'll talk about both types and also implement Observables of each type.",
+      "zh": "本章會討論這兩種類型，並各自實作。"
+    }
+  ]
+}

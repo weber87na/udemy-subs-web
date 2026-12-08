@@ -1,0 +1,475 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322462",
+  "title": "Hot Observable",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2d9511ad9f696a0ac75acd6420d68ec7f13fac8d9f84d45b1775dbc0b49a81c6",
+  "cues": [
+    {
+      "start": 1.8,
+      "end": 13.54,
+      "en": "In the case of Cold Observables, each Subscription had the values produced independently from other Subscriptions. With Hot Observables, all Subscriptions share the same source.",
+      "zh": "冷 Observable 的每個訂閱，會獨立於其他訂閱產生值。熱 Observable 則由所有訂閱共享相同來源。"
+    },
+    {
+      "start": 14.07,
+      "end": 19.53,
+      "en": "This is done by writing the Observable's logic in a way that it just connects to some existing source.",
+      "zh": "做法是讓 Observable 邏輯只連接某個既有來源。"
+    },
+    {
+      "start": 20.04,
+      "end": 26.75,
+      "en": "For example, we all know the DOM events, which are emitted when we click on a button, resize the window and so on.",
+      "zh": "例如熟悉的 DOM 事件，點擊按鈕、調整視窗大小等時候就會發出。"
+    },
+    {
+      "start": 27.33,
+      "end": 39.13,
+      "en": "We could create an Observable which would call 'addEventListener' when we subscribe and each time an event would be emitted, our Observable would just emit a next notification with that event.",
+      "zh": "可以建立 Observable，在訂閱時呼叫 addEventListener，每次事件發生，就以 next 通知發出該事件。"
+    },
+    {
+      "start": 39.75,
+      "end": 41.37,
+      "en": "Let's see this on a diagram.",
+      "zh": "用圖看看。"
+    },
+    {
+      "start": 42.29,
+      "end": 47.93,
+      "en": "The first line represents the passing time and the DOM events each time the user clicks on a button.",
+      "zh": "第一條線代表時間經過，以及使用者每次點擊按鈕產生的 DOM 事件。"
+    },
+    {
+      "start": 48.59,
+      "end": 58.25,
+      "en": "So it doesn't represent any Observable or Subscription. We'll just show on it when the user clicks on a button and when a regular DOM event is dispatched.",
+      "zh": "它不代表 Observable 或 Subscription，只顯示使用者點擊，以及一般 DOM 事件派送的時間。"
+    },
+    {
+      "start": 59.23,
+      "end": 64.96,
+      "en": "At this point, if the user would click on a button, nothing would happen, as nothing is listening to this event.",
+      "zh": "此時，如果使用者點擊按鈕，什麼事都不會發生，因為沒有監聽這個事件。"
+    },
+    {
+      "start": 66.04,
+      "end": 76.09,
+      "en": "Let's now say we have an Observable, which when we subscribe, connects to this DOM event and each time a click event comes, its value is emitted as a next notification.",
+      "zh": "假設現在有個 Observable，訂閱時會連接這個 DOM 事件，每次 click 發生，就用 next 發出事件值。"
+    },
+    {
+      "start": 76.75,
+      "end": 85.37,
+      "en": "So now let's subscribe to this Observable. And, as soon as we subscribe to this Observable, it will connect to the DOM event.",
+      "zh": "接著訂閱它。一訂閱，Observable 就會連接 DOM 事件。"
+    },
+    {
+      "start": 85.42,
+      "end": 91.21000000000001,
+      "en": "So if we'd click on the button now, our Subscription will be notified about this.",
+      "zh": "因此，現在點按鈕，訂閱就會收到通知。"
+    },
+    {
+      "start": 91.21000000000001,
+      "end": 94.8,
+      "en": "And if the user would click once again, it will happen again.",
+      "zh": "使用者再點一次，也會再次通知。"
+    },
+    {
+      "start": 96.05,
+      "end": 102.22999999999999,
+      "en": "Now, this is the most important part of the Observable being Hot. If we would create another Subscription",
+      "zh": "接著是熱 Observable 最重要的部分。如果再建立另一個"
+    },
+    {
+      "start": 102.22999999999999,
+      "end": 110,
+      "en": "to this Observable, this Subscription will also run this Observable's logic, making another connection to the same DOM event.",
+      "zh": "訂閱，這個訂閱也會執行 Observable 邏輯，再次連接相同 DOM 事件。"
+    },
+    {
+      "start": 110.63,
+      "end": 118.46000000000001,
+      "en": "This means that if we would click on our button once more, all Subscriptions will be notified about this fact at the same time.",
+      "zh": "表示再點一下按鈕，所有訂閱會同時收到通知。"
+    },
+    {
+      "start": 119.27000000000001,
+      "end": 122.35,
+      "en": "That is what makes the Observable to be described as Hot.",
+      "zh": "這就是稱它為熱 Observable 的原因。"
+    },
+    {
+      "start": 122.87,
+      "end": 131.51,
+      "en": "So the source is already working outside of the Observable, so every new Subscription will just be another connection to the same source.",
+      "zh": "來源早已在 Observable 外部運作，所以每個新訂閱，只是與相同來源再建立一個連接。"
+    },
+    {
+      "start": 131.73,
+      "end": 137.3,
+      "en": "And in our case, the actual source of emissions is placed outside of the Observable's logic.",
+      "zh": "在這裡，真正發出值的來源，位於 Observable 邏輯之外。"
+    },
+    {
+      "start": 137.3,
+      "end": 144.92000000000002,
+      "en": "It's the DOM event for the already existing button. Inside of the Observable's logic we just connect to this DOM event.",
+      "zh": "也就是既有按鈕的 DOM 事件。Observable 邏輯內只負責連接這個事件。"
+    },
+    {
+      "start": 144.95,
+      "end": 149,
+      "en": "So, each new Subscription is adding a new listener to this DOM event.",
+      "zh": "因此，每個新訂閱都為 DOM 事件加入新的監聽器。"
+    },
+    {
+      "start": 149.72,
+      "end": 151.91,
+      "en": "Let's now try this in the coding section.",
+      "zh": "接著實作。"
+    },
+    {
+      "start": 154.98,
+      "end": 161.7,
+      "en": "In this example, we'll create an Observable which will connect to the click event of an existing HTML button",
+      "zh": "這個例子會建立 Observable，連接 DOM 中既有 HTML 按鈕的 click 事件。"
+    },
+    {
+      "start": 161.7,
+      "end": 169.07999999999998,
+      "en": "in the DOM. I have already prepared a button with the ID 'hello', which we have available as the 'helloButton' const.",
+      "zh": "我已準備 ID 為 hello 的按鈕，可以透過 helloButton 常數取得。"
+    },
+    {
+      "start": 169.82999999999998,
+      "end": 176.34,
+      "en": "So, we'll connect multiple Subscriptions to the same Observable to show how Hot Observables work.",
+      "zh": "我們會對同一個 Observable 建立多個訂閱，示範熱 Observable。"
+    },
+    {
+      "start": 176.76,
+      "end": 182.46,
+      "en": "But first, let's create our Observable. Let's call it 'helloClick$'.",
+      "zh": "首先建立 Observable，稱為 helloClick$。"
+    },
+    {
+      "start": 183.54,
+      "end": 186.09,
+      "en": "And let's use the 'new Observable'",
+      "zh": "使用 new Observable"
+    },
+    {
+      "start": 189.12,
+      "end": 195.18,
+      "en": "constructor, as we've done so far. And inside of the logic,",
+      "zh": "建構函式，和先前一樣。在邏輯內，"
+    },
+    {
+      "start": 196.27,
+      "end": 204.66,
+      "en": "we'll use the 'helloButton' and add a new listener",
+      "zh": "使用 helloButton，加入新的"
+    },
+    {
+      "start": 205.68,
+      "end": 207,
+      "en": "for the click events.",
+      "zh": "click 事件監聽器。"
+    },
+    {
+      "start": 210.12,
+      "end": 217.62,
+      "en": "Let's also provide the callback, which will be used as the handler for the click event. And each time",
+      "zh": "也提供回呼作為 click 事件處理函式。每次"
+    },
+    {
+      "start": 217.62,
+      "end": 224.1,
+      "en": "this happens, we'll emit this event as a next notification.",
+      "zh": "事件發生，就以 next 通知發出。"
+    },
+    {
+      "start": 225.44,
+      "end": 230.24,
+      "en": "OK, let's now add a Subscription to our new Observable,",
+      "zh": "接著為新 Observable 加入訂閱，"
+    },
+    {
+      "start": 231.39,
+      "end": 239.73,
+      "en": "to see how this works. And for each event the Observable emits, we'll just console log it.",
+      "zh": "觀察運作方式。每個事件都只記錄到主控台。"
+    },
+    {
+      "start": 242.05,
+      "end": 243.07,
+      "en": "I'll save now.",
+      "zh": "現在儲存，"
+    },
+    {
+      "start": 244.68,
+      "end": 246.42,
+      "en": "And click on the button.",
+      "zh": "再點按鈕。"
+    },
+    {
+      "start": 248.27,
+      "end": 255.79,
+      "en": "And we can see that the mouse event is showing up on the console, so it works. We'll add one more Subscription,",
+      "zh": "主控台顯示滑鼠事件，代表正常運作。接著再加一個訂閱，"
+    },
+    {
+      "start": 255.8,
+      "end": 261.24,
+      "en": "but before we do so, let's log something more meaningful than just the whole object.",
+      "zh": "但之前先記錄比整個物件更有意義的資訊。"
+    },
+    {
+      "start": 261.25,
+      "end": 263.15,
+      "en": "So let's console log the",
+      "zh": "我們記錄"
+    },
+    {
+      "start": 265.54,
+      "end": 267.46,
+      "en": "event type.",
+      "zh": "事件類型。"
+    },
+    {
+      "start": 269.56,
+      "end": 272.53,
+      "en": "We need to provide MouseEvent",
+      "zh": "需要將 MouseEvent"
+    },
+    {
+      "start": 274.72,
+      "end": 282.4,
+      "en": "as the type of emitted values in the Observable constructor to fix the typing issues. And let's go back",
+      "zh": "指定為 Observable 建構函式的發出值型別，修正型別問題。再回到"
+    },
+    {
+      "start": 282.4,
+      "end": 289.09000000000003,
+      "en": "to the console log and add event X and event Y positions of the click.",
+      "zh": "console.log，加上點擊事件的 X、Y 位置。"
+    },
+    {
+      "start": 289.24,
+      "end": 294.01,
+      "en": "OK, so let's save this now to see how this works.",
+      "zh": "儲存看看效果。"
+    },
+    {
+      "start": 299.58,
+      "end": 310.08,
+      "en": "We can see that for each click, we can see the event type, which is a click event in our case and the X and Y positions where the user clicked in relation to the viewport of our page.",
+      "zh": "每次點擊，都會看到事件類型，這裡是 click，以及相對於頁面檢視區的點擊 X、Y 位置。"
+    },
+    {
+      "start": 310.68,
+      "end": 321.07,
+      "en": "So let's also add 'Sub 1:' to our console log for our Subscription to distinguish which Subscription received the event as we'll",
+      "zh": "在記錄裡加入「Sub 1:」，區分哪個訂閱收到事件，因為還會"
+    },
+    {
+      "start": 321.08,
+      "end": 323,
+      "en": "add one more Subscription like this.",
+      "zh": "再加一個類似的訂閱。"
+    },
+    {
+      "start": 323.33,
+      "end": 329.63,
+      "en": "So, I'll copy our first Subscription and change the console log to 'Sub 2:'.",
+      "zh": "複製第一個訂閱，將訊息改為「Sub 2:」。"
+    },
+    {
+      "start": 330.89,
+      "end": 336.17,
+      "en": "And if I would run the code now at this point.",
+      "zh": "現在執行程式，"
+    },
+    {
+      "start": 337.85,
+      "end": 346.28,
+      "en": "We can see that each time I click the button, the same exact click is passed to all Subscriptions.",
+      "zh": "可以看到，每次點按鈕，完全相同的點擊都傳給所有訂閱。"
+    },
+    {
+      "start": 346.61,
+      "end": 348.7,
+      "en": "We can say that it's multicasted.",
+      "zh": "可以說這是多播。"
+    },
+    {
+      "start": 349.82,
+      "end": 352.65999999999997,
+      "en": "So let's summarize what happens here.",
+      "zh": "整理這裡發生的事。"
+    },
+    {
+      "start": 353.84000000000003,
+      "end": 356.54,
+      "en": "When we subscribe for the first time,",
+      "zh": "第一次訂閱時，"
+    },
+    {
+      "start": 358.73,
+      "end": 364.14,
+      "en": "the code inside of the Observable is run for the first Subscription.",
+      "zh": "Observable 內部程式碼為第一個訂閱執行。"
+    },
+    {
+      "start": 364.82,
+      "end": 372.02,
+      "en": "This means that a new click event listener is added to our hello button and each event will be emitted",
+      "zh": "因此，hello 按鈕新增 click 監聽器，每個事件都會以"
+    },
+    {
+      "start": 372.02,
+      "end": 377.33,
+      "en": "as the next notification to the Observer provided for the first Subscription.",
+      "zh": "next 通知傳給第一個訂閱所提供的 Observer。"
+    },
+    {
+      "start": 378.56,
+      "end": 386.42,
+      "en": "Then, the second subscribe method run over here. And once again, the Observable's logic is run, this",
+      "zh": "接著執行第二次 subscribe，Observable 邏輯再執行，這"
+    },
+    {
+      "start": 386.42,
+      "end": 394.43,
+      "en": "time for the second Subscription. And once again, a click event listener is added and the events will",
+      "zh": "次是為第二個訂閱。再次加入 click 監聽器，事件會"
+    },
+    {
+      "start": 394.43,
+      "end": 399.48,
+      "en": "be emitted to the Observer provided for the second Subscription.",
+      "zh": "傳給第二個訂閱提供的 Observer。"
+    },
+    {
+      "start": 400.19,
+      "end": 406.64,
+      "en": "So even though the code inside of the Observable is run independently for each Subscription, they receive",
+      "zh": "所以，即使 Observable 內部程式碼為每個訂閱獨立執行，它們仍在相同時間收到"
+    },
+    {
+      "start": 406.64,
+      "end": 414.62,
+      "en": "the same values at the same time, because the actual source of the emissions is the globally available button's click event.",
+      "zh": "相同值，因為實際來源是全域可用的按鈕 click 事件。"
+    },
+    {
+      "start": 415.34000000000003,
+      "end": 418.4,
+      "en": "This is what makes us call this Observable hot.",
+      "zh": "這就是稱它為熱 Observable 的原因。"
+    },
+    {
+      "start": 418.61,
+      "end": 424.73,
+      "en": "So a Hot Observable is the one which has the actual source of the emissions placed outside of it.",
+      "zh": "熱 Observable 的實際資料來源，位於它本身之外。"
+    },
+    {
+      "start": 424.97,
+      "end": 429.23,
+      "en": "And the Observable's logic just adds another connection to this source.",
+      "zh": "Observable 邏輯只為這個來源增加另一個連接。"
+    },
+    {
+      "start": 430.16,
+      "end": 436.07,
+      "en": "Before we continue, let's try one more thing and let's move the second Subscription further in time.",
+      "zh": "繼續之前，再試一件事，把第二個訂閱移到較晚的時間。"
+    },
+    {
+      "start": 437.15,
+      "end": 443.45,
+      "en": "I'll add 'setTimeout' and we'll provide a five second delay.",
+      "zh": "加入 setTimeout，延遲五秒。"
+    },
+    {
+      "start": 446.16,
+      "end": 450.27,
+      "en": "Like this. And let's also add a console log,",
+      "zh": "像這樣。也加上 console.log，"
+    },
+    {
+      "start": 454.99,
+      "end": 464.67,
+      "en": "so we can see when the second Subscription starts. This way, we'll see that subscribing is like connecting another Observer to this source.",
+      "zh": "觀察第二個訂閱何時開始。這樣能看到，訂閱就像為來源連接另一個 Observer。"
+    },
+    {
+      "start": 465.07,
+      "end": 476.82,
+      "en": "So, if I would run the code now and quickly click a couple of times, we see that only one part of our app is interested in the click events on our hello button.",
+      "zh": "現在執行並快速點幾次，會看到應用程式只有一個部分對 hello 按鈕的點擊有興趣。"
+    },
+    {
+      "start": 477.4,
+      "end": 481.61,
+      "en": "And as five seconds had passed now, the second Subscription was made.",
+      "zh": "五秒經過後，第二個訂閱建立。"
+    },
+    {
+      "start": 481.9,
+      "end": 484.09,
+      "en": "So if I would start clicking again...",
+      "zh": "如果再次開始點擊……"
+    },
+    {
+      "start": 486.9,
+      "end": 493.83,
+      "en": "...we can see that now the click events reach two parts of our app. Generally, we can subscribe to and",
+      "zh": "就能看到，click 事件現在傳到應用程式的兩個部分。一般而言，可以訂閱或"
+    },
+    {
+      "start": 493.83,
+      "end": 499.85,
+      "en": "unsubscribe from Hot Observables to add and remove Observers from some source of data.",
+      "zh": "取消訂閱熱 Observable，為某個資料來源加入或移除 Observer。"
+    },
+    {
+      "start": 500.22,
+      "end": 510.03,
+      "en": "And as a side note, we should also add a Teardown logic to this Observable to remove the listener after we unsubscribe. We'll get back to this later in the course.",
+      "zh": "順帶一提，也應加入 Teardown，取消訂閱時移除監聽器，後面會回來處理。"
+    },
+    {
+      "start": 510.24,
+      "end": 515.24,
+      "en": "In this example, we were focusing on showing what does it mean for the Observable to be hot.",
+      "zh": "這個例子先著重於示範，Observable 為熱是什麼意思。"
+    },
+    {
+      "start": 516.27,
+      "end": 523.02,
+      "en": "So, in this example, we could see how a Hot Observable can look like. Namely, a Hot Observable is the",
+      "zh": "在這個例子看到熱 Observable 的樣貌，也就是"
+    },
+    {
+      "start": 523.02,
+      "end": 534.51,
+      "en": "one where the actual cause, the actual source of the emissions is coming from the outside of the Observable's logic in a way that each new Subscription can use the same source as others.",
+      "zh": "真正造成發出值的來源，位於 Observable 邏輯外部，讓每個新訂閱都能與其他訂閱使用相同來源。"
+    },
+    {
+      "start": 535.38,
+      "end": 540.21,
+      "en": "Now, let's move on and compare a Cold and Hot Observables side by side.",
+      "zh": "接著並排比較冷與熱 Observable。"
+    }
+  ]
+}

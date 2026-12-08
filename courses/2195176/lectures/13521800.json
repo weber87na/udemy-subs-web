@@ -1,0 +1,415 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521800",
+  "title": "Publishing Online",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ef0e0ad875894b6d5be39d19b2bf55502280af9048997043658c479217388e1c",
+  "cues": [
+    {
+      "start": 6.9,
+      "end": 13.15,
+      "en": "Alright! So let's get to what we all have been waiting for. Publishing to the Chrome store. So",
+      "zh": "好，來到大家期待的部分：發佈到 Chrome 商店。"
+    },
+    {
+      "start": 13.24,
+      "end": 22.47,
+      "en": "we have created the manifest file, where we specified that our version will be 1.0.0 This is the name of the extension.",
+      "zh": "我們已建立 manifest 檔，指定版本為 1.0.0，這裡是擴充功能名稱，"
+    },
+    {
+      "start": 22.47,
+      "end": 31.22,
+      "en": "We can just change it to the let's say \"YouTube dark mode\" and let's write some more descriptive.",
+      "zh": "可以改成例如 YouTube Dark Mode，再加上更具體的說明，"
+    },
+    {
+      "start": 31.22,
+      "end": 39.79,
+      "en": "This extension turns background to black YouTube background to black.",
+      "zh": "例如：這個擴充功能會把 YouTube 背景變黑。"
+    },
+    {
+      "start": 39.8,
+      "end": 40.29,
+      "en": "Alright.",
+      "zh": "好。"
+    },
+    {
+      "start": 40.52,
+      "end": 43.23,
+      "en": "So we have our extension and we are super excited!",
+      "zh": "擴充功能已完成，我們很期待，"
+    },
+    {
+      "start": 43.37,
+      "end": 46.64,
+      "en": "So let's expand this window so we can see more.",
+      "zh": "先把視窗放大，看得更清楚。"
+    },
+    {
+      "start": 46.76,
+      "end": 57.25,
+      "en": "And let's head over to the Web store for a Google. Let's visit the page and this is the place where we are",
+      "zh": "接著前往 Google 的 Web Store 頁面，這就是要，"
+    },
+    {
+      "start": 57.25,
+      "end": 59.26,
+      "en": "going to do some magic.",
+      "zh": "進行發佈的地方。"
+    },
+    {
+      "start": 59.29,
+      "end": 66.04,
+      "en": "So the first thing as we talked in the very beginning, the extension must be packed and bundled into one zip file.",
+      "zh": "首先，如同一開始提過的，要把擴充功能打包，集中成一個 ZIP 檔。"
+    },
+    {
+      "start": 66.07,
+      "end": 70.9,
+      "en": "So all the HTML, CSS JavaScript and images we have, we need to pack them.",
+      "zh": "所有 HTML、CSS、JavaScript 與圖片，都得包進去，"
+    },
+    {
+      "start": 70.9,
+      "end": 72.48,
+      "en": "So let's go ahead and do that.",
+      "zh": "現在來做。"
+    },
+    {
+      "start": 72.55,
+      "end": 80.87,
+      "en": "Let's open the file and the important thing is, we are not going to submit any \"package.json\" or \"package-lock.json\" file or \"node_modules\".",
+      "zh": "開啟資料夾。重點是，不提交 package.json、package-lock.json，或 node_modules，"
+    },
+    {
+      "start": 81.1,
+      "end": 86.16,
+      "en": "We are going to submit only the popup, manifest file, icon and the scripts.",
+      "zh": "只提交 popup、manifest 檔、圖示與指令碼。"
+    },
+    {
+      "start": 86.17,
+      "end": 97.32,
+      "en": "These are only for our project and gave us the intellisense, if you remember. One way to do it 2e can just put them into one folder called \"src\" move all of them there",
+      "zh": "前面那些只是專案開發用途，提供 IntelliSense。做法之一，是把要提交的檔案移到一個叫 src 的資料夾，"
+    },
+    {
+      "start": 100.78999999999999,
+      "end": 107.39,
+      "en": "and just right click on the \"src\" and if you don't have \"add to zip\" as me, when you don't have zip installed.",
+      "zh": "再對 src 按右鍵。如果沒有像我一樣的 Add to ZIP 選項，或沒有安裝 ZIP 工具，"
+    },
+    {
+      "start": 107.42,
+      "end": 109.16,
+      "en": "Remember the \".rar\" doesn't count.",
+      "zh": "記得，.rar 不行，"
+    },
+    {
+      "start": 109.16,
+      "end": 110.66,
+      "en": "It must be zip file.",
+      "zh": "一定要是 ZIP。"
+    },
+    {
+      "start": 110.66,
+      "end": 117.92,
+      "en": "You can open a command prompt here and can type a command \"Compress-Archive\" and then specify the folder",
+      "zh": "可以在這裡開啟命令視窗，輸入 Compress-Archive，再指定，"
+    },
+    {
+      "start": 117.92,
+      "end": 129.22,
+      "en": "which we want, which is the \"src\" and then the name of the output file let's say \"output.zip\" hit enter and we should get an output in a zipfile as we can see here.",
+      "zh": "想壓縮的 src 資料夾，以及輸出檔名，例如 output.zip。按 Enter，就會得到這裡看到的 ZIP 檔。"
+    },
+    {
+      "start": 129.28,
+      "end": 135.94,
+      "en": "If we open, we can see that we have the \"src\" and we have all the files necessary for our extension.",
+      "zh": "打開後，可以看到 src，以及擴充功能需要的所有檔案。"
+    },
+    {
+      "start": 136,
+      "end": 140.39,
+      "en": "Manifest file is very important, in case you make an updated extension.",
+      "zh": "Manifest 檔很重要。如果之後更新擴充功能，"
+    },
+    {
+      "start": 140.47,
+      "end": 143.62,
+      "en": "Remember always to update the version in the manifest file.",
+      "zh": "記得，一定要更新 manifest 中的版本號，"
+    },
+    {
+      "start": 143.65,
+      "end": 147.22,
+      "en": "Otherwise you will not be able to upload it to the Chrome Web Store.",
+      "zh": "不然就不能上傳到 Chrome 線上應用程式商店。"
+    },
+    {
+      "start": 147.31,
+      "end": 151.49,
+      "en": "So now we have our ZIP file, so let's go ahead and sign in.",
+      "zh": "現在有了 ZIP，接著登入。"
+    },
+    {
+      "start": 151.6,
+      "end": 155.07999999999998,
+      "en": "If you don't have account, create one Google account and sign in",
+      "zh": "如果沒有帳號，就先建立 Google 帳號，再登入。"
+    },
+    {
+      "start": 158.54,
+      "end": 166.57,
+      "en": "when you are signed in, you can access the developer dashboard in the settings. And the first thing which will ask you is to pay a onetime fee.",
+      "zh": "登入後，可以在設定中開啟開發人員後台。首先，它會要求支付一次性費用，"
+    },
+    {
+      "start": 166.57999999999998,
+      "end": 171.11,
+      "en": "The onetime fee is five dollars and then you can upload up to 20 extensions here.",
+      "zh": "這段錄製中說是 5 美元，之後最多可上傳 20 個擴充功能。"
+    },
+    {
+      "start": 171.14,
+      "end": 172.9,
+      "en": "So you have to first pay this fee.",
+      "zh": "所以，要先支付這筆費用。"
+    },
+    {
+      "start": 172.97,
+      "end": 177.82999999999998,
+      "en": "Similar is, if you are publishing an android application you have to pay twenty five dollars.",
+      "zh": "類似地，發佈 Android 應用程式時，講師說需要付 25 美元，"
+    },
+    {
+      "start": 177.82999999999998,
+      "end": 182.31,
+      "en": "It's a one time fee and then you are able to publish applications on the Google Play store.",
+      "zh": "也是一次性費用，之後就能發佈到 Google Play 商店。"
+    },
+    {
+      "start": 182.33,
+      "end": 189.74,
+      "en": "So when you do that, you'll be able to add a new item. And here you will point to the output file and",
+      "zh": "完成後，就能加入新項目。在這裡指定輸出檔案，"
+    },
+    {
+      "start": 189.74,
+      "end": 197.18,
+      "en": "select the zip file, which we just created. Hit open and click upload. Remember you need to upload the zip",
+      "zh": "選取剛建立的 ZIP，按 Open、Upload。記得，要上傳 ZIP，"
+    },
+    {
+      "start": 197.18,
+      "end": 204.86,
+      "en": "file and not the \".crx\" file. After, you will see something like this, where you can specify a detailed",
+      "zh": "不是 .crx。之後會看到這樣的畫面，可以填詳細，"
+    },
+    {
+      "start": 204.86,
+      "end": 211.38,
+      "en": "description, you can see the name of the extension you can see an icon.",
+      "zh": "說明、查看擴充功能名稱與圖示。"
+    },
+    {
+      "start": 211.4,
+      "end": 215.32999999999998,
+      "en": "If you did not specify in the manifest file, it will ask you to upload.",
+      "zh": "如果 manifest 中沒指定圖示，它會要求另外上傳。"
+    },
+    {
+      "start": 215.44,
+      "end": 222.07,
+      "en": "You can see the screenshots, which I highly recommend as these screenshots are visible when you open an extension.",
+      "zh": "我強烈建議提供螢幕截圖，因為打開擴充功能商店頁面時，使用者會看到它們。"
+    },
+    {
+      "start": 222.13,
+      "end": 226.97,
+      "en": "Then these are the screenshots, which you will be showing up under the overview.",
+      "zh": "這些截圖，會出現在 Overview 下。"
+    },
+    {
+      "start": 226.97,
+      "end": 228.29,
+      "en": "The promotional titles.",
+      "zh": "這裡還有宣傳圖塊，"
+    },
+    {
+      "start": 228.41,
+      "end": 231.35,
+      "en": "I also highly recommend, even the large and marquee.",
+      "zh": "也很建議提供，包括大型與 Marquee 尺寸，"
+    },
+    {
+      "start": 231.35,
+      "end": 235.12,
+      "en": "These are specified when you go to the Chrome store.",
+      "zh": "前往 Chrome 商店時，會看到這些內容。"
+    },
+    {
+      "start": 235.16,
+      "end": 236.93,
+      "en": "These are the top extensions.",
+      "zh": "例如最上方的推薦擴充功能，"
+    },
+    {
+      "start": 236.96,
+      "end": 239.21,
+      "en": "If it would be here it would be specified here.",
+      "zh": "如果出現在這裡，就會使用這裡指定的圖。"
+    },
+    {
+      "start": 239.27,
+      "end": 244.08,
+      "en": "Otherwise these are the icons, the promotional dialog and previews.",
+      "zh": "其他則有圖示、宣傳顯示與預覽等。"
+    },
+    {
+      "start": 244.08,
+      "end": 251.43,
+      "en": "You can also upload that. Promotional tile previews, you can preview if you have images uploaded you can preview them over here.",
+      "zh": "你也可以上傳。在 Promotional Tile Previews，如果已上傳圖片，就能在這裡預覽。"
+    },
+    {
+      "start": 251.43,
+      "end": 253.2,
+      "en": "Currently I don't have any.",
+      "zh": "我目前沒有，"
+    },
+    {
+      "start": 253.26,
+      "end": 263.85,
+      "en": "That's why you see empty. Website if you have a website you can point to there and also specify a category into which the extension goes.",
+      "zh": "所以是空白。如果有網站，也能填入網址，並指定擴充功能的分類。"
+    },
+    {
+      "start": 263.85,
+      "end": 270.04,
+      "en": "In this case I would just say fun. Let's get to the bottom which is \"this item is free\".",
+      "zh": "這裡先選 Fun。再往下，是 This Item Is Free。"
+    },
+    {
+      "start": 270.06,
+      "end": 279.56,
+      "en": "You can change the pricing and yes you can also change, if you start with the free, you can always change it later on, but that does not really make a really good user experience.",
+      "zh": "可以更改定價。即使一開始免費，之後也能修改，但這樣未必是好的使用體驗。"
+    },
+    {
+      "start": 279.57,
+      "end": 285.63,
+      "en": "So I would think about twice or three or four times about how we are going to price if you are going to price.",
+      "zh": "因此，如果打算收費，要再三考慮如何定價。"
+    },
+    {
+      "start": 285.65999999999997,
+      "end": 296.7,
+      "en": "You can change pricing here and there are different types of pricing such as this item is free, which is self explanatory, but you can also specify if the item is going to use the Google webstore payments",
+      "zh": "這裡可改定價，有不同類型，例如免費，意思很清楚；也能指定是否使用，"
+    },
+    {
+      "start": 296.73,
+      "end": 306.6,
+      "en": "which are built in or you are going to some custom payment system. Such as you will handle the payment by yourself. Next to the regions, if you want to exclude some regions",
+      "zh": "內建的 Google Web Store Payments，或自訂付款系統，由你自行處理款項。接著是地區，如果想排除某些地區，"
+    },
+    {
+      "start": 306.6,
+      "end": 308.52,
+      "en": "you can do that over here.",
+      "zh": "可以在這裡設定。"
+    },
+    {
+      "start": 308.52,
+      "end": 315.48,
+      "en": "The language extension is using, whether the extension contains major content, analytics if you're using",
+      "zh": "還有擴充功能使用的語言、是否含成人內容，以及 Analytics。如果使用，"
+    },
+    {
+      "start": 315.48,
+      "end": 321.9,
+      "en": "the Google Analytics, you can specify your \"id\" here and it will be tracked. And the requirements, which",
+      "zh": "Google Analytics，可以指定 ID，進行追蹤。另有 Requirements，"
+    },
+    {
+      "start": 321.9,
+      "end": 329.13,
+      "en": "are taken directly from manifest but we didn't specify any. Visibility options, are public, unlisted or private.",
+      "zh": "直接取自 manifest，但我們目前沒指定。Visibility 有 Public、Unlisted、Private。"
+    },
+    {
+      "start": 329.13,
+      "end": 336.03,
+      "en": "It's important to note that if you choose an extension as an public, you will no longer be able to change it to private.",
+      "zh": "注意，講師表示，一旦選成 Public，之後就不能改成 Private。"
+    },
+    {
+      "start": 336.09000000000003,
+      "end": 339.24,
+      "en": "So think twice, before choosing the option over here.",
+      "zh": "所以，選這裡的選項前，要想清楚。"
+    },
+    {
+      "start": 339.24,
+      "end": 347.19,
+      "en": "You can always preview changes, which will show you a page how the extension page will look like. Which we can see over here.",
+      "zh": "隨時可以 Preview Changes，預覽擴充功能頁面的外觀，就像這裡。"
+    },
+    {
+      "start": 349.99,
+      "end": 356.15,
+      "en": "But let's get back to the dashboard. Before we publish the changes we can see, that in the top we have in-app products.",
+      "zh": "回到後台。正式發佈變更前，可以看到上方有 In-App Products，"
+    },
+    {
+      "start": 356.2,
+      "end": 368.2,
+      "en": "That means you can also make in-app purchases, but you have to link your Google payments merchants account if you have. When you publish your changes, it takes around an hour, to get your extension ready and visible",
+      "zh": "代表也能做應用程式內購買，但要連結 Google Payments 商家帳號。發佈後，講師說大約一小時，擴充功能就會準備好，並顯示，"
+    },
+    {
+      "start": 368.2,
+      "end": 373.98,
+      "en": "on the Chrome Web Store and the when the extension will be available, you will see it here and whether",
+      "zh": "在 Chrome 商店。開放使用後，也能在這裡看到，"
+    },
+    {
+      "start": 373.99,
+      "end": 380.68,
+      "en": "the status is published or pending or its draft. When you want to publish a new version.",
+      "zh": "狀態是 Published、Pending，還是 Draft。要發佈新版本，"
+    },
+    {
+      "start": 380.68,
+      "end": 389.38,
+      "en": "You can do so, also over here and you will go through the exact same process which I just have been through and the time will take again around an hour to get published.",
+      "zh": "也從這裡進行，流程和剛才完全一樣，講師說同樣大約需要一小時。"
+    },
+    {
+      "start": 389.38,
+      "end": 395.25,
+      "en": "Also the users will get the update automatically. The browser downloads the newest updates for the extensions.",
+      "zh": "使用者也會自動收到更新，瀏覽器會下載擴充功能的最新版本。"
+    },
+    {
+      "start": 395.35,
+      "end": 400.06,
+      "en": "So that's pretty much it on how to get ready for Chrome Web Store and publish your own extension.",
+      "zh": "這大致就是準備並發佈擴充功能到 Chrome 商店的做法。"
+    },
+    {
+      "start": 400.06,
+      "end": 402.4,
+      "en": "So now let's summarize what we have been all through.",
+      "zh": "接著，總結所有內容。"
+    }
+  ]
+}

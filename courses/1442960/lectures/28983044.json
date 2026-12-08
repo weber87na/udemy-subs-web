@@ -1,0 +1,457 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28983044",
+  "title": "Angular Material Tooltip - Several Useful Options",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6d1382d80724fa1d0b9d3be326d39454ab364ab26e72e7508d25f75a3c0c85bb",
+  "cues": [
+    {
+      "start": 3.99,
+      "end": 6.09,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.27,
+      "end": 11.67,
+      "en": "In this new lesson, we're going to present a very useful component of the angular material component",
+      "zh": "這一堂介紹 Angular Material 元件"
+    },
+    {
+      "start": 11.67,
+      "end": 18.33,
+      "en": "suite that is helpful for providing extra information to the user and talking about the tooltip.",
+      "zh": "系列中很實用的工具提示，用來提供額外資訊給使用者。"
+    },
+    {
+      "start": 18.57,
+      "end": 29.64,
+      "en": "The browser already comes with a built in tooltip mechanism, but the problem with that, the native mechanism is that it's not very configurable and it usually does not provide the best user experience.",
+      "zh": "瀏覽器本身就有工具提示，但原生機制不太能設定，使用體驗通常也不是最好。"
+    },
+    {
+      "start": 29.85,
+      "end": 33,
+      "en": "Let's have a look at the native tooltip in action.",
+      "zh": "先看看原生工具提示。"
+    },
+    {
+      "start": 33.15,
+      "end": 41.25,
+      "en": "So you just apply here the title attribute to, for example, a button, and this will work in many other HTML elements.",
+      "zh": "只要在按鈕等元素上加上 title 屬性即可，許多其他 HTML 元素也適用。"
+    },
+    {
+      "start": 41.43,
+      "end": 43.92,
+      "en": "And let's add here a title to this button.",
+      "zh": "先替按鈕加上 title。"
+    },
+    {
+      "start": 44.16,
+      "end": 52.65,
+      "en": "Let's say that we want to inform the user that this button is meant to create the course, and let's now quickly try out this native tool tip mechanism.",
+      "zh": "例如告訴使用者，這個按鈕是用來建立課程，接著測試原生工具提示。"
+    },
+    {
+      "start": 52.83,
+      "end": 64.32,
+      "en": "So let's hover this button after a second or so, we can see here the native tool tip that it might not be very visible and it's impossible to style according to your brand.",
+      "zh": "滑鼠移到按鈕上，大約一秒後就會看到提示，但可能不太明顯，也無法依品牌需求設定樣式。"
+    },
+    {
+      "start": 64.5,
+      "end": 69.33,
+      "en": "And if you hover away from the element, it almost immediately fades away.",
+      "zh": "滑鼠移開後，提示幾乎立刻就消失。"
+    },
+    {
+      "start": 69.51,
+      "end": 75.21000000000001,
+      "en": "Now, this native mechanism is not bad, and it could, in many situations, be used as it is.",
+      "zh": "原生機制其實不差，很多情況可以直接使用。"
+    },
+    {
+      "start": 75.42,
+      "end": 82.26,
+      "en": "But imagine the situation where you want to apply the tooltip conditionally, so you only want to apply the tooltip.",
+      "zh": "但假設希望有條件地顯示工具提示，"
+    },
+    {
+      "start": 82.26,
+      "end": 91.23,
+      "en": "For example, if the element is disabled, if the button is disabled, you want to provide to the user an explanation on why it's disabled.",
+      "zh": "例如元素或按鈕停用時，向使用者說明停用的原因。"
+    },
+    {
+      "start": 91.38,
+      "end": 96.57,
+      "en": "That kind of requirement cannot be implemented with the native tooltip.",
+      "zh": "講師指出，原生工具提示無法實作這類需求。"
+    },
+    {
+      "start": 96.78,
+      "end": 107.03999999999999,
+      "en": "So this is one of the main reasons why we would prefer to use instead the angular material tooltip that you can apply using the Matte Tooltip Directive.",
+      "zh": "這也是我們更偏好 Angular Material 工具提示的主要原因之一，可以用 matTooltip 指令套用。"
+    },
+    {
+      "start": 107.37,
+      "end": 109.62,
+      "en": "Let's not try out the material tooltip.",
+      "zh": "現在測試 Material 工具提示。"
+    },
+    {
+      "start": 109.62,
+      "end": 115.53,
+      "en": "So if we hover over the button, we now have here a very different tooltip display to the user.",
+      "zh": "滑鼠移到按鈕上，就會看到外觀很不一樣的提示。"
+    },
+    {
+      "start": 115.78,
+      "end": 117.87,
+      "en": "This tooltip is configurable.",
+      "zh": "這個工具提示可以設定。"
+    },
+    {
+      "start": 117.88,
+      "end": 120.41,
+      "en": "We can configure this show or hide delay.",
+      "zh": "可以設定顯示和隱藏的延遲。"
+    },
+    {
+      "start": 120.42,
+      "end": 128.67,
+      "en": "We can style it as we need to, and most of all, we can show it or hide it to the user conditionally, depending on our business logic.",
+      "zh": "也能依需要設定樣式，最主要的是可以根據業務邏輯，有條件地顯示或隱藏。"
+    },
+    {
+      "start": 128.88,
+      "end": 138.69,
+      "en": "One of the most important characteristics of this tool tip is that we can configure its positioning using here the Matte Tooltip Position Directive.",
+      "zh": "其中一個重要特性，是能使用 matTooltipPosition 設定位置。"
+    },
+    {
+      "start": 138.96,
+      "end": 141.32999999999998,
+      "en": "So there are a few built in positions.",
+      "zh": "它提供幾種內建位置。"
+    },
+    {
+      "start": 141.51,
+      "end": 145.32,
+      "en": "Let's say that we would like to display this to the left of the button.",
+      "zh": "例如希望顯示在按鈕左邊。"
+    },
+    {
+      "start": 145.32999999999998,
+      "end": 152.16,
+      "en": "For example, if we now try the result, we are going to see that when we hover over it, the tooltip is placed to the left.",
+      "zh": "測試後，滑鼠移上去時，就會看到提示放在左邊。"
+    },
+    {
+      "start": 152.37,
+      "end": 156.06,
+      "en": "The same would work here in placing the tooltip to the right.",
+      "zh": "同樣也可以放在右邊。"
+    },
+    {
+      "start": 156.21,
+      "end": 158.61,
+      "en": "And we also have above and below.",
+      "zh": "另外還有 above 和 below。"
+    },
+    {
+      "start": 158.72,
+      "end": 170.67000000000002,
+      "en": "Notice that if I drive to a play above on this particular scenario, we are going to see that if we hover over with the mouse, the tooltip still displays below the button and not above.",
+      "zh": "注意這個情境即使設定 above，滑鼠移上去時，提示仍然出現在下方，而不是上方。"
+    },
+    {
+      "start": 170.85,
+      "end": 177.42000000000002,
+      "en": "And this is because the tooltip will determine if there is enough space here to display the tooltip above the button.",
+      "zh": "因為工具提示會判斷按鈕上方是否有足夠的顯示空間。"
+    },
+    {
+      "start": 177.42000000000002,
+      "end": 183.09,
+      "en": "And in this particular case, we don't have enough space, so we will display it below the button.",
+      "zh": "這裡沒有足夠空間，所以會改放在按鈕下方。"
+    },
+    {
+      "start": 183.24,
+      "end": 189.09,
+      "en": "But if we switch here to a larger window where there is a lot more space and we hover over the button,",
+      "zh": "如果切換到空間更大的視窗，再把滑鼠移到按鈕上，"
+    },
+    {
+      "start": 189.3,
+      "end": 195.69,
+      "en": "we're going to see that our tooltip is now being displayed above the button as expected.",
+      "zh": "就會看到提示如預期顯示在按鈕上方。"
+    },
+    {
+      "start": 195.81,
+      "end": 203.02,
+      "en": "So this directive here that we have applied to the tooltip metal tip position is not always enforced.",
+      "zh": "所以 matTooltipPosition 指定的位置，不一定會強制使用。"
+    },
+    {
+      "start": 203.04,
+      "end": 207.72,
+      "en": "It depends if there is enough space to display that type where we want to.",
+      "zh": "還要看你希望的位置是否有足夠空間。"
+    },
+    {
+      "start": 207.81,
+      "end": 211.98,
+      "en": "Now let's go ahead and let's see other commonly used configuration options.",
+      "zh": "接著看看其他常用設定。"
+    },
+    {
+      "start": 212.25,
+      "end": 221.91,
+      "en": "We can configure the show delay of the tooltip using the Directive Matt tooltip shoddily, so this is going to take a number.",
+      "zh": "可以透過 matTooltipShowDelay 設定顯示延遲，它接受數值。"
+    },
+    {
+      "start": 222.12,
+      "end": 228.99,
+      "en": "So unlike the case here of Matt Tooltip, I'm going to be providing here these input properties syntax",
+      "zh": "所以和 matTooltip 的寫法不同，這裡使用輸入屬性"
+    },
+    {
+      "start": 228.99,
+      "end": 235.92000000000002,
+      "en": "with square brackets, and I'm going to say that the tooltip needs to wait for one second before being displayed.",
+      "zh": "的方括號語法，設定等待一秒才顯示工具提示。"
+    },
+    {
+      "start": 235.92000000000002,
+      "end": 244.8,
+      "en": "So if the user hovers over the tooltip, only one second after, will the tip be shown now regarding here the square brackets syntax notice.",
+      "zh": "使用者把滑鼠移上去後，過一秒才會顯示；提到方括號語法，請注意，"
+    },
+    {
+      "start": 245.01,
+      "end": 255.06,
+      "en": "The text that we provide to the tooltip can be dynamically determined at runtime, so I have used here the simplified syntax to provide a string as an input.",
+      "zh": "工具提示的文字也可以在執行時動態決定，目前只是用簡寫傳入字串。"
+    },
+    {
+      "start": 255.27,
+      "end": 267.24,
+      "en": "But you can use here an expression just like with any other angle of the directive, and you can pass in here dynamic content to the text of the tooltip, depending on the circumstances.",
+      "zh": "和其他 Angular 指令一樣，可以使用運算式，依情況傳入動態提示文字。"
+    },
+    {
+      "start": 267.42,
+      "end": 269.79,
+      "en": "Let's then try out this new logic.",
+      "zh": "測試這個新邏輯。"
+    },
+    {
+      "start": 270,
+      "end": 276.96,
+      "en": "If we now hover over this button is going to take about one second for the tooltip to be shown to the user.",
+      "zh": "現在滑鼠移到按鈕上，大約一秒後才會看到工具提示。"
+    },
+    {
+      "start": 277.14,
+      "end": 283.11,
+      "en": "This is an important parameter to be able to adjust because sometimes in some circumstances, we want",
+      "zh": "能調整這個參數很重要，因為有時候希望"
+    },
+    {
+      "start": 283.11,
+      "end": 294.27,
+      "en": "to delay the tooltip a little bit more in order to avoid showing to the user then of tooltips all the time when the mouse over is over a form with a lot of controls.",
+      "zh": "延長提示出現的時間，避免滑鼠移過控制項很多的表單時，一直冒出大量提示。"
+    },
+    {
+      "start": 294.42,
+      "end": 299.7,
+      "en": "Even though we should only use the tool tip to provide that simple explanations to the user simply.",
+      "zh": "雖然工具提示應該只用來提供簡短說明，"
+    },
+    {
+      "start": 299.9,
+      "end": 305.88,
+      "en": "Aims the multipliers a little bit more text, and we want to give the user the time to read the text.",
+      "zh": "但有時文字稍微長一些，希望給使用者足夠的閱讀時間，"
+    },
+    {
+      "start": 305.9,
+      "end": 317.45,
+      "en": "If he hovers away from the tooltip, so in that case, we want to control the hive, the lay of the tooltip and we can do so with the matt tooltip hide the late directive.",
+      "zh": "即使滑鼠已經移開；這時可以使用 matTooltipHideDelay 控制隱藏延遲。"
+    },
+    {
+      "start": 317.54,
+      "end": 319.1,
+      "en": "So let's pass it here.",
+      "zh": "傳入一個"
+    },
+    {
+      "start": 319.28,
+      "end": 319.85,
+      "en": "A value.",
+      "zh": "數值。"
+    },
+    {
+      "start": 319.86,
+      "end": 321.5,
+      "en": "Let's set it to a high value.",
+      "zh": "我們把它設得長一些。"
+    },
+    {
+      "start": 321.5,
+      "end": 324.59,
+      "en": "Let's set these two, for example, two seconds.",
+      "zh": "例如設成兩秒。"
+    },
+    {
+      "start": 324.77,
+      "end": 330.83,
+      "en": "So the tooltip is going to be given after two seconds of the user hovering away from it.",
+      "zh": "也就是滑鼠移開兩秒之後，才會隱藏工具提示。"
+    },
+    {
+      "start": 331.04,
+      "end": 332.57,
+      "en": "Let's have a look at this in action.",
+      "zh": "來看看實際效果。"
+    },
+    {
+      "start": 332.72,
+      "end": 336.8,
+      "en": "So let's hover over the button after one second, we see the tooltip.",
+      "zh": "滑鼠移到按鈕上，一秒後看到提示。"
+    },
+    {
+      "start": 337.01,
+      "end": 341.31,
+      "en": "As long as we hover over the button, we can see that the tooltip is displayed.",
+      "zh": "只要滑鼠還在按鈕上，提示就會持續顯示。"
+    },
+    {
+      "start": 341.33,
+      "end": 347.18,
+      "en": "And now, if we hover away from it, it's going to take two full seconds to hide the tooltip.",
+      "zh": "移開後，要過完整兩秒才會隱藏。"
+    },
+    {
+      "start": 347.39,
+      "end": 351.83,
+      "en": "So this is great if you have a little bit more text than our example.",
+      "zh": "如果文字比這個範例多一些，就很實用。"
+    },
+    {
+      "start": 351.92,
+      "end": 356.84000000000003,
+      "en": "The last configuration option that we have available is maybe the most important one.",
+      "zh": "最後一個設定可能是最重要的。"
+    },
+    {
+      "start": 357.02,
+      "end": 363.35,
+      "en": "So we want to be able to enable or disable tooltip depending on certain runtime conditions.",
+      "zh": "我們希望能根據執行時的條件，啟用或停用工具提示。"
+    },
+    {
+      "start": 363.53,
+      "end": 370.78,
+      "en": "For example, if the button is disabled, we might want to disable the tooltip or the other way around.",
+      "zh": "例如按鈕停用時，也可能想停用工具提示，或反過來，"
+    },
+    {
+      "start": 370.79,
+      "end": 375.95,
+      "en": "We might want to provide an explanation to the user on why the button is disabled.",
+      "zh": "想向使用者說明按鈕為什麼停用。"
+    },
+    {
+      "start": 376.19,
+      "end": 383.4,
+      "en": "So that explanation would not make sense if the button is enabled, so we would like to have that tooltip.",
+      "zh": "按鈕啟用時，這個說明就沒有意義，因此希望能控制這段提示。"
+    },
+    {
+      "start": 383.72,
+      "end": 391.37,
+      "en": "You can determine if the tooltip is shown or given to the user using the Matt Tooltip Disabled Directive.",
+      "zh": "可以使用 matTooltipDisabled 決定是否顯示工具提示。"
+    },
+    {
+      "start": 391.64,
+      "end": 396.8,
+      "en": "So this is by default set to false meaning that the tooltip is active.",
+      "zh": "它預設為 false，表示工具提示啟用。"
+    },
+    {
+      "start": 396.95,
+      "end": 401.09000000000003,
+      "en": "But if you set this to true, then the tooltip is going to be disabled.",
+      "zh": "設成 true，就會停用工具提示。"
+    },
+    {
+      "start": 401.09000000000003,
+      "end": 405.29,
+      "en": "So if we now hover over this button, you are going to see that after one second.",
+      "zh": "現在滑鼠移到按鈕上，即使過了一秒，"
+    },
+    {
+      "start": 405.53,
+      "end": 409.25,
+      "en": "No tooltip is being displayed to use it as expected.",
+      "zh": "也不會顯示提示，符合預期。"
+    },
+    {
+      "start": 409.43,
+      "end": 414.40999999999997,
+      "en": "And with this, we have reached the end of our section on commonly used form controls.",
+      "zh": "到這裡，常用表單控制項的介紹就結束了。"
+    },
+    {
+      "start": 414.62,
+      "end": 418.07,
+      "en": "Next, we are going to be covering the angular material data table.",
+      "zh": "接下來介紹 Angular Material 資料表格。"
+    },
+    {
+      "start": 418.31,
+      "end": 420.98,
+      "en": "We are going to implement the data table from scratch.",
+      "zh": "我們會從頭實作資料表格。"
+    },
+    {
+      "start": 421.28,
+      "end": 427.31,
+      "en": "We are going to add commonly used features such as loading indicator pagination sorting, and we're",
+      "zh": "加入載入指示器、分頁、排序等常見功能，並且"
+    },
+    {
+      "start": 427.31,
+      "end": 433.49,
+      "en": "going to show many more advanced use cases, such as, for example, tables with expendable data roles.",
+      "zh": "介紹更多進階情境，例如可以展開資料列的表格。"
+    },
+    {
+      "start": 433.67,
+      "end": 441.29,
+      "en": "We're going to talk about sticky columns and headers, and we're going to show how to do data selection using an angular material data table.",
+      "zh": "也會談固定欄與表頭，以及如何在 Angular Material 資料表格中選取資料。"
+    },
+    {
+      "start": 441.5,
+      "end": 444.68,
+      "en": "This is all coming right up in our next section.",
+      "zh": "下一個部分就會開始。"
+    }
+  ]
+}

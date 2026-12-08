@@ -1,0 +1,109 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322420",
+  "title": "Order",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0404236dd86c741cb621285c14db3ba441520d14a4b96643f7a92c029b16d258",
+  "cues": [
+    {
+      "start": 1.97,
+      "end": 8.12,
+      "en": "Let's go crazy with our Observable and try to code a scenario which we've earlier said is incorrect.",
+      "zh": "我們大膽修改 Observable，寫出先前說過不正確的情境。"
+    },
+    {
+      "start": 8.84,
+      "end": 17.57,
+      "en": "Namely, let's emit the error notification and then the next and complete notifications and see what would happen.",
+      "zh": "也就是先發出 error，再發出 next 與 complete，看看會怎樣。"
+    },
+    {
+      "start": 21.14,
+      "end": 27.44,
+      "en": "First, let's change the order of our current emissions. Let's emit value 'Charlie' four seconds",
+      "zh": "先更改目前順序，在訂閱四秒"
+    },
+    {
+      "start": 27.44,
+      "end": 38.93,
+      "en": "after subscribing. And the error, two seconds after subscribing. And let's rearrange the code so we can clearly see the order in time.",
+      "zh": "後發出 Charlie，兩秒後發出 error。也調整程式碼排列，清楚顯示時間順序。"
+    },
+    {
+      "start": 41.13,
+      "end": 46.71,
+      "en": "To spice it up a little bit, let's also emit a complete notification",
+      "zh": "再加一點變化，發出 complete 通知，"
+    },
+    {
+      "start": 48.24,
+      "end": 54.24,
+      "en": "immediately after emitting the value 'Charlie'. So, let's run this code to see the outcome.",
+      "zh": "緊接在 Charlie 之後。執行看看結果。"
+    },
+    {
+      "start": 61.22,
+      "end": 67.91,
+      "en": "We can see that the value and complete notification emitted after the error didn't reach the Observer.",
+      "zh": "可以看到，error 之後發出的值與 complete，都沒有抵達 Observer。"
+    },
+    {
+      "start": 68.21000000000001,
+      "end": 75.32,
+      "en": "And that's the expected behavior, as we have said in the previous section, the error notification",
+      "zh": "這符合預期，上一章說過，error 通知"
+    },
+    {
+      "start": 75.32,
+      "end": 80.81,
+      "en": "ends the Subscription, which means there can be no more emissions after that.",
+      "zh": "會結束訂閱，所以之後不會再傳送通知。"
+    },
+    {
+      "start": 81.56,
+      "end": 86.57,
+      "en": "As a side note, notice that we call the next and complete methods on the subscriber",
+      "zh": "順帶注意，雖然對 subscriber 呼叫了 next 與 complete，"
+    },
+    {
+      "start": 87.78999999999999,
+      "end": 94.39,
+      "en": "and they are not passed to our Observer. This happens because this intermediate subscriber object, created",
+      "zh": "它們卻不會傳給 Observer。這是因為 RxJS 自動建立的中介 subscriber 物件，"
+    },
+    {
+      "start": 94.39,
+      "end": 102.92,
+      "en": "automatically by RxJS, checks whether the Subscription is still active before passing the notifications to the Observer.",
+      "zh": "在傳送通知前，會先檢查訂閱是否仍有效。"
+    },
+    {
+      "start": 103.39,
+      "end": 110.32,
+      "en": "So this subscriber object works like a safety fuse and ensures that Observables and Subscriptions always",
+      "zh": "因此，subscriber 就像保險絲，確保 Observable 與 Subscription"
+    },
+    {
+      "start": 110.32,
+      "end": 116.17,
+      "en": "work in a way that we designed, which means no notifications after Subscription ends.",
+      "zh": "按照設計運作，也就是訂閱結束後不再有通知。"
+    },
+    {
+      "start": 116.95,
+      "end": 125.02,
+      "en": "Concluding this example, we can also see that the Teardown logic was run immediately after emitting and handling the error notification.",
+      "zh": "最後，也能看到 error 發出並處理後，Teardown 立即執行。"
+    },
+    {
+      "start": 128.53,
+      "end": 139.54,
+      "en": "So the scenario which we've just implemented is not possible. The error or complete notifications end the Subscription, so no more items can be emitted after that.",
+      "zh": "所以，剛實作的通知流程無法真正發生。error 或 complete 會結束訂閱，之後不再發出項目。"
+    }
+  ]
+}

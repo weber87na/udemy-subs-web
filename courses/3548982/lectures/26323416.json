@@ -1,0 +1,97 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323416",
+  "title": "Course Summary",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "09cff32c36f2df147ab39f5d74c1bb85d74b85f68d2641dc6c404a1fd2f15811",
+  "cues": [
+    {
+      "start": 1.45,
+      "end": 11.89,
+      "en": "And this is the end of the course. We've covered a lot of topics. We've started with the idea of streams and how the data is emitted by them.",
+      "zh": "課程到這裡結束，介紹了很多主題。從串流概念，以及資料如何發出開始。"
+    },
+    {
+      "start": 12.46,
+      "end": 22.51,
+      "en": "Then, we learned about the Observables and that we can run their logic by subscribing. And we can react to the data they emit by providing Observers.",
+      "zh": "接著學 Observable，透過訂閱執行邏輯，再提供 Observer 回應資料。"
+    },
+    {
+      "start": 23.35,
+      "end": 32.47,
+      "en": "We've also used the Marbles and Marble Diagrams to learn about the Subscription's lifecycle and the notifications that can be emitted by an Observable.",
+      "zh": "也用彈珠與彈珠圖，學習訂閱生命週期，以及 Observable 能發出的通知。"
+    },
+    {
+      "start": 33.37,
+      "end": 39.64,
+      "en": "We saw the differences between a Cold and Hot Observable, where the first one creates a new source",
+      "zh": "看到冷與熱的差異，前者每次新訂閱都建立新"
+    },
+    {
+      "start": 39.64,
+      "end": 46.9,
+      "en": "of emissions for each new Subscription, and the second one uses a shared common source for every Subscription.",
+      "zh": "來源，後者則讓每個訂閱使用共同來源。"
+    },
+    {
+      "start": 47.84,
+      "end": 55.4,
+      "en": "Then, we've learned about Creation Functions which allow us to easily create new Observables from various sources.",
+      "zh": "再學建立函式，能從各種來源輕鬆建立 Observable。"
+    },
+    {
+      "start": 56.28,
+      "end": 66.06,
+      "en": "Moving further, we saw that we can create new, more complex Observables on top of the existing ones by applying Pipeable Operators.",
+      "zh": "接著看到，套用可串接運算子，能在既有 Observable 上建立更複雜的新 Observable。"
+    },
+    {
+      "start": 66.87,
+      "end": 78.39,
+      "en": "And finally, we've learned about Subjects, which combine the features of an Observable and an Observer and allow us to multicast the notifications to multiple Subscriptions.",
+      "zh": "最後學 Subject，結合 Observable 與 Observer，能向多個訂閱多播通知。"
+    },
+    {
+      "start": 79.45,
+      "end": 80.41,
+      "en": "As you can see...",
+      "zh": "如你所見……"
+    },
+    {
+      "start": 81.51,
+      "end": 88.56,
+      "en": "...we've covered a lot of stuff! I hope you had a great time, and even though there is still a lot to",
+      "zh": "內容很多！希望你學得愉快，雖然還有很多可學，"
+    },
+    {
+      "start": 88.56,
+      "end": 96.36,
+      "en": "learn and there will be a lot of struggles on your way, I'm sure that now you have the right tools to start your RxJS journey.",
+      "zh": "路上也會有挑戰，但你現在已具備正確工具，可以開始 RxJS 旅程。"
+    },
+    {
+      "start": 96.93,
+      "end": 104.16,
+      "en": "I wish you good luck and a lot of fun and satisfaction when using RxJS. Share the RxJS knowledge",
+      "zh": "祝你好運，使用 RxJS 時充滿樂趣與成就感。請把知識分享給"
+    },
+    {
+      "start": 104.16,
+      "end": 109.22,
+      "en": "with your friends, colleagues and everybody around you. And to be kind to them.",
+      "zh": "朋友、同事與身邊每個人，對他們保持耐心與友善。"
+    },
+    {
+      "start": 109.56,
+      "end": 112.86,
+      "en": "RxJS needs patience. See you soon!",
+      "zh": "學 RxJS 需要耐心，很快再見！"
+    }
+  ]
+}

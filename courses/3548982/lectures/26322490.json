@@ -1,0 +1,313 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322490",
+  "title": "from",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "07e3b99477854cbc83b8fd156a4d406f9d9d0fbfba3c74ae73ff1c83c1b409f8",
+  "cues": [
+    {
+      "start": 2.58,
+      "end": 9.06,
+      "en": "Now we will cover the 'from' creation function. It is used to convert other types into an Observable.",
+      "zh": "現在介紹 from 建立函式，用來把其他型別轉成 Observable。"
+    },
+    {
+      "start": 9.24,
+      "end": 13.19,
+      "en": "For example, it can convert an array into an Observable.",
+      "zh": "例如，把陣列轉成 Observable。"
+    },
+    {
+      "start": 13.86,
+      "end": 23.94,
+      "en": "It works the same way as the 'of' creation function, however, in the case of 'from', you provide an array with the values instead of providing multiple arguments.",
+      "zh": "它的行為與 of 相同，但 from 接受值的陣列，而不是多個引數。"
+    },
+    {
+      "start": 24.8,
+      "end": 31.96,
+      "en": "Another popular usage of 'from' is to create an Observable from Promise. Once we subscribe to such Observable,",
+      "zh": "另一個常用情境，是從 Promise 建立 Observable。訂閱後，"
+    },
+    {
+      "start": 32.18,
+      "end": 37.52,
+      "en": "the Promise's resolve value will be emitted as a next notification and then it will complete.",
+      "zh": "Promise 的成功值會以 next 通知發出，再完成。"
+    },
+    {
+      "start": 38.12,
+      "end": 42.98,
+      "en": "If the Promise gets rejected, the Observable will emit an error notification.",
+      "zh": "如果 Promise 被拒絕，Observable 會發出 error。"
+    },
+    {
+      "start": 43.95,
+      "end": 52.5,
+      "en": "'from' can also create Observables from other sources, like iterables (generator functions) and other Observable-like objects.",
+      "zh": "from 也能從其他來源建立 Observable，例如可迭代物件、產生器函式，以及類似 Observable 的物件。"
+    },
+    {
+      "start": 53.32,
+      "end": 57.58,
+      "en": "Let's see how the Observable created using the 'from' function works in action.",
+      "zh": "看看 from 建立的 Observable 如何實際運作。"
+    },
+    {
+      "start": 60.77,
+      "end": 66.67,
+      "en": "In this coding section, we'll try the 'from' creation function and we'll use it in two ways.",
+      "zh": "這個實作會用兩種方式測試 from。"
+    },
+    {
+      "start": 67.31,
+      "end": 71.32,
+      "en": "First, we'll use it to convert an array into an Observable.",
+      "zh": "先將陣列轉成 Observable，"
+    },
+    {
+      "start": 71.9,
+      "end": 79.78,
+      "en": "This will work in a similar way as the 'of' function worked. And second, we'll convert a Promise into an Observable.",
+      "zh": "方式和 of 類似；第二個則把 Promise 轉成 Observable。"
+    },
+    {
+      "start": 80.66,
+      "end": 82.22,
+      "en": "Let's start with the arrays.",
+      "zh": "先從陣列開始。"
+    },
+    {
+      "start": 82.22,
+      "end": 85.28,
+      "en": "So we'll use the 'from' function for that.",
+      "zh": "使用 from，"
+    },
+    {
+      "start": 85.28,
+      "end": 92.93,
+      "en": "And we need to import it from 'rxjs'. And it will work similarly to the 'of' creation function,",
+      "zh": "從 rxjs 匯入。它與 of 類似，"
+    },
+    {
+      "start": 92.96000000000001,
+      "end": 98.39,
+      "en": "however, here we'll pass an array of values instead of separate arguments.",
+      "zh": "但這裡傳入值的陣列，而不是獨立引數。"
+    },
+    {
+      "start": 98.75,
+      "end": 104.02000000000001,
+      "en": "So, let's provide an array here and type in the same values as previously.",
+      "zh": "因此，提供陣列，輸入先前相同的值，"
+    },
+    {
+      "start": 104.03,
+      "end": 106.47,
+      "en": "'Alice' 'Ben'",
+      "zh": "Alice、Ben，"
+    },
+    {
+      "start": 108.28999999999999,
+      "end": 119,
+      "en": "and 'Charlie'. Now let's subscribe to our new Observable and pass an Observer object. For the next notifications",
+      "zh": "以及 Charlie。現在訂閱，傳入 Observer 物件。對 next 通知，"
+    },
+    {
+      "start": 119.42,
+      "end": 128.03,
+      "en": "we'll console log the value and for the complete notification we'll console",
+      "zh": "記錄值；對 complete，"
+    },
+    {
+      "start": 129.04,
+      "end": 137.71,
+      "en": "log 'Completed', like this. Let's now run this code to check whether this works the same as the 'of' creation",
+      "zh": "記錄「Completed」，像這樣。執行看看，是否與 of 建立"
+    },
+    {
+      "start": 137.71,
+      "end": 141.73,
+      "en": "function. And we can see that it works exactly the same.",
+      "zh": "函式相同。可以看到，完全相同。"
+    },
+    {
+      "start": 141.73,
+      "end": 149.65,
+      "en": "It immediately emits all values provided in the array as separate next notifications and then completes.",
+      "zh": "陣列裡的值立即逐一以 next 通知發出，然後完成。"
+    },
+    {
+      "start": 150.4,
+      "end": 159.4,
+      "en": "Summarizing, using the 'from' with an array passed to it creates a Cold Observable, which emits the values and completes every time we subscribe to it.",
+      "zh": "總結來說，將陣列傳給 from，會建立冷 Observable，每次訂閱都發出值後完成。"
+    },
+    {
+      "start": 160.51,
+      "end": 167.32,
+      "en": "Now, let's move on to the second part of this coding section. We'll convert a Promise into an Observable.",
+      "zh": "接著進入實作第二部分，把 Promise 轉成 Observable。"
+    },
+    {
+      "start": 168.16,
+      "end": 171.7,
+      "en": "Now, why would we even want to do something like this?",
+      "zh": "為什麼會想做這種事？"
+    },
+    {
+      "start": 172.05,
+      "end": 183.97,
+      "en": "It is useful when we already have some code or API exposed as a Promise and we'd like to use this Promise in the Observable world to be able to use all of the tools provided",
+      "zh": "當既有程式碼或 API 以 Promise 公開，而我們想在 Observable 世界使用它，利用"
+    },
+    {
+      "start": 183.97,
+      "end": 190.96,
+      "en": "by RxJS as a part of more complex asynchronous code or to combine it with other Observables.",
+      "zh": "RxJS 工具，組成更複雜的非同步程式，或與其他 Observable 組合時，就很有用。"
+    },
+    {
+      "start": 191.56,
+      "end": 199.62,
+      "en": "First, I'll remove the code and start from scratch. And let's define some basic Promise over here.",
+      "zh": "先移除程式碼，從零開始，在這裡定義基本 Promise。"
+    },
+    {
+      "start": 199.63,
+      "end": 206.59,
+      "en": "So, let's add a const 'somePromise' and use the 'new Promise' constructor.",
+      "zh": "新增 const somePromise，使用 new Promise 建構函式。"
+    },
+    {
+      "start": 207.1,
+      "end": 214.06,
+      "en": "And this constructor accepts a function to which resolve and reject callbacks will be passed.",
+      "zh": "建構函式接受函式，並傳入 resolve 與 reject 回呼。"
+    },
+    {
+      "start": 214.87,
+      "end": 222.76,
+      "en": "Let's now provide the logic of this Promise. To keep this example as simple as possible,",
+      "zh": "提供 Promise 邏輯。為了讓例子最簡單，"
+    },
+    {
+      "start": 222.97,
+      "end": 228.57999999999998,
+      "en": "let's instantly resolve this Promise with value 'Resolved!'.",
+      "zh": "立即以「Resolved!」作為值來 resolve。"
+    },
+    {
+      "start": 230.17000000000002,
+      "end": 238.42000000000002,
+      "en": "OK, now let's create an Observable from this Promise. Let's define a const 'observableFromPromise$'",
+      "zh": "現在從這個 Promise 建立 Observable，定義 const observableFromPromise$，"
+    },
+    {
+      "start": 238.42000000000002,
+      "end": 244.69,
+      "en": "and use the 'from' creation function and pass our Promise to it as an argument.",
+      "zh": "用 from，並把 Promise 作為引數傳入。"
+    },
+    {
+      "start": 246.04,
+      "end": 257.94,
+      "en": "The newly created Observable's logic will use the 'then' method on the Promise once we subscribe to it and emit its resolve value, once it's available, as a next notification and then complete.",
+      "zh": "訂閱時，新的 Observable 邏輯會對 Promise 使用 then，一旦成功值可用，就以 next 發出，再完成。"
+    },
+    {
+      "start": 258.31,
+      "end": 262.93,
+      "en": "Let's check whether it works this way and subscribe to our Observable.",
+      "zh": "訂閱看看是否如此。"
+    },
+    {
+      "start": 269.03,
+      "end": 282.65999999999997,
+      "en": "Let's provide the handler for the next notification and console log the value. And for the complete notification,",
+      "zh": "提供 next 處理函式，記錄值。對 complete，"
+    },
+    {
+      "start": 283.8,
+      "end": 293.47,
+      "en": "we'll console log 'Completed', like this. I'll run the code now, so we can see how it works.",
+      "zh": "記錄「Completed」，像這樣。執行看看。"
+    },
+    {
+      "start": 293.5,
+      "end": 294.24,
+      "en": "Oh, sorry.",
+      "zh": "喔，抱歉。"
+    },
+    {
+      "start": 296.2,
+      "end": 298.15,
+      "en": "'Completed', like this, of course.",
+      "zh": "當然，這裡是「Completed」，像這樣。"
+    },
+    {
+      "start": 300.78,
+      "end": 309.39,
+      "en": "OK, we can see that we have successfully converted the Promise into an Observable. Let's now try the rejection scenario.",
+      "zh": "可以看到成功把 Promise 轉成 Observable。接著測試拒絕情境。"
+    },
+    {
+      "start": 310.4,
+      "end": 320.53,
+      "en": "So first, I'll comment out the resolve, and add reject 'Rejected' instead. And the rejection will be emitted as an error notification,",
+      "zh": "先註解 resolve，改成 reject「Rejected」。拒絕會以 error 發出，"
+    },
+    {
+      "start": 320.57,
+      "end": 322.97,
+      "en": "so we need to provide the error handler",
+      "zh": "所以需要在 Observer 提供"
+    },
+    {
+      "start": 324.56,
+      "end": 334.88,
+      "en": "in our Observer. And we'll simply console log 'Error:' and the error notification's payload, which in",
+      "zh": "error 處理函式，只記錄「Error:」與通知攜帶的資料，"
+    },
+    {
+      "start": 334.88,
+      "end": 337.61,
+      "en": "this case will be the Promise's rejection value.",
+      "zh": "這裡就是 Promise 被拒絕時的值。"
+    },
+    {
+      "start": 338.73,
+      "end": 342.15,
+      "en": "OK, let's now run the code once again.",
+      "zh": "再執行一次。"
+    },
+    {
+      "start": 343.92,
+      "end": 351.39,
+      "en": "And the rejection was also successfully handled by our Observable created from Promise. Summarizing,",
+      "zh": "從 Promise 建立的 Observable，也成功處理拒絕。總結來說，"
+    },
+    {
+      "start": 351.39,
+      "end": 358.08,
+      "en": "the Observable created using the 'from' function with a Promise passed to it uses the 'then' and 'catch' methods",
+      "zh": "把 Promise 傳給 from 所建立的 Observable，會使用 Promise 的 then 與 catch，"
+    },
+    {
+      "start": 358.08,
+      "end": 365.28,
+      "en": "on the Promise, and then passes the resolved value or rejection error as a next or error notification.",
+      "zh": "再將成功值或拒絕錯誤，作為 next 或 error 通知傳出。"
+    },
+    {
+      "start": 365.97,
+      "end": 369.24,
+      "en": "Let's now move on and see the 'fromEvent' creation function.",
+      "zh": "接著看看 fromEvent 建立函式。"
+    }
+  ]
+}

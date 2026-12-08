@@ -1,0 +1,451 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10808502",
+  "title": "Unsubscription In Detail - Implementing a Cancellable HTTP Observable",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "594acb5986da709d522416425d4b84300ef568c676730e868e107654854e0637",
+  "cues": [
+    {
+      "start": 3.73,
+      "end": 5.85,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.86,
+      "end": 9.7,
+      "en": "In this lesson, we are going to cover observable and subscription.",
+      "zh": "這堂課要介紹 Observable 的取消訂閱。"
+    },
+    {
+      "start": 9.7,
+      "end": 17.83,
+      "en": "We are going to give a practical example of how to implement a subscription by making our Http observable cancelable.",
+      "zh": "我們會透過讓 HTTP Observable 能夠取消，實際示範如何實作取消訂閱。"
+    },
+    {
+      "start": 17.83,
+      "end": 25.3,
+      "en": "This means that the users of our Http observable will be able to cancel in-flight requests, which is a very useful feature.",
+      "zh": "這代表 HTTP Observable 的使用者能取消正在進行中的請求，這個功能非常實用。"
+    },
+    {
+      "start": 25.3,
+      "end": 26.83,
+      "en": "For example, for search.",
+      "zh": "例如搜尋。"
+    },
+    {
+      "start": 26.86,
+      "end": 37.24,
+      "en": "If a search http request is ongoing and the user just types a new different search, we want to be able to cancel the previous ongoing search request.",
+      "zh": "如果搜尋 HTTP 請求正在進行，使用者又輸入了不同的新搜尋，我們會想取消前一個仍在進行的搜尋請求。"
+    },
+    {
+      "start": 37.27,
+      "end": 41.34,
+      "en": "Let's give a quick example that shows how cancellation works.",
+      "zh": "先用簡短的例子示範取消如何運作。"
+    },
+    {
+      "start": 41.35,
+      "end": 45.61,
+      "en": "We are going to define here an observable that will never end.",
+      "zh": "我們定義一個永遠不會結束的 Observable。"
+    },
+    {
+      "start": 45.64,
+      "end": 48.28,
+      "en": "It's going to be an interval observable.",
+      "zh": "它會是一個 interval Observable。"
+    },
+    {
+      "start": 48.28,
+      "end": 54.55,
+      "en": "We're going to call it interval one and we are going to issue a new value each second.",
+      "zh": "稱為 interval one，每秒發出一個新值。"
+    },
+    {
+      "start": 54.58,
+      "end": 66.17,
+      "en": "Now, if we subscribe to this observable like we have seen before, we are going to be issuing to the console numeric values starting at 001, two, etcetera.",
+      "zh": "如先前所見，如果訂閱這個 Observable，就會在主控台輸出從 0 開始的數字：0、1、2 等等。"
+    },
+    {
+      "start": 66.17,
+      "end": 75.11,
+      "en": "But it could be possible that, let's say after five seconds we would like to no longer receive any of those values.",
+      "zh": "不過，假設五秒後，我們不想再接收任何這樣的值。"
+    },
+    {
+      "start": 75.11,
+      "end": 80.48,
+      "en": "We are only interested in receiving values for a limited amount of time.",
+      "zh": "我們只想在有限時間內接收值。"
+    },
+    {
+      "start": 80.48,
+      "end": 85.43,
+      "en": "If that would be the case, we would want to unsubscribe from this observable.",
+      "zh": "這時就會想取消訂閱這個 Observable。"
+    },
+    {
+      "start": 85.43,
+      "end": 94.75999999999999,
+      "en": "In order to unsubscribe from an observable, we need to get a reference to the subscription object and this is returned here by the subscribe method.",
+      "zh": "要取消訂閱 Observable，必須取得 Subscription 物件的參考，而 subscribe 方法會傳回它。"
+    },
+    {
+      "start": 94.75999999999999,
+      "end": 99.77000000000001,
+      "en": "So the variable sub here is going to be a subscription.",
+      "zh": "因此，這裡的 sub 變數會是 Subscription。"
+    },
+    {
+      "start": 99.77000000000001,
+      "end": 103.00999999999999,
+      "en": "This is of type Rxjs subscription.",
+      "zh": "型別是 RxJS 的 Subscription。"
+    },
+    {
+      "start": 103.00999999999999,
+      "end": 111.59,
+      "en": "If we inspect it using control shift P, this subscription object is what is going to allow us to unsubscribe from this interval.",
+      "zh": "按 Ctrl+Shift+P 檢查就能看到。這個 Subscription 物件讓我們能取消訂閱 interval。"
+    },
+    {
+      "start": 111.59,
+      "end": 118.85,
+      "en": "So let's say that after five seconds and we are going to add here a set timeout to let those five seconds pass.",
+      "zh": "假設五秒後要取消，我們加上 setTimeout，等待五秒經過。"
+    },
+    {
+      "start": 118.85,
+      "end": 126.65,
+      "en": "After five seconds, we would like to unsubscribe from this observable and not receive any more values in the console.",
+      "zh": "五秒後，就取消訂閱這個 Observable，不再於主控台接收更多值。"
+    },
+    {
+      "start": 126.65,
+      "end": 131.12,
+      "en": "Well, if that would be the case, we simply have to call here and subscribe.",
+      "zh": "這種情況只要呼叫 unsubscribe。"
+    },
+    {
+      "start": 131.12,
+      "end": 135.02,
+      "en": "Let's start by trying out this example to see if this works.",
+      "zh": "先試試這個例子，確認是否正常運作。"
+    },
+    {
+      "start": 135.02,
+      "end": 146.87,
+      "en": "Indeed, as expected, we are going to switch here to the about screen where we created our example and we are going to have a look here at the console so we can see that we have here a couple of values",
+      "zh": "我們切換到建立範例的 About 畫面，查看主控台，就會看到幾個值，"
+    },
+    {
+      "start": 146.9,
+      "end": 153.44,
+      "en": "zero, one, two, three, four, and then we no longer get values here in the console.",
+      "zh": "也就是 0、1、2、3、4，之後主控台就不再收到值。"
+    },
+    {
+      "start": 153.44,
+      "end": 157.25,
+      "en": "So this confirms our understanding of Unsubscription.",
+      "zh": "這確認了我們對取消訂閱的理解。"
+    },
+    {
+      "start": 157.25,
+      "end": 162.35,
+      "en": "We are no longer receiving the values here in our subscribe method.",
+      "zh": "subscribe 方法裡不再收到值。"
+    },
+    {
+      "start": 162.35,
+      "end": 170.75,
+      "en": "Now, notice one thing we do always get here a subscription object from calling subscribe and we can call unsubscribe on it.",
+      "zh": "不過注意，呼叫 subscribe 總會得到 Subscription 物件，也可以對它呼叫 unsubscribe。"
+    },
+    {
+      "start": 170.75,
+      "end": 176.24,
+      "en": "But we have really no guarantee that that is going to affect the observable.",
+      "zh": "但我們無法保證這一定會影響 Observable 本身的運作。"
+    },
+    {
+      "start": 176.24,
+      "end": 178.88,
+      "en": "That is going to depend on the type of observable.",
+      "zh": "這取決於 Observable 的類型。"
+    },
+    {
+      "start": 178.88,
+      "end": 184.58,
+      "en": "For example, here, our Http observable is clearly not cancellable.",
+      "zh": "例如，我們的 HTTP Observable 顯然還無法取消。"
+    },
+    {
+      "start": 184.58,
+      "end": 189.44,
+      "en": "There is no logic here to cancel the ongoing Http request.",
+      "zh": "這裡沒有取消進行中 HTTP 請求的邏輯。"
+    },
+    {
+      "start": 189.44,
+      "end": 196.57999999999998,
+      "en": "Let's quickly refactor this implementation of our Http observable and add cancellation logic to it.",
+      "zh": "我們來快速重構 HTTP Observable，加入取消邏輯。"
+    },
+    {
+      "start": 196.57999999999998,
+      "end": 199.28,
+      "en": "First, we are going to fix here a small mistake.",
+      "zh": "首先，修正一個小錯誤。"
+    },
+    {
+      "start": 199.28,
+      "end": 202.88,
+      "en": "Notice that this URL variable is kept unused.",
+      "zh": "注意，這個 url 變數一直沒有被使用。"
+    },
+    {
+      "start": 202.91,
+      "end": 207.47,
+      "en": "This is actually the URL that we want to hit with our fetch request.",
+      "zh": "它其實才是 fetch 請求應該存取的網址。"
+    },
+    {
+      "start": 207.47,
+      "end": 209.75,
+      "en": "So now that we have fixed this, let's see.",
+      "zh": "修正之後，來看看，"
+    },
+    {
+      "start": 209.75,
+      "end": 212.32999999999998,
+      "en": "How can this request be cancelled?",
+      "zh": "這個請求要如何取消？"
+    },
+    {
+      "start": 212.32999999999998,
+      "end": 223.94,
+      "en": "Well, the fetch API has support for cancellation so we can trigger the cancellation of this request by using what is called an abort controller.",
+      "zh": "fetch API 支援取消，可以使用稱為 AbortController 的東西，觸發取消請求。"
+    },
+    {
+      "start": 223.94,
+      "end": 227.84,
+      "en": "Let's create here a controller and see how it's used.",
+      "zh": "建立一個 controller，看看怎麼使用。"
+    },
+    {
+      "start": 227.84,
+      "end": 234.11,
+      "en": "We are going to instantiate here a new abort controller, so this is part of the fetch API.",
+      "zh": "我們建立新的 AbortController 實例，這是 fetch API 的一部分。"
+    },
+    {
+      "start": 234.35,
+      "end": 239.42000000000002,
+      "en": "The abort controller is then going to provide us what is known as a signal.",
+      "zh": "AbortController 會提供稱為 signal 的東西。"
+    },
+    {
+      "start": 239.42000000000002,
+      "end": 244.1,
+      "en": "This is available via the property controller dot signal.",
+      "zh": "可以透過 controller.signal 屬性取得。"
+    },
+    {
+      "start": 244.1,
+      "end": 253.01,
+      "en": "This is an abort signal that if it emits a value of true, then the fetch request is going to be cancelled by the browser.",
+      "zh": "講師將它描述為取消訊號，發出 true 時，瀏覽器就會取消 fetch 請求。"
+    },
+    {
+      "start": 253.01,
+      "end": 262.01,
+      "en": "So we can take this signal and we can pass it here in a configuration object, which is the second argument of the fetch call.",
+      "zh": "我們可以把 signal 傳入設定物件，作為 fetch 呼叫的第二個引數。"
+    },
+    {
+      "start": 262.01,
+      "end": 269.99,
+      "en": "So we provide here a property called Signal and we link it here to the abort signal of the abort controller.",
+      "zh": "這裡提供名為 signal 的屬性，連結到 AbortController 的取消訊號。"
+    },
+    {
+      "start": 269.99,
+      "end": 275.54,
+      "en": "Now we have here our controller linked to the fetch request via the signal.",
+      "zh": "現在，controller 就透過 signal 與 fetch 請求連結起來。"
+    },
+    {
+      "start": 275.54,
+      "end": 287.06,
+      "en": "So if by some reason we would like to cancel this request, we simply have to do controller dot abort and this would effectively cancel the Http request.",
+      "zh": "因此，若因某種原因想取消請求，只要呼叫 controller.abort，就能真正取消 HTTP 請求。"
+    },
+    {
+      "start": 287.06,
+      "end": 292.58,
+      "en": "But we don't want to do this here in the body of the definition of this observable.",
+      "zh": "但我們不想直接在 Observable 定義的主體裡這樣做。"
+    },
+    {
+      "start": 292.58,
+      "end": 298.34000000000003,
+      "en": "What we want to do is we want to call abort only if we unsubscribe.",
+      "zh": "我們希望只在取消訂閱時呼叫 abort。"
+    },
+    {
+      "start": 298.34000000000003,
+      "end": 300.68,
+      "en": "So how is this link made?",
+      "zh": "要如何連結這兩件事？"
+    },
+    {
+      "start": 300.72,
+      "end": 306.99,
+      "en": "Notice that here, when we pass a function to Object.create, we are not returning any value.",
+      "zh": "注意，這裡傳給 Observable.create 的函式，目前沒有傳回值。"
+    },
+    {
+      "start": 307.02,
+      "end": 312.86,
+      "en": "We do have here the option of returning a value out of this function.",
+      "zh": "這個函式其實可以傳回一個值。"
+    },
+    {
+      "start": 312.87,
+      "end": 317.84,
+      "en": "This value returned should be a function and this is the cancellation function.",
+      "zh": "傳回的值應該是函式，也就是取消函式。"
+    },
+    {
+      "start": 317.85,
+      "end": 324.9,
+      "en": "This function is going to be executed by our application via the unsubscribe method.",
+      "zh": "應用程式會透過 unsubscribe 方法執行這個函式。"
+    },
+    {
+      "start": 324.9,
+      "end": 333.15,
+      "en": "So unsubscribe is going to trigger this function that we return here as the result of creating our observable.",
+      "zh": "因此，unsubscribe 會觸發建立 Observable 時傳回的這個函式。"
+    },
+    {
+      "start": 333.15,
+      "end": 337.86,
+      "en": "And here is where we want to call controller dot abort.",
+      "zh": "這就是我們要呼叫 controller.abort 的位置。"
+    },
+    {
+      "start": 337.89,
+      "end": 344.46,
+      "en": "Let's now test the implementation of this Http observable to see if this is indeed working as expected.",
+      "zh": "現在測試 HTTP Observable 的實作，確認是否符合預期。"
+    },
+    {
+      "start": 344.46,
+      "end": 354.27,
+      "en": "Let's define here a new Http observable and we are going to call here for example, the URL slash API slash courses.",
+      "zh": "定義一個新的 HTTP Observable，例如呼叫 /api/courses 網址。"
+    },
+    {
+      "start": 354.3,
+      "end": 360.88,
+      "en": "We are now going to subscribe to this observable and this should trigger an Http request.",
+      "zh": "接著訂閱這個 Observable，應該就會觸發 HTTP 請求。"
+    },
+    {
+      "start": 360.88,
+      "end": 365.95,
+      "en": "So if the request would return a value, we would log it here to the console.",
+      "zh": "如果請求傳回值，就會把它輸出到主控台。"
+    },
+    {
+      "start": 365.95,
+      "end": 376.24,
+      "en": "Now what we are going to do is immediately after calling subscribe, but in another JavaScript virtual machine turn, we are going to call unsubscribe on it.",
+      "zh": "現在要做的是，在呼叫 subscribe 後立刻取消訂閱，但安排在另一輪 JavaScript 虛擬機器執行時進行。"
+    },
+    {
+      "start": 376.24,
+      "end": 381.46,
+      "en": "So for deferring this to the next turn, we are going to use set timeout.",
+      "zh": "為了延後到下一輪，使用 setTimeout。"
+    },
+    {
+      "start": 381.49,
+      "end": 388.51,
+      "en": "We are going to create here a function and inside this function this is where we are going to call unsubscribe.",
+      "zh": "建立一個函式，並在函式裡呼叫 unsubscribe。"
+    },
+    {
+      "start": 388.51,
+      "end": 396.1,
+      "en": "We are going to need here a reference to the subscription and with it we can cancel the Http request.",
+      "zh": "我們需要 Subscription 的參考，才能用它取消 HTTP 請求。"
+    },
+    {
+      "start": 396.13,
+      "end": 400.15,
+      "en": "We are going to run this timeout with a delay of zero.",
+      "zh": "這個 timeout 的延遲設為 0。"
+    },
+    {
+      "start": 400.15,
+      "end": 409.63,
+      "en": "So this way the browser will have an opportunity to trigger the Ajax request, but the Ajax request is going to be canceled straight away.",
+      "zh": "這樣瀏覽器會先有機會發出 Ajax 請求，但請求隨即就會被取消。"
+    },
+    {
+      "start": 409.63,
+      "end": 414.31,
+      "en": "We are not going to give time for the response to come back from the server.",
+      "zh": "不會留時間等待伺服器傳回回應。"
+    },
+    {
+      "start": 414.34000000000003,
+      "end": 421.12,
+      "en": "The result is that we should see in the network tab of the devtools a canceled Http request.",
+      "zh": "結果應該會在開發者工具的 Network 分頁中，看到已取消的 HTTP 請求。"
+    },
+    {
+      "start": 421.15,
+      "end": 423.46,
+      "en": "Let's see if that is indeed the case.",
+      "zh": "我們來確認是否如此。"
+    },
+    {
+      "start": 423.46,
+      "end": 426.19,
+      "en": "We are going to switch here to our larger window.",
+      "zh": "切換到較大的視窗。"
+    },
+    {
+      "start": 426.19,
+      "end": 431.92,
+      "en": "We're going to refresh the application and as we can see here on the network tab, we can see that we",
+      "zh": "重新整理應用程式，從 Network 分頁可以看到，"
+    },
+    {
+      "start": 431.92,
+      "end": 440.83,
+      "en": "have a canceled Http request as expected as we can see, our implementation of an Http observable now implements cancellation.",
+      "zh": "HTTP 請求確實如預期被取消了。可以看到，我們的 HTTP Observable 實作現在支援取消。"
+    },
+    {
+      "start": 440.83,
+      "end": 445.27,
+      "en": "Let's now give a practical example where this functionality would be useful.",
+      "zh": "接著舉一個實際例子，看看這個功能何時有用。"
+    }
+  ]
+}

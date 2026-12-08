@@ -1,0 +1,493 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10810286",
+  "title": "Building a Search Typeahead - debounceTime and distinctUntilChanged Operators",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e9784048b033b46f16db1d5bb3cb10daf3f2d158e5502c694d3320ab0324801b",
+  "cues": [
+    {
+      "start": 4.06,
+      "end": 6.44,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.46,
+      "end": 12.66,
+      "en": "In this lesson, we are going to cover a couple of new operators as we start to implement our Typeahead",
+      "zh": "這堂課在開始實作即時搜尋"
+    },
+    {
+      "start": 12.67,
+      "end": 19.12,
+      "en": "logic, we are going to be talking about the debounce time operator and the distinct until changed operator.",
+      "zh": "邏輯的同時，會介紹幾個新運算子：debounceTime 與 distinctUntilChanged。"
+    },
+    {
+      "start": 19.12,
+      "end": 22.62,
+      "en": "Let's then start implementation of our typeahead.",
+      "zh": "接著開始實作即時搜尋。"
+    },
+    {
+      "start": 22.63,
+      "end": 32.29,
+      "en": "So the first thing that we need is a reference to the input box where we will be typing our search and we have that here via the view decorator.",
+      "zh": "首先，需要輸入搜尋內容的輸入框參考，這裡透過視圖裝飾器取得。"
+    },
+    {
+      "start": 32.29,
+      "end": 35.89,
+      "en": "We have here a reference to this input here.",
+      "zh": "這裡就是輸入框的參考。"
+    },
+    {
+      "start": 35.89,
+      "end": 43.87,
+      "en": "Let's then use it and create here a string of keyup events with each value of the stream.",
+      "zh": "我們用它建立 keyup 事件串流，對串流中的每個值，"
+    },
+    {
+      "start": 43.87,
+      "end": 49.12,
+      "en": "We are going to be emitting a new value which corresponds to the content of the search.",
+      "zh": "都發出新值，內容對應目前的搜尋文字。"
+    },
+    {
+      "start": 49.12,
+      "end": 53.23,
+      "en": "So let's say that, for example, we are searching for the string beginners.",
+      "zh": "例如，假設我們搜尋 beginners 這個字串。"
+    },
+    {
+      "start": 53.26,
+      "end": 60.8,
+      "en": "The first value of the string would be B, then the second value would be the letters B and etcetera.",
+      "zh": "串流第一個值會是 b，第二個值是前兩個字母，依此類推，"
+    },
+    {
+      "start": 60.8,
+      "end": 67.49,
+      "en": "Until we emit a value, which is the word beginners, let's first create this simple stream.",
+      "zh": "直到發出的值是完整的 beginners。先來建立這個簡單串流。"
+    },
+    {
+      "start": 67.49,
+      "end": 74.48,
+      "en": "We are going to do that here in the method ng after viewing it and we are going to take here the reference",
+      "zh": "我們在 ngAfterViewInit 方法裡，取得"
+    },
+    {
+      "start": 74.48,
+      "end": 81.56,
+      "en": "to the input element and we are going to create here a stream we are going to use from event just like",
+      "zh": "輸入元素的參考並建立串流。和先前一樣，使用 fromEvent，"
+    },
+    {
+      "start": 81.56,
+      "end": 86.51,
+      "en": "before to create a new stream linked to the input box.",
+      "zh": "建立與輸入框連結的新串流。"
+    },
+    {
+      "start": 86.51,
+      "end": 92.75,
+      "en": "So to from event, we need to pass in here a reference to the native Dom element of the input.",
+      "zh": "傳給 fromEvent 的是輸入框原生 DOM 元素的參考。"
+    },
+    {
+      "start": 92.75,
+      "end": 97.03999999999999,
+      "en": "And next we need to specify which browser value we want to subscribe to.",
+      "zh": "接著指定要訂閱的瀏覽器事件。"
+    },
+    {
+      "start": 97.07,
+      "end": 103.43,
+      "en": "In this case, the Keyup event, as we have seen before from event, is going to give us a stream of",
+      "zh": "這裡是 keyup 事件。如先前所見，fromEvent 會提供"
+    },
+    {
+      "start": 103.46000000000001,
+      "end": 113,
+      "en": "keyup events, but we can pipe this into a map operator and easily derive the stream that we are looking for, which is a stream of search terms.",
+      "zh": "keyup 事件串流，但我們可以透過 pipe 接上 map，輕鬆衍生出想要的搜尋字串串流。"
+    },
+    {
+      "start": 113,
+      "end": 115.46000000000001,
+      "en": "Let's apply here the map operator.",
+      "zh": "這裡套用 map 運算子。"
+    },
+    {
+      "start": 115.46000000000001,
+      "end": 124.04,
+      "en": "Here in Map, we are going to take the browser Keyup event and from it we are going to derive the content of the input box.",
+      "zh": "在 map 裡取得瀏覽器的 keyup 事件，並由此取出輸入框內容。"
+    },
+    {
+      "start": 124.04,
+      "end": 127.88,
+      "en": "We can do that using Event.target.value.",
+      "zh": "可以使用 event.target.value。"
+    },
+    {
+      "start": 127.88,
+      "end": 132.89,
+      "en": "Let's confirm that indeed we have here the observable that we are expecting.",
+      "zh": "來確認這裡確實是預期的 Observable。"
+    },
+    {
+      "start": 132.89,
+      "end": 138.38,
+      "en": "We are going to subscribe to it and we are going to log to the console the multiple values.",
+      "zh": "我們訂閱它，並在主控台記錄這些值。"
+    },
+    {
+      "start": 138.41,
+      "end": 147.53,
+      "en": "Note that in order for the code to compile, we need to specify here the type that we are expecting to be returned here to the mapping function.",
+      "zh": "注意，為了讓程式碼編譯，必須指定映射函式在此收到的預期型別。"
+    },
+    {
+      "start": 147.53,
+      "end": 151.01,
+      "en": "In this case, let's simply apply here the any type.",
+      "zh": "這裡先直接使用 any 型別。"
+    },
+    {
+      "start": 151.01,
+      "end": 156.23,
+      "en": "Let's now try this out to make sure that this initial stream of values is working.",
+      "zh": "現在試試看，確認這個初始數值串流是否"
+    },
+    {
+      "start": 156.23,
+      "end": 159.65,
+      "en": "As we would expect, we have switched here to a larger window.",
+      "zh": "如預期運作。我們切到較大的視窗。"
+    },
+    {
+      "start": 159.65,
+      "end": 162.74,
+      "en": "And now let's start typing here in our search box.",
+      "zh": "開始在搜尋框輸入。"
+    },
+    {
+      "start": 162.74,
+      "end": 166.22,
+      "en": "Let's say that we are looking for the terms Hello world.",
+      "zh": "假設搜尋的是 Hello world。"
+    },
+    {
+      "start": 166.22,
+      "end": 174.32,
+      "en": "So as we start to type, we are going to see that we get one new value of the output stream per each character that we type.",
+      "zh": "開始輸入後，就會看到每輸入一個字元，輸出串流就出現一個新值。"
+    },
+    {
+      "start": 174.32,
+      "end": 183.02,
+      "en": "And notice also that this character here, age and the beginning of the world word have here two values emitted.",
+      "zh": "另外注意，這裡的 H，以及 world 開頭，都各自發出了兩個值。"
+    },
+    {
+      "start": 183.02,
+      "end": 189.38,
+      "en": "So there is here a duplicate value and this is because we have clicked on the shift key and then the letter.",
+      "zh": "因此有重複值，因為我們先按了 Shift 鍵，再按字母。"
+    },
+    {
+      "start": 189.38,
+      "end": 192.86,
+      "en": "So this caused the emission of a duplicate value.",
+      "zh": "這造成重複值被發出。"
+    },
+    {
+      "start": 192.86,
+      "end": 203.36,
+      "en": "Let's say that we were taking this stream of values without any further processing and we would now convert this into back end requests using, for example, Concatmap.",
+      "zh": "假設不進一步處理這個數值串流，直接用例如 concatMap 將它轉成後端請求，"
+    },
+    {
+      "start": 203.36,
+      "end": 209.87,
+      "en": "We can see that that would lead to a huge number of requests, one per each key type.",
+      "zh": "就會產生大量請求，每輸入一個按鍵就一個。"
+    },
+    {
+      "start": 209.87,
+      "end": 213.95,
+      "en": "And we can see also that there are here duplicate requests.",
+      "zh": "也可以看到其中有重複請求。"
+    },
+    {
+      "start": 213.95,
+      "end": 216.32,
+      "en": "So this is something that we want to avoid.",
+      "zh": "這是我們想避免的。"
+    },
+    {
+      "start": 216.32,
+      "end": 223.19,
+      "en": "What we want to do is we want to wait for the user input search to stabilize before emitting the search.",
+      "zh": "我們希望先等使用者輸入的搜尋文字穩定，再發出搜尋。"
+    },
+    {
+      "start": 223.19,
+      "end": 226.82,
+      "en": "And we also want to avoid sending duplicate searches.",
+      "zh": "也想避免送出重複的搜尋。"
+    },
+    {
+      "start": 226.85,
+      "end": 229.85,
+      "en": "Let's then implement these two features.",
+      "zh": "接著實作這兩個功能。"
+    },
+    {
+      "start": 229.85,
+      "end": 234.98,
+      "en": "First, let's reduce the number of search requests that we are sending to the backend.",
+      "zh": "首先，減少送往後端的搜尋請求數量。"
+    },
+    {
+      "start": 235.01,
+      "end": 239.78,
+      "en": "In order to implement that, we are going to be using the debounce time operator.",
+      "zh": "為此，使用 debounceTime 運算子。"
+    },
+    {
+      "start": 239.78,
+      "end": 250.88,
+      "en": "This operator takes a stream of input values that is emitting here values A, B, C, D, etcetera, and takes in here also a delay in milliseconds.",
+      "zh": "這個運算子接受發出 A、B、C、D 等值的輸入串流，以及以毫秒為單位的延遲。"
+    },
+    {
+      "start": 250.88,
+      "end": 253.7,
+      "en": "This operator works in the following way.",
+      "zh": "它的運作方式如下。"
+    },
+    {
+      "start": 253.73,
+      "end": 259.33,
+      "en": "We have here the input stream and at a given moment we have here a new value that gets emitted.",
+      "zh": "這裡有輸入串流，在某個時間點發出了一個新值。"
+    },
+    {
+      "start": 259.34,
+      "end": 263.84,
+      "en": "Notice that this value is not immediately reflected in the output.",
+      "zh": "注意，這個值不會立即出現在輸出。"
+    },
+    {
+      "start": 263.84,
+      "end": 267.98,
+      "en": "Instead, we are going to start here counting 20 milliseconds.",
+      "zh": "相反地，我們會開始計算 20 毫秒。"
+    },
+    {
+      "start": 267.98,
+      "end": 275.6,
+      "en": "During this 20 milliseconds, we are going to wait to see if the source observable emits some other value.",
+      "zh": "在這 20 毫秒內，等待看看來源 Observable 是否發出其他值。"
+    },
+    {
+      "start": 275.63,
+      "end": 283.82,
+      "en": "The value A is only going to be passed to the output if it remains stable for at least 20 milliseconds,",
+      "zh": "只有當 A 至少維持穩定 20 毫秒，才會傳到輸出。"
+    },
+    {
+      "start": 283.82,
+      "end": 291.65,
+      "en": "meaning that after a gets emitted in the input, we need to wait for a period of silence of at least",
+      "zh": "也就是輸入發出 A 後，必須等待至少"
+    },
+    {
+      "start": 291.65,
+      "end": 298,
+      "en": "20 milliseconds before considering a a stable value and adding it to the output.",
+      "zh": "20 毫秒的安靜期間，才能將 A 視為穩定值，加入輸出。"
+    },
+    {
+      "start": 298.01,
+      "end": 299.84000000000003,
+      "en": "Let's take a look at another example.",
+      "zh": "再看另一個例子。"
+    },
+    {
+      "start": 299.84000000000003,
+      "end": 300.68,
+      "en": "Here we have.",
+      "zh": "這裡有"
+    },
+    {
+      "start": 300.73,
+      "end": 302.74,
+      "en": "A, value B that got emitted.",
+      "zh": "一個新發出的值 B。"
+    },
+    {
+      "start": 302.74,
+      "end": 308.13,
+      "en": "And we started counting here another new interval of 20 milliseconds.",
+      "zh": "我們開始計算另一個新的 20 毫秒區間。"
+    },
+    {
+      "start": 308.14,
+      "end": 316.39,
+      "en": "During those 20 milliseconds, we had here a new value C, because the delay between B and C is less",
+      "zh": "這 20 毫秒內，又有新值 C 抵達。因為 B 與 C 之間的間隔短於"
+    },
+    {
+      "start": 316.39,
+      "end": 323.8,
+      "en": "than 20 milliseconds, then B is not considered a stable value, so it gets discarded in the output.",
+      "zh": "20 毫秒，所以 B 不被視為穩定值，因此不納入輸出。"
+    },
+    {
+      "start": 323.83,
+      "end": 328.75,
+      "en": "Notice that we won't output C directly in the output observable.",
+      "zh": "注意，我們也不會直接在輸出 Observable 中輸出 C。"
+    },
+    {
+      "start": 328.75,
+      "end": 336.61,
+      "en": "Instead, we are going to start to count from the emission of C another new interval of 20 milliseconds.",
+      "zh": "而是從 C 發出的時間點，重新計算另一個 20 毫秒區間。"
+    },
+    {
+      "start": 336.61,
+      "end": 340.96,
+      "en": "We're going to wait to see if the C value is indeed stable.",
+      "zh": "等待確認 C 是否確實穩定。"
+    },
+    {
+      "start": 340.96,
+      "end": 350.95,
+      "en": "If 20 milliseconds pass and the value has remained unchanged, then the C value is considered stable and it's added to the output.",
+      "zh": "如果經過 20 毫秒，值仍未改變，就認定 C 穩定，將它加入輸出。"
+    },
+    {
+      "start": 350.95,
+      "end": 360.26,
+      "en": "So as you can see, the bounce time is a really great way for waiting for a stream of values to stabilize before using a given value.",
+      "zh": "可見，debounceTime 很適合用來等待數值串流穩定後，再使用某個值。"
+    },
+    {
+      "start": 360.28,
+      "end": 365.45,
+      "en": "Let's switch back then to our program and apply here the new operator.",
+      "zh": "回到程式，套用這個新運算子。"
+    },
+    {
+      "start": 365.45,
+      "end": 372.32,
+      "en": "We are going to apply here the bounce time, and we are going to say that a search value is only considered",
+      "zh": "我們套用 debounceTime，並設定搜尋值只有在"
+    },
+    {
+      "start": 372.32,
+      "end": 378.78,
+      "en": "stable and ready to be used if it has remained unchanged for, let's say, 400 milliseconds.",
+      "zh": "維持不變例如 400 毫秒後，才視為穩定且可使用。"
+    },
+    {
+      "start": 378.8,
+      "end": 383.6,
+      "en": "Let's also solve the problem that we had before of duplicate values.",
+      "zh": "另外，也來解決先前的重複值問題。"
+    },
+    {
+      "start": 383.6,
+      "end": 390.5,
+      "en": "So we want to derive here from this observable a new observable that emits duplicates.",
+      "zh": "我們想從這個 Observable 衍生出一個不會發出重複值的新 Observable。"
+    },
+    {
+      "start": 390.53,
+      "end": 397.76,
+      "en": "If two consecutive values are exactly the same, we only want to emit one value and we can get that",
+      "zh": "如果連續兩個值完全相同，就只想發出一個。這個"
+    },
+    {
+      "start": 397.76,
+      "end": 402.74,
+      "en": "functionality using the distinct until changed operator.",
+      "zh": "功能可以透過 distinctUntilChanged 運算子取得。"
+    },
+    {
+      "start": 402.74,
+      "end": 407.7,
+      "en": "With this operator, we no longer will have duplicate values in our output.",
+      "zh": "使用它之後，輸出就不會再有這種重複值。"
+    },
+    {
+      "start": 407.72,
+      "end": 408.98,
+      "en": "Let's try this out.",
+      "zh": "來試試看。"
+    },
+    {
+      "start": 408.98,
+      "end": 413.45,
+      "en": "If we now switch here to a larger window and start typing the same search.",
+      "zh": "切到較大的視窗，再輸入相同的搜尋，"
+    },
+    {
+      "start": 413.45,
+      "end": 414.38,
+      "en": "Hello world.",
+      "zh": "也就是 Hello world。"
+    },
+    {
+      "start": 414.38,
+      "end": 418.22,
+      "en": "We are going to see that now we have a lot less values.",
+      "zh": "可以看到，現在值的數量少多了。"
+    },
+    {
+      "start": 418.22,
+      "end": 420.92,
+      "en": "So I have actually typed this quite quickly.",
+      "zh": "我剛才輸入得相當快。"
+    },
+    {
+      "start": 420.92,
+      "end": 424.7,
+      "en": "So we only have here the final search result.",
+      "zh": "所以這裡只剩最後的搜尋字串，"
+    },
+    {
+      "start": 424.73,
+      "end": 427.64,
+      "en": "Hello world without any duplication.",
+      "zh": "也就是 Hello world，而且沒有重複。"
+    },
+    {
+      "start": 427.64,
+      "end": 436.85,
+      "en": "Let's now see what would be the best operator that we could use in order to turn the search value that you type here into a back end request.",
+      "zh": "接著看看，用哪個運算子最適合將這裡輸入的搜尋值轉成後端請求。"
+    },
+    {
+      "start": 436.88,
+      "end": 446.18,
+      "en": "We are going to see that the previous operators concatmap merge, map and exhaust map are not a good choice and we are going to be needing a new operator.",
+      "zh": "我們會看到，先前的 concatMap、mergeMap 與 exhaustMap 都不適合，需要新的運算子，"
+    },
+    {
+      "start": 446.21,
+      "end": 447.83,
+      "en": "The switch map operator.",
+      "zh": "也就是 switchMap。"
+    }
+  ]
+}

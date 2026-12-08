@@ -1,0 +1,61 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323412",
+  "title": "Module Summary",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5be30eef0c8c24a4c681b6c56a53dc441bc81ffd4bf889d7238ce2c6992d47d9",
+  "cues": [
+    {
+      "start": 1.45,
+      "end": 7.96,
+      "en": "In this section, we've learned that the Subjects are like event emitters in the RxJS world.",
+      "zh": "本章學到，Subject 就像 RxJS 世界的事件發送器。"
+    },
+    {
+      "start": 8.52,
+      "end": 13.48,
+      "en": "They allow us to multicast the notifications to all active Subscriptions.",
+      "zh": "能將通知多播給所有有效訂閱。"
+    },
+    {
+      "start": 14.2,
+      "end": 25.51,
+      "en": "The great thing about Subject is that it combines the behavior of an Observable, to which we can subscribe and use the same way as any other Observable, and the behavior of an Observer,",
+      "zh": "它很棒的是，結合 Observable 與 Observer 的行為：能像其他 Observable 一樣訂閱使用，"
+    },
+    {
+      "start": 25.54,
+      "end": 34,
+      "en": "so we can call the next, error and complete methods if we want to multicast some value, some notification to all active Subscriptions.",
+      "zh": "也能呼叫 next、error、complete，把值或通知多播給所有有效訂閱。"
+    },
+    {
+      "start": 34.87,
+      "end": 41.74,
+      "en": "We also saw the BehaviorSubject and how it works. And the BehaviorSubject is an extension of the",
+      "zh": "也看過 BehaviorSubject。它是一般"
+    },
+    {
+      "start": 41.74,
+      "end": 48.49,
+      "en": "regular Subject with the addition of initial value. On top of the regular Subject's behavior,",
+      "zh": "Subject 的擴充，加入初始值。在一般 Subject 的行為之外，"
+    },
+    {
+      "start": 48.82,
+      "end": 55.84,
+      "en": "each new Subscription receives an initial next notification with the latest value memorized by the",
+      "zh": "每個新訂閱還會收到包含 BehaviorSubject 最近記住值的初始 next"
+    },
+    {
+      "start": 55.84,
+      "end": 64.99,
+      "en": "BehaviorSubject. So we can use the BehaviorSubject to conveniently store some state in it and react whenever it changes.",
+      "zh": "通知。因此，能方便儲存狀態，並在狀態變更時回應。"
+    }
+  ]
+}

@@ -1,0 +1,961 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19248600",
+  "title": "part 1",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a0f4f3fa69bab866afcc2fef10becbe148dad63d7a0aef17ed1c4dc37f289582",
+  "cues": [
+    {
+      "start": 0.48,
+      "end": 1.41,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.41,
+      "end": 3.81,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.81,
+      "end": 9.98,
+      "en": "In this lesson we will learn how to create this illustration using only HDMI out and CSX.",
+      "zh": "這一堂學習只用 HTML 和 CSS 製作這個插畫。"
+    },
+    {
+      "start": 10.05,
+      "end": 11.76,
+      "en": "You can see we have a shelf here.",
+      "zh": "這裡有一個架子。"
+    },
+    {
+      "start": 11.82,
+      "end": 13.68,
+      "en": "And on this shelf we have a clock.",
+      "zh": "架子上有時鐘、"
+    },
+    {
+      "start": 13.68,
+      "end": 19.4,
+      "en": "Three books and a plant all sitting next to each other giving us this nice illustration.",
+      "zh": "三本書與一盆植物，並排組成漂亮的插畫。"
+    },
+    {
+      "start": 19.5,
+      "end": 28.14,
+      "en": "So let's see how we can create this using only HDMI out and CSX in this lesson we will create only the shelf and the clock.",
+      "zh": "看看如何只用 HTML 和 CSS 製作；這一堂先做架子和時鐘。"
+    },
+    {
+      "start": 28.14,
+      "end": 31.8,
+      "en": "Then in the next lessons we will create the books and the plant.",
+      "zh": "接下來幾堂再做書與植物。"
+    },
+    {
+      "start": 31.8,
+      "end": 36.79,
+      "en": "So before we go to our HCM out let's take a close look at the shelf and the clock.",
+      "zh": "到 HTML 之前，先仔細看看架子與時鐘。"
+    },
+    {
+      "start": 36.84,
+      "end": 42.33,
+      "en": "You can see the shelf is just a brown rectangle that has a lot of width and a small height.",
+      "zh": "架子只是寬度大、高度小的棕色長方形。"
+    },
+    {
+      "start": 42.33,
+      "end": 45.06,
+      "en": "So it will be easy to create.",
+      "zh": "因此很容易做。"
+    },
+    {
+      "start": 45.06,
+      "end": 48.64,
+      "en": "And when we look at the clock you can see it consists of several parts.",
+      "zh": "時鐘則由幾部分組成。"
+    },
+    {
+      "start": 48.69,
+      "end": 53.28,
+      "en": "First the clock face itself which is just a white circle with the green border.",
+      "zh": "首先是錶面，只是帶綠色邊框的白色圓形。"
+    },
+    {
+      "start": 53.28,
+      "end": 58.31,
+      "en": "Then we have the hands of the clock the hours the minutes and the seconds hand.",
+      "zh": "再來是時針、分針與秒針。"
+    },
+    {
+      "start": 58.44,
+      "end": 65.75,
+      "en": "And we also have this little not that holds the hands of the clock together which is just a little circle centered in the clock face.",
+      "zh": "還有固定指針的小圓鈕，置中於錶面。"
+    },
+    {
+      "start": 65.85,
+      "end": 74.55,
+      "en": "Then on the top left and right corners of the clock we have the alarm bells which I like to call a clock ears which are just curved rectangles.",
+      "zh": "左上和右上有鬧鐘鈴，我喜歡叫它時鐘耳朵，就是帶圓角的長方形。"
+    },
+    {
+      "start": 74.55,
+      "end": 79.72,
+      "en": "And finally we have the clock feet sitting in the bottom left and bottom right corners.",
+      "zh": "最後是左下與右下的時鐘腳。"
+    },
+    {
+      "start": 79.74,
+      "end": 85.68,
+      "en": "So after taking a brief look at the clock parts let's go to our ECMO and start adding those parts.",
+      "zh": "簡單了解後，到 HTML 加入這些部分。"
+    },
+    {
+      "start": 85.71000000000001,
+      "end": 88.67,
+      "en": "I will go right here and start by adding our shelf.",
+      "zh": "先加入架子。"
+    },
+    {
+      "start": 88.68,
+      "end": 94.16,
+      "en": "So I will add a div give it a class of shelf",
+      "zh": "新增 div，類別設為 shelf。"
+    },
+    {
+      "start": 97.42,
+      "end": 103,
+      "en": "then inside it I will add another div give it a class of clock",
+      "zh": "裡面再加入 div，類別設為 clock。"
+    },
+    {
+      "start": 106.35,
+      "end": 109.5,
+      "en": "then inside that we will add all the parts of the clock.",
+      "zh": "再將時鐘的所有部分放在裡面。"
+    },
+    {
+      "start": 109.56,
+      "end": 113.95,
+      "en": "So I will add a div with the class of not.",
+      "zh": "加入 div，類別設為 knot。"
+    },
+    {
+      "start": 114,
+      "end": 118,
+      "en": "This will be the little circle that holds all the hands together.",
+      "zh": "它是將所有指針固定在一起的小圓形。"
+    },
+    {
+      "start": 118.00999999999999,
+      "end": 119.55,
+      "en": "Now let's add the hands.",
+      "zh": "接著加入指針。"
+    },
+    {
+      "start": 119.6,
+      "end": 124,
+      "en": "I will add a div give it to classes.",
+      "zh": "新增 div，給它兩個類別，"
+    },
+    {
+      "start": 124.14,
+      "end": 129.27,
+      "en": "A class named hand and a class named our head",
+      "zh": "一個是 hand，另一個是 hour-hand。"
+    },
+    {
+      "start": 132.07,
+      "end": 142.85,
+      "en": "then I will copy this div paste it again two times and change our hand two minute hand and second hand",
+      "zh": "複製後再貼兩次，把 hour-hand 分別改為 minute-hand 和 second-hand。"
+    },
+    {
+      "start": 145.6,
+      "end": 152.05,
+      "en": "so the hand class will be responsible for all the general styles that are applied to all three of the hands.",
+      "zh": "hand 類別負責三根指針共用的樣式。"
+    },
+    {
+      "start": 152.05,
+      "end": 156.45,
+      "en": "Then we will differentiate them by applying different styles to the other classes.",
+      "zh": "再透過其他類別的不同樣式，區分各根指針。"
+    },
+    {
+      "start": 156.46,
+      "end": 166.72,
+      "en": "So for example we will make their height different because like you seen in a real clock the our hand is shorter than the minute hand which in turn is shorter than the second one.",
+      "zh": "例如讓高度不同，因為實際時鐘中，時針比分針短，分針又比秒針短。"
+    },
+    {
+      "start": 166.78,
+      "end": 171.22,
+      "en": "Then after that we want to add the clocks left and right ears.",
+      "zh": "接著加入時鐘的左右耳朵。"
+    },
+    {
+      "start": 171.34,
+      "end": 177.34,
+      "en": "So I will add a div give it a class of clock ear left",
+      "zh": "新增 div，類別設為 clock-ear-left。"
+    },
+    {
+      "start": 181.17,
+      "end": 184.71,
+      "en": "then another div with the class of clock you're right",
+      "zh": "再加入類別為 clock-ear-right 的 div。"
+    },
+    {
+      "start": 191.43,
+      "end": 200.46,
+      "en": "and finally for the clock feet we will add two divs one with the class of clock foot left and one with the class of clock foot right",
+      "zh": "最後加入兩個腳的 div，分別為 clock-foot-left 和 clock-foot-right。"
+    },
+    {
+      "start": 210.35,
+      "end": 211.09,
+      "en": "awesome.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 211.1,
+      "end": 215.81,
+      "en": "Now let's go to our C Ss to start working on these divs and create our shapes.",
+      "zh": "接著到 CSS 處理這些 div，建立形狀。"
+    },
+    {
+      "start": 215.81,
+      "end": 225.6,
+      "en": "I will start by targeting the div with the class of shelf and I will add width 520 pixels",
+      "zh": "先選取 shelf，加入 width: 520px，"
+    },
+    {
+      "start": 228.96,
+      "end": 230.79,
+      "en": "twenty pixels.",
+      "zh": "height: 20px。"
+    },
+    {
+      "start": 230.79,
+      "end": 239.25,
+      "en": "Background color this dark brown color and finally position relative",
+      "zh": "背景使用深棕色，最後 position: relative。"
+    },
+    {
+      "start": 242.13,
+      "end": 247.24,
+      "en": "so here you can see we have our shelf sitting in the center of the page now right now.",
+      "zh": "現在架子位於頁面中央。"
+    },
+    {
+      "start": 247.29,
+      "end": 248.44,
+      "en": "Let's work on the clock.",
+      "zh": "接著做時鐘。"
+    },
+    {
+      "start": 248.58,
+      "end": 259.9,
+      "en": "I will target the div with the class of clock and I will add width one hundred and ten pixels.",
+      "zh": "選取 clock，加入 width: 110px。"
+    },
+    {
+      "start": 260.15,
+      "end": 262.66,
+      "en": "One hundred and ten pixels as well.",
+      "zh": "height 也是 110px。"
+    },
+    {
+      "start": 262.91,
+      "end": 277.31,
+      "en": "Background color this white color border 10 pixels solid this green color then in order to make it a",
+      "zh": "背景白色，border: 10px solid，使用綠色；為了形成"
+    },
+    {
+      "start": 277.31,
+      "end": 284.65,
+      "en": "circle we will add border radius 50 percent.",
+      "zh": "圓形，再加入 border-radius: 50%。"
+    },
+    {
+      "start": 284.76,
+      "end": 291.98,
+      "en": "So now you can see we have a white circle with a green border around it and it's positioned on the top left corner of our shelf.",
+      "zh": "現在有帶綠色邊框的白色圓形，位於架子左上角。"
+    },
+    {
+      "start": 292.2,
+      "end": 294.92,
+      "en": "But we want it to be sitting on the shelf.",
+      "zh": "但希望它站在架子上。"
+    },
+    {
+      "start": 295.02,
+      "end": 298.2,
+      "en": "So we need to shift it to the top and to the right.",
+      "zh": "所以要往上、往右移。"
+    },
+    {
+      "start": 298.2,
+      "end": 299.8,
+      "en": "Let's go back and do that.",
+      "zh": "回去處理。"
+    },
+    {
+      "start": 299.85,
+      "end": 303.68,
+      "en": "I will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 307.08,
+      "end": 315.87,
+      "en": "30 pixels to shift it to the right by 30 pixels and top minus one hundred thirty five pixels to shift",
+      "zh": "水平定位值 30px，往右移 30px，top: -135px，"
+    },
+    {
+      "start": 315.87,
+      "end": 319.62,
+      "en": "it towards the top.",
+      "zh": "讓它往上移。"
+    },
+    {
+      "start": 319.63,
+      "end": 324.2,
+      "en": "So now you can see it's positioned properly on the left side of the shelf.",
+      "zh": "現在正確位於架子左側。"
+    },
+    {
+      "start": 324.25,
+      "end": 326.88,
+      "en": "All right let's start working on its parts.",
+      "zh": "接著處理內部零件。"
+    },
+    {
+      "start": 326.92,
+      "end": 329.77,
+      "en": "Let's start with the knot that holds the hands.",
+      "zh": "先做固定指針的小圓鈕。"
+    },
+    {
+      "start": 329.8,
+      "end": 330.79,
+      "en": "I will target it",
+      "zh": "選取它，"
+    },
+    {
+      "start": 334.08,
+      "end": 338.58,
+      "en": "an ad with 10 pixels.",
+      "zh": "加入 width: 10px，"
+    },
+    {
+      "start": 338.58,
+      "end": 356.1,
+      "en": "Height 10 pixels background color this dark red color border radius 50 percent and in order to center",
+      "zh": "height: 10px，背景深紅色，border-radius: 50%；為了置中，"
+    },
+    {
+      "start": 356.1,
+      "end": 359.59000000000003,
+      "en": "it we will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 363.02,
+      "end": 363.8,
+      "en": "50 percent",
+      "zh": "一個定位值為 50%，"
+    },
+    {
+      "start": 367.7,
+      "end": 383.02,
+      "en": "50 percent then transform translate minus 50 percent and minus 50 percent cool.",
+      "zh": "另一個也是 50%，再加入 transform: translate(-50%, -50%)，很好。"
+    },
+    {
+      "start": 383.03,
+      "end": 386.84,
+      "en": "So now you can see we have this little not sitting inside our clock.",
+      "zh": "現在時鐘裡有了這個小圓鈕。"
+    },
+    {
+      "start": 386.97,
+      "end": 389.05,
+      "en": "Let's now work on the hands of the clock.",
+      "zh": "接著做指針。"
+    },
+    {
+      "start": 389.63,
+      "end": 399.73,
+      "en": "I will target the div with the class of hand to add general styles for the three hands and I will add with four pixels",
+      "zh": "選取 hand，替三根指針加入共用樣式，width: 4px，"
+    },
+    {
+      "start": 403.68,
+      "end": 415.93,
+      "en": "50 pixels background color this brown color then in order to center them we will add position absolute",
+      "zh": "height: 50px，背景棕色；為了置中，加入 position: absolute，"
+    },
+    {
+      "start": 418.97,
+      "end": 419.81,
+      "en": "50 percent",
+      "zh": "定位值為 50%，"
+    },
+    {
+      "start": 422.86,
+      "end": 435.58,
+      "en": "50 percent and transform translate minus 50 percent and minus 50 percent.",
+      "zh": "另一個也是 50%，以及 transform: translate(-50%, -50%)。"
+    },
+    {
+      "start": 435.62,
+      "end": 440.24,
+      "en": "So now you can see we have the three hands but they're stacked on top of each other.",
+      "zh": "現在有三根指針，但彼此重疊。"
+    },
+    {
+      "start": 440.27,
+      "end": 448.27,
+      "en": "So they're appearing as one hand and you probably noticed that they're centered inside the clock but we don't want them to be centered like that.",
+      "zh": "所以看起來像一根；它們目前置中於時鐘，但不是我們想要的置中方式。"
+    },
+    {
+      "start": 448.28,
+      "end": 451.78,
+      "en": "Instead we want them to reach outward from the knot.",
+      "zh": "我們希望指針從圓鈕向外延伸。"
+    },
+    {
+      "start": 451.82,
+      "end": 458.23,
+      "en": "In other words we want them to be shifted toward the top and they're starting point to be attached to the knot.",
+      "zh": "換句話說，要向上移，讓起點接在圓鈕上。"
+    },
+    {
+      "start": 458.24,
+      "end": 464.3,
+      "en": "We can do that by shifting them toward the top by 100 percent of their height not 50 percent.",
+      "zh": "可以向上移動自身高度的 100%，而不是 50%。"
+    },
+    {
+      "start": 464.3,
+      "end": 469.55,
+      "en": "So I will go back and change this minus 50 percent to minus 100 percent",
+      "zh": "所以把這個 -50% 改成 -100%。"
+    },
+    {
+      "start": 473.68,
+      "end": 479.15999999999997,
+      "en": "and you can see the three hands now are shifted toward the top and attached to the knot.",
+      "zh": "三根指針就會向上移，並接在圓鈕上。"
+    },
+    {
+      "start": 479.17,
+      "end": 483.67,
+      "en": "Now let's target each hand individually to differentiate their properties.",
+      "zh": "接著分別選取指針，設定不同屬性。"
+    },
+    {
+      "start": 483.7,
+      "end": 487.3,
+      "en": "I will target the our hand which has a class of our hand",
+      "zh": "選取 hour-hand，也就是時針。"
+    },
+    {
+      "start": 490.46,
+      "end": 494.83,
+      "en": "and I will set the height to 30 pixels to override the 50 pixel height.",
+      "zh": "將 height 設為 30px，覆寫上方的 50px。"
+    },
+    {
+      "start": 494.84,
+      "end": 504.11,
+      "en": "We added up here because the our hand is usually the shortest then we want to rotate it a little so that we can see all three hands.",
+      "zh": "因為時針通常最短；再稍微旋轉，才能同時看見三根。"
+    },
+    {
+      "start": 504.11,
+      "end": 511.37,
+      "en": "So I will add transform and in order to keep its position as it is I will copy it from here.",
+      "zh": "加入 transform，為了維持位置，複製原本這段，"
+    },
+    {
+      "start": 512.42,
+      "end": 519.82,
+      "en": "And paste it then I will add rotate 45 degrees",
+      "zh": "貼上後再加 rotate(45deg)。"
+    },
+    {
+      "start": 523.09,
+      "end": 529.48,
+      "en": "and you can see the our hand has now rotated by 45 degrees to the right but it's been rotated on its",
+      "zh": "時針現在向右旋轉 45 度，但它繞著"
+    },
+    {
+      "start": 529.48,
+      "end": 535.63,
+      "en": "center point so that it appears like this but we want it to rotate on its bottom most point so that",
+      "zh": "中心點旋轉，所以是這個樣子；我們希望繞最底端，"
+    },
+    {
+      "start": 535.63,
+      "end": 543.16,
+      "en": "it will still be attached to the knot so I'll go here inside the hand selector and I will add transform",
+      "zh": "讓它仍接在圓鈕上，所以在 hand 選擇器加入 transform-"
+    },
+    {
+      "start": 543.94,
+      "end": 550.91,
+      "en": "origin bottom so it will override the default center point cool.",
+      "zh": "origin: bottom，覆寫預設的中心點。"
+    },
+    {
+      "start": 550.97,
+      "end": 555.2,
+      "en": "Now the our hand is rotated while remaining attached to the knot point.",
+      "zh": "現在時針會旋轉，並保持連在圓鈕上。"
+    },
+    {
+      "start": 555.29,
+      "end": 557.86,
+      "en": "Let's do the same for the other two hands.",
+      "zh": "另外兩根也同樣處理。"
+    },
+    {
+      "start": 557.87,
+      "end": 560.78,
+      "en": "I will target the div with the class of minute hand",
+      "zh": "選取 minute-hand，"
+    },
+    {
+      "start": 563.68,
+      "end": 567.35,
+      "en": "and I will add height 40 pixels",
+      "zh": "加入 height: 40px，"
+    },
+    {
+      "start": 571.2,
+      "end": 577.69,
+      "en": "three pixels instead of four because we want it to be a little thinner then we will copy the transform",
+      "zh": "width 從 4px 改成 3px，讓它稍細；再複製時針的 transform，"
+    },
+    {
+      "start": 577.69,
+      "end": 585.5,
+      "en": "properties from the our hand and we will just change the number of degrees as rotated by two.",
+      "zh": "只改變旋轉角度，"
+    },
+    {
+      "start": 585.63,
+      "end": 587.91,
+      "en": "Let's say one hundred and sixty degrees",
+      "zh": "例如 160 度。"
+    },
+    {
+      "start": 592.91,
+      "end": 593.57,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 593.76,
+      "end": 595.89,
+      "en": "Let's finally do the same for the second hand.",
+      "zh": "最後對秒針做相同處理。"
+    },
+    {
+      "start": 596.46,
+      "end": 597.3,
+      "en": "I will target it",
+      "zh": "選取它，"
+    },
+    {
+      "start": 601.85,
+      "end": 617.3,
+      "en": "at height 47 pixels width 2 pixels and just paste the transform values and change the rotation to let's",
+      "zh": "加入 height: 47px、width: 2px，貼上 transform，旋轉角度改成例如"
+    },
+    {
+      "start": 617.3,
+      "end": 618.92,
+      "en": "say minus 40 degrees",
+      "zh": "-40 度。"
+    },
+    {
+      "start": 622.97,
+      "end": 623.53,
+      "en": "awesome.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 623.54,
+      "end": 626,
+      "en": "Now the hands are looking just like a real clock.",
+      "zh": "指針現在看起來像真正時鐘。"
+    },
+    {
+      "start": 626,
+      "end": 629.9,
+      "en": "But if you take a closer look you can see they're covering up the knot.",
+      "zh": "但仔細看，它們蓋住了圓鈕。"
+    },
+    {
+      "start": 629.99,
+      "end": 632.4,
+      "en": "We want them not to appear on top of them.",
+      "zh": "我們不希望指針顯示在圓鈕上方。"
+    },
+    {
+      "start": 632.51,
+      "end": 634.19,
+      "en": "So I will go to the knot div",
+      "zh": "所以到 knot，"
+    },
+    {
+      "start": 637.09,
+      "end": 645.71,
+      "en": "and I will add z index 9 TO MAKE SURE IT APPEARS ON TOP OF THE HANDS LIKE SO.",
+      "zh": "加入 z-index: 9，確保它蓋在指針上面。"
+    },
+    {
+      "start": 646.22,
+      "end": 646.91,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 646.92,
+      "end": 651.57,
+      "en": "Now after finishing the clock hands we will start working on the ears.",
+      "zh": "指針完成後，接著做耳朵。"
+    },
+    {
+      "start": 651.57,
+      "end": 654.93,
+      "en": "Let's create the left ear first then work on the right one.",
+      "zh": "先左耳，再右耳。"
+    },
+    {
+      "start": 654.93,
+      "end": 659.43,
+      "en": "After that I will target the div with the class of clock ear left",
+      "zh": "選取 clock-ear-left，"
+    },
+    {
+      "start": 662.68,
+      "end": 675.45,
+      "en": "and I will add height 30 pixels width 60 pixels background color our green color",
+      "zh": "加入 height: 30px、width: 60px，背景綠色。"
+    },
+    {
+      "start": 678.41,
+      "end": 686.92,
+      "en": "so you can see we've just got a green div with the width of sixty pixels and a height of 30 pixels sitting on the top left corner of the clock.",
+      "zh": "現在時鐘左上角有寬 60px、高 30px 的綠色 div。"
+    },
+    {
+      "start": 686.93,
+      "end": 690.19,
+      "en": "Let's go back and change its position to put it where we want.",
+      "zh": "回去改變位置，放到需要的地方。"
+    },
+    {
+      "start": 690.2,
+      "end": 693.37,
+      "en": "I will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 696.56,
+      "end": 698.18,
+      "en": "minus 38 pixels",
+      "zh": "一個定位值是 -38px，"
+    },
+    {
+      "start": 702.49,
+      "end": 709.6,
+      "en": "minus 12 pixels these values will shift the ear to the left and to the top like so.",
+      "zh": "另一個是 -12px，讓耳朵往左與往上移。"
+    },
+    {
+      "start": 709.8,
+      "end": 710.57,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 710.65,
+      "end": 715.54,
+      "en": "Before finishing it let's add another little rounded triangle above it to make it look better.",
+      "zh": "完成前，再在上面加一個小圓角三角形，讓外觀更好。"
+    },
+    {
+      "start": 715.69,
+      "end": 721.15,
+      "en": "We will use the after pseudo element to do that so I will add clock inner left",
+      "zh": "使用 ::after，加入 clock-ear-left"
+    },
+    {
+      "start": 723.66,
+      "end": 736.36,
+      "en": "colon after and I will add content empty strings with 15 pixels",
+      "zh": "的 ::after，content: 空字串，width: 15px，"
+    },
+    {
+      "start": 740.19,
+      "end": 752.3,
+      "en": "just eight pixels background color this dark red color then I will add position absolute",
+      "zh": "height 只要 8px，背景深紅色，再加入 position: absolute，"
+    },
+    {
+      "start": 755.37,
+      "end": 764.33,
+      "en": "minus nine pixels and left twenty three pixels.",
+      "zh": "top: -9px、left: 23px。"
+    },
+    {
+      "start": 764.34,
+      "end": 771.77,
+      "en": "So now you can see this small red background sits above the left ear due to the positioning values we added right here.",
+      "zh": "因為這些定位值，左耳上面現在有小小紅色背景。"
+    },
+    {
+      "start": 771.9,
+      "end": 772.5,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 772.5,
+      "end": 776.32,
+      "en": "Now let's go back to the left ear itself and continue working on it.",
+      "zh": "回到左耳本身，繼續處理。"
+    },
+    {
+      "start": 776.34,
+      "end": 780.46,
+      "en": "We want some border radius on the top left and top right corners.",
+      "zh": "希望左上與右上有圓角。"
+    },
+    {
+      "start": 780.51,
+      "end": 789.06,
+      "en": "So I will add border radius 90 pixels on the top left corner 90 pixels as well on the top right corner",
+      "zh": "加入 border-radius，左上 90px、右上也為 90px，"
+    },
+    {
+      "start": 790.12,
+      "end": 795.03,
+      "en": "then zero and zero at the bottom right and bottom left corners.",
+      "zh": "右下和左下都是 0。"
+    },
+    {
+      "start": 795.1,
+      "end": 798.84,
+      "en": "And let's also do the same for the after pseudo element that sits above it.",
+      "zh": "上面的 ::after 也做相同設定。"
+    },
+    {
+      "start": 798.91,
+      "end": 805.38,
+      "en": "So I will copy that and paste it here.",
+      "zh": "複製後貼到這裡。"
+    },
+    {
+      "start": 805.39,
+      "end": 808.56,
+      "en": "So now you can see they've both got these rounded corners.",
+      "zh": "兩者現在都有圓角。"
+    },
+    {
+      "start": 808.6,
+      "end": 812.93,
+      "en": "Now we only need to rotate the ear to the left to get the shape we want.",
+      "zh": "只要再向左旋轉耳朵，就能得到需要的形狀。"
+    },
+    {
+      "start": 813.01,
+      "end": 825.83,
+      "en": "I will go back here inside the left ear selector and add transform rotate minus 50 degrees.",
+      "zh": "在左耳加入 transform: rotate(-50deg)。"
+    },
+    {
+      "start": 825.92,
+      "end": 830.11,
+      "en": "So now you can see they're both rotated and looking exactly the way we want.",
+      "zh": "現在兩者都旋轉，符合預期。"
+    },
+    {
+      "start": 830.15,
+      "end": 832.56,
+      "en": "Let's quickly do the same for the right ear.",
+      "zh": "右耳也快速做相同處理。"
+    },
+    {
+      "start": 832.58,
+      "end": 834.02,
+      "en": "I will copy all of that",
+      "zh": "複製全部內容，"
+    },
+    {
+      "start": 837.18,
+      "end": 845.8,
+      "en": "paste it again and just change left to right then inside it I will change left to right as well to position",
+      "zh": "貼上後將 left 改為 right；裡面的 left 也改為 right，"
+    },
+    {
+      "start": 845.8,
+      "end": 856.3,
+      "en": "it on the right side not the left and I will change the rotation to 50 degrees instead of minus 50 then I will copy the after pseudo element",
+      "zh": "放在右側而非左側，旋轉從 -50 度改成 50 度；再複製 ::after，"
+    },
+    {
+      "start": 860.74,
+      "end": 863.56,
+      "en": "paste it and change left to right of course",
+      "zh": "貼上後當然也把類別改成 right。"
+    },
+    {
+      "start": 870.83,
+      "end": 871.81,
+      "en": "and just like that.",
+      "zh": "就這樣，"
+    },
+    {
+      "start": 871.85,
+      "end": 874.94,
+      "en": "You can see we have the right ear in the position we want.",
+      "zh": "右耳已在需要的位置。"
+    },
+    {
+      "start": 875.12,
+      "end": 875.82,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 875.84,
+      "end": 881.15,
+      "en": "Now we only have one thing left to do to finish the clock which is creating the clock legs.",
+      "zh": "只剩一件事就能完成時鐘，就是製作時鐘腳。"
+    },
+    {
+      "start": 881.15,
+      "end": 885.86,
+      "en": "Let's target the left leg first and we'll go right here and say clock foot left",
+      "zh": "先選取左腳，也就是 clock-foot-left。"
+    },
+    {
+      "start": 890.42,
+      "end": 907.6,
+      "en": "and I will add height 50 pixels width just 12 pixels then background color this dark brown color so",
+      "zh": "加入 height: 50px、width 只要 12px，背景深棕色；現在"
+    },
+    {
+      "start": 907.6,
+      "end": 911.58,
+      "en": "you can see we have the brown background sitting on the top left corner.",
+      "zh": "左上角有一塊棕色背景。"
+    },
+    {
+      "start": 911.71,
+      "end": 913.84,
+      "en": "Let's go back and position it properly.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 913.84,
+      "end": 917.95,
+      "en": "I will go back and add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 921.19,
+      "end": 931.64,
+      "en": "twenty pixels bottom minus 25 pixels.",
+      "zh": "一個定位值為 20px，bottom: -25px。"
+    },
+    {
+      "start": 931.69,
+      "end": 935.17,
+      "en": "So now it's position near the bottom left corner of the clock.",
+      "zh": "現在位於時鐘左下附近。"
+    },
+    {
+      "start": 935.32,
+      "end": 939.31,
+      "en": "We just need to rotate it and make it appear underneath the clock layer.",
+      "zh": "只要旋轉，並讓它顯示在時鐘下層。"
+    },
+    {
+      "start": 939.31,
+      "end": 954.36,
+      "en": "So I will go back and add transform rotate 30 degrees and z index minus one.",
+      "zh": "加入 transform: rotate(30deg)、z-index: -1。"
+    },
+    {
+      "start": 954.37,
+      "end": 956.44,
+      "en": "So now you can see it's rotated.",
+      "zh": "現在它已旋轉，"
+    },
+    {
+      "start": 956.44,
+      "end": 960.22,
+      "en": "The clock is appearing on top of it and it looks exactly the way we want.",
+      "zh": "時鐘會蓋在上面，符合預期。"
+    },
+    {
+      "start": 960.22,
+      "end": 962.77,
+      "en": "So let's do the same for the right foot.",
+      "zh": "右腳也做相同處理。"
+    },
+    {
+      "start": 962.8,
+      "end": 972.25,
+      "en": "I will copy all of that paste it again and change left to right to target the right foot and I will",
+      "zh": "複製全部內容，貼上後將 left 改為 right，選取右腳，"
+    },
+    {
+      "start": 972.25,
+      "end": 977.98,
+      "en": "change left to right and I will rotate it in the other direction",
+      "zh": "裡面的 left 也改為 right，再往另一個方向旋轉。"
+    },
+    {
+      "start": 980.55,
+      "end": 981.03,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 981.51,
+      "end": 983.59,
+      "en": "So we've got the right foot done.",
+      "zh": "右腳完成了。"
+    },
+    {
+      "start": 983.64,
+      "end": 985.89,
+      "en": "And here it is everyone.",
+      "zh": "各位，就是這樣。"
+    },
+    {
+      "start": 985.95,
+      "end": 991.47,
+      "en": "We created the shelf and the clock and we will continue working on this illustration in the next lesson.",
+      "zh": "我們完成了架子與時鐘，下一堂繼續製作這個插畫。"
+    }
+  ]
+}

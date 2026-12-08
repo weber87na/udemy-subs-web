@@ -1,0 +1,49 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322284",
+  "title": "Marbles - Notification Types Summary",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "becb261090cde336b9b1936c51d6a20892d2520b8b2b1283bc9ff5cccccd8740",
+  "cues": [
+    {
+      "start": 1.49,
+      "end": 7.28,
+      "en": "Let's summarize all types of notifications that an Observable can emit during the Subscription's lifetime.",
+      "zh": "整理一下，在訂閱生命週期中，Observable 可以發出的所有通知類型。"
+    },
+    {
+      "start": 8.26,
+      "end": 19.12,
+      "en": "First, we have the next notification, which is used to emit values. The next notification can be emitted any number of times during the Subscription's lifetime.",
+      "zh": "首先是 next，用來發出值。在訂閱生命週期內，可以發出任意次 next 通知。"
+    },
+    {
+      "start": 20.22,
+      "end": 29.91,
+      "en": "Second, we have the error notification, which is used to signal an error or some failure, and it can also carry a payload with the error details with it.",
+      "zh": "第二個是 error，用來表示錯誤或失敗，也可以攜帶錯誤詳細資料。"
+    },
+    {
+      "start": 30.69,
+      "end": 36.09,
+      "en": "The error notification can be emitted only once as it ends the Subscription.",
+      "zh": "error 只能發出一次，因為它會結束訂閱。"
+    },
+    {
+      "start": 36.95,
+      "end": 45.41,
+      "en": "Lastly, we have the complete notification used to inform that the Observable's source has no more values to emit.",
+      "zh": "最後是 complete，用來通知 Observable 的來源已沒有值要發出。"
+    },
+    {
+      "start": 46.43,
+      "end": 52.58,
+      "en": "The complete notification can be emitted only once as it also finalizes the Subscription.",
+      "zh": "complete 也只能發出一次，因為同樣會結束訂閱。"
+    }
+  ]
+}

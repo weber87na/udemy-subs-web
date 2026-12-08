@@ -1,0 +1,157 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322302",
+  "title": "Marbles - Game",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0bb2f17759d58ed304fd7e2cf4e5c3fbd42b91078f6292f05d3f913fab78566c",
+  "cues": [
+    {
+      "start": 1.21,
+      "end": 12.68,
+      "en": "Let's combine what we know about the possible stream sources and the Observables. I will show you a few marble diagrams and your task will be to think of what might be the source of those emissions.",
+      "zh": "結合串流來源與 Observable 的知識。我會展示幾張彈珠圖，你的任務是想想，發出的值可能來自哪裡。"
+    },
+    {
+      "start": 13.21,
+      "end": 15.77,
+      "en": "I'll also present my ideas for each example.",
+      "zh": "每個例子我也會提供自己的想法。"
+    },
+    {
+      "start": 16.3,
+      "end": 18.97,
+      "en": "Of course, there is no one correct answer.",
+      "zh": "當然，沒有唯一正確答案。"
+    },
+    {
+      "start": 19.09,
+      "end": 22.39,
+      "en": "The purpose of this game is to start thinking in a stream-like way.",
+      "zh": "這個遊戲目的是開始用串流方式思考。"
+    },
+    {
+      "start": 22.93,
+      "end": 24.64,
+      "en": "OK, let's start with the first one.",
+      "zh": "先看第一個。"
+    },
+    {
+      "start": 26.21,
+      "end": 35.98,
+      "en": "Let's say we have subscribed to our Observable and in this example, we see multiple emissions at regular intervals and the values emitted are growing,",
+      "zh": "假設已經訂閱 Observable，這個例子以固定間隔多次發出值，而且值持續增加，"
+    },
+    {
+      "start": 35.99,
+      "end": 37.21,
+      "en": "so it's like a counter.",
+      "zh": "所以像計數器。"
+    },
+    {
+      "start": 37.7,
+      "end": 39.32,
+      "en": "What might be the source of this one?",
+      "zh": "可能是什麼來源？"
+    },
+    {
+      "start": 41.9,
+      "end": 46.49,
+      "en": "The source of those emissions might have been some interval counter.",
+      "zh": "這些值可能來自 interval 計數器。"
+    },
+    {
+      "start": 47.91,
+      "end": 49.04,
+      "en": "Let's try another one.",
+      "zh": "再試另一個。"
+    },
+    {
+      "start": 50.35,
+      "end": 61.65,
+      "en": "In this case, we can see a lot of emissions at uneven intervals. What might be the source of emissions in this case?",
+      "zh": "這裡有大量值，以不規則間隔發出。可能來自哪裡？"
+    },
+    {
+      "start": 62.91,
+      "end": 72.69,
+      "en": "Well, those emissions might have been caused by mouse move events, for example, or text input events or some intense clicking on a button.",
+      "zh": "例如，可能來自滑鼠移動事件、文字輸入事件，或密集點擊按鈕。"
+    },
+    {
+      "start": 74.13,
+      "end": 77.83,
+      "en": "The scenarios so far away, very general and hard to identify.",
+      "zh": "目前這些情境很一般，不容易確定來源。"
+    },
+    {
+      "start": 79.2,
+      "end": 82.83,
+      "en": "Let's now have a very popular and much more descriptive case.",
+      "zh": "現在看一個很常見，也更具代表性的情況。"
+    },
+    {
+      "start": 85.46000000000001,
+      "end": 90.74,
+      "en": "This one takes some time, emits the value and immediately completes.",
+      "zh": "它先等一段時間，發出值，然後立即完成。"
+    },
+    {
+      "start": 91.67,
+      "end": 94.07,
+      "en": "What might be the source of these emissions?",
+      "zh": "這些通知可能來自哪裡？"
+    },
+    {
+      "start": 96.46000000000001,
+      "end": 103.9,
+      "en": "That could have been an HTTP request, for example. Subscribing starts the request, it takes some",
+      "zh": "例如，可能是 HTTP 請求。訂閱會啟動請求，等待一段"
+    },
+    {
+      "start": 103.9,
+      "end": 110.93,
+      "en": "time and emits the next notification with the response. Then, immediately completes as it has nothing more to do.",
+      "zh": "時間後，以 next 通知發出回應。接著因為沒有其他工作，就立即完成。"
+    },
+    {
+      "start": 111.85,
+      "end": 114.19,
+      "en": "Now, let's have a look at the last example.",
+      "zh": "再看最後一個例子。"
+    },
+    {
+      "start": 115.81,
+      "end": 123.91,
+      "en": "This one also takes some time and then emits an error, nothing else. What might be the source of such outcome?",
+      "zh": "同樣等一段時間，然後發出 error，沒有其他通知。可能是什麼來源？"
+    },
+    {
+      "start": 126.12,
+      "end": 129.55,
+      "en": "That could have been a failed HTTP request.",
+      "zh": "可能是失敗的 HTTP 請求。"
+    },
+    {
+      "start": 130.11,
+      "end": 137.16,
+      "en": "So, as you can see, it's hard to figure out the source of those emissions because they all behave similarly.",
+      "zh": "可見，很難單從這些行為判斷來源，因為它們都很相似。"
+    },
+    {
+      "start": 137.67000000000002,
+      "end": 140.7,
+      "en": "And that's the power of RxJS and Observables.",
+      "zh": "這就是 RxJS 與 Observable 的力量。"
+    },
+    {
+      "start": 140.94,
+      "end": 146.16,
+      "en": "You can easily handle tons of different sources using the same set of tools.",
+      "zh": "可以用同一組工具，輕鬆處理大量不同的來源。"
+    }
+  ]
+}

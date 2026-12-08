@@ -1,0 +1,625 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29550668",
+  "title": "Angular Material Drag and Drop Between Different Lists",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6e7228de9deefdf6833741acb8ab9ef411985ea6ed9e78fcb7eb4f9910b21bfe",
+  "cues": [
+    {
+      "start": 3.72,
+      "end": 5.89,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.15,
+      "end": 13.83,
+      "en": "In these new lesson, we're going to show you an advanced drag and drop example where we are dragging and dropping items between two lists.",
+      "zh": "這一堂示範進階拖放，讓項目能在兩個清單之間移動。"
+    },
+    {
+      "start": 14.04,
+      "end": 15.96,
+      "en": "Let me show you what this will look like.",
+      "zh": "先看看預期的樣子。"
+    },
+    {
+      "start": 16.11,
+      "end": 20.79,
+      "en": "So we have here an example of simple drag and drop inside the same list.",
+      "zh": "目前這個範例只能在同一份清單裡拖放。"
+    },
+    {
+      "start": 20.97,
+      "end": 27.33,
+      "en": "What we will do here is we will have here a second list, which is going to be the then list and we",
+      "zh": "我們要加入第二份清單，也就是 done 清單，並且"
+    },
+    {
+      "start": 27.33,
+      "end": 37.53,
+      "en": "are going to be able to drag here elements from one list to the other back and forth in order to mark an item as completed from the to do list here on the left.",
+      "zh": "能在兩份清單之間來回拖曳，將左邊待辦清單的項目標示為完成。"
+    },
+    {
+      "start": 37.8,
+      "end": 39.6,
+      "en": "So let's see how we're going to do that.",
+      "zh": "看看如何實作。"
+    },
+    {
+      "start": 39.75,
+      "end": 41.79,
+      "en": "We're going to switch here to a larger window.",
+      "zh": "切換到較大的視窗。"
+    },
+    {
+      "start": 42.03,
+      "end": 45.63,
+      "en": "And here we can see that we already have in place here.",
+      "zh": "這裡已經有"
+    },
+    {
+      "start": 45.75,
+      "end": 52.99,
+      "en": "Some estimate that is going to help us to build our drop list can go ahead and look at uncomment here.",
+      "zh": "一些協助建立放置清單的 HTML；先取消註解，"
+    },
+    {
+      "start": 53.01,
+      "end": 57.3,
+      "en": "This simple container that is going to have here some very simple styling.",
+      "zh": "啟用這個只有簡單樣式的容器。"
+    },
+    {
+      "start": 57.57,
+      "end": 63.66,
+      "en": "So inside here, we're going to be adding our drop list, going back here to our component.",
+      "zh": "我們會在容器裡加入拖放清單；回到元件。"
+    },
+    {
+      "start": 63.78,
+      "end": 71.16,
+      "en": "This is the source of our data, the license array that contains the data of the list on the left.",
+      "zh": "目前資料來源是 lessons 陣列，包含左側清單的資料。"
+    },
+    {
+      "start": 71.43,
+      "end": 80.52,
+      "en": "But we are now going to be adding here a new array that we are going to initialize here with the empty array, which is going to be the den list.",
+      "zh": "現在新增另一個陣列，初始化為空陣列，叫 done。"
+    },
+    {
+      "start": 80.76,
+      "end": 83.82,
+      "en": "So these will be the items of the list on the right.",
+      "zh": "它會包含右側清單的項目。"
+    },
+    {
+      "start": 84.09,
+      "end": 90.36,
+      "en": "Now this second list here, that then list is also going to be a drag and drop list by itself.",
+      "zh": "第二份 done 清單本身也支援拖放。"
+    },
+    {
+      "start": 90.45,
+      "end": 97.28999999999999,
+      "en": "So you will be able to drag and drop elements inside that then list, just like you do here on the pending list.",
+      "zh": "因此可以像 pending 清單一樣，在 done 清單內拖放元素。"
+    },
+    {
+      "start": 97.53,
+      "end": 101.25,
+      "en": "This means that we are going to be applying here some very simple little logic.",
+      "zh": "這表示可以使用非常類似的邏輯。"
+    },
+    {
+      "start": 101.37,
+      "end": 104.46000000000001,
+      "en": "Let's go ahead and let's take this as a starting point.",
+      "zh": "先用這段作為起點。"
+    },
+    {
+      "start": 104.64,
+      "end": 109.59,
+      "en": "I'm going to copy this and I'm going to paste this in here in the done section.",
+      "zh": "複製後貼到 done 區塊。"
+    },
+    {
+      "start": 109.83,
+      "end": 113.16,
+      "en": "So let's quickly adapt this code and change here.",
+      "zh": "快速調整程式碼，修改"
+    },
+    {
+      "start": 113.34,
+      "end": 115.24000000000001,
+      "en": "The license array.",
+      "zh": "lessons 陣列。"
+    },
+    {
+      "start": 115.25999999999999,
+      "end": 123.48,
+      "en": "So here we are, going to be looking for the lessons in the Dan Array, and that is essentially the only change that we need to make to our template.",
+      "zh": "這次改為走訪 done 陣列中的單元；範本基本上只需要這個變更。"
+    },
+    {
+      "start": 123.78,
+      "end": 131.99,
+      "en": "So what we have here now, two completely separate drag and drop lists, each with its own source array of license.",
+      "zh": "目前有兩份完全分開的拖放清單，各自使用自己的單元來源陣列。"
+    },
+    {
+      "start": 132,
+      "end": 139.78,
+      "en": "So these are two separate arrays right now in this current version of the code, because the two drag and drop lists are separate.",
+      "zh": "兩個陣列分開，而且目前兩份拖放清單也是分開的，"
+    },
+    {
+      "start": 139.82999999999998,
+      "end": 142.92000000000002,
+      "en": "We cannot drag elements from one list to the other.",
+      "zh": "因此不能把元素從一份清單拖到另一份。"
+    },
+    {
+      "start": 143.04,
+      "end": 149.25,
+      "en": "So in order to be able to do that, we need to make these lists part of a drag and drop group of lists.",
+      "zh": "要做到這點，必須將它們放進同一個拖放清單群組。"
+    },
+    {
+      "start": 149.4,
+      "end": 154.71,
+      "en": "We can do so by applying here to a container element that contains the two lists.",
+      "zh": "在包含這兩份清單的容器元素上，套用"
+    },
+    {
+      "start": 155.04,
+      "end": 158.88,
+      "en": "The following directive CDK drop list group.",
+      "zh": "cdkDropListGroup 指令。"
+    },
+    {
+      "start": 159.09,
+      "end": 165.99,
+      "en": "So now these two lists are part of the same group, and in principle, we can track elements from one list to the other.",
+      "zh": "現在兩份清單屬於同一群組，原則上就能在清單之間拖動元素。"
+    },
+    {
+      "start": 166.14,
+      "end": 168.32999999999998,
+      "en": "Now let's talk about the drop logic.",
+      "zh": "接著談放下時的邏輯。"
+    },
+    {
+      "start": 168.57999999999998,
+      "end": 176.2,
+      "en": "The drop logic that we currently have here only makes sense for dragging and dropping an element inside",
+      "zh": "目前邏輯只適合在同一份清單中拖放元素；"
+    },
+    {
+      "start": 176.2,
+      "end": 182.61,
+      "en": "of the same list in order to make the difference between this simple initial scenario and our new scenario.",
+      "zh": "為了區分原本的簡單情境和新的情境，"
+    },
+    {
+      "start": 182.85,
+      "end": 186.45,
+      "en": "Let's have here a new method drop multiple list.",
+      "zh": "新增 dropMultiList 方法。"
+    },
+    {
+      "start": 186.87,
+      "end": 193.44,
+      "en": "So this event handler drop multiple list is also going to be receiving here and drag and drop event.",
+      "zh": "這個事件處理函式同樣接收拖放事件。"
+    },
+    {
+      "start": 193.83,
+      "end": 197.55,
+      "en": "So let's go ahead and let's play this here into the template.",
+      "zh": "接著將它套用到範本。"
+    },
+    {
+      "start": 197.56,
+      "end": 201.29,
+      "en": "So he stayed of using here the initial drop method.",
+      "zh": "不再使用原本的 drop 方法，"
+    },
+    {
+      "start": 201.3,
+      "end": 206.49,
+      "en": "We're going to be adding here, drop multiple list to these two drop handlers.",
+      "zh": "改將兩個放下事件處理函式都設成 dropMultiList。"
+    },
+    {
+      "start": 206.7,
+      "end": 211.89,
+      "en": "Now let's talk about the implementation of these drop multiple list event handler.",
+      "zh": "接著實作 dropMultiList 事件處理函式。"
+    },
+    {
+      "start": 212.07,
+      "end": 220.35,
+      "en": "If you remember here on the API of the drag and drop event, you have here a couple of properties that we didn't know how to use yet.",
+      "zh": "還記得拖放事件 API 裡，有幾個之前還沒介紹的屬性嗎？"
+    },
+    {
+      "start": 220.5,
+      "end": 224.91,
+      "en": "So we have here the container and the previous container properties.",
+      "zh": "也就是 container 和 previousContainer。"
+    },
+    {
+      "start": 225.3,
+      "end": 230.82,
+      "en": "These are the properties that are going to allow us to determine if the drag and drop operation made",
+      "zh": "這些屬性能讓我們判斷，使用者的拖放操作"
+    },
+    {
+      "start": 230.82,
+      "end": 239.13,
+      "en": "by the user is a drag and drop inside the same list, or if it's a drag and drop between two separate lists.",
+      "zh": "是在同一份清單內，還是在兩份不同清單之間。"
+    },
+    {
+      "start": 239.34,
+      "end": 246.84,
+      "en": "So the container and previous container properties are going to allow us to make the difference between those two scenarios.",
+      "zh": "container 和 previousContainer 就能區分這兩種情境。"
+    },
+    {
+      "start": 246.96,
+      "end": 249.69,
+      "en": "Those two scenarios will have different logic.",
+      "zh": "這兩種情境需要不同的邏輯。"
+    },
+    {
+      "start": 249.84,
+      "end": 256.65,
+      "en": "So here for the drag and drop between the two lists, we're going to be using again the move item in array utility.",
+      "zh": "這裡先提到拖放時繼續使用 moveItemInArray 工具函式。"
+    },
+    {
+      "start": 256.92,
+      "end": 262.89,
+      "en": "But the other case when we are dropping between two different lists, we need to handle separately.",
+      "zh": "但兩份不同清單之間的拖放，必須分開處理。"
+    },
+    {
+      "start": 262.95,
+      "end": 266.46,
+      "en": "So let's start by detecting here in which scenario we are.",
+      "zh": "先偵測目前是哪種情境。"
+    },
+    {
+      "start": 266.67,
+      "end": 268.56,
+      "en": "Let's take here the event.",
+      "zh": "取得 event 的"
+    },
+    {
+      "start": 268.56,
+      "end": 269.91,
+      "en": "Previous container.",
+      "zh": "previousContainer。"
+    },
+    {
+      "start": 270.15,
+      "end": 278.76,
+      "en": "So if the previous container is identical to the container, then we are dragging and dropping inside the same list.",
+      "zh": "如果 previousContainer 和 container 相同，就是同一份清單內的拖放。"
+    },
+    {
+      "start": 278.90999999999997,
+      "end": 285.84000000000003,
+      "en": "By the way, the container is the container where the drag and drop is taking place here in this particular case.",
+      "zh": "順帶一提，container 是這次拖放的容器；例如在這裡，"
+    },
+    {
+      "start": 285.87,
+      "end": 289.5,
+      "en": "If we do a drag here, the container is going to be here.",
+      "zh": "如果拖動這個元素，container 就會是"
+    },
+    {
+      "start": 289.68,
+      "end": 299.04,
+      "en": "This CDK droplet container, or it's going to be this one, depending on where we are starting the drag and drop operation or finishing it.",
+      "zh": "這個 cdkDropList 容器，或是另一個，視操作的起點或終點而定。"
+    },
+    {
+      "start": 299.22,
+      "end": 299.79,
+      "en": "So here.",
+      "zh": "因此在這裡，"
+    },
+    {
+      "start": 300.2,
+      "end": 307.61,
+      "en": "If we get inside this case, if the previous container equals that current container, then we are dragging",
+      "zh": "如果 previousContainer 等於目前的 container，就代表是在同一份清單"
+    },
+    {
+      "start": 307.61,
+      "end": 315.65,
+      "en": "and dropping inside the same list so we can go ahead and we can apply here the exact same logic as we were doing before.",
+      "zh": "內拖放，可以沿用之前完全相同的邏輯。"
+    },
+    {
+      "start": 315.89,
+      "end": 324.14,
+      "en": "On the other hand, if that is not the case, then that means that we are dragging and dropping our element between two separate lists.",
+      "zh": "否則就表示元素是在兩份不同的清單之間拖放。"
+    },
+    {
+      "start": 324.29,
+      "end": 332.48,
+      "en": "In this case, what we want to do is we want to take an element from the source list and adhere to the target list in the correct position.",
+      "zh": "這時要從來源清單取出元素，再加到目標清單的正確位置。"
+    },
+    {
+      "start": 332.63,
+      "end": 336.23,
+      "en": "So again, we could try to write that logic by hand ourselves.",
+      "zh": "一樣可以自行手寫邏輯。"
+    },
+    {
+      "start": 336.44,
+      "end": 342.89,
+      "en": "But just like in the case of drag and drop inside the same list we have here a very convenient utility",
+      "zh": "但和同一清單內拖放類似，Angular Material 有一個很方便的"
+    },
+    {
+      "start": 342.89,
+      "end": 349.88,
+      "en": "function from angular material called transfer array item, which does exactly what we need.",
+      "zh": "工具函式 transferArrayItem，正好符合需要。"
+    },
+    {
+      "start": 350.06,
+      "end": 359.27,
+      "en": "So again, this function uses mutability and is going to change the data arrays that you have passed here to your drag and drop directive.",
+      "zh": "再提醒一次，它會直接修改傳給拖放指令的資料陣列。"
+    },
+    {
+      "start": 359.27,
+      "end": 360.83,
+      "en": "So be careful with that.",
+      "zh": "所以要留意這一點。"
+    },
+    {
+      "start": 361.22,
+      "end": 363.11,
+      "en": "Now, let's see what Adichie means.",
+      "zh": "現在看看需要哪些"
+    },
+    {
+      "start": 363.11,
+      "end": 366.08,
+      "en": "We need to parsing here to transfer every item.",
+      "zh": "引數傳給 transferArrayItem。"
+    },
+    {
+      "start": 366.26,
+      "end": 371.99,
+      "en": "The first argument is the data of the source container of the drag and drop.",
+      "zh": "第一個引數是拖放來源容器的資料。"
+    },
+    {
+      "start": 372.26,
+      "end": 377.48,
+      "en": "We can access it in the following way event that previous container dot data.",
+      "zh": "可以透過 event.previousContainer.data 取得。"
+    },
+    {
+      "start": 377.63,
+      "end": 383.51,
+      "en": "And this is going to point to the source array of these drag and drop event.",
+      "zh": "它會指向這次拖放事件的來源陣列。"
+    },
+    {
+      "start": 383.6,
+      "end": 391.82,
+      "en": "So if we are dragging here from the lessons list to the then list, these data reference is going to point to the source lessons.",
+      "zh": "例如從 lessons 拖到 done 時，這個參考就指向來源 lessons"
+    },
+    {
+      "start": 391.83,
+      "end": 400.85,
+      "en": "At least if you are dragging dropping from the then list and back into the lessons list, then data is going to point here to that then list.",
+      "zh": "清單；如果從 done 拖回 lessons，data 就會指向 done 清單。"
+    },
+    {
+      "start": 401.09000000000003,
+      "end": 405.8,
+      "en": "So this is always going to be pointing to the source array of the data transfer.",
+      "zh": "因此它始終指向資料轉移的來源陣列。"
+    },
+    {
+      "start": 406.04,
+      "end": 412.1,
+      "en": "Next, we need to provide here the target array of the drag and drop transfer.",
+      "zh": "接著需要提供拖放轉移的目標陣列。"
+    },
+    {
+      "start": 412.46,
+      "end": 416.3,
+      "en": "So let's go ahead and let's use here the container reference.",
+      "zh": "使用 container 的參考取得它。"
+    },
+    {
+      "start": 416.54,
+      "end": 425.26,
+      "en": "The first argument that we need to pass in here is the previous index, where the element was placed before the drag and drop.",
+      "zh": "下一個要傳入的索引是 previousIndex，也就是元素拖動前的位置。"
+    },
+    {
+      "start": 425.27,
+      "end": 428.45,
+      "en": "We can grab this using event, that previous index.",
+      "zh": "可以使用 event.previousIndex 取得。"
+    },
+    {
+      "start": 428.72,
+      "end": 436.21,
+      "en": "And here, the less argument that we need to pass is the new index of the element that we just drag and drop.",
+      "zh": "最後一個引數是剛拖放元素的新索引。"
+    },
+    {
+      "start": 436.61,
+      "end": 445.31,
+      "en": "So the index, previous index and current index will be referring to the index in the target list or in the source list.",
+      "zh": "所以 previousIndex 和 currentIndex，分別會對應來源清單或目標清單中的索引。"
+    },
+    {
+      "start": 445.43,
+      "end": 448.49,
+      "en": "Each list has its own separate index.",
+      "zh": "每份清單各自有自己的索引。"
+    },
+    {
+      "start": 448.76,
+      "end": 452.83,
+      "en": "And with this, we have completed here the implementation of Drop Multi List.",
+      "zh": "這樣就完成 dropMultiList 的實作。"
+    },
+    {
+      "start": 452.84000000000003,
+      "end": 456.64,
+      "en": "But if you would try out the code as it is, you would get in there ahead.",
+      "zh": "但現在直接執行，還會出現錯誤。"
+    },
+    {
+      "start": 456.86,
+      "end": 466.82,
+      "en": "Now let's notice that here, in order for all of this to work, we need to have here access to the data of each of the drag and drop lists.",
+      "zh": "要讓它正常運作，必須能取得每份拖放清單的資料。"
+    },
+    {
+      "start": 467.27,
+      "end": 470.94,
+      "en": "Going back here to our template, we are going to see that here.",
+      "zh": "回到範本，會發現"
+    },
+    {
+      "start": 470.97,
+      "end": 478.73,
+      "en": "The Drag and Drop Directive does not have here a direct reference here to the lessons variable or to the then variable.",
+      "zh": "拖放指令並沒有直接參考 lessons 或 done 變數。"
+    },
+    {
+      "start": 478.73,
+      "end": 482.15,
+      "en": "So these are the arrays that contain the data being dragged and dropped.",
+      "zh": "而這兩個陣列才是拖放資料的來源。"
+    },
+    {
+      "start": 482.48,
+      "end": 487.49,
+      "en": "So we need to provide here an explicit reference to the data for each of the directives.",
+      "zh": "所以必須明確提供各指令對應的資料參考。"
+    },
+    {
+      "start": 487.67,
+      "end": 499.07,
+      "en": "So here, next to the CDK drop list directive, we are going to be adding here a new directive that is going to be the CDK Draw Police Data Directive.",
+      "zh": "在 cdkDropList 旁邊加上 cdkDropListData 指令。"
+    },
+    {
+      "start": 499.28,
+      "end": 505.25,
+      "en": "So this is going to take here as input, a reference to the data being drag and drop.",
+      "zh": "它會接收拖放資料的參考。"
+    },
+    {
+      "start": 505.49,
+      "end": 511.1,
+      "en": "So in the case of our first list, this is the license array that we are dragging.",
+      "zh": "第一份清單傳入 lessons 陣列。"
+    },
+    {
+      "start": 511.37,
+      "end": 517.85,
+      "en": "And here in the case of our second list, this is going to be pointing here to the then array.",
+      "zh": "第二份清單則指向 done 陣列。"
+    },
+    {
+      "start": 517.97,
+      "end": 527.9,
+      "en": "So if you don't add these in your template, you will end up getting an error at runtime because these references here would not be available.",
+      "zh": "如果範本沒有加上這個設定，執行時就會因為取不到這些參考而出錯。"
+    },
+    {
+      "start": 528.08,
+      "end": 533.3,
+      "en": "And with this, we have finished the implementation of our multi zone drag and drop example.",
+      "zh": "這樣就完成多區域拖放範例。"
+    },
+    {
+      "start": 533.33,
+      "end": 535.19,
+      "en": "Let's go ahead and let's try this out.",
+      "zh": "現在來測試。"
+    },
+    {
+      "start": 535.43,
+      "end": 538.55,
+      "en": "So I'm going to grab here one element from the source list.",
+      "zh": "從來源清單抓取一個元素。"
+    },
+    {
+      "start": 538.85,
+      "end": 543.7,
+      "en": "Notice that I can still do drag and drop here on the source list without any problem.",
+      "zh": "注意仍然能在來源清單裡正常拖放。"
+    },
+    {
+      "start": 543.71,
+      "end": 549.02,
+      "en": "But now, if I drag this to the other list, we are going to see here a new drop zone.",
+      "zh": "但現在拖到另一份清單時，會看到新的放置區域。"
+    },
+    {
+      "start": 549.02,
+      "end": 552.74,
+      "en": "If I drop it, the transfer was done without any problem.",
+      "zh": "放下之後，就能順利完成轉移。"
+    },
+    {
+      "start": 552.95,
+      "end": 555.86,
+      "en": "Let me drag here a few more items.",
+      "zh": "再拖幾個項目。"
+    },
+    {
+      "start": 556.07,
+      "end": 566.99,
+      "en": "The second list can also be tracked, then dropped without any problem, and we can grab these elements here and drag them back in any position of the source list again.",
+      "zh": "第二份清單裡也能正常拖放，而且可以把元素拖回來源清單的任意位置。"
+    },
+    {
+      "start": 567.11,
+      "end": 570.86,
+      "en": "So as we can see, everything is working correctly as expected.",
+      "zh": "可以看到，一切都如預期運作。"
+    },
+    {
+      "start": 571.1,
+      "end": 576.62,
+      "en": "Let's not continue to dive deeper into other details the features of the Angular Material Library.",
+      "zh": "接著繼續深入 Angular Material 的其他細節功能。"
+    },
+    {
+      "start": 576.83,
+      "end": 581.36,
+      "en": "Next up, we're going to talk about responsive design using angular material.",
+      "zh": "下一部分會談如何使用 Angular Material 製作響應式設計。"
+    }
+  ]
+}

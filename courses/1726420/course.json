@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1726420:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1726420",
+    "slug": "rxjs-course",
+    "title": "RxJs In Practice (with FREE E-Book)",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 40,
+    "articles": 5,
+    "cues": 2601
+  },
+  "lectures": [
+    {
+      "lectureId": "10897630",
+      "title": "RxJs In Practice Course Helicopter View",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/10897630.json",
+      "sha256": "d40bec484d1392c3b96bf64d198f411e6c1daa6ddafe48d0c34e558c8468e4b5",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "14993488",
+      "title": "IMPORTANT - Recommended Software Versions",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "11010428",
+      "title": "The Typescript Jumpstart Ebook",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "10785282",
+      "title": "Environment Setup - Get the Lessons Code Up and Running",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/10785282.json",
+      "sha256": "54ee55e6aeedbbda73ebe5d6b886d94142da0208e40b6a9f9c51db6e47195fff",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "10785682",
+      "title": "Understanding RxJs - What are Streams?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/10785682.json",
+      "sha256": "0b381271cca207236baf36f6ea1ff8255004e064473b0d9aed364528d61f2fd5",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "10786004",
+      "title": "What is RxJs? What Problem Does it Solve?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/10786004.json",
+      "sha256": "45d04efa7b988940c85b477a89f0b8a1ce4ab2db7cfe8d26f80e6ec4ce5535c8",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "10786244",
+      "title": "What is an RxJs Observable? A Simple Explanation",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/10786244.json",
+      "sha256": "9bcf0b994f85a330c48b5d9573e6ca5ec9853a9216337172422d4ac620a74cea",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "10786880",
+      "title": "3 Core RxJs Concepts - Errors, Completion and Subscriptions",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/10786880.json",
+      "sha256": "03eb9b2aee73ce6c127f78c0a40e28cd1d0ca00b1ee052e736c90b8ca30c2f60",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "10787208",
+      "title": "Learn How Observables Work Under the Hood, Build Your Own HTTP Observable",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/10787208.json",
+      "sha256": "15f8242e5cce9520b4d5b13322d8d07cd27504f983beb511fac6c4e88ec63f65",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "10787498",
+      "title": "What are RxJs Operators? Learn the Map Operator",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10787498.json",
+      "sha256": "3751192a17014fb9487c2d930dd8b73809aeaa84f719db3164c75671d89eee0a",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "10788042",
+      "title": "Building Components with RxJs - Imperative Design",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10788042.json",
+      "sha256": "1dc40a5ec533d69fece95cac012bd7c24929f2927de6be9420903c278d703166",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "10788264",
+      "title": "Building Components with RxJs - Reactive Design",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10788264.json",
+      "sha256": "312f8d3cf30442b9eff9e872d3dfc8140004998935893d79349eabb726e108ed",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "10798736",
+      "title": "Sharing HTTP Responses with the shareReplay Operator",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10798736.json",
+      "sha256": "6d6e8216b300b6f0eb7183ec73d53a3d8a6485ebbf9b06c877e4903f188051f0",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "11121570",
+      "title": "RxJs Higher-Order Mapping Operators PDF",
+      "section": 2,
+      "status": "article"
+    },
+    {
+      "lectureId": "10799008",
+      "title": "Observable Concatenation - In-Depth Explanation",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10799008.json",
+      "sha256": "1c95025fc539af36d91e65651d5687d6917964f2e7ffb4d406221fa35ebc8e54",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "10799520",
+      "title": "Form Draft Pre-Save Example and the RxJs Filter Operator",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10799520.json",
+      "sha256": "d2a517c1c378585d5ba86efd5f2ddc17c3897eec9fb1db7961ce86b7f4f5d052",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "10807250",
+      "title": "The RxJs concatMap Operator - In-Depth Explanation and Practical Example",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10807250.json",
+      "sha256": "43655be7df0c6bebca5985938162c0f34a0a325da10476a9da88bd3e714867d6",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "10807622",
+      "title": "Understanding the merge Observable combination Strategy",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10807622.json",
+      "sha256": "db525a122aa7b285a5d2961e617e114f89546aabc9f4a8620096c44799ad5f5b",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "10807624",
+      "title": "The RxJs mergeMap Operator - In-Depth Explanation",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10807624.json",
+      "sha256": "d4f59d4c9d158337951c4c0a6d1644188f3cba9652aacded668dd0f3aee2e80c",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "10807892",
+      "title": "The RxJs exhaustMap Operator - In-Depth Explanation",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10807892.json",
+      "sha256": "87341df5ce1ab1f0f9c5c82e7dccb01ef111da9cda97797b1b286100b89b52f8",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "10808502",
+      "title": "Unsubscription In Detail - Implementing a Cancellable HTTP Observable",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10808502.json",
+      "sha256": "0cfac830db090537e098e0992ab55e4ea2a4e9e6e7b727c3c785051b937a00c1",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "10809602",
+      "title": "Setting Up the Course Component",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10809602.json",
+      "sha256": "f6811806c72902bc1473af94a25d6c7a68d5f386437c04fd1cedf94b6a6585e6",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "10810286",
+      "title": "Building a Search Typeahead - debounceTime and distinctUntilChanged Operators",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10810286.json",
+      "sha256": "e5a33fea1a4e28f119f1d602b903e4e3718d02c5d9e2fd880f1ccabf8a5af79e",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "10810514",
+      "title": "Finishing the Search Typeahead - The switchMap Operator",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/10810514.json",
+      "sha256": "fe3005e83dc54dc2ecf482c5d9e1ca0d783781a748737ab67c434d83085d0875",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "11122016",
+      "title": "RxJs Error Handling - PDF Guide",
+      "section": 3,
+      "status": "article"
+    },
+    {
+      "lectureId": "10810740",
+      "title": "RxJs Error Handling - The Catch and Replace Error Handling Strategy",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/10810740.json",
+      "sha256": "2cff4486c19adb90c8cd2673058c781cd2b3235222d193d25a53b2380d7a3383",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "10810908",
+      "title": "The Catch and Rethrow RxJs Error Handling Strategy and the finalize Operator",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/10810908.json",
+      "sha256": "9174bca3d68fda2524f0fec97d0a304b3463eeed02c267527d4eb392308803b5",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "10811018",
+      "title": "The Retry RxJs Error Handling Strategy.screenflow",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/10811018.json",
+      "sha256": "b00c1a858d227deef1f258787d51842352114d1d50675a080da7647b439029c9",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "10885880",
+      "title": "The startWith RxJs Operator - Simplifying the Course Component",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/10885880.json",
+      "sha256": "7c0896eaca3e19333b0cfd5515cd9f8d72aa4900e059eb15d0dcd6a741e0faac",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "10886858",
+      "title": "RxJs Throttling vs Debouncing - Understand the Differences",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/10886858.json",
+      "sha256": "64f7ce4d3e6a67d234963c0546538424117fceb3c0fd9cd3df9c10a15f796f17",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "10886340",
+      "title": "Implementing a Custom RxJs Operator - the Debug Operator",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/10886340.json",
+      "sha256": "3a2fcc8edcb8597ac1ceb79e63eaa5bacbfab5d602b1a2e5239a92be31bfbb93",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "10886462",
+      "title": "The RxJs Debug Operator - Implementation Conclusion",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/10886462.json",
+      "sha256": "51b98c39611d0d194198e5a7a536a7e23760f31b5d79e89b28b973a1c183e40d",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "10998632",
+      "title": "The RxJs forkJoin Operator - In-Depth Explanation and Practical Example",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/10998632.json",
+      "sha256": "f61c2999596dd21ae54421d3bc662168ad16dd66d05d5e3b0942243582a44ecc",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "10998684",
+      "title": "Subjects and Stores - New Section Kickoff",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/10998684.json",
+      "sha256": "f83484ad6d2fed598e4fda0d74c09d482afef37a8a08af12ea73c683c6403372",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "10998838",
+      "title": "What are RxJs Subjects? A Simple Explanation",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/10998838.json",
+      "sha256": "10d7afc8d5dcae50c0e43d5e48c184be2092c92b872ee7c295ff10cc42df1051",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "10998986",
+      "title": "BehaviorSubject In Detail - When to Use it and Why?",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/10998986.json",
+      "sha256": "1e3aea494081647ce6c727a753dac99bbaaaf03b064685ba51fdab65c3be63fc",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "10999048",
+      "title": "AsyncSubject and ReplaySubject - Learn the Differences",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/10999048.json",
+      "sha256": "85557aa7909b13b5e37d9a1d558f4f8cda23123acdbe300384f79b37c59a1b55",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "10999220",
+      "title": "Store Service Design - What Subject to Use?",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/10999220.json",
+      "sha256": "874fd2dff3050531ac71465f762c33203e006227915b8d2bf866ef2eeddb4472",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "10999602",
+      "title": "The Store Pattern - Loading Initial Data, Selector Methods, Consuming Data",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/10999602.json",
+      "sha256": "c432ce728bbf0c82ec9131e5a11213cdbb70fab2eaba4dfb9a0453e946d2aa24",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "11000016",
+      "title": "BehaviorSubject Store - Example of a Data Modification Operation",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/11000016.json",
+      "sha256": "5d504dfa7365db81b65d5bdeb497cfeb8e6dceff87104ffbe33f85e3621734cd",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "11000488",
+      "title": "Refactoring the Course Component for Using the Store",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/11000488.json",
+      "sha256": "36b121eff232422206ae3c662f789346e67b25293386f0cdb457fe9d75ae5e01",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "11007410",
+      "title": "Forcing the Completion of Long Running Observables - First and Take Operators",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/11007410.json",
+      "sha256": "71ad2cb691fd74a27063321c25cbbd1bc2d4cd2aac398a23339f2f42b5b08413",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "11007728",
+      "title": "The withLatestFrom RxJs Operator - Detailed Explanation",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/11007728.json",
+      "sha256": "90de919f9affce51720415a2593c665231b94ab4deba7094489a99d2002518b1",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "12586474",
+      "title": "Bonus Lecture (Updated November 2026)",
+      "section": 6,
+      "status": "article"
+    },
+    {
+      "lectureId": "10897986",
+      "title": "RxJs In Practice Course Conclusion and Key Takeaways",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/10897986.json",
+      "sha256": "00a196da8642a514e21a4055637b917f48ddaa05d8e9ca6eff25656269999c55",
+      "cueCount": 42
+    }
+  ]
+}

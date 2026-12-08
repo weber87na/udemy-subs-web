@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:2195176:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "2195176",
+    "slug": "chrome-extension-development-course-for-everyone",
+    "title": "Google Chrome Extension Development From Beginning",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 19,
+    "articles": 4,
+    "cues": 1491
+  },
+  "lectures": [
+    {
+      "lectureId": "13521538",
+      "title": "Course structure",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13521538.json",
+      "sha256": "ccac41ccf93556b0f07035c268c295a56e60e34b4bd0ce762f79f845f5c21c21",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "20243804",
+      "title": "How To Get The Most Out Of This Course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/20243804.json",
+      "sha256": "756b35e38d10d41afa2632eba756fbdf171adbd4e552e9caa3717efd6bb36c2f",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "20363013",
+      "title": "Lectures overview",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/20363013.json",
+      "sha256": "b28dd4c210e34bde325e12f34f7b153bff6d03b5b39939dfa159650a541609c7",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "13521748",
+      "title": "Project Setup",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13521748.json",
+      "sha256": "00c42c74c1ee950d9f92ec864a257b71abbf8c05e9594722f230e8b28bedbe67",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "13521756",
+      "title": "What Is Extension",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/13521756.json",
+      "sha256": "29969a076c50836792c68b9ac329addc8795cb73b55442ec18ad1012024b885a",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "13521778",
+      "title": "Manifest File",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13521778.json",
+      "sha256": "528dc886e7bfe7cfd22d5c7eaf1c87dfedaf56dabfe8ef951d0b027b08b961de",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "13521784",
+      "title": "Background Scripts",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13521784.json",
+      "sha256": "bc60416ef4831723ee4ddfe3a12e87146b8aa30da220af4d1a63dfb451b45c75",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "13521790",
+      "title": "Content Scripts",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13521790.json",
+      "sha256": "d9570d277dcb14e074aea0eb20bb2b160a5c291f12bb963fe8a944827f9a99ea",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "13521796",
+      "title": "Mid Summary",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13521796.json",
+      "sha256": "d5bb85c4f0520c6bde757195c87e10196b53e94738e6b0c7155bcc4b07863aec",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "13521798",
+      "title": "Extension User Interface",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13521798.json",
+      "sha256": "3dfec4a040a5b92d20b3352c39960efe3596da4e7e835ce574c2437740632253",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "13521800",
+      "title": "Publishing Online",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13521800.json",
+      "sha256": "b26c890c3b272e7f5663930f69efeebe7ca9fe739e9197001e28d9021a85d4fa",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "13521802",
+      "title": "Fundamentals summary",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/13521802.json",
+      "sha256": "49f2d45e23e3318e329402f5642f88c8c89f6f0e02f7d921c9d3351e54efdfc3",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "14285742",
+      "title": "Persisting data in a storage",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/14285742.json",
+      "sha256": "82e6aa1563697080d68e04123ad58fae9b35dab2a5a85857e6e90a5c7fa4353d",
+      "cueCount": 154
+    },
+    {
+      "lectureId": "17950364",
+      "title": "Message Passing",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/17950364.json",
+      "sha256": "cfe21b0aeecd9774f2ca2d0fdfc1e58c3d87b5e625b1196e6e66389c20725611",
+      "cueCount": 134
+    },
+    {
+      "lectureId": "20572834",
+      "title": "Checkboxs shown twice - fix",
+      "section": 3,
+      "status": "article"
+    },
+    {
+      "lectureId": "18020781",
+      "title": "Cross-origin requests (XHR)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/18020781.json",
+      "sha256": "2391c4d7a0a23a2c6f8799bf4a2c63bff1a058d4774c465ab2937ecc6a1a91bb",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "20322251",
+      "title": "Internationalization (localization)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/20322251.json",
+      "sha256": "6d9a078aa4baf70697fb6f27c7a6b271aa5c2c3ebc354be4a3354495308085cd",
+      "cueCount": 169
+    },
+    {
+      "lectureId": "23174844",
+      "title": "Source code",
+      "section": 3,
+      "status": "article"
+    },
+    {
+      "lectureId": "25110356",
+      "title": "Typescript integration",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/25110356.json",
+      "sha256": "c05b902aa69aefe5e9acf2ee0661705dda90f11f3cd816d6fb927985761f09ef",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "25118912",
+      "title": "Webpack integration",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/25118912.json",
+      "sha256": "750d15f593b11a87c4245171299a58c0b4a3679b85a23e8488d415033d67ff47",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "25673352",
+      "title": "Manifest V3 migration",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/25673352.json",
+      "sha256": "4868d3a73cd3870ef53b31ac2ba8c06b0cc41d99c4cdb19eecb2d31d4031f530",
+      "cueCount": 132
+    },
+    {
+      "lectureId": "25125680",
+      "title": "Source code",
+      "section": 4,
+      "status": "article"
+    },
+    {
+      "lectureId": "23053440",
+      "title": "5 Simple Steps To Get A Head Start On Your Extension",
+      "section": 5,
+      "status": "article"
+    }
+  ]
+}

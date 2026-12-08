@@ -1,0 +1,265 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10897986",
+  "title": "RxJs In Practice Course Conclusion and Key Takeaways",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1cb8d1746169a383a319fc0d0354b366e3762a8d33d6346f63ebc47840f1aef0",
+  "cues": [
+    {
+      "start": 3.89,
+      "end": 10.17,
+      "en": "Hello, welcome and congratulations on completing the Rxjs in practice course.",
+      "zh": "你好，歡迎，也恭喜完成 RxJS 實務課程。"
+    },
+    {
+      "start": 10.19,
+      "end": 16.74,
+      "en": "In this course we have learned all about the Rxjs Reactive Extensions Programming library.",
+      "zh": "在這門課中，我們完整學習了 RxJS 響應式擴充程式設計函式庫。"
+    },
+    {
+      "start": 16.76,
+      "end": 24.86,
+      "en": "We have started by learning probably the most fundamental concept in Rxjs, which is the notion of stream of values.",
+      "zh": "首先學的是 RxJS 可能最根本的概念，也就是數值串流。"
+    },
+    {
+      "start": 24.89,
+      "end": 32.51,
+      "en": "We give examples of several types of streams and we have shown how using the standard browser API is",
+      "zh": "我們舉出多種串流的例子，也示範標準瀏覽器 API"
+    },
+    {
+      "start": 32.51,
+      "end": 40.07,
+      "en": "not a convenient way for mixing and combining multiple streams together, such as, for example, streams",
+      "zh": "並不方便混合與組合多個串流，例如將使用者互動造成的"
+    },
+    {
+      "start": 40.07,
+      "end": 49.25,
+      "en": "of values caused by user interaction with streams that are linked to back end requests where we retrieve data from the back end.",
+      "zh": "數值串流，與從後端取得資料的請求串流組合。"
+    },
+    {
+      "start": 49.28,
+      "end": 55.39,
+      "en": "We have then introduced the notion of observable and we have learned that an observable is not a stream.",
+      "zh": "接著介紹 Observable，了解到 Observable 並不是串流。"
+    },
+    {
+      "start": 55.4,
+      "end": 62.14,
+      "en": "Instead, an observable is more like a blueprint or a definition of a particular type of stream.",
+      "zh": "Observable 比較像某一類串流的藍圖或定義。"
+    },
+    {
+      "start": 62.16,
+      "end": 68.03999999999999,
+      "en": "We can create a stream from an observable by subscribing to it.",
+      "zh": "只要訂閱 Observable，就能從它建立串流。"
+    },
+    {
+      "start": 68.07,
+      "end": 72.73,
+      "en": "Each subscription will generate its own stream of values.",
+      "zh": "每次訂閱都會產生自己的數值串流。"
+    },
+    {
+      "start": 72.75,
+      "end": 79.5,
+      "en": "We have then shown how the notion of stream and observables are useful for building programs in reactive",
+      "zh": "接著示範串流與 Observable 如何幫助我們以響應式"
+    },
+    {
+      "start": 79.5,
+      "end": 85.92,
+      "en": "style, where we don't face the problem of callback hell if we use observables correctly.",
+      "zh": "風格建置程式；只要正確使用 Observable，就不會遭遇回呼地獄。"
+    },
+    {
+      "start": 85.95,
+      "end": 90.24,
+      "en": "We have also learned in this course how not to use Rxjs.",
+      "zh": "課程也學習了哪些方式不該用來使用 RxJS。"
+    },
+    {
+      "start": 90.24,
+      "end": 97.86,
+      "en": "So if we take Rxjs and we systematically subscribe to every observable and we nest subscription calls,",
+      "zh": "如果使用 RxJS 時，總是訂閱每個 Observable，並把訂閱呼叫巢狀嵌套，"
+    },
+    {
+      "start": 97.86,
+      "end": 103.97999999999999,
+      "en": "then we will end up with the exact same callback hell that we were trying to avoid in the first place.",
+      "zh": "最後仍會陷入原本想避免的回呼地獄。"
+    },
+    {
+      "start": 103.97999999999999,
+      "end": 114.35,
+      "en": "So it's not only about understanding the core notions of rxjs and the operators, it's about understanding how the library was designed to be used.",
+      "zh": "因此，不只是理解 RxJS 核心概念與運算子，也要理解這個函式庫預期的使用方式。"
+    },
+    {
+      "start": 114.36,
+      "end": 118.8,
+      "en": "We have also learned how to build our programs in reactive style.",
+      "zh": "我們也學了如何以響應式風格建置程式。"
+    },
+    {
+      "start": 118.8,
+      "end": 130.74,
+      "en": "We have learned how to design our component parts without using member variables that directly contain the data, giving the components the possibility of directly mutating the data.",
+      "zh": "了解如何設計元件，避免使用直接包含資料的成員變數，讓元件可以直接修改資料。"
+    },
+    {
+      "start": 130.74,
+      "end": 135.66,
+      "en": "Instead, the components are defined using observables of data.",
+      "zh": "而是透過資料的 Observable 定義元件。"
+    },
+    {
+      "start": 135.66,
+      "end": 141.84,
+      "en": "In our components, we only define streams and we plug them into our template.",
+      "zh": "元件裡只定義串流，再將它們接到範本。"
+    },
+    {
+      "start": 141.84,
+      "end": 148.5,
+      "en": "In the case of Angular, using the async pipe this way, the component does not have direct access to",
+      "zh": "Angular 的情況則使用 async pipe。這樣元件不會直接存取"
+    },
+    {
+      "start": 148.5,
+      "end": 154.07999999999998,
+      "en": "the data, so then it cannot mutate it and introduce problems due to that.",
+      "zh": "資料，也就不會直接修改它，並造成相關問題。"
+    },
+    {
+      "start": 154.07999999999998,
+      "end": 159.32999999999998,
+      "en": "In this course we have also covered a wide variety of rxjs operators.",
+      "zh": "這門課也介紹了很多 RxJS 運算子。"
+    },
+    {
+      "start": 159.36,
+      "end": 164.88,
+      "en": "These operators that we have covered in detail are the most commonly used operators.",
+      "zh": "詳細說明的這些運算子，都是最常用的。"
+    },
+    {
+      "start": 164.88,
+      "end": 169.53,
+      "en": "These are the ones that you will be needing daily for building reactive programs.",
+      "zh": "它們也是日常建置響應式程式時會需要的。"
+    },
+    {
+      "start": 169.53,
+      "end": 178.68,
+      "en": "We have then covered several rxjs error handling strategies and we have shown how to create our own custom rxjs operator from scratch.",
+      "zh": "接著介紹幾種 RxJS 錯誤處理策略，並示範如何從零建立自訂 RxJS 運算子。"
+    },
+    {
+      "start": 178.68,
+      "end": 190.29,
+      "en": "We have built the debug operator that is a very useful tool to have for better understanding an existing Rxjs program or to troubleshoot a problem.",
+      "zh": "我們建立的 debug 運算子，是理解既有 RxJS 程式，或排查問題時非常實用的工具。"
+    },
+    {
+      "start": 190.29,
+      "end": 198.18,
+      "en": "We have then introduced the notion of subject and we have shown how to use a subject to implement our own custom observable.",
+      "zh": "之後介紹 Subject，示範如何用它實作自訂 Observable。"
+    },
+    {
+      "start": 198.18,
+      "end": 205.71,
+      "en": "We have talked about multiple types of subjects, namely behavior subjects, replace subjects and async subject.",
+      "zh": "也講解多種類型，包括 BehaviorSubject、ReplaySubject 與 AsyncSubject。"
+    },
+    {
+      "start": 205.71,
+      "end": 215.28,
+      "en": "We have then used the behavior subject to implement our own custom centralized store solution and we have refactored our application to use it.",
+      "zh": "再使用 BehaviorSubject，實作自訂的集中式 Store 解決方案，並重構應用程式來使用它。"
+    },
+    {
+      "start": 215.31,
+      "end": 223.35,
+      "en": "We have seen how our components are no longer responsible for fetching and storing in memory the data that they need.",
+      "zh": "我們看到，元件不再負責取得並在記憶體儲存所需資料。"
+    },
+    {
+      "start": 223.38,
+      "end": 230.16,
+      "en": "Instead, they consume the data from the store by subscribing to a long running observable.",
+      "zh": "而是透過訂閱長時間執行的 Observable，使用 Store 的資料。"
+    },
+    {
+      "start": 230.16,
+      "end": 236.55,
+      "en": "We have then talked about some of the benefits of the centralized store design and we have covered some",
+      "zh": "接著討論集中式 Store 設計的優點，也介紹幾個"
+    },
+    {
+      "start": 236.57999999999998,
+      "end": 243.09,
+      "en": "operators that are useful for handling this particular type of long running observables, making it",
+      "zh": "適合處理這種長時間執行 Observable 的運算子，讓我們能"
+    },
+    {
+      "start": 243.09,
+      "end": 251.58,
+      "en": "simpler to combine long running observables with other short lived observables, such as, for example, the Http observable.",
+      "zh": "更容易將它與其他短時間存在的 Observable 組合，例如 HTTP Observable。"
+    },
+    {
+      "start": 251.58,
+      "end": 254.67,
+      "en": "And with this we have reached the end of our course.",
+      "zh": "到這裡，課程就結束了。"
+    },
+    {
+      "start": 254.67,
+      "end": 259.32,
+      "en": "So congratulations on completing the Rxjs in practice course.",
+      "zh": "恭喜完成 RxJS 實務課程。"
+    },
+    {
+      "start": 259.32,
+      "end": 264.45,
+      "en": "I hope that you enjoyed learning Rxjs in a fun and practical way.",
+      "zh": "希望你喜歡這種有趣又實用的 RxJS 學習方式。"
+    },
+    {
+      "start": 264.51,
+      "end": 275.72,
+      "en": "Please let me know in the comments section below if you have any issues about the course or questions or anything else, please let me know and I will get back to you.",
+      "zh": "如果對課程有任何問題、疑問或其他意見，請在下方留言告訴我，我會回覆。"
+    },
+    {
+      "start": 275.73,
+      "end": 277.86,
+      "en": "Also, please let me know.",
+      "zh": "也請告訴我，"
+    },
+    {
+      "start": 277.86,
+      "end": 282.43,
+      "en": "What other content would you like to see from the Angular University?",
+      "zh": "希望 Angular University 再推出什麼內容？"
+    },
+    {
+      "start": 282.45,
+      "end": 286.38,
+      "en": "Again, I want to thank you for watching and I will see you next time.",
+      "zh": "再次感謝收看，下次見。"
+    }
+  ]
+}

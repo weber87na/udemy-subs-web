@@ -1,0 +1,2083 @@
+{
+  "courseId": "3034356",
+  "lectureId": "44172204",
+  "title": "bomber man drawing",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b64e8136907b8eefa3869d72bd17c6a148d149ad39811b74c0848ea1df06baea",
+  "cues": [
+    {
+      "start": 2.12,
+      "end": 2.96,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 2.96,
+      "end": 5.66,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 5.66,
+      "end": 9.95,
+      "en": "In this lesson, we're going to create this cool Bomberman drawing animation.",
+      "zh": "這一堂製作很棒的轟炸超人繪圖動畫。"
+    },
+    {
+      "start": 9.95,
+      "end": 16.76,
+      "en": "As you can see, it consists of the head that has two parts, an outer white part and an inner beige part.",
+      "zh": "頭部有兩部分，外層白色，內層米色。"
+    },
+    {
+      "start": 16.76,
+      "end": 20.15,
+      "en": "It also has these blinking eyes that animate.",
+      "zh": "還有會眨眼的動畫。"
+    },
+    {
+      "start": 20.15,
+      "end": 23.18,
+      "en": "We also have this purple part at the top.",
+      "zh": "頭頂有這塊紫色部分。"
+    },
+    {
+      "start": 23.18,
+      "end": 29.39,
+      "en": "Then we have the body, a right hand and a left hand that is making the V or peace sign.",
+      "zh": "下面是身體、右手，以及比出 V 字勝利或和平手勢的左手。"
+    },
+    {
+      "start": 29.9,
+      "end": 32.45,
+      "en": "We also have left and right legs.",
+      "zh": "也有左右腳。"
+    },
+    {
+      "start": 32.45,
+      "end": 35.51,
+      "en": "So let's start creating this project.",
+      "zh": "開始製作。"
+    },
+    {
+      "start": 35.51,
+      "end": 38.75,
+      "en": "I will start here in my HTML by adding a div.",
+      "zh": "先在 HTML 加入 div，"
+    },
+    {
+      "start": 39.68,
+      "end": 41.63,
+      "en": "With the class of container.",
+      "zh": "類別設為 container。"
+    },
+    {
+      "start": 44.05,
+      "end": 50.11,
+      "en": "Then inside that I will add another class with a class of head top.",
+      "zh": "裡面再加入類別為 head-top 的 div。"
+    },
+    {
+      "start": 51.27,
+      "end": 53.4,
+      "en": "Then I'll duplicate it twice.",
+      "zh": "再複製兩次，"
+    },
+    {
+      "start": 53.97,
+      "end": 56.55,
+      "en": "Then I'll change the class name to head.",
+      "zh": "分別將類別改為 head，"
+    },
+    {
+      "start": 57.15,
+      "end": 58.38,
+      "en": "And face.",
+      "zh": "以及 face。"
+    },
+    {
+      "start": 60.37,
+      "end": 64.21,
+      "en": "All right, let's go to our CSS and target the container div.",
+      "zh": "接著到 CSS 選取 container。"
+    },
+    {
+      "start": 68.31,
+      "end": 69.9,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 70.88,
+      "end": 71.9,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 72.78999999999999,
+      "end": 73.48,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 74.56,
+      "end": 76.42,
+      "en": "350 pixels.",
+      "zh": "設為 350px。"
+    },
+    {
+      "start": 77.21000000000001,
+      "end": 77.99,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 78.64,
+      "end": 80.41,
+      "en": "350 pixels.",
+      "zh": "也是 350px。"
+    },
+    {
+      "start": 80.89,
+      "end": 82.24,
+      "en": "Then background.",
+      "zh": "再設定 background，"
+    },
+    {
+      "start": 83.09,
+      "end": 84.28999999999999,
+      "en": "Blue for now.",
+      "zh": "暫時用 blue。"
+    },
+    {
+      "start": 84.56,
+      "end": 88.61,
+      "en": "As you can see, we have this blue background centered inside the body.",
+      "zh": "現在 body 中央有這塊藍色背景。"
+    },
+    {
+      "start": 88.61,
+      "end": 94.91,
+      "en": "In order to make all the elements centered inside the container div, by default I will add display.",
+      "zh": "希望容器裡的所有元素預設置中，所以加入 display，"
+    },
+    {
+      "start": 95.71000000000001,
+      "end": 96.61,
+      "en": "Flex.",
+      "zh": "設為 flex。"
+    },
+    {
+      "start": 97.34,
+      "end": 99.14,
+      "en": "Justify content.",
+      "zh": "justify-content"
+    },
+    {
+      "start": 99.75,
+      "end": 100.59,
+      "en": "Center.",
+      "zh": "設為 center。"
+    },
+    {
+      "start": 101.45,
+      "end": 101.99000000000001,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 101.99000000000001,
+      "end": 105.35,
+      "en": "Below that I will target the head top div.",
+      "zh": "下面選取 head-top。"
+    },
+    {
+      "start": 106.82,
+      "end": 108.38,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 109.53999999999999,
+      "end": 111.7,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 112.7,
+      "end": 114.2,
+      "en": "48 pixels.",
+      "zh": "設為 48px。"
+    },
+    {
+      "start": 115.09,
+      "end": 115.9,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 116.59,
+      "end": 118.18,
+      "en": "48 pixels.",
+      "zh": "也是 48px。"
+    },
+    {
+      "start": 118.85,
+      "end": 119.87,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 120.79,
+      "end": 122.17,
+      "en": "This purple color.",
+      "zh": "使用紫色。"
+    },
+    {
+      "start": 123.35,
+      "end": 124.82,
+      "en": "Border radius.",
+      "zh": "border-radius"
+    },
+    {
+      "start": 125.71,
+      "end": 128.35,
+      "en": "50% then top.",
+      "zh": "設為 50%，再加入 top，"
+    },
+    {
+      "start": 128.94,
+      "end": 130.65,
+      "en": "Negative ten pixels.",
+      "zh": "設為 -10px。"
+    },
+    {
+      "start": 131.17,
+      "end": 134.17,
+      "en": "We also want to add a black border around it.",
+      "zh": "也希望周圍有黑色邊框。"
+    },
+    {
+      "start": 134.17,
+      "end": 136,
+      "en": "I will add border.",
+      "zh": "加入 border，"
+    },
+    {
+      "start": 136.69,
+      "end": 139.15,
+      "en": "Two pixels solid.",
+      "zh": "設為 2px solid。"
+    },
+    {
+      "start": 141.97,
+      "end": 145.09,
+      "en": "And now you can see we have this top part here.",
+      "zh": "現在有了頭頂這一塊。"
+    },
+    {
+      "start": 146.07,
+      "end": 148.59,
+      "en": "Below that I will target the head div.",
+      "zh": "下面選取 head。"
+    },
+    {
+      "start": 149.5,
+      "end": 150.94,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 151.64,
+      "end": 152.69,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 153.15,
+      "end": 154.05,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 155.28,
+      "end": 157.53,
+      "en": "144 pixels.",
+      "zh": "設為 144px。"
+    },
+    {
+      "start": 158.2,
+      "end": 158.95,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 159.93,
+      "end": 161.97,
+      "en": "144 pixels.",
+      "zh": "也是 144px。"
+    },
+    {
+      "start": 162.54,
+      "end": 163.53,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 164.51,
+      "end": 165.41,
+      "en": "White.",
+      "zh": "設為 white。"
+    },
+    {
+      "start": 166.32,
+      "end": 168.51,
+      "en": "Then I'll add border radius.",
+      "zh": "再加入 border-radius。"
+    },
+    {
+      "start": 169.24,
+      "end": 173.26,
+      "en": "64 pixels at the top left and top right corners.",
+      "zh": "左上與右上角設為 64px。"
+    },
+    {
+      "start": 175.07999999999998,
+      "end": 179.01,
+      "en": "And 56 pixels in the bottom right and bottom left corners.",
+      "zh": "右下與左下角設為 56px。"
+    },
+    {
+      "start": 179.88,
+      "end": 181.77,
+      "en": "I will also add border.",
+      "zh": "也加入 border，"
+    },
+    {
+      "start": 182.91,
+      "end": 184.11,
+      "en": "Two pixels.",
+      "zh": "厚度 2px，"
+    },
+    {
+      "start": 184.63,
+      "end": 185.53,
+      "en": "Solid.",
+      "zh": "類型 solid，"
+    },
+    {
+      "start": 186.59,
+      "end": 187.25,
+      "en": "Black.",
+      "zh": "顏色 black。"
+    },
+    {
+      "start": 189.18,
+      "end": 192.57,
+      "en": "Then to move it a little towards the bottom I will add top.",
+      "zh": "為了稍微向下移，加入 top，"
+    },
+    {
+      "start": 193.34,
+      "end": 194.78,
+      "en": "16 pixels.",
+      "zh": "設為 16px。"
+    },
+    {
+      "start": 195.99,
+      "end": 200.01,
+      "en": "And now you can see we have the outer white head here.",
+      "zh": "現在有了外層白色頭部。"
+    },
+    {
+      "start": 200.31,
+      "end": 202.32,
+      "en": "Let's create the inner part of the head.",
+      "zh": "接著做裡面的部分。"
+    },
+    {
+      "start": 202.35,
+      "end": 205.2,
+      "en": "I will target the div with the class of face.",
+      "zh": "選取 face。"
+    },
+    {
+      "start": 207.76,
+      "end": 209.29,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 210.32,
+      "end": 212.54,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 213.46,
+      "end": 215.74,
+      "en": "112 pixels.",
+      "zh": "設為 112px。"
+    },
+    {
+      "start": 218.32,
+      "end": 220.32999999999998,
+      "en": "112 pixels.",
+      "zh": "height 也是 112px。"
+    },
+    {
+      "start": 220.69,
+      "end": 221.74,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 222.81,
+      "end": 224.22,
+      "en": "This beige color.",
+      "zh": "使用米色。"
+    },
+    {
+      "start": 225.02,
+      "end": 226.43,
+      "en": "Border radius.",
+      "zh": "border-radius"
+    },
+    {
+      "start": 227.82999999999998,
+      "end": 229.32999999999998,
+      "en": "48 pixels.",
+      "zh": "設為 48px。"
+    },
+    {
+      "start": 230,
+      "end": 231.35,
+      "en": "Then border.",
+      "zh": "再加入 border，"
+    },
+    {
+      "start": 232.21,
+      "end": 233.35,
+      "en": "Two pixels.",
+      "zh": "厚度 2px，"
+    },
+    {
+      "start": 233.88,
+      "end": 234.84,
+      "en": "Solid.",
+      "zh": "類型 solid，"
+    },
+    {
+      "start": 235.94,
+      "end": 236.6,
+      "en": "Black.",
+      "zh": "顏色 black。"
+    },
+    {
+      "start": 238.05,
+      "end": 239.85,
+      "en": "Then I'll add top.",
+      "zh": "再加入 top，"
+    },
+    {
+      "start": 240.54,
+      "end": 242.19,
+      "en": "32 pixels.",
+      "zh": "設為 32px。"
+    },
+    {
+      "start": 242.49,
+      "end": 246.48,
+      "en": "And as you can see, the beige part is now centered inside the head.",
+      "zh": "米色部分現在置中於頭部。"
+    },
+    {
+      "start": 247.29,
+      "end": 255.3,
+      "en": "Next, we want to create the left and right eyes, and we will do that using the before and after pseudo elements of the face div.",
+      "zh": "接著用 face 的 ::before 與 ::after 製作左右眼。"
+    },
+    {
+      "start": 255.3,
+      "end": 257.25,
+      "en": "So I will target both of them.",
+      "zh": "同時選取它們。"
+    },
+    {
+      "start": 262.09,
+      "end": 263.56,
+      "en": "Then add content.",
+      "zh": "加入 content，"
+    },
+    {
+      "start": 265.42,
+      "end": 266.8,
+      "en": "Empty strings.",
+      "zh": "使用空字串。"
+    },
+    {
+      "start": 267.79,
+      "end": 268.75,
+      "en": "Position.",
+      "zh": "position"
+    },
+    {
+      "start": 269.3,
+      "end": 270.5,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 271.03,
+      "end": 271.96,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 272.65999999999997,
+      "end": 273.98,
+      "en": "Eight pixels.",
+      "zh": "設為 8px。"
+    },
+    {
+      "start": 274.72,
+      "end": 275.53,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 276.07,
+      "end": 277.72,
+      "en": "48 pixels.",
+      "zh": "設為 48px。"
+    },
+    {
+      "start": 278.14,
+      "end": 279.4,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 279.49,
+      "end": 280.51,
+      "en": "Black.",
+      "zh": "使用 black。"
+    },
+    {
+      "start": 281,
+      "end": 282.5,
+      "en": "Then I'll add top.",
+      "zh": "再加入 top，"
+    },
+    {
+      "start": 283.23,
+      "end": 284.85,
+      "en": "32 pixels.",
+      "zh": "設為 32px。"
+    },
+    {
+      "start": 285.43,
+      "end": 291.13,
+      "en": "Then to position each div individually, I will target the before pseudo element.",
+      "zh": "為了分別定位，先選取 ::before，"
+    },
+    {
+      "start": 291.90999999999997,
+      "end": 293.23,
+      "en": "And add left.",
+      "zh": "加入 left，"
+    },
+    {
+      "start": 293.95,
+      "end": 295.33,
+      "en": "30 pixels.",
+      "zh": "設為 30px。"
+    },
+    {
+      "start": 295.63,
+      "end": 298.96,
+      "en": "Then below that I will target the after pseudo element.",
+      "zh": "下面再選取 ::after，"
+    },
+    {
+      "start": 300.37,
+      "end": 301.69,
+      "en": "And add left.",
+      "zh": "加入 left，"
+    },
+    {
+      "start": 303.18,
+      "end": 304.8,
+      "en": "76 pixels.",
+      "zh": "設為 76px。"
+    },
+    {
+      "start": 305.76,
+      "end": 309.99,
+      "en": "And now, as you can see, we have the two eyes positioned in their places.",
+      "zh": "兩隻眼睛現在都在需要的位置。"
+    },
+    {
+      "start": 310.35,
+      "end": 312.45,
+      "en": "Next, let's create the body.",
+      "zh": "接著製作身體。"
+    },
+    {
+      "start": 312.45,
+      "end": 317.16,
+      "en": "I will go back to my HTML and below the face div I will add another div.",
+      "zh": "回到 HTML，在 face 下面新增 div，"
+    },
+    {
+      "start": 318.04,
+      "end": 319.93,
+      "en": "With a class of body.",
+      "zh": "類別設為 body。"
+    },
+    {
+      "start": 321.43,
+      "end": 324.7,
+      "en": "Then go back to our CSS and target it.",
+      "zh": "回到 CSS 選取它。"
+    },
+    {
+      "start": 328.04,
+      "end": 329.54,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 330.59,
+      "end": 332.87,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 333.78,
+      "end": 335.4,
+      "en": "96 pixels.",
+      "zh": "設為 96px。"
+    },
+    {
+      "start": 336.38,
+      "end": 337.04,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 338.02,
+      "end": 340.09000000000003,
+      "en": "112 pixels.",
+      "zh": "設為 112px。"
+    },
+    {
+      "start": 341.77,
+      "end": 342.88,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 344.32,
+      "end": 345.52,
+      "en": "This purple color.",
+      "zh": "使用紫色。"
+    },
+    {
+      "start": 346.99,
+      "end": 348.76,
+      "en": "Then border radius.",
+      "zh": "再加入 border-radius。"
+    },
+    {
+      "start": 349.57,
+      "end": 359.14,
+      "en": "160 pixels from the top left and top right corners, then 144 pixels from the bottom left and bottom right corners.",
+      "zh": "左上與右上角設為 160px，左下與右下角設為 144px。"
+    },
+    {
+      "start": 359.77,
+      "end": 362.56,
+      "en": "Then to change its position, I will add top.",
+      "zh": "為了改變位置，加入 top，"
+    },
+    {
+      "start": 363.84,
+      "end": 365.94,
+      "en": "148 pixels.",
+      "zh": "設為 148px。"
+    },
+    {
+      "start": 370.14,
+      "end": 376.71,
+      "en": "And now you can see the body has moved here and is in its position, but the head is covering it up.",
+      "zh": "現在身體已移到這裡；這裡的口述提到頭部會蓋住它。"
+    },
+    {
+      "start": 377.07,
+      "end": 378.18,
+      "en": "Let's change that.",
+      "zh": "接著調整層級。"
+    },
+    {
+      "start": 378.18,
+      "end": 381,
+      "en": "So I will go up here inside the head div.",
+      "zh": "到上面的 head，"
+    },
+    {
+      "start": 383.98,
+      "end": 385.9,
+      "en": "And add a z index.",
+      "zh": "加入 z-index，"
+    },
+    {
+      "start": 386.81,
+      "end": 388.49,
+      "en": "Five, for example.",
+      "zh": "例如設為 5。"
+    },
+    {
+      "start": 389.63,
+      "end": 392.63,
+      "en": "Then at the face div and add z index.",
+      "zh": "face 也加入 z-index，"
+    },
+    {
+      "start": 394.35,
+      "end": 395.94,
+      "en": "Five as well.",
+      "zh": "同樣設為 5。"
+    },
+    {
+      "start": 397.07,
+      "end": 400.1,
+      "en": "Then inside the body I will add z index.",
+      "zh": "body 則加入 z-index，"
+    },
+    {
+      "start": 402.93,
+      "end": 403.83,
+      "en": "For.",
+      "zh": "設為 4。"
+    },
+    {
+      "start": 404.46,
+      "end": 407.49,
+      "en": "And just like that, the head is covering up the body.",
+      "zh": "這樣頭部就會蓋住身體。"
+    },
+    {
+      "start": 408.18,
+      "end": 411.84000000000003,
+      "en": "Okay, let's create the left and right arms.",
+      "zh": "接著製作左右手臂。"
+    },
+    {
+      "start": 411.84000000000003,
+      "end": 416.73,
+      "en": "Now I will go back to my HTML and below the body I will add a new div.",
+      "zh": "回到 HTML，在 body 下面新增 div，"
+    },
+    {
+      "start": 420.3,
+      "end": 422.22,
+      "en": "With a class of right arm.",
+      "zh": "類別設為 right-arm。"
+    },
+    {
+      "start": 427.19,
+      "end": 430.85,
+      "en": "Duplicate it and change the class name to Left Arm.",
+      "zh": "複製後，將類別改為 left-arm。"
+    },
+    {
+      "start": 432.03,
+      "end": 435.75,
+      "en": "Then I'll go back to my CSS and target the right arm.",
+      "zh": "回到 CSS 選取 right-arm。"
+    },
+    {
+      "start": 439.74,
+      "end": 441.24,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 442.13,
+      "end": 444.2,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 445.06,
+      "end": 446.56,
+      "en": "16 pixels.",
+      "zh": "設為 16px。"
+    },
+    {
+      "start": 449.31,
+      "end": 451.08,
+      "en": "72 pixels.",
+      "zh": "height 為 72px。"
+    },
+    {
+      "start": 451.69,
+      "end": 452.8,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 453.78,
+      "end": 454.71,
+      "en": "White.",
+      "zh": "設為 white。"
+    },
+    {
+      "start": 455.68,
+      "end": 461.29,
+      "en": "Then to change its position, I will add top 152 pixels.",
+      "zh": "為了改變位置，加入 top: 152px。"
+    },
+    {
+      "start": 464.09000000000003,
+      "end": 465.89,
+      "en": "220 pixels.",
+      "zh": "另一個定位值是 220px。"
+    },
+    {
+      "start": 467.45,
+      "end": 469.82,
+      "en": "Then we want to rotate it to the left.",
+      "zh": "再讓它向左旋轉。"
+    },
+    {
+      "start": 469.82,
+      "end": 471.83,
+      "en": "So I will add transform.",
+      "zh": "加入 transform，"
+    },
+    {
+      "start": 472.34000000000003,
+      "end": 473.27,
+      "en": "Rotate.",
+      "zh": "使用 rotate，"
+    },
+    {
+      "start": 473.78,
+      "end": 477.56,
+      "en": "And I will rotate it by -37 degrees.",
+      "zh": "旋轉 -37 度。"
+    },
+    {
+      "start": 478.04,
+      "end": 482.84,
+      "en": "And then I'll add border two pixels solid.",
+      "zh": "再加入 border: 2px solid，"
+    },
+    {
+      "start": 483.39,
+      "end": 484.11,
+      "en": "Black.",
+      "zh": "顏色 black。"
+    },
+    {
+      "start": 485.53,
+      "end": 488.68,
+      "en": "Then z index one.",
+      "zh": "再加上 z-index: 1。"
+    },
+    {
+      "start": 489.68,
+      "end": 496.61,
+      "en": "And finally, to get the curves on the top right corner, I will add border top right radius.",
+      "zh": "最後為了讓右上角有圓弧，加入 border-top-right-radius，"
+    },
+    {
+      "start": 497.52,
+      "end": 499.02,
+      "en": "16 pixels.",
+      "zh": "設為 16px。"
+    },
+    {
+      "start": 499.8,
+      "end": 503.16,
+      "en": "And as you can see, we have created the right arm.",
+      "zh": "右手臂就完成了。"
+    },
+    {
+      "start": 503.16,
+      "end": 505.92,
+      "en": "But now let's create the right hand.",
+      "zh": "接著做右手。"
+    },
+    {
+      "start": 505.95,
+      "end": 510.84,
+      "en": "I will go back to my HTML and below the right arm I will add a new div.",
+      "zh": "回到 HTML，在 right-arm 下面新增 div，"
+    },
+    {
+      "start": 511.49,
+      "end": 513.83,
+      "en": "With the class of right hand.",
+      "zh": "類別設為 right-hand。"
+    },
+    {
+      "start": 516.18,
+      "end": 519.78,
+      "en": "Then I'll go back to my CSS and target that class.",
+      "zh": "回到 CSS 選取它。"
+    },
+    {
+      "start": 523.64,
+      "end": 525.23,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 525.91,
+      "end": 528.16,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 529,
+      "end": 530.65,
+      "en": "35 pixels.",
+      "zh": "設為 35px。"
+    },
+    {
+      "start": 531.28,
+      "end": 531.97,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 533.04,
+      "end": 534.66,
+      "en": "35 pixels.",
+      "zh": "也是 35px。"
+    },
+    {
+      "start": 535.14,
+      "end": 536.28,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 537.26,
+      "end": 538.67,
+      "en": "This purple color.",
+      "zh": "使用紫色。"
+    },
+    {
+      "start": 539.39,
+      "end": 540.5,
+      "en": "Then top.",
+      "zh": "再加入 top，"
+    },
+    {
+      "start": 542.86,
+      "end": 544.69,
+      "en": "208 pixels.",
+      "zh": "設為 208px。"
+    },
+    {
+      "start": 549.22,
+      "end": 551.41,
+      "en": "238 pixels.",
+      "zh": "另一個定位值是 238px。"
+    },
+    {
+      "start": 551.47,
+      "end": 553.99,
+      "en": "I will also add border radius.",
+      "zh": "也加入 border-radius，"
+    },
+    {
+      "start": 554.6,
+      "end": 555.8,
+      "en": "50%.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 556.37,
+      "end": 560.45,
+      "en": "Then border two pixels solid.",
+      "zh": "再加入 border: 2px solid，"
+    },
+    {
+      "start": 561.1,
+      "end": 561.82,
+      "en": "Black.",
+      "zh": "顏色 black。"
+    },
+    {
+      "start": 564.07,
+      "end": 572.56,
+      "en": "And in order to make it appear on top of or in front of the arm, we will add a higher z index value, let's say two.",
+      "zh": "為了顯示在手臂前方，使用更高的 z-index，例如 2。"
+    },
+    {
+      "start": 575.43,
+      "end": 579.9,
+      "en": "And as you can see, we have this circle here representing the right hand.",
+      "zh": "現在這個圓形就是右手。"
+    },
+    {
+      "start": 580.23,
+      "end": 581.88,
+      "en": "Now let's work on the left arm.",
+      "zh": "接著做左手臂。"
+    },
+    {
+      "start": 581.88,
+      "end": 590.07,
+      "en": "If we take a look at our finished project, you can see the left arm is shorter and Bomberman is making the victory sign.",
+      "zh": "看看完成作品，左手臂較短，而且轟炸超人在比勝利手勢。"
+    },
+    {
+      "start": 590.07,
+      "end": 593.97,
+      "en": "So let's go back to our CSS and start working on that.",
+      "zh": "回到 CSS 開始製作。"
+    },
+    {
+      "start": 593.97,
+      "end": 597.45,
+      "en": "I will target the div with the class of left arm.",
+      "zh": "選取 left-arm。"
+    },
+    {
+      "start": 601.75,
+      "end": 603.31,
+      "en": "Then add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 604.65,
+      "end": 605.52,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 606.07,
+      "end": 606.97,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 607.61,
+      "end": 609.14,
+      "en": "16 pixels.",
+      "zh": "設為 16px。"
+    },
+    {
+      "start": 610.29,
+      "end": 610.92,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 612.03,
+      "end": 613.44,
+      "en": "40 pixels.",
+      "zh": "設為 40px。"
+    },
+    {
+      "start": 614.03,
+      "end": 615.11,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 616.26,
+      "end": 617.07,
+      "en": "White.",
+      "zh": "設為 white。"
+    },
+    {
+      "start": 618.02,
+      "end": 618.95,
+      "en": "Then top.",
+      "zh": "再加入 top，"
+    },
+    {
+      "start": 620.2,
+      "end": 622.57,
+      "en": "165 pixels.",
+      "zh": "設為 165px。"
+    },
+    {
+      "start": 625.02,
+      "end": 627.03,
+      "en": "120 pixels.",
+      "zh": "另一個定位值是 120px。"
+    },
+    {
+      "start": 627.91,
+      "end": 629.92,
+      "en": "I will also add border.",
+      "zh": "也加入 border，"
+    },
+    {
+      "start": 631.24,
+      "end": 635.05,
+      "en": "Two pixels solid black.",
+      "zh": "設為 2px solid black。"
+    },
+    {
+      "start": 637.15,
+      "end": 639.73,
+      "en": "Then border top left radius.",
+      "zh": "再加入 border-top-left-radius，"
+    },
+    {
+      "start": 640.85,
+      "end": 642.47,
+      "en": "16 pixels.",
+      "zh": "設為 16px。"
+    },
+    {
+      "start": 644.2,
+      "end": 647.26,
+      "en": "Then we want it to appear in front of the body.",
+      "zh": "希望它出現在身體前方。"
+    },
+    {
+      "start": 647.26,
+      "end": 650.2,
+      "en": "So we will add z index.",
+      "zh": "所以加入 z-index，"
+    },
+    {
+      "start": 652.07,
+      "end": 653.72,
+      "en": "Ten, for example.",
+      "zh": "例如設為 10。"
+    },
+    {
+      "start": 654.11,
+      "end": 657.32,
+      "en": "I will also add border top right radius.",
+      "zh": "也加入 border-top-right-radius，"
+    },
+    {
+      "start": 658.53,
+      "end": 659.76,
+      "en": "Eight pixels.",
+      "zh": "設為 8px。"
+    },
+    {
+      "start": 660.64,
+      "end": 662.74,
+      "en": "Then finally we want to skew it.",
+      "zh": "最後讓它傾斜。"
+    },
+    {
+      "start": 662.74,
+      "end": 664.72,
+      "en": "So I will add transform.",
+      "zh": "加入 transform，"
+    },
+    {
+      "start": 665.96,
+      "end": 666.83,
+      "en": "Skew.",
+      "zh": "使用 skew，"
+    },
+    {
+      "start": 668.08,
+      "end": 672.19,
+      "en": "-11 degrees on the x axis horizontally.",
+      "zh": "x 軸水平方向為 -11 度，"
+    },
+    {
+      "start": 672.76,
+      "end": 677.11,
+      "en": "And -35 degrees on the y axis vertically.",
+      "zh": "y 軸垂直方向為 -35 度。"
+    },
+    {
+      "start": 677.5,
+      "end": 681.25,
+      "en": "As you can see, we only need to place the hand in its place.",
+      "zh": "現在只要把手放到正確位置。"
+    },
+    {
+      "start": 681.25,
+      "end": 688.63,
+      "en": "But first let's go back to our HTML and below the left arm I will add a new div.",
+      "zh": "先回到 HTML，在 left-arm 下面新增 div，"
+    },
+    {
+      "start": 689.26,
+      "end": 691.54,
+      "en": "Give it a class of left hand.",
+      "zh": "類別設為 left-hand。"
+    },
+    {
+      "start": 693.63,
+      "end": 698.07,
+      "en": "Then I'll go back to my CSS and copy the right hand code.",
+      "zh": "回到 CSS，複製右手的程式碼，"
+    },
+    {
+      "start": 703.3,
+      "end": 706.66,
+      "en": "Paste it here and target the left hand instead.",
+      "zh": "貼到這裡，改選左手。"
+    },
+    {
+      "start": 709.65,
+      "end": 713.19,
+      "en": "Then change top to 185 pixels.",
+      "zh": "top 改成 185px。"
+    },
+    {
+      "start": 716.2,
+      "end": 718.63,
+      "en": "And left to 99 pixels.",
+      "zh": "left 改成 99px。"
+    },
+    {
+      "start": 721.23,
+      "end": 724.44,
+      "en": "I will also change the z index to 15.",
+      "zh": "z-index 也改成 15，"
+    },
+    {
+      "start": 724.47,
+      "end": 726.42,
+      "en": "A higher value than the left arm.",
+      "zh": "比左手臂更高。"
+    },
+    {
+      "start": 726.42,
+      "end": 729.81,
+      "en": "And as you can see, we have the left hand placed where it should be.",
+      "zh": "左手現在位於需要的位置。"
+    },
+    {
+      "start": 730.35,
+      "end": 736.08,
+      "en": "Okay, we'll create the two fingers on the left hand using the before and after pseudo elements.",
+      "zh": "接著用 ::before 和 ::after 製作左手的兩根手指。"
+    },
+    {
+      "start": 736.08,
+      "end": 740.25,
+      "en": "So I will target the before pseudo element of the left hand div.",
+      "zh": "先選取 left-hand 的 ::before。"
+    },
+    {
+      "start": 745.29,
+      "end": 746.88,
+      "en": "Then add content.",
+      "zh": "加入 content，"
+    },
+    {
+      "start": 748.74,
+      "end": 750,
+      "en": "Empty strings.",
+      "zh": "使用空字串。"
+    },
+    {
+      "start": 751.22,
+      "end": 752.12,
+      "en": "Position.",
+      "zh": "position"
+    },
+    {
+      "start": 753.67,
+      "end": 755.98,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 758.37,
+      "end": 759.57,
+      "en": "Eight pixels.",
+      "zh": "設為 8px。"
+    },
+    {
+      "start": 760.74,
+      "end": 761.43,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 762.75,
+      "end": 764.22,
+      "en": "18 pixels.",
+      "zh": "設為 18px。"
+    },
+    {
+      "start": 765.02,
+      "end": 766.13,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 767.52,
+      "end": 768.93,
+      "en": "Our purple color.",
+      "zh": "使用紫色。"
+    },
+    {
+      "start": 771,
+      "end": 772.08,
+      "en": "Then top.",
+      "zh": "再加入 top，"
+    },
+    {
+      "start": 773.48,
+      "end": 775.94,
+      "en": "-21 pixels.",
+      "zh": "設為 -21px。"
+    },
+    {
+      "start": 778.57,
+      "end": 779.92,
+      "en": "18 pixels.",
+      "zh": "另一個定位值是 18px。"
+    },
+    {
+      "start": 783.43,
+      "end": 786.01,
+      "en": "I will also add border radius.",
+      "zh": "也加入 border-radius。"
+    },
+    {
+      "start": 787.67,
+      "end": 791.48,
+      "en": "16 pixels at the top left and top right corners.",
+      "zh": "左上與右上角設為 16px。"
+    },
+    {
+      "start": 793.74,
+      "end": 795.93,
+      "en": "And zero at the bottom corners.",
+      "zh": "底下兩個角則為 0。"
+    },
+    {
+      "start": 796.83,
+      "end": 798.81,
+      "en": "Below that I will add border.",
+      "zh": "下面加入 border，"
+    },
+    {
+      "start": 800.68,
+      "end": 802,
+      "en": "Two pixels.",
+      "zh": "厚度 2px，"
+    },
+    {
+      "start": 803.41,
+      "end": 804.43,
+      "en": "Solid.",
+      "zh": "類型 solid，"
+    },
+    {
+      "start": 806.06,
+      "end": 806.81,
+      "en": "Black.",
+      "zh": "顏色 black。"
+    },
+    {
+      "start": 808.72,
+      "end": 810.94,
+      "en": "Then finally transform.",
+      "zh": "最後加入 transform，"
+    },
+    {
+      "start": 812.07,
+      "end": 813.3,
+      "en": "Rotate.",
+      "zh": "使用 rotate，"
+    },
+    {
+      "start": 813.74,
+      "end": 815.18,
+      "en": "Nine degrees.",
+      "zh": "旋轉 9 度。"
+    },
+    {
+      "start": 816.04,
+      "end": 819.28,
+      "en": "As you can see, we have created the right finger.",
+      "zh": "右邊的手指就完成了。"
+    },
+    {
+      "start": 819.61,
+      "end": 821.44,
+      "en": "Let's quickly create the left one.",
+      "zh": "快速做左邊那根。"
+    },
+    {
+      "start": 821.44,
+      "end": 823.48,
+      "en": "I will duplicate that code.",
+      "zh": "複製這段，"
+    },
+    {
+      "start": 828.46,
+      "end": 830.71,
+      "en": "Target the after pseudo element.",
+      "zh": "改選 ::after。"
+    },
+    {
+      "start": 832.08,
+      "end": 835.35,
+      "en": "Then change top to -19 pixels.",
+      "zh": "將 top 改為 -19px。"
+    },
+    {
+      "start": 837.41,
+      "end": 839.12,
+      "en": "And left to zero.",
+      "zh": "left 改為 0。"
+    },
+    {
+      "start": 842.49,
+      "end": 848.13,
+      "en": "I will also change the rotation degree to -22 degrees instead of nine.",
+      "zh": "旋轉角度也從 9 度改為 -22 度。"
+    },
+    {
+      "start": 848.76,
+      "end": 852,
+      "en": "And just like that, everyone, we have finished the left hand.",
+      "zh": "各位，這樣就完成左手。"
+    },
+    {
+      "start": 852.18,
+      "end": 852.9,
+      "en": "Awesome.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 852.9,
+      "end": 855.51,
+      "en": "Let's create the left and right legs.",
+      "zh": "接著製作左右腿。"
+    },
+    {
+      "start": 856.02,
+      "end": 860.04,
+      "en": "I will go to our HTML and add a new div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 862,
+      "end": 864.31,
+      "en": "Give it a class of left leg.",
+      "zh": "類別設為 left-leg。"
+    },
+    {
+      "start": 867.67,
+      "end": 870.79,
+      "en": "Then another div with a class of right leg.",
+      "zh": "再加入 right-leg 的 div。"
+    },
+    {
+      "start": 872.64,
+      "end": 874.26,
+      "en": "Then left foot.",
+      "zh": "接著是 left-foot，"
+    },
+    {
+      "start": 877.14,
+      "end": 878.46,
+      "en": "And right foot.",
+      "zh": "以及 right-foot。"
+    },
+    {
+      "start": 881.66,
+      "end": 882.32,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 882.32,
+      "end": 885.62,
+      "en": "I will go back to my CSS and target the left leg.",
+      "zh": "回到 CSS 選取 left-leg，"
+    },
+    {
+      "start": 889.12,
+      "end": 891.25,
+      "en": "As well as the right leg divs.",
+      "zh": "以及 right-leg。"
+    },
+    {
+      "start": 896.12,
+      "end": 898.55,
+      "en": "And I will add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 899.85,
+      "end": 900.81,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 902.01,
+      "end": 902.88,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 903.99,
+      "end": 905.52,
+      "en": "16 pixels.",
+      "zh": "設為 16px。"
+    },
+    {
+      "start": 907.27,
+      "end": 908.08,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 908.75,
+      "end": 910.34,
+      "en": "56 pixels.",
+      "zh": "設為 56px。"
+    },
+    {
+      "start": 911.13,
+      "end": 912.21,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 912.93,
+      "end": 913.74,
+      "en": "White.",
+      "zh": "設為 white。"
+    },
+    {
+      "start": 915.84,
+      "end": 918.09,
+      "en": "256 pixels.",
+      "zh": "這裡的定位值是 256px。"
+    },
+    {
+      "start": 918.51,
+      "end": 919.47,
+      "en": "Border.",
+      "zh": "再加入 border，"
+    },
+    {
+      "start": 920.18,
+      "end": 922.64,
+      "en": "Two pixels solid.",
+      "zh": "設為 2px solid，"
+    },
+    {
+      "start": 923.46,
+      "end": 924.18,
+      "en": "Black.",
+      "zh": "顏色 black。"
+    },
+    {
+      "start": 925.36,
+      "end": 929.05,
+      "en": "Then below that I will target the left leg only.",
+      "zh": "下面只選取左腿，"
+    },
+    {
+      "start": 930.71,
+      "end": 932.06,
+      "en": "And add left.",
+      "zh": "加入 left，"
+    },
+    {
+      "start": 932.6,
+      "end": 936.71,
+      "en": "144 pixels, then transform.",
+      "zh": "設為 144px，再加入 transform，"
+    },
+    {
+      "start": 937.76,
+      "end": 938.81,
+      "en": "Rotate.",
+      "zh": "使用 rotate，"
+    },
+    {
+      "start": 939.42,
+      "end": 940.74,
+      "en": "Three degrees.",
+      "zh": "旋轉 3 度。"
+    },
+    {
+      "start": 942.9,
+      "end": 945.03,
+      "en": "Then I'll duplicate that code.",
+      "zh": "複製這段，"
+    },
+    {
+      "start": 946.55,
+      "end": 948.23,
+      "en": "Target the right leg.",
+      "zh": "改選右腿。"
+    },
+    {
+      "start": 950.25,
+      "end": 957.6,
+      "en": "And change left to 184 pixels and the rotation degree to negative three degrees.",
+      "zh": "left 改為 184px，旋轉角度改為 -3 度。"
+    },
+    {
+      "start": 958.36,
+      "end": 962.83,
+      "en": "And now you can see both the left and right legs are where they should be.",
+      "zh": "左右腿現在都位於需要的位置。"
+    },
+    {
+      "start": 963.16,
+      "end": 963.73,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 963.73,
+      "end": 966.76,
+      "en": "Below that I will target the left foot div.",
+      "zh": "下面選取 left-foot，"
+    },
+    {
+      "start": 970.41,
+      "end": 972.24,
+      "en": "And the right foot as well.",
+      "zh": "以及 right-foot。"
+    },
+    {
+      "start": 974.83,
+      "end": 977.26,
+      "en": "Then inside them I will add position.",
+      "zh": "在裡面加入 position，"
+    },
+    {
+      "start": 978.68,
+      "end": 979.67,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 980.54,
+      "end": 981.47,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 982.77,
+      "end": 984,
+      "en": "40 pixels.",
+      "zh": "設為 40px。"
+    },
+    {
+      "start": 987.2,
+      "end": 988.67,
+      "en": "24 pixels.",
+      "zh": "height 為 24px。"
+    },
+    {
+      "start": 989.55,
+      "end": 990.69,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 992.28,
+      "end": 993.54,
+      "en": "Our purple color.",
+      "zh": "使用紫色。"
+    },
+    {
+      "start": 994.24,
+      "end": 995.74,
+      "en": "Border radius.",
+      "zh": "border-radius"
+    },
+    {
+      "start": 996.56,
+      "end": 998.06,
+      "en": "32 pixels.",
+      "zh": "設為 32px。"
+    },
+    {
+      "start": 999.25,
+      "end": 1000.24,
+      "en": "Border.",
+      "zh": "再加入 border，"
+    },
+    {
+      "start": 1001.92,
+      "end": 1003.21,
+      "en": "Two pixels.",
+      "zh": "厚度 2px，"
+    },
+    {
+      "start": 1004.08,
+      "end": 1005.01,
+      "en": "Solid.",
+      "zh": "類型 solid。"
+    },
+    {
+      "start": 1008.97,
+      "end": 1009.99,
+      "en": "Then top.",
+      "zh": "再加入 top，"
+    },
+    {
+      "start": 1011.17,
+      "end": 1013.21,
+      "en": "304 pixels.",
+      "zh": "設為 304px。"
+    },
+    {
+      "start": 1013.93,
+      "end": 1015.73,
+      "en": "And z index.",
+      "zh": "z-index"
+    },
+    {
+      "start": 1016.84,
+      "end": 1017.5,
+      "en": "Ten.",
+      "zh": "設為 10。"
+    },
+    {
+      "start": 1018.71,
+      "end": 1021.71,
+      "en": "Then below that I will target just the left foot.",
+      "zh": "下面只選取左腳，"
+    },
+    {
+      "start": 1024.9,
+      "end": 1026.34,
+      "en": "And add left.",
+      "zh": "加入 left，"
+    },
+    {
+      "start": 1027.73,
+      "end": 1029.77,
+      "en": "130 pixels.",
+      "zh": "設為 130px。"
+    },
+    {
+      "start": 1031.82,
+      "end": 1034.31,
+      "en": "Then target the right foot only.",
+      "zh": "再只選取右腳，"
+    },
+    {
+      "start": 1036.77,
+      "end": 1037.79,
+      "en": "And add left.",
+      "zh": "加入 left，"
+    },
+    {
+      "start": 1040.31,
+      "end": 1042.68,
+      "en": "175 pixels.",
+      "zh": "設為 175px。"
+    },
+    {
+      "start": 1043.13,
+      "end": 1046.55,
+      "en": "And as you can see, we have created the left and right feet.",
+      "zh": "左右腳就做好了。"
+    },
+    {
+      "start": 1047.06,
+      "end": 1049.43,
+      "en": "And with that, we have finished creating this project.",
+      "zh": "這樣就完成整個圖案。"
+    },
+    {
+      "start": 1049.43,
+      "end": 1053.48,
+      "en": "But let's add some animation to the eyes and the left hand.",
+      "zh": "不過再替眼睛與左手加上一點動畫。"
+    },
+    {
+      "start": 1053.51,
+      "end": 1055.43,
+      "en": "I will create a new animation.",
+      "zh": "建立新動畫，"
+    },
+    {
+      "start": 1059.46,
+      "end": 1060.81,
+      "en": "Name it eyes.",
+      "zh": "命名為 eyes。"
+    },
+    {
+      "start": 1064.81,
+      "end": 1067.27,
+      "en": "Then inside it at 0%.",
+      "zh": "在裡面的 0%，"
+    },
+    {
+      "start": 1067.27,
+      "end": 1071.71,
+      "en": "At the beginning of the animation duration I will add transform.",
+      "zh": "也就是動畫開始時，加入 transform，"
+    },
+    {
+      "start": 1073.27,
+      "end": 1074.74,
+      "en": "Scale Y.",
+      "zh": "使用 scaleY，"
+    },
+    {
+      "start": 1076.04,
+      "end": 1076.7,
+      "en": "One.",
+      "zh": "設為 1。"
+    },
+    {
+      "start": 1078.06,
+      "end": 1080.34,
+      "en": "Then I'll duplicate that twice.",
+      "zh": "再複製兩次。"
+    },
+    {
+      "start": 1081.38,
+      "end": 1083.06,
+      "en": "Then at 50%.",
+      "zh": "到了 50%，"
+    },
+    {
+      "start": 1084.6,
+      "end": 1088.44,
+      "en": "I will change the scale y value to 0.2.",
+      "zh": "把 scaleY 改為 0.2。"
+    },
+    {
+      "start": 1089.46,
+      "end": 1091.41,
+      "en": "Then at 100%.",
+      "zh": "到了 100%，"
+    },
+    {
+      "start": 1092.07,
+      "end": 1093.99,
+      "en": "I will change it back to one.",
+      "zh": "再改回 1。"
+    },
+    {
+      "start": 1094.78,
+      "end": 1102.79,
+      "en": "So this animation will make the eyes shrink on its vertical axis, on the y axis, and then expand again.",
+      "zh": "這個動畫會讓眼睛沿垂直 y 軸縮小，再重新放大。"
+    },
+    {
+      "start": 1103.39,
+      "end": 1108.16,
+      "en": "Let's add it here inside the before and after pseudo elements of the face.",
+      "zh": "到 face 的 ::before 與 ::after 加上它。"
+    },
+    {
+      "start": 1110.22,
+      "end": 1111.6,
+      "en": "I will add animation.",
+      "zh": "加入 animation，"
+    },
+    {
+      "start": 1113.65,
+      "end": 1114.43,
+      "en": "Eyes.",
+      "zh": "名稱 eyes，"
+    },
+    {
+      "start": 1116.33,
+      "end": 1118.34,
+      "en": "Three seconds as an animation.",
+      "zh": "以 3 秒作為動畫"
+    },
+    {
+      "start": 1118.34,
+      "end": 1118.94,
+      "en": "Duration.",
+      "zh": "持續時間，"
+    },
+    {
+      "start": 1118.94,
+      "end": 1119.72,
+      "en": "Value.",
+      "zh": "也就是 duration 的值。"
+    },
+    {
+      "start": 1121.63,
+      "end": 1124.24,
+      "en": "Then two seconds as a delay value.",
+      "zh": "再使用 2 秒作為延遲。"
+    },
+    {
+      "start": 1125.53,
+      "end": 1127.12,
+      "en": "Then I will add uays.",
+      "zh": "接著加入 ease，"
+    },
+    {
+      "start": 1128.47,
+      "end": 1131.98,
+      "en": "And infinite so that it will repeat itself indefinitely.",
+      "zh": "以及 infinite，讓它無限重複。"
+    },
+    {
+      "start": 1132.34,
+      "end": 1138.73,
+      "en": "And as you can see, everyone, we have this blinking eyes animation that looks exactly the way we want it to.",
+      "zh": "各位，眨眼動畫現在正是我們想要的樣子。"
+    },
+    {
+      "start": 1139.53,
+      "end": 1143.7,
+      "en": "Next, let's add the waving animation for the left hand.",
+      "zh": "接著替左手加上揮手動畫。"
+    },
+    {
+      "start": 1143.73,
+      "end": 1145.92,
+      "en": "I will create a new animation.",
+      "zh": "建立新動畫，"
+    },
+    {
+      "start": 1148.4,
+      "end": 1148.97,
+      "en": "Name it.",
+      "zh": "命名為"
+    },
+    {
+      "start": 1149,
+      "end": 1149.84,
+      "en": "Wave.",
+      "zh": "wave。"
+    },
+    {
+      "start": 1150.71,
+      "end": 1153.29,
+      "en": "Then inside it at 0%.",
+      "zh": "在裡面的 0%，"
+    },
+    {
+      "start": 1154.48,
+      "end": 1156.28,
+      "en": "I will add transform.",
+      "zh": "加入 transform，"
+    },
+    {
+      "start": 1157.78,
+      "end": 1158.83,
+      "en": "Rotate.",
+      "zh": "使用 rotate，"
+    },
+    {
+      "start": 1160.1,
+      "end": 1161.87,
+      "en": "Negative ten degrees.",
+      "zh": "旋轉 -10 度。"
+    },
+    {
+      "start": 1163.57,
+      "end": 1165.61,
+      "en": "Then duplicate that twice.",
+      "zh": "再複製兩次。"
+    },
+    {
+      "start": 1166.55,
+      "end": 1168.14,
+      "en": "And at 50%.",
+      "zh": "到了 50%，"
+    },
+    {
+      "start": 1168.78,
+      "end": 1172.02,
+      "en": "I will change the rotation degree to 20 degrees.",
+      "zh": "將旋轉角度改為 20 度。"
+    },
+    {
+      "start": 1172.5,
+      "end": 1174.21,
+      "en": "Then at 100%.",
+      "zh": "到了 100%，"
+    },
+    {
+      "start": 1175.46,
+      "end": 1178.28,
+      "en": "I will change it back to negative ten degrees.",
+      "zh": "再改回 -10 度。"
+    },
+    {
+      "start": 1179.26,
+      "end": 1182.23,
+      "en": "Then I'll go here inside the left hand div.",
+      "zh": "接著到 left-hand，"
+    },
+    {
+      "start": 1183.32,
+      "end": 1185,
+      "en": "And add animation.",
+      "zh": "加入 animation，"
+    },
+    {
+      "start": 1186.39,
+      "end": 1187.32,
+      "en": "Wave.",
+      "zh": "名稱 wave，"
+    },
+    {
+      "start": 1188.73,
+      "end": 1190.17,
+      "en": "Five seconds.",
+      "zh": "持續 5 秒，"
+    },
+    {
+      "start": 1191.3,
+      "end": 1192.11,
+      "en": "Uays.",
+      "zh": "使用 ease，"
+    },
+    {
+      "start": 1193.69,
+      "end": 1194.71,
+      "en": "Infinite.",
+      "zh": "以及 infinite。"
+    },
+    {
+      "start": 1195.07,
+      "end": 1203.5,
+      "en": "And now, as you can see, the left hand is rotating from left to right, back and forth indefinitely, giving us this waving effect.",
+      "zh": "現在左手會不斷左右來回旋轉，呈現揮手效果。"
+    },
+    {
+      "start": 1203.71,
+      "end": 1206.5,
+      "en": "Let's quickly remove this blue background.",
+      "zh": "快速移除藍色背景。"
+    },
+    {
+      "start": 1209.43,
+      "end": 1214.74,
+      "en": "And just like that everyone, we have finished this really awesome drawing animation.",
+      "zh": "各位，這樣就完成很棒的繪圖動畫。"
+    },
+    {
+      "start": 1214.74,
+      "end": 1218.4,
+      "en": "I hope you liked it and I will see you in the next one.",
+      "zh": "希望你喜歡，下一堂見。"
+    }
+  ]
+}

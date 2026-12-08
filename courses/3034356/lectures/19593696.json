@@ -1,0 +1,703 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19593696",
+  "title": "homer drawing part 3",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fb7b0121e048ef170f9a59c3550abd91e98b568789a4b9a40f109a67fb139e17",
+  "cues": [
+    {
+      "start": 0.71,
+      "end": 1.52,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.52,
+      "end": 3.56,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.62,
+      "end": 13.07,
+      "en": "In this lesson we will continue working on our Homer drawing after creating the nose and the face parts last lesson in this lesson we will create the mouth.",
+      "zh": "上一堂做了鼻子和臉部，這一堂繼續荷馬圖案，製作嘴巴。"
+    },
+    {
+      "start": 13.07,
+      "end": 14.83,
+      "en": "You can see it looks like this.",
+      "zh": "嘴巴看起來是這個樣子。"
+    },
+    {
+      "start": 14.84,
+      "end": 16.67,
+      "en": "But how are we going to create that.",
+      "zh": "要怎麼做？"
+    },
+    {
+      "start": 17,
+      "end": 19.58,
+      "en": "Well let's take it step by step.",
+      "zh": "一步一步來。"
+    },
+    {
+      "start": 19.61,
+      "end": 25.67,
+      "en": "If we take a look at this demo you can see that these are parts that when put together form the mouth shape.",
+      "zh": "看看示範，這些部分組合起來，就會形成嘴巴。"
+    },
+    {
+      "start": 25.7,
+      "end": 31.05,
+      "en": "So if we change the colors of each part to the mouth color they will give us the shape of the mouth.",
+      "zh": "把各部分都改成嘴巴的顏色，就能得到需要的形狀。"
+    },
+    {
+      "start": 31.1,
+      "end": 33.56,
+      "en": "So let's do that really quick and see.",
+      "zh": "快速看看效果。"
+    },
+    {
+      "start": 33.56,
+      "end": 36.14,
+      "en": "Take a closer look at the blue part here.",
+      "zh": "仔細看這塊藍色部分。"
+    },
+    {
+      "start": 36.14,
+      "end": 44.02,
+      "en": "And if I move to the next demo you can see it now has the mouth color and I will do the same for the other parts.",
+      "zh": "切到下一個示範，它已變成嘴巴顏色，其他部分也做相同處理。"
+    },
+    {
+      "start": 44.3,
+      "end": 48.08,
+      "en": "So look and notice how all these parts form the mouth shape.",
+      "zh": "注意這些部分如何組成嘴巴，"
+    },
+    {
+      "start": 48.11,
+      "end": 48.68,
+      "en": "We want",
+      "zh": "也就是我們需要的形狀。"
+    },
+    {
+      "start": 58.32,
+      "end": 59.08,
+      "en": "all right.",
+      "zh": "好。"
+    },
+    {
+      "start": 59.14,
+      "end": 62.21,
+      "en": "Now let's see how we can create these parts in action.",
+      "zh": "現在實際製作這些部分。"
+    },
+    {
+      "start": 62.27,
+      "end": 70.59,
+      "en": "I will go here in my h t demo and above the F side to Div I will add a div.",
+      "zh": "到 HTML，在 f-side2 前面加入 div，"
+    },
+    {
+      "start": 70.74,
+      "end": 72.42,
+      "en": "Give it a class of mouth",
+      "zh": "類別設為 mouth。"
+    },
+    {
+      "start": 77,
+      "end": 77.89,
+      "en": "and inside it.",
+      "zh": "在裡面"
+    },
+    {
+      "start": 77.9,
+      "end": 81.03,
+      "en": "I will add another div.",
+      "zh": "再加入 div，"
+    },
+    {
+      "start": 81.19,
+      "end": 82.78,
+      "en": "Give it a class of mouth.",
+      "zh": "類別設為 mouth-"
+    },
+    {
+      "start": 82.81,
+      "end": 83.62,
+      "en": "Part 1",
+      "zh": "part1。"
+    },
+    {
+      "start": 87.67,
+      "end": 88.32,
+      "en": "and below it.",
+      "zh": "在它下面"
+    },
+    {
+      "start": 88.33,
+      "end": 91.81,
+      "en": "I will add a second div.",
+      "zh": "再加入第二個 div，"
+    },
+    {
+      "start": 91.92,
+      "end": 93.34,
+      "en": "Give it a class of mouth.",
+      "zh": "類別設為 mouth-"
+    },
+    {
+      "start": 93.34,
+      "end": 94.02000000000001,
+      "en": "Part two",
+      "zh": "part2。"
+    },
+    {
+      "start": 96.84,
+      "end": 99.42,
+      "en": "then below the div with the class of mouth.",
+      "zh": "接著在 mouth 這個 div 下面，"
+    },
+    {
+      "start": 99.42,
+      "end": 103,
+      "en": "I will add a third div.",
+      "zh": "加入第三個 div，"
+    },
+    {
+      "start": 103.1,
+      "end": 104.57,
+      "en": "Give it a class of mouth.",
+      "zh": "類別設為 mouth-"
+    },
+    {
+      "start": 104.57,
+      "end": 105.35,
+      "en": "Part 3",
+      "zh": "part3。"
+    },
+    {
+      "start": 109.1,
+      "end": 113.5,
+      "en": "then I will also add mouth part 4 and mouth Part 5 below.",
+      "zh": "再於這些 div 下面加入 mouth-part4 和 mouth-part5。"
+    },
+    {
+      "start": 113.6,
+      "end": 114.28999999999999,
+      "en": "These divs",
+      "zh": "就是這些元素。"
+    },
+    {
+      "start": 120.21,
+      "end": 124.47,
+      "en": "so these will be the 5 parts that together will create the mouth shape.",
+      "zh": "這五個部分會一起構成嘴巴形狀。"
+    },
+    {
+      "start": 124.47,
+      "end": 127.82,
+      "en": "So let's go to our C Ss and see how we can do that.",
+      "zh": "到 CSS 看看如何做。"
+    },
+    {
+      "start": 127.86,
+      "end": 136.69,
+      "en": "I will start by targeting the div with the class of mouth and inside that I will add position absolute",
+      "zh": "先選取 mouth，在裡面加入 position: absolute，"
+    },
+    {
+      "start": 137.74,
+      "end": 141.59,
+      "en": "width one hundred and fifteen pixels",
+      "zh": "width: 115px，"
+    },
+    {
+      "start": 145.31,
+      "end": 156.85,
+      "en": "one hundred and twenty pixels background color blue for now then in order to position it I will add",
+      "zh": "height: 120px，背景暫時用 blue；為了定位，加入"
+    },
+    {
+      "start": 156.91,
+      "end": 159.88,
+      "en": "Top Two hundred and seven pixels",
+      "zh": "top: 207px，"
+    },
+    {
+      "start": 163.95,
+      "end": 164.88,
+      "en": "sixty pixels",
+      "zh": "另一個定位值是 60px。"
+    },
+    {
+      "start": 168.82999999999998,
+      "end": 173.87,
+      "en": "so here you can see we just have a blue background that sits in this position.",
+      "zh": "現在這個位置只有藍色背景。"
+    },
+    {
+      "start": 173.87,
+      "end": 186.39,
+      "en": "Let's keep going I will go back here to my C Ss and I will add border radius 50 percent and border one",
+      "zh": "繼續，回到 CSS 加入 border-radius: 50%，border: 1"
+    },
+    {
+      "start": 186.39,
+      "end": 188.31,
+      "en": "pixel solid",
+      "zh": "px solid。"
+    },
+    {
+      "start": 193.68,
+      "end": 198.57,
+      "en": "and now the blue background changed to a circle with a thin black border around it.",
+      "zh": "藍色背景現在變成圓形，周圍有黑色細邊框。"
+    },
+    {
+      "start": 198.79,
+      "end": 199.39,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 199.41,
+      "end": 201.67000000000002,
+      "en": "Now let's move to the second part.",
+      "zh": "接著處理第二塊。"
+    },
+    {
+      "start": 201.81,
+      "end": 204.52,
+      "en": "I will target the div with the class of mouth.",
+      "zh": "選取 mouth-"
+    },
+    {
+      "start": 204.54,
+      "end": 205.35,
+      "en": "Part 1",
+      "zh": "part1，"
+    },
+    {
+      "start": 208.52,
+      "end": 209.41,
+      "en": "and inside it.",
+      "zh": "在裡面"
+    },
+    {
+      "start": 209.42000000000002,
+      "end": 216.16,
+      "en": "I will add position absolute width 20 pixels",
+      "zh": "加入 position: absolute、width: 20px，"
+    },
+    {
+      "start": 219.48,
+      "end": 235.17000000000002,
+      "en": "30 pixels background color beige and in order to position it I will add top sixty two pixels and left",
+      "zh": "height: 30px、米色背景；為了定位，加入 top: 62px，left"
+    },
+    {
+      "start": 236.49,
+      "end": 237.76,
+      "en": "ninety eight pixels",
+      "zh": "設為 98px。"
+    },
+    {
+      "start": 242.2,
+      "end": 246.81,
+      "en": "and here you can see a small beige background sitting in this position.",
+      "zh": "現在這個位置有小米色背景。"
+    },
+    {
+      "start": 247.03,
+      "end": 248.44,
+      "en": "All right let's keep going.",
+      "zh": "繼續。"
+    },
+    {
+      "start": 248.77,
+      "end": 251.44,
+      "en": "I will go back here and add border radius",
+      "zh": "回去加入 border-radius，"
+    },
+    {
+      "start": 254.05,
+      "end": 261.93,
+      "en": "50 percent border right one pixel solid",
+      "zh": "設為 50%，border-right: 1px solid，"
+    },
+    {
+      "start": 265.83,
+      "end": 266.94,
+      "en": "and transform",
+      "zh": "以及 transform，"
+    },
+    {
+      "start": 269.26,
+      "end": 272.21,
+      "en": "rotate 15 degrees",
+      "zh": "使用 rotate(15deg)。"
+    },
+    {
+      "start": 275.94,
+      "end": 278.95,
+      "en": "and now it looks exactly the way we want.",
+      "zh": "現在符合預期。"
+    },
+    {
+      "start": 279.03,
+      "end": 281.13,
+      "en": "Now let's work on the third part.",
+      "zh": "接著做第三塊。"
+    },
+    {
+      "start": 281.13,
+      "end": 283.86,
+      "en": "I will target the div with the class of mouth.",
+      "zh": "選取 mouth-"
+    },
+    {
+      "start": 283.86,
+      "end": 284.58,
+      "en": "Part Two",
+      "zh": "part2，"
+    },
+    {
+      "start": 289.32,
+      "end": 295.51,
+      "en": "and I will add position absolute width.",
+      "zh": "加入 position: absolute，width"
+    },
+    {
+      "start": 295.69,
+      "end": 297.28,
+      "en": "One hundred and twenty pixels",
+      "zh": "設為 120px，"
+    },
+    {
+      "start": 301.28,
+      "end": 304.67,
+      "en": "60 pixels background color",
+      "zh": "height: 60px，再設定背景色。"
+    },
+    {
+      "start": 311.85,
+      "end": 312.81,
+      "en": "twenty pixels",
+      "zh": "這裡一個定位值是 20px，"
+    },
+    {
+      "start": 316.99,
+      "end": 321.73,
+      "en": "thirty pixels.",
+      "zh": "另一個是 30px。"
+    },
+    {
+      "start": 321.77,
+      "end": 326.98,
+      "en": "All right here you can see we have a white background sitting in this place.",
+      "zh": "現在這個位置有白色背景。"
+    },
+    {
+      "start": 327.11,
+      "end": 329.75,
+      "en": "I will go back here and add border radius",
+      "zh": "回去加入 border-radius，"
+    },
+    {
+      "start": 332.39,
+      "end": 339.84000000000003,
+      "en": "60 percent and border bottom one pixel",
+      "zh": "設為 60%，border-bottom: 1px，"
+    },
+    {
+      "start": 346.06,
+      "end": 356.8,
+      "en": "and finally transform rotate minus six degrees.",
+      "zh": "最後 transform: rotate(-6deg)。"
+    },
+    {
+      "start": 356.90999999999997,
+      "end": 363.11,
+      "en": "You can see the white background is now curved rotated and has a thin black border.",
+      "zh": "白色背景現在有圓弧、已旋轉，也有黑色細邊框。"
+    },
+    {
+      "start": 363.18,
+      "end": 363.92,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 363.96,
+      "end": 365.73,
+      "en": "Let's move to the fourth part.",
+      "zh": "接著做第四塊。"
+    },
+    {
+      "start": 365.73,
+      "end": 369.24,
+      "en": "I will target the div with the class of mouth Part 3",
+      "zh": "選取 mouth-part3，"
+    },
+    {
+      "start": 372.19,
+      "end": 373.54,
+      "en": "and I will add position",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 376.2,
+      "end": 376.8,
+      "en": "absolute",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 380.63,
+      "end": 381.95,
+      "en": "35 pixels",
+      "zh": "一個尺寸是 35px，"
+    },
+    {
+      "start": 386.8,
+      "end": 387.94,
+      "en": "48 pixels",
+      "zh": "另一個是 48px。"
+    },
+    {
+      "start": 391.22,
+      "end": 397.49,
+      "en": "background color.",
+      "zh": "再設定 background-color。"
+    },
+    {
+      "start": 397.62,
+      "end": 402.90999999999997,
+      "en": "Two hundred and thirty pixels.",
+      "zh": "一個定位值是 230px，"
+    },
+    {
+      "start": 403.15999999999997,
+      "end": 405.02,
+      "en": "One hundred and sixty five pixels",
+      "zh": "另一個是 165px。"
+    },
+    {
+      "start": 410.08,
+      "end": 419.44,
+      "en": "and here is a pink background sitting in this position I will go back here and add border radius 10",
+      "zh": "這個位置有粉紅背景，再加入 border-radius: 10"
+    },
+    {
+      "start": 419.44,
+      "end": 420.01,
+      "en": "percent",
+      "zh": "%。"
+    },
+    {
+      "start": 422.94,
+      "end": 429.19,
+      "en": "border top 1 pixel solid",
+      "zh": "再加入 border-top: 1px solid，"
+    },
+    {
+      "start": 433.23,
+      "end": 435.12,
+      "en": "and transform rotate",
+      "zh": "以及 transform: rotate，"
+    },
+    {
+      "start": 438.57,
+      "end": 439.41,
+      "en": "40 degrees",
+      "zh": "旋轉 40 度。"
+    },
+    {
+      "start": 443.22,
+      "end": 444.26,
+      "en": "and just like that.",
+      "zh": "就這樣，"
+    },
+    {
+      "start": 444.27,
+      "end": 446.37,
+      "en": "We got the shape we want.",
+      "zh": "得到需要的形狀。"
+    },
+    {
+      "start": 446.37,
+      "end": 448.98,
+      "en": "All right let's move to the fifth shape.",
+      "zh": "接著做第五塊。"
+    },
+    {
+      "start": 449.04,
+      "end": 451.89,
+      "en": "I will target the div with the class of mouth.",
+      "zh": "選取 mouth-"
+    },
+    {
+      "start": 451.89,
+      "end": 452.97,
+      "en": "Part 4",
+      "zh": "part4，"
+    },
+    {
+      "start": 456.15999999999997,
+      "end": 459.17,
+      "en": "and I will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 462.51,
+      "end": 463.59000000000003,
+      "en": "60 pixels",
+      "zh": "一個尺寸是 60px，"
+    },
+    {
+      "start": 467.71,
+      "end": 473.78,
+      "en": "30 pixels background color red",
+      "zh": "另一個是 30px，背景暫時用 red。"
+    },
+    {
+      "start": 477.44,
+      "end": 483.11,
+      "en": "two hundred pixels left one hundred thirty pixels",
+      "zh": "一個定位值為 200px，left: 130px。"
+    },
+    {
+      "start": 486.32,
+      "end": 493.35,
+      "en": "and you can see here the red background is sitting in this position and it looks pretty good cool.",
+      "zh": "紅色背景現在就在這裡，看起來很好。"
+    },
+    {
+      "start": 493.4,
+      "end": 500.03,
+      "en": "Now let's go back and add border right one pixel solid",
+      "zh": "回去加入 border-right: 1px solid，"
+    },
+    {
+      "start": 504.63,
+      "end": 505.55,
+      "en": "and border.",
+      "zh": "以及 border-"
+    },
+    {
+      "start": 505.56,
+      "end": 507.18,
+      "en": "Top right radius",
+      "zh": "top-right-radius，"
+    },
+    {
+      "start": 510.75,
+      "end": 511.8,
+      "en": "70 percent",
+      "zh": "設為 70%。"
+    },
+    {
+      "start": 516.49,
+      "end": 519.75,
+      "en": "right now it's looking exactly the way we want.",
+      "zh": "現在符合預期。"
+    },
+    {
+      "start": 519.94,
+      "end": 520.52,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 520.57,
+      "end": 524.01,
+      "en": "Let's move to the sixth and final part of the mouth.",
+      "zh": "接著做第六塊，也是嘴巴最後一部分。"
+    },
+    {
+      "start": 524.05,
+      "end": 526.9,
+      "en": "I will target the div with the class of mouse.",
+      "zh": "選取 mouth-"
+    },
+    {
+      "start": 526.9,
+      "end": 527.83,
+      "en": "Part 5",
+      "zh": "part5，"
+    },
+    {
+      "start": 531.78,
+      "end": 539.28,
+      "en": "and I will add position absolute width 30 pixels",
+      "zh": "加入 position: absolute、width: 30px，"
+    },
+    {
+      "start": 542.6,
+      "end": 548.7,
+      "en": "30 pixels background color brown",
+      "zh": "height: 30px，背景暫時用 brown。"
+    },
+    {
+      "start": 553.13,
+      "end": 554.95,
+      "en": "260 pixels",
+      "zh": "一個定位值是 260px，"
+    },
+    {
+      "start": 558.52,
+      "end": 559.33,
+      "en": "80 pixels",
+      "zh": "另一個是 80px。"
+    },
+    {
+      "start": 563.66,
+      "end": 565.16,
+      "en": "cool just like that.",
+      "zh": "很好，就是這樣。"
+    },
+    {
+      "start": 565.19,
+      "end": 571.33,
+      "en": "You can see the brown background is sitting in this position and this is where we want it to be.",
+      "zh": "棕色背景現在位於這裡，也就是需要的位置。"
+    },
+    {
+      "start": 571.55,
+      "end": 577.16,
+      "en": "Now that we have created all six parts let's quickly change the color to the mouth color.",
+      "zh": "六個部分都做好後，快速全部改成嘴巴顏色。"
+    },
+    {
+      "start": 577.25,
+      "end": 581.93,
+      "en": "I will pause the video and change the background color for all the six parts",
+      "zh": "我暫停影片，修改這六個部分的背景。"
+    },
+    {
+      "start": 587.51,
+      "end": 592.46,
+      "en": "and just like that you can see the mouth is now created and looking exactly the way we want.",
+      "zh": "嘴巴現在完成了，符合預期。"
+    },
+    {
+      "start": 592.55,
+      "end": 598.15,
+      "en": "And we created it by combining all of the six parts together and that's it for this lesson everybody.",
+      "zh": "它是由六個部分組合而成；各位，這一堂就到這裡。"
+    },
+    {
+      "start": 598.16,
+      "end": 600.43,
+      "en": "And we will continue working in the next one.",
+      "zh": "下一堂繼續。"
+    }
+  ]
+}

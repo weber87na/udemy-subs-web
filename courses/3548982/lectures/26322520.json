@@ -1,0 +1,403 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322520",
+  "title": "forkJoin - Error Scenario",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e4b25e9c60082609ed1c84aa103831184f5e7951b490ec682ae02ef6c340ce18",
+  "cues": [
+    {
+      "start": 1.59,
+      "end": 9.69,
+      "en": "Let's go back to our example with HTTP requests. Let's say our request A responded first, and the",
+      "zh": "回到 HTTP 請求例子，假設 A 先回應，而"
+    },
+    {
+      "start": 9.69,
+      "end": 17.3,
+      "en": "request B failed and emitted an error. Due to this error, it's no longer possible to have both Subscriptions completed.",
+      "zh": "B 失敗，發出 error。因為這個錯誤，兩個訂閱不可能都正常完成。"
+    },
+    {
+      "start": 17.58,
+      "end": 21.65,
+      "en": "So at this point, 'forkJoin' would emit this error as well.",
+      "zh": "所以，此時 forkJoin 也會發出這個 error。"
+    },
+    {
+      "start": 22.02,
+      "end": 28.26,
+      "en": "And as we know, emitting an error is a final thing which ends the Subscription to our 'forkJoin' Observable.",
+      "zh": "我們知道，發出 error 是最後的動作，會結束 forkJoin Observable 的訂閱。"
+    },
+    {
+      "start": 28.89,
+      "end": 31.77,
+      "en": "Let's try to simulate this scenario in the coding part.",
+      "zh": "在實作模擬這個情境。"
+    },
+    {
+      "start": 35.22,
+      "end": 42.69,
+      "en": "In this example, instead of using real HTTP requests, we'll simulate the error scenario that we saw in the diagram.",
+      "zh": "這個例子不用真實 HTTP 請求，改為模擬圖中的錯誤。"
+    },
+    {
+      "start": 43.26,
+      "end": 47.26,
+      "en": "We'll also have a closer look at the order in which things happen.",
+      "zh": "也仔細觀察事件發生的順序。"
+    },
+    {
+      "start": 48,
+      "end": 54.36,
+      "en": "First, let's create our 'A' Observable by using the 'new Observable'",
+      "zh": "先用 new Observable"
+    },
+    {
+      "start": 56.62,
+      "end": 57.79,
+      "en": "constructor",
+      "zh": "建構函式，建立 A，"
+    },
+    {
+      "start": 60.27,
+      "end": 67.14,
+      "en": "and providing the logic for our first Observable.",
+      "zh": "提供第一個 Observable 的邏輯。"
+    },
+    {
+      "start": 68.7,
+      "end": 80.61,
+      "en": "We'll simulate an HTTP request, which responds after three seconds. So, I'll use 'setTimeout' and call subscriber.next('A')",
+      "zh": "模擬三秒後回應的 HTTP 請求，使用 setTimeout，呼叫 subscriber.next('A')，"
+    },
+    {
+      "start": 81.61,
+      "end": 91.09,
+      "en": "to emit some value 'A' after three seconds. Let's also add a subscriber.complete() call over here as there",
+      "zh": "三秒後發出 A。再加入 subscriber.complete()，因為"
+    },
+    {
+      "start": 91.09,
+      "end": 95.28999999999999,
+      "en": "is nothing more to do after we get the response, the HTTP response.",
+      "zh": "收到 HTTP 回應後沒有其他工作。"
+    },
+    {
+      "start": 96.2,
+      "end": 105.17,
+      "en": "OK, let's copy this and use it for our second Observable, which we'll call observable B. And in this",
+      "zh": "複製這段，作為第二個 Observable，稱為 B。這個"
+    },
+    {
+      "start": 105.17,
+      "end": 116.15,
+      "en": "case, instead of emitting a value and a complete notification, we'll emit an error with the value, let's say, 'Failure!', like so.",
+      "zh": "例子不發出值與 complete，改發出 error，資料例如是「Failure!」。"
+    },
+    {
+      "start": 116.15,
+      "end": 118.78999999999999,
+      "en": "And let's make it happen after five seconds.",
+      "zh": "讓它在五秒後發生。"
+    },
+    {
+      "start": 119.68,
+      "end": 126.52,
+      "en": "OK, let's now use 'forkJoin' to pass these Observables as inputs.",
+      "zh": "現在用 forkJoin，將它們作為輸入。"
+    },
+    {
+      "start": 128.83,
+      "end": 133.75,
+      "en": "OK, and now I need to import this, of course.",
+      "zh": "當然，也需要匯入它。"
+    },
+    {
+      "start": 135.46,
+      "end": 138.64,
+      "en": "Now let's subscribe to our 'forkJoin'",
+      "zh": "接著訂閱 forkJoin，"
+    },
+    {
+      "start": 140.67000000000002,
+      "end": 150.65,
+      "en": "and underneath this will subscribe to our mock A and B Observables. So, let's provide the Observer object",
+      "zh": "底層會訂閱模擬的 A 與 B。提供 Observer 物件，"
+    },
+    {
+      "start": 150.65,
+      "end": 152.17000000000002,
+      "en": "so we can see what happens.",
+      "zh": "觀察發生什麼事。"
+    },
+    {
+      "start": 152.69,
+      "end": 162.04,
+      "en": "We'll add the next notification handler, so we'll console log the value if some value would",
+      "zh": "加入 next 處理函式，如果有值"
+    },
+    {
+      "start": 162.05,
+      "end": 162.59,
+      "en": "be emitted.",
+      "zh": "發出，就記錄到主控台。"
+    },
+    {
+      "start": 162.74,
+      "end": 167.51,
+      "en": "But more importantly, let's add an error handler.",
+      "zh": "但更重要的是加上 error 處理函式。"
+    },
+    {
+      "start": 168.32,
+      "end": 176.81,
+      "en": "So, we'll the console log 'Error:' and the error notification's payload, like",
+      "zh": "記錄「Error:」與 error 通知的資料，像"
+    },
+    {
+      "start": 176.81,
+      "end": 188.09,
+      "en": "so. Before we run this code, let's think what outcome to expect. When we subscribe to the Observable created using the 'forkJoin' creation function,",
+      "zh": "這樣。執行前先想預期結果。訂閱 forkJoin 建立的 Observable，"
+    },
+    {
+      "start": 188.6,
+      "end": 196.67000000000002,
+      "en": "it, underneath, subscribes to all provided input Observables - A and B. So we would have two Subscriptions",
+      "zh": "它會在內部訂閱所有輸入，也就是 A 與 B。因此，裡面有兩個訂閱。"
+    },
+    {
+      "start": 196.67000000000002,
+      "end": 205.97,
+      "en": "made inside. The Subscription to the Observable A will end after three seconds and emit value 'A' and then",
+      "zh": "A 的訂閱三秒後發出 A，接著"
+    },
+    {
+      "start": 205.97,
+      "end": 206.48,
+      "en": "complete.",
+      "zh": "完成。"
+    },
+    {
+      "start": 207.56,
+      "end": 214.85,
+      "en": "And as we already know, the forkJoin's logic won't emit anything at this point as the second Subscription is still active.",
+      "zh": "如我們所知，forkJoin 此時不發出任何值，因為第二個訂閱仍有效。"
+    },
+    {
+      "start": 215,
+      "end": 220.85,
+      "en": "So after two more seconds, the Observable B will emit an error",
+      "zh": "再過兩秒，B 發出 error，"
+    },
+    {
+      "start": 221.18,
+      "end": 229.34,
+      "en": "and this will cause the 'forkJoin' to fail, because it's not able to provide valid values for every source.",
+      "zh": "讓 forkJoin 失敗，因為無法為每個來源提供有效結果。"
+    },
+    {
+      "start": 230.3,
+      "end": 235.94,
+      "en": "So the forkJoin's logic will reemit this error immediately to our Subscription over here.",
+      "zh": "所以，forkJoin 會立即將 error 再發給這裡的訂閱。"
+    },
+    {
+      "start": 236.99,
+      "end": 243.32,
+      "en": "This, of course, means that this Subscription will end at this point. Summarizing, we're expecting",
+      "zh": "當然，表示這個訂閱此時結束。總結預期，"
+    },
+    {
+      "start": 243.32,
+      "end": 250.61,
+      "en": "that an error will be emitted only and that will happen after five seconds after the app starts.",
+      "zh": "只會發出一個 error，發生在應用程式啟動五秒後。"
+    },
+    {
+      "start": 251.12,
+      "end": 254.48,
+      "en": "So let's now save and see if that's true.",
+      "zh": "儲存確認是否如此。"
+    },
+    {
+      "start": 256.67,
+      "end": 257.78,
+      "en": "and...",
+      "zh": "接著……"
+    },
+    {
+      "start": 260.71,
+      "end": 261.51,
+      "en": "Yeah, around five seconds.",
+      "zh": "是，大約五秒。"
+    },
+    {
+      "start": 261.88,
+      "end": 271,
+      "en": "OK, and we can see that, indeed, our 'forkJoin' has failed as the second Observable emitted an error which we can see over here.",
+      "zh": "確實，第二個 Observable 發出 error，讓 forkJoin 失敗，錯誤就在這裡。"
+    },
+    {
+      "start": 271.75,
+      "end": 279,
+      "en": "So we can imagine that the second Observable is an HTTP call, which failed, time-outed or something like this.",
+      "zh": "可以想像第二個 Observable 是 HTTP 呼叫，失敗、逾時或類似情況。"
+    },
+    {
+      "start": 279.73,
+      "end": 284.74,
+      "en": "So before we move on, let's have a look at one last thing that's worth to be aware of.",
+      "zh": "繼續之前，再看最後一個值得了解的細節。"
+    },
+    {
+      "start": 284.98,
+      "end": 293.65,
+      "en": "It's not only related to the Observables created using 'forkJoin' function, but also other similar ones which accept Observables as input.",
+      "zh": "不只與 forkJoin 有關，也與其他接受 Observable 作為輸入的類似函式有關。"
+    },
+    {
+      "start": 294.95,
+      "end": 306.89,
+      "en": "So we'll see here that the code of 'forkJoin' is written in a way, so that the Subscriptions to the input Observables are closed as soon as they are not needed anymore.",
+      "zh": "這裡會看到，forkJoin 的實作會在不再需要時，立即關閉輸入 Observable 的訂閱。"
+    },
+    {
+      "start": 307.13,
+      "end": 308.3,
+      "en": "Let me show you what I mean.",
+      "zh": "我來示範。"
+    },
+    {
+      "start": 309.23,
+      "end": 315.83,
+      "en": "First, let's add Teardown logics to both of our source Observables. I'll return a function",
+      "zh": "先為兩個來源加入 Teardown，傳回函式，"
+    },
+    {
+      "start": 315.83,
+      "end": 326.69,
+      "en": "over here. And let's make it console log 'A teardown', like so and copy this to the second Observable.",
+      "zh": "放在這裡，記錄「A teardown」，再複製到第二個 Observable。"
+    },
+    {
+      "start": 328.02,
+      "end": 331.83,
+      "en": "And over here, I'll change it to 'B teardown'.",
+      "zh": "這裡改成「B teardown」。"
+    },
+    {
+      "start": 332.93,
+      "end": 335.12,
+      "en": "OK, let's now run the code.",
+      "zh": "現在執行。"
+    },
+    {
+      "start": 339.51,
+      "end": 345.36,
+      "en": "We can see that the Teardown for 'A' was run first. This happens because the Observable A completed",
+      "zh": "A 的 Teardown 先執行，因為 A 在"
+    },
+    {
+      "start": 345.36,
+      "end": 351.85,
+      "en": "after three seconds and then the Teardown for Observable B was run after it emitted an error.",
+      "zh": "三秒後完成；接著 B 發出 error 後，也執行它的 Teardown。"
+    },
+    {
+      "start": 352.23,
+      "end": 353.89,
+      "en": "So that's nothing new.",
+      "zh": "這沒什麼新奇的。"
+    },
+    {
+      "start": 353.94,
+      "end": 356.82,
+      "en": "When the Subscription ends, the Teardown logic is run.",
+      "zh": "訂閱結束，就執行 Teardown。"
+    },
+    {
+      "start": 357.99,
+      "end": 360.51,
+      "en": "Let's now change the order of things.",
+      "zh": "現在改變順序。"
+    },
+    {
+      "start": 360.87,
+      "end": 370.17,
+      "en": "We'll make the error in the Observable B to be emitted three seconds after subscribing. And we'll emit",
+      "zh": "讓 B 在訂閱三秒後發出 error，而 A 的"
+    },
+    {
+      "start": 370.18,
+      "end": 378.36,
+      "en": "the value and complete notification in the Observable A after five seconds. So later than the other one.",
+      "zh": "值與 complete 在五秒後才發出，也就是比另一個晚。"
+    },
+    {
+      "start": 379.17,
+      "end": 382.83,
+      "en": "So now I'll clear the console and save to run this code.",
+      "zh": "清除主控台，儲存執行。"
+    },
+    {
+      "start": 387.56,
+      "end": 398.93,
+      "en": "And we can see that as soon as the Observable B emitted the error, it didn't make sense for the forkJoin's logic to continue working, so it reemitted this error to our Subscription.",
+      "zh": "B 一發出 error，forkJoin 就沒必要繼續，所以立即把 error 發給我們的訂閱。"
+    },
+    {
+      "start": 399.74,
+      "end": 407.09000000000003,
+      "en": "But what I really want to point out here is that the forkJoin's logic also unsubscribed from the Observable A.",
+      "zh": "但我真正想強調的是，forkJoin 同時也取消了對 A 的訂閱。"
+    },
+    {
+      "start": 408.49,
+      "end": 413.68,
+      "en": "As we can see, the Teardown logic was run immediately after the B emitted the error.",
+      "zh": "可以看到，B 發出 error 後，A 的 Teardown 立即執行。"
+    },
+    {
+      "start": 414.37,
+      "end": 424.44,
+      "en": "So if the Observable A would be a real HTTP call or some other process, it would get cancelled if any of the forkJoin's input Observables would fail.",
+      "zh": "因此，如果 A 是真實 HTTP 呼叫或其他程序，只要任何 forkJoin 輸入失敗，它也會被取消。"
+    },
+    {
+      "start": 425.62,
+      "end": 434.92,
+      "en": "This is worth knowing to really understand how it works, so we're in full control, can take advantage of such behavior and don't get surprised by the behavior",
+      "zh": "了解這個行為，才能真正掌握、善用它，不被 RxJS 的行為"
+    },
+    {
+      "start": 434.92,
+      "end": 435.85,
+      "en": "of RxJS.",
+      "zh": "弄得意外。"
+    },
+    {
+      "start": 436.83,
+      "end": 443.17,
+      "en": "So, we could see how the Observables created using 'forkJoin' function behaves in an error scenario.",
+      "zh": "我們看到了 forkJoin 建立的 Observable，在錯誤情境下如何運作。"
+    },
+    {
+      "start": 443.55,
+      "end": 449.88,
+      "en": "We also saw that it nicely closes all pending Subscriptions if something fails in the meantime.",
+      "zh": "也看到出問題時，它會妥善關閉所有尚未結束的訂閱。"
+    },
+    {
+      "start": 450.78,
+      "end": 455.15999999999997,
+      "en": "Now let's have a look at a similar, 'combineLatest' creation function.",
+      "zh": "接著看看類似的 combineLatest 建立函式。"
+    }
+  ]
+}

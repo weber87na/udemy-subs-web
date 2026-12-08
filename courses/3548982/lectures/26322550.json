@@ -1,0 +1,511 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322550",
+  "title": "tap",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6742f5b542680cab1e0b7207041db79e8a2f8d64b52b975b004566843f852e8f",
+  "cues": [
+    {
+      "start": 1.51,
+      "end": 9.41,
+      "en": "The 'tap' operator works like a spy and allows us to cause some side effects without interacting with the notifications.",
+      "zh": "tap 就像間諜，讓我們在不改動通知的情況下產生副作用。"
+    },
+    {
+      "start": 10.12,
+      "end": 17.14,
+      "en": "It is useful if we have multiple operators stacked and we would like to be able to observe the notifications",
+      "zh": "如果堆疊多個運算子，想在管線"
+    },
+    {
+      "start": 17.14,
+      "end": 25.54,
+      "en": "at any stage of this operator's pipeline to, for example, console log something to have feedback what's happening there.",
+      "zh": "任一階段觀察通知，例如記錄到主控台，了解發生什麼，就很有用。"
+    },
+    {
+      "start": 26.35,
+      "end": 29.8,
+      "en": "As I've said, it doesn't influence the notifications in any way.",
+      "zh": "如剛才所說，它不會影響通知。"
+    },
+    {
+      "start": 29.8,
+      "end": 36.76,
+      "en": "So, all notifications will be reemitted to the output in an unchanged form.",
+      "zh": "所有通知都會原封不動傳到輸出。"
+    },
+    {
+      "start": 37.42,
+      "end": 42.52,
+      "en": "It will just allow us to run some side effects for each notification.",
+      "zh": "它只讓我們為每個通知執行副作用。"
+    },
+    {
+      "start": 43.47,
+      "end": 51.36,
+      "en": "Let's try this in the coding section where we'll be able to see the notifications at various stages of our operators' pipeline.",
+      "zh": "在實作看看，就能觀察管線不同階段的通知。"
+    },
+    {
+      "start": 54.67,
+      "end": 62.35,
+      "en": "In the coding section, we'll use the 'tap' operator to watch what's happening at every stage of our pipeline of operators.",
+      "zh": "這個實作用 tap，觀察運算子管線每個階段發生什麼。"
+    },
+    {
+      "start": 63.04,
+      "end": 71.18,
+      "en": "This is useful for debugging when you have a few operators stacked and you'd like to see what values are emitted somewhere in the middle.",
+      "zh": "有幾個運算子堆疊，想看中間某處發出的值時，很適合偵錯。"
+    },
+    {
+      "start": 71.92,
+      "end": 76.42,
+      "en": "So we'll start by creating an Observable which will emit some numbers.",
+      "zh": "先建立發出幾個數字的 Observable。"
+    },
+    {
+      "start": 76.96000000000001,
+      "end": 82.12,
+      "en": "Then, we'll use the 'filter' and 'map' operators so we have a couple of operators stacked.",
+      "zh": "再使用 filter 與 map，形成多個運算子堆疊。"
+    },
+    {
+      "start": 82.75,
+      "end": 87.4,
+      "en": "Finally, we'll use the 'tap' operator to console log what's happening.",
+      "zh": "最後用 tap 記錄發生什麼事。"
+    },
+    {
+      "start": 88.38,
+      "end": 97.74000000000001,
+      "en": "Let's start with creating an Observable which will be the original source of the emissions. So, I'll create an Observable by using the 'of' creation function.",
+      "zh": "先建立原始來源，使用 of。"
+    },
+    {
+      "start": 99,
+      "end": 105.85,
+      "en": "Our Observable will emit numbers 1, 7, 3, 6 and 2. Like so.",
+      "zh": "Observable 發出 1、7、3、6、2，像這樣。"
+    },
+    {
+      "start": 106.62,
+      "end": 112.86,
+      "en": "OK, so let's now subscribe to it and provide a handler for the next notifications.",
+      "zh": "接著訂閱，提供 next 處理函式。"
+    },
+    {
+      "start": 112.88,
+      "end": 124.17,
+      "en": "So, for each value we'll console log 'Output:' and value, like so. OK, let me save it now.",
+      "zh": "對每個值記錄「Output:」與值。現在儲存。"
+    },
+    {
+      "start": 126.22,
+      "end": 131.98,
+      "en": "And we can see that all numbers were emitted immediately as separate next notifications.",
+      "zh": "可以看到所有數字立即分別以 next 發出。"
+    },
+    {
+      "start": 133.2,
+      "end": 145.02,
+      "en": "OK, we have our source ready. Let's now say that we'd like to pass the values greater than 5, so that would be the notifications with values 7 and 6 in our case.",
+      "zh": "來源準備好了。假設只想放行大於 5 的值，這裡就是 7 與 6。"
+    },
+    {
+      "start": 145.9,
+      "end": 154.81,
+      "en": "And then we'd like to multiply them by 2 before they reach the Observer for our Subscription and are console logged over here.",
+      "zh": "再將它們乘以 2，之後才傳給訂閱的 Observer，並記錄。"
+    },
+    {
+      "start": 155.34,
+      "end": 160.62,
+      "en": "So let's do this by using the 'pipe' method on our Observable.",
+      "zh": "使用 Observable 的 pipe 完成。"
+    },
+    {
+      "start": 161.82,
+      "end": 171.04,
+      "en": "And, as a reminder, each Observable exposes this 'pipe' method and it allows us to pass multiple operators to it.",
+      "zh": "提醒一下，每個 Observable 都公開 pipe，可以接受多個運算子。"
+    },
+    {
+      "start": 171.12,
+      "end": 174.53,
+      "en": "So we wanted to pass the values which are greater than 5.",
+      "zh": "我們要放行大於 5 的值，"
+    },
+    {
+      "start": 174.9,
+      "end": 177.99,
+      "en": "So, let's use the 'filter' operator for that.",
+      "zh": "因此使用 filter。"
+    },
+    {
+      "start": 178.97,
+      "end": 188.51,
+      "en": "And, of course, we import it from 'rxjs/operators'. And for each value, we'll check whether the value is greater than 5, like this.",
+      "zh": "當然，從 rxjs/operators 匯入，對每個值檢查是否大於 5。"
+    },
+    {
+      "start": 189.29,
+      "end": 198.23,
+      "en": "So, we would like to also map, let's import it from 'rxjs/operators' as well, and let's map every",
+      "zh": "也想映射，匯入 map，同樣從 rxjs/operators，並把每個"
+    },
+    {
+      "start": 198.23,
+      "end": 201.98,
+      "en": "value and multiply it by 2.",
+      "zh": "值乘以 2。"
+    },
+    {
+      "start": 203.1,
+      "end": 203.82,
+      "en": "Like this.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 205.41,
+      "end": 209,
+      "en": "OK, so let's run the code now.",
+      "zh": "現在執行。"
+    },
+    {
+      "start": 212.15,
+      "end": 221.68,
+      "en": "We wanted to pass through the values greater than 5, which should be the numbers 7 and 6, and then multiply them by 2.",
+      "zh": "我們希望先放行大於 5 的 7 與 6，再乘以 2。"
+    },
+    {
+      "start": 222.44,
+      "end": 227.12,
+      "en": "However, we see three values on the screen right now. What went wrong?",
+      "zh": "但畫面卻有三個值，哪裡錯了？"
+    },
+    {
+      "start": 228.45,
+      "end": 236.34,
+      "en": "So, as you might have noticed, I've mixed up the order of operators. In the current form, the values",
+      "zh": "你可能已注意到，我弄錯運算子順序。目前的值"
+    },
+    {
+      "start": 236.34,
+      "end": 240.96,
+      "en": "are first emitted by the Observable created using the 'of' function.",
+      "zh": "先由 of 建立的 Observable 發出，"
+    },
+    {
+      "start": 241.38,
+      "end": 249.75,
+      "en": "Then, each emitted value reaches the 'map' operator, which multiplies the values, and then the already",
+      "zh": "再到 map 相乘，而已經"
+    },
+    {
+      "start": 249.75,
+      "end": 256.47,
+      "en": "mapped value reaches the 'filter' operator where it is checked for being greater than 5.",
+      "zh": "映射的值才到 filter，檢查是否大於 5。"
+    },
+    {
+      "start": 256.47,
+      "end": 258.33,
+      "en": "So that's clearly incorrect.",
+      "zh": "這顯然不正確。"
+    },
+    {
+      "start": 259.73,
+      "end": 266.99,
+      "en": "With such simple code, it's easy to track what happens, however, often the logic is harder to follow,",
+      "zh": "簡單程式容易追查，但邏輯往往更難，"
+    },
+    {
+      "start": 267.08,
+      "end": 273.97,
+      "en": "especially when the sources are more complicated and the items, the emitted values come spread in time.",
+      "zh": "尤其來源複雜，而且值分散在不同時間出現。"
+    },
+    {
+      "start": 274.98,
+      "end": 281.82,
+      "en": "In our case, let's pretend it's this very complicated case and we need to see what happens at each",
+      "zh": "這裡先假裝非常複雜，需要觀察串流每個"
+    },
+    {
+      "start": 281.82,
+      "end": 292.98,
+      "en": "step of our stream in order to find the cause. So, we can use the 'tap' operator to spy on the values that are emitted at each point of the operators' pipeline.",
+      "zh": "步驟找原因。可以用 tap 監看管線各個位置發出的值。"
+    },
+    {
+      "start": 293.25,
+      "end": 296.88,
+      "en": "So let's use it here and start our investigation.",
+      "zh": "現在加入它，開始調查。"
+    },
+    {
+      "start": 298.18,
+      "end": 307.09,
+      "en": "So first, I'll add it as the first in the pipeline. Let's import it, once again, from 'rxjs/operators'",
+      "zh": "先放在管線第一個，從 rxjs/operators 匯入，"
+    },
+    {
+      "start": 307.57,
+      "end": 314.77,
+      "en": "and for each value I'll console log 'Spy:' value.",
+      "zh": "對每個值記錄「Spy:」與值。"
+    },
+    {
+      "start": 316.78,
+      "end": 319.5,
+      "en": "OK, so let's save and see what happens.",
+      "zh": "儲存看看。"
+    },
+    {
+      "start": 321.71,
+      "end": 327.92,
+      "en": "As we've put the 'tap' operator just after the source, it shows the values exactly as they are emitted",
+      "zh": "因為 tap 緊接來源，所以顯示的值完全就是"
+    },
+    {
+      "start": 327.92,
+      "end": 334.38,
+      "en": "by our 'of' Observable. So we can see that the source works properly and emits the expected values.",
+      "zh": "of Observable 發出的原始值。可以確認來源正常，發出預期值。"
+    },
+    {
+      "start": 334.94,
+      "end": 339.08,
+      "en": "So, first the value '1' is emitted, it reaches our spy over here.",
+      "zh": "先發出 1，抵達這裡的監看位置。"
+    },
+    {
+      "start": 339.32,
+      "end": 349.97,
+      "en": "Then '7', it reaches the spy and is console logged, and is then mapped, and then compared against",
+      "zh": "接著 7 抵達，記錄後進行映射，再檢查"
+    },
+    {
+      "start": 349.97,
+      "end": 353.31,
+      "en": "being greater than 5, and then it reaches the output and so on.",
+      "zh": "是否大於 5，然後到輸出，依此類推。"
+    },
+    {
+      "start": 353.93,
+      "end": 358.58,
+      "en": "So let's move our 'tap' operator now one step further.",
+      "zh": "把 tap 往後移一個步驟。"
+    },
+    {
+      "start": 360.71,
+      "end": 362.18,
+      "en": "I'll run the code now.",
+      "zh": "執行。"
+    },
+    {
+      "start": 364.62,
+      "end": 371.55,
+      "en": "And now we can see that the values at this stage are as we see them on the screen right now. So, they",
+      "zh": "現在這個階段的值如畫面所示，"
+    },
+    {
+      "start": 371.55,
+      "end": 378.02,
+      "en": "are already multiplied because for the first value we see '2' for the second, we see '14'.",
+      "zh": "已經相乘，第一個是 2，第二個是 14。"
+    },
+    {
+      "start": 378.81,
+      "end": 380.43,
+      "en": "So we found the issue.",
+      "zh": "找到問題了。"
+    },
+    {
+      "start": 380.43,
+      "end": 383.36,
+      "en": "We multiply the values before filtering them.",
+      "zh": "我們在篩選之前就相乘。"
+    },
+    {
+      "start": 383.79,
+      "end": 387.15,
+      "en": "So let's switch the order of the operators to fix this.",
+      "zh": "交換運算子順序修正。"
+    },
+    {
+      "start": 387.6,
+      "end": 393.78,
+      "en": "Let's put the 'filter' operator first and then the 'map' operator. Also,",
+      "zh": "先 filter，再 map。另外，"
+    },
+    {
+      "start": 393.78,
+      "end": 402.87,
+      "en": "I'll keep the 'tap' operator in the middle so we can see what is the output of the 'filter' operator and",
+      "zh": "把 tap 留在中間，觀察 filter 的輸出，"
+    },
+    {
+      "start": 402.87,
+      "end": 405.92,
+      "en": "what will be the input of the 'map' operator over here.",
+      "zh": "也就是 map 的輸入。"
+    },
+    {
+      "start": 405.93,
+      "end": 408.84000000000003,
+      "en": "So let's run our code once again.",
+      "zh": "再執行一次。"
+    },
+    {
+      "start": 411.08,
+      "end": 417.89,
+      "en": "And we can see that now we've properly filtered out the next notifications. At the point where we have",
+      "zh": "現在已正確篩選 next。在 tap"
+    },
+    {
+      "start": 417.89,
+      "end": 427.01,
+      "en": "the 'tap' operator and the 'Spy' console logs, we have the values 7 and 6 only. Exactly",
+      "zh": "與 Spy 記錄的位置，只剩 7 和 6，完全"
+    },
+    {
+      "start": 427.01,
+      "end": 427.52,
+      "en": "as we wanted.",
+      "zh": "符合預期。"
+    },
+    {
+      "start": 427.53,
+      "end": 436.53,
+      "en": "So it works like this - first, the 'of' Observable emits this value '1', it reaches the 'filter' operator,",
+      "zh": "流程是：of 先發出 1，抵達 filter，"
+    },
+    {
+      "start": 436.55,
+      "end": 438.44,
+      "en": "so the value is not greater than 5.",
+      "zh": "因為不大於 5，"
+    },
+    {
+      "start": 438.44,
+      "end": 442.66,
+      "en": "so it doesn't reach this place and we don't see it over here on the right.",
+      "zh": "所以到不了這裡，右邊也看不到。"
+    },
+    {
+      "start": 443.39,
+      "end": 451.99,
+      "en": "Then, the '7' is emitted, the number '7'. It reaches the filter, and the filter passes it through because the condition is met.",
+      "zh": "接著發出 7，抵達 filter，因符合條件而放行。"
+    },
+    {
+      "start": 452.57,
+      "end": 458.6,
+      "en": "So the number reaches the 'tap' operator and it's printed over here, on the right.",
+      "zh": "因此到 tap，印在右邊。"
+    },
+    {
+      "start": 459.02,
+      "end": 460.67,
+      "en": "Then the value gets mapped.",
+      "zh": "接著值被映射，"
+    },
+    {
+      "start": 460.68,
+      "end": 470.3,
+      "en": "So it's '14' and it reaches our Observer. So, it is then console logged over here. And so on, for each",
+      "zh": "變成 14，傳到 Observer，再記錄到這裡。每個"
+    },
+    {
+      "start": 470.3,
+      "end": 470.72,
+      "en": "value.",
+      "zh": "值都如此。"
+    },
+    {
+      "start": 471.29,
+      "end": 471.74,
+      "en": "Great!",
+      "zh": "很好！"
+    },
+    {
+      "start": 472.85,
+      "end": 481.52,
+      "en": "So we could even place the 'tap' at the end. In such situation as it's now the last in the operators'",
+      "zh": "甚至能把 tap 放到最後。此時它位於運算子"
+    },
+    {
+      "start": 481.53,
+      "end": 492.55,
+      "en": "chain, it will receive the same notifications as the Observer provided the subscribe method below, because the 'tap' operator doesn't do anything.",
+      "zh": "鏈尾，會收到與下方 subscribe 所提供的 Observer 相同的通知，因為 tap 不改動通知，"
+    },
+    {
+      "start": 492.56,
+      "end": 495.05,
+      "en": "It just passes all notifications through.",
+      "zh": "只全部放行。"
+    },
+    {
+      "start": 496.32,
+      "end": 506.43,
+      "en": "As a side note, the argument which you provide to the 'tap' operator over here, works the same way as the one which you pass to the subscribe method,",
+      "zh": "順帶一提，這裡傳給 tap 的引數，和傳給 subscribe 的方式相同，"
+    },
+    {
+      "start": 507.34,
+      "end": 511.15,
+      "en": "so you can use that full Observer object.",
+      "zh": "所以能用完整 Observer 物件，"
+    },
+    {
+      "start": 512.87,
+      "end": 519.71,
+      "en": "And also provide side effects for complete or error notifications if you want.",
+      "zh": "也能為 complete 或 error 提供副作用。"
+    },
+    {
+      "start": 521.53,
+      "end": 533.5,
+      "en": "OK. So, another important thing to remember is that using 'tap' won't execute the Observable. Even if you place it at the end, like so. It will just add a side effect.",
+      "zh": "另一個重點是，使用 tap 不會執行 Observable，即使放在最後也一樣，只是加入副作用。"
+    },
+    {
+      "start": 533.53,
+      "end": 537.8,
+      "en": "You still need to subscribe at the end to make everything work.",
+      "zh": "仍然需要最後訂閱，才能運作。"
+    },
+    {
+      "start": 538.18,
+      "end": 542.11,
+      "en": "So if I would remove this subscribe call and save.",
+      "zh": "如果移除 subscribe 並儲存，"
+    },
+    {
+      "start": 543.91,
+      "end": 545.92,
+      "en": "You can see that nothing is happening.",
+      "zh": "會看到沒有任何事發生。"
+    },
+    {
+      "start": 546.87,
+      "end": 555.57,
+      "en": "So in this coding part, we've learned how can we use the 'tap' operator to debug and see what happens at each stage of the operators pipeline.",
+      "zh": "這個實作學到如何用 tap 偵錯，觀察管線各個階段。"
+    },
+    {
+      "start": 556.44,
+      "end": 559.23,
+      "en": "Let's now move on and see another operator.",
+      "zh": "接著看另一個運算子。"
+    }
+  ]
+}

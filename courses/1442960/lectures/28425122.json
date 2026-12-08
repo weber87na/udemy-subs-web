@@ -1,0 +1,547 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28425122",
+  "title": "How to Take this Course - Set Up Your Local Development",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8ace0a0698dfda80a8bd7187e921631bd3be3df770d7050ad1f57cbe9fa127f3",
+  "cues": [
+    {
+      "start": 3.69,
+      "end": 8.49,
+      "en": "Hello, everyone, and welcome to the angular material in-depth course.",
+      "zh": "大家好，歡迎來到 Angular Material 深入課程。"
+    },
+    {
+      "start": 8.76,
+      "end": 13.59,
+      "en": "I'm Waskow from the angular diversity and I will be your instructor for this course.",
+      "zh": "我是 Angular University 的 Vasco，擔任這門課的講師。"
+    },
+    {
+      "start": 13.83,
+      "end": 16.71,
+      "en": "You can take this course in a couple of different ways.",
+      "zh": "可以用幾種不同方式上這門課。"
+    },
+    {
+      "start": 16.95,
+      "end": 21.87,
+      "en": "First, you can choose to take this course on the desktop and go the long as we go.",
+      "zh": "首先，可以在桌面電腦跟著一起寫程式。"
+    },
+    {
+      "start": 21.99,
+      "end": 25.19,
+      "en": "That is the recommended way as that is the best way to learn.",
+      "zh": "這是建議方式，也是最好的學習方式。"
+    },
+    {
+      "start": 25.44,
+      "end": 33.48,
+      "en": "So during the course, we are going to build a small, angular material application where we are going to be using a lot of the angular material components.",
+      "zh": "課程裡會建立小型 Angular Material 應用程式，用到許多元件。"
+    },
+    {
+      "start": 33.78,
+      "end": 40.5,
+      "en": "So this means that you can take the courses one large exercise where you go, the log, everything as we go.",
+      "zh": "所以可以把整門課視為大型練習，一路跟著實作。"
+    },
+    {
+      "start": 40.65,
+      "end": 44.49,
+      "en": "That is the best way to take this course, and it's the one that I recommend.",
+      "zh": "這是我推薦的方式。"
+    },
+    {
+      "start": 44.64,
+      "end": 56.61,
+      "en": "But if you prefer not to call the long because maybe you are watching the course on the mobile device, for example on a tablet, then in that case, please don't worry, because the course will still make",
+      "zh": "但如果不想跟著寫，例如用平板等行動裝置觀看，也別擔心，課程仍然"
+    },
+    {
+      "start": 56.61,
+      "end": 57.63,
+      "en": "perfect sense.",
+      "zh": "能完整理解。"
+    },
+    {
+      "start": 57.63,
+      "end": 67.1,
+      "en": "If you don't go along and you simply just watch the lessons in the rest of this lesson, I'm going to show you where the code for the course is on GitHub.",
+      "zh": "只觀看、不跟著實作也可以。這堂剩餘時間會說明 GitHub 的課程程式位置。"
+    },
+    {
+      "start": 67.11,
+      "end": 78.06,
+      "en": "We are going to install our code in your local development machine together with all the tools that you need to take the course and for doing angular development in your local development environment",
+      "zh": "一起把程式安裝到開發電腦，也準備上課與一般 Angular 本機開發所需的"
+    },
+    {
+      "start": 78.06,
+      "end": 78.84,
+      "en": "in general.",
+      "zh": "工具。"
+    },
+    {
+      "start": 79.14,
+      "end": 87.21000000000001,
+      "en": "Let's first start by finding the code of the course, so we are going to head over to GitHub dot com and you are going to search for the organization.",
+      "zh": "先找課程程式，到 github.com，搜尋組織。"
+    },
+    {
+      "start": 87.48,
+      "end": 95.34,
+      "en": "Angular Dash University So GitHub dot com slash angular Dash University, and you should get to this page here.",
+      "zh": "Angular-University，也就是 github.com/angular-university，應該會看到這個頁面。"
+    },
+    {
+      "start": 95.64,
+      "end": 98.89,
+      "en": "Now, this page contains a lot of repositories.",
+      "zh": "這裡有很多 Repository。"
+    },
+    {
+      "start": 98.91,
+      "end": 105.47999999999999,
+      "en": "Each repository corresponds to an angular or firebase course or other technologies that we also covered.",
+      "zh": "每個對應 Angular、Firebase，或其他課程。"
+    },
+    {
+      "start": 105.75,
+      "end": 115.68,
+      "en": "So in order to find the correct repository, you head over here to the find the repository search box and simply type in here material and a filter is going to be applied.",
+      "zh": "要找到正確儲存庫，在 Find a repository 輸入 material，就會篩選。"
+    },
+    {
+      "start": 115.68,
+      "end": 119.46000000000001,
+      "en": "And you should see here the angular material in depth course.",
+      "zh": "應該會看到 Angular Material In Depth Course。"
+    },
+    {
+      "start": 119.85,
+      "end": 124.5,
+      "en": "So we're going to click here and we are going to have over to the correct repository.",
+      "zh": "點進去，就到正確的儲存庫。"
+    },
+    {
+      "start": 124.86,
+      "end": 129.3,
+      "en": "So this contains the code of the application that we are about to build in this course.",
+      "zh": "裡面是這門課即將建立的應用程式程式碼。"
+    },
+    {
+      "start": 129.54,
+      "end": 134.79,
+      "en": "What you have here when you click on the repository for the first time is going to be the master branch.",
+      "zh": "第一次進去，會看到 master 分支。"
+    },
+    {
+      "start": 135.03,
+      "end": 142.88,
+      "en": "This is going to contain the final version of the code at the very end of the course with all the components that we are about to learn.",
+      "zh": "它包含課程結束時的最終版本，以及所有要學的元件。"
+    },
+    {
+      "start": 143.22,
+      "end": 155.13,
+      "en": "If you are coding along as you take the course, you can always refer here to the Master Branch to compare your code with the final correct code in case that any problem occurs.",
+      "zh": "跟著實作時，如果出問題，可以參考 master，比較自己的程式與完成版。"
+    },
+    {
+      "start": 155.16,
+      "end": 161.88,
+      "en": "So if you find any error while you are coding along, you can ask a question in the question and answer forum.",
+      "zh": "所以寫程式遇到錯誤，可以到 Q&A 提問。"
+    },
+    {
+      "start": 162.12,
+      "end": 169.47,
+      "en": "But you can also check here the completed version of the Code on the Master Branch in order to try to troubleshoot the situation.",
+      "zh": "也能查看 master 的完成版，自行排查。"
+    },
+    {
+      "start": 169.65,
+      "end": 175.17000000000002,
+      "en": "So this is the final code at the end of the course, but what we need now is a starting point.",
+      "zh": "這是課程結束的程式，但現在需要起點。"
+    },
+    {
+      "start": 175.62,
+      "end": 182.4,
+      "en": "So for that, we are going to head over here to the branches dropdown and we're going to select the one Dash Start branch.",
+      "zh": "到分支下拉選單，選 1-start。"
+    },
+    {
+      "start": 182.7,
+      "end": 187.83,
+      "en": "So this branch contains the code that you need right now at the beginning of the course.",
+      "zh": "這個分支就是課程開始需要的內容。"
+    },
+    {
+      "start": 188.04,
+      "end": 195.09,
+      "en": "This is just a starting point, with some styling applied to our application and also with a small backend",
+      "zh": "只是起始版本，已有一些樣式，也有小型後端"
+    },
+    {
+      "start": 195.09,
+      "end": 205.29,
+      "en": "server that we're going to use to perform some grid operations and display some data on the screen in order to highlight the many features of the angular material components.",
+      "zh": "伺服器，用來執行 CRUD、顯示資料，展示 Angular Material 的各種功能。"
+    },
+    {
+      "start": 205.56,
+      "end": 213.03,
+      "en": "Before going any further, let's scroll down here in the one Dash Start branch and confirm that indeed, we are in the correct repository.",
+      "zh": "繼續之前，在 1-start 往下捲，確認是正確儲存庫。"
+    },
+    {
+      "start": 213.24,
+      "end": 215.96,
+      "en": "So this is the correct repository, it should say here.",
+      "zh": "這是正確的，這裡應顯示"
+    },
+    {
+      "start": 215.97,
+      "end": 217.8,
+      "en": "Angular material in depth.",
+      "zh": "Angular Material In Depth。"
+    },
+    {
+      "start": 218.16,
+      "end": 220.53,
+      "en": "And this is the logo of the course.",
+      "zh": "這是課程標誌。"
+    },
+    {
+      "start": 220.82999999999998,
+      "end": 227.57,
+      "en": "Now that we have confirmed that we are in the right repository, we are ready to install this code in our local development machine.",
+      "zh": "確認後，就能把程式安裝到本機。"
+    },
+    {
+      "start": 227.57999999999998,
+      "end": 230.94,
+      "en": "But first, we need to install some development tools.",
+      "zh": "但先需要一些開發工具。"
+    },
+    {
+      "start": 231.27,
+      "end": 237.48,
+      "en": "So the first thing that you need to have installed in your local development machine is going to be Node.js.",
+      "zh": "首先是 Node.js。"
+    },
+    {
+      "start": 237.69,
+      "end": 245.46,
+      "en": "We need a local development environment in order to read tools such as, for example, the angular command line interface.",
+      "zh": "需要本機執行環境，才能運作 Angular CLI 等工具。"
+    },
+    {
+      "start": 245.76,
+      "end": 248.82,
+      "en": "As you can see, you have here two options available.",
+      "zh": "可以看到有兩個選項。"
+    },
+    {
+      "start": 248.82,
+      "end": 250.56,
+      "en": "You have here two versions.",
+      "zh": "也就是兩個版本。"
+    },
+    {
+      "start": 250.74,
+      "end": 254.91,
+      "en": "So one is the ELTs or long term support version.",
+      "zh": "一個是 LTS，Long Term Support。"
+    },
+    {
+      "start": 255.15,
+      "end": 262.92,
+      "en": "This is the one that I recommend that you use in this course because it's better supported in general by tools such as the angular Seelye.",
+      "zh": "我建議本課使用它，因為 Angular CLI 等工具通常支援更好。"
+    },
+    {
+      "start": 263.22,
+      "end": 267.63,
+      "en": "You also have here the current version of Node, so this is the latest version.",
+      "zh": "也有 Current，也就是最新版本。"
+    },
+    {
+      "start": 267.96,
+      "end": 270.64,
+      "en": "This is not recommended to be used for this course.",
+      "zh": "不建議這門課用它。"
+    },
+    {
+      "start": 270.66,
+      "end": 274.02,
+      "en": "Instead, I recommend using the ELTs first.",
+      "zh": "建議使用 LTS。"
+    },
+    {
+      "start": 274.02,
+      "end": 284.97,
+      "en": "And besides Node.js, the only thing that you really need that is mandatory to code along while taking this course is going to be an IV or integrated development environment.",
+      "zh": "除了 Node.js，跟著實作唯一真正必要的工具，是 IDE，也就是整合開發環境。"
+    },
+    {
+      "start": 285.21,
+      "end": 296.43,
+      "en": "During this course, we are going to use and talk about some of the options available on Web Storm, which is an excellent idea that I use personally and that I enjoy very much.",
+      "zh": "這門課會使用並介紹 WebStorm 的一些選項，這是我個人使用、也很喜歡的優秀 IDE。"
+    },
+    {
+      "start": 296.7,
+      "end": 299.90999999999997,
+      "en": "So you can grab here web store by going.",
+      "zh": "可以到 WebStorm 網頁，"
+    },
+    {
+      "start": 299.97,
+      "end": 311.37,
+      "en": "To get the brains dot com slash Webster and you can download it and use it, if on the other hand, because this is a paid product, there is a trial here for debate trial.",
+      "zh": "也就是 jetbrains.com/webstorm，下載使用。不過它是付費產品，這裡有試用版。"
+    },
+    {
+      "start": 311.58,
+      "end": 322.81,
+      "en": "If you prefer to use a free I.D., then you can use the Visual Studio Code ADF from Microsoft, which is also an excellent AVI.",
+      "zh": "如果偏好免費 IDE，可以用 Microsoft 的 Visual Studio Code，也很優秀。"
+    },
+    {
+      "start": 322.83,
+      "end": 327.3,
+      "en": "So either way, you now should have installed in your local development machine.",
+      "zh": "無論選哪個，現在本機應該已安裝"
+    },
+    {
+      "start": 327.57,
+      "end": 332.85,
+      "en": "Node.js and an AVI if you want, you can also install Git.",
+      "zh": "Node.js 與 IDE。也可以安裝 Git。"
+    },
+    {
+      "start": 333.18,
+      "end": 344.52,
+      "en": "This is recommended, although not essential, because we are going to be able to download our code as a zip file if needed, that it's always a good idea to have Git on your machine.",
+      "zh": "建議但非必要，因為需要時能下載 ZIP。不過電腦有 Git 總是好事。"
+    },
+    {
+      "start": 344.73,
+      "end": 351.6,
+      "en": "It's going to make it easier to switch between the multiple branches of our code repository if necessary.",
+      "zh": "必要時能更容易切換程式庫的不同分支。"
+    },
+    {
+      "start": 351.81,
+      "end": 359.4,
+      "en": "Once you have a node installed and avi and optionally git, then you are ready to install the lessons goal.",
+      "zh": "有 Node、IDE，以及可選的 Git 後，就能安裝課程程式。"
+    },
+    {
+      "start": 359.67,
+      "end": 361.92,
+      "en": "So head over again to the repository.",
+      "zh": "再次前往儲存庫。"
+    },
+    {
+      "start": 362.1,
+      "end": 369.09,
+      "en": "Shoes here, the one that stuck branch and now you can go ahead and copy the code to your local machine.",
+      "zh": "選 1-start，再把程式複製到本機。"
+    },
+    {
+      "start": 369.09,
+      "end": 373.56,
+      "en": "You have two ways of doing it by clicking here on the code dropdown.",
+      "zh": "點 Code 下拉選單，有兩種方法。"
+    },
+    {
+      "start": 373.71,
+      "end": 378.21,
+      "en": "You can clone your repository using this URL or optionally.",
+      "zh": "可以使用這個 URL clone，或者，"
+    },
+    {
+      "start": 378.21,
+      "end": 382.62,
+      "en": "If you don't want to use Git, you can download this branch here.",
+      "zh": "不想用 Git，就下載這個分支，"
+    },
+    {
+      "start": 382.62,
+      "end": 393.72,
+      "en": "The one that start the branch as a zip file using this button here one way or the other, you should now have the code installed in your development machine and you can open it with your AVI.",
+      "zh": "也就是 1-start 的 ZIP。無論哪種方式，現在本機應該已有程式，能用 IDE 開啟。"
+    },
+    {
+      "start": 393.75,
+      "end": 398.55,
+      "en": "So I'm going to open it here with Webster that we're going to be using throughout the course.",
+      "zh": "我使用整門課會用的 WebStorm。"
+    },
+    {
+      "start": 398.82,
+      "end": 403.8,
+      "en": "So I am here in Webster form here on the route folder of the course.",
+      "zh": "目前在 WebStorm，開啟課程根目錄。"
+    },
+    {
+      "start": 404.01,
+      "end": 406.68,
+      "en": "I have clone these a repository.",
+      "zh": "我已經 clone 儲存庫。"
+    },
+    {
+      "start": 406.86,
+      "end": 411.81,
+      "en": "So if you use get to close the repository, make sure that you run the command git.",
+      "zh": "如果你用 Git clone，記得執行 git"
+    },
+    {
+      "start": 411.81,
+      "end": 417.12,
+      "en": "Check out when that start in order to make sure that you are on the correct branch.",
+      "zh": "checkout 1-start，確保分支正確。"
+    },
+    {
+      "start": 417.45,
+      "end": 420.24,
+      "en": "If you just clone it, you will be on the master branch.",
+      "zh": "直接 clone，會位於 master。"
+    },
+    {
+      "start": 420.45,
+      "end": 425.52,
+      "en": "So make sure that you run this command and in order to confirm that you are on the correct branch.",
+      "zh": "所以務必執行。要確認正確分支，"
+    },
+    {
+      "start": 425.58,
+      "end": 430.92,
+      "en": "Simply type Git branch and you should see here that you are in one dash start.",
+      "zh": "輸入 git branch，應看到目前是 1-start。"
+    },
+    {
+      "start": 431.13,
+      "end": 439.68,
+      "en": "If, on the other hand, you didn't use Git but instead downloaded the code using a zip file, then you already have the correct code version.",
+      "zh": "如果沒用 Git，而是下載 ZIP，那就已經是正確版本。"
+    },
+    {
+      "start": 439.92,
+      "end": 443.67,
+      "en": "Now all we have to do is to install our code dependencies.",
+      "zh": "現在只需要安裝依賴。"
+    },
+    {
+      "start": 443.85,
+      "end": 451.95,
+      "en": "So in order to install the dependencies instead of using the typical command npm install, I recommend that use npm S.A..",
+      "zh": "不使用一般 npm install，我建議用 npm ci。"
+    },
+    {
+      "start": 452.22,
+      "end": 459.26,
+      "en": "So this is a slightly different command that is going to install the exact dependencies that are marked here on packages.",
+      "zh": "這是稍微不同的命令，會安裝精確鎖定的依賴，"
+    },
+    {
+      "start": 459.85,
+      "end": 460.47,
+      "en": "Jason.",
+      "zh": "也就是套件設定裡指定的版本。"
+    },
+    {
+      "start": 460.62,
+      "end": 468.36,
+      "en": "So this way you are sure that the code is going to be running with the exact same dependencies as I have run it here on my machine.",
+      "zh": "這樣就能確保與我這台電腦使用的依賴相同。"
+    },
+    {
+      "start": 468.54,
+      "end": 473.82,
+      "en": "And so it will work on your development environment for sure if you run npm install.",
+      "zh": "因此本機應該能正常運作。如果用 npm install，"
+    },
+    {
+      "start": 474.09000000000003,
+      "end": 481.35,
+      "en": "There are slight differences on the versions that you are going to be using, and that might or might not cause a problem.",
+      "zh": "版本可能略有不同，可能造成問題，也可能不會。"
+    },
+    {
+      "start": 481.53,
+      "end": 484.05,
+      "en": "So npm sky is the way to go.",
+      "zh": "所以使用 npm ci。"
+    },
+    {
+      "start": 484.23,
+      "end": 488.47,
+      "en": "Go ahead and run this command and wait for it to complete successfully.",
+      "zh": "執行後，等待順利完成。"
+    },
+    {
+      "start": 488.73,
+      "end": 492.69,
+      "en": "After a few minutes, the installation is going to complete successfully.",
+      "zh": "幾分鐘後安裝會完成。"
+    },
+    {
+      "start": 492.99,
+      "end": 498.69,
+      "en": "So besides the dependencies, you are also going to be needing the angular socialite to run this course.",
+      "zh": "除了依賴，上課也需要 Angular CLI。"
+    },
+    {
+      "start": 498.9,
+      "end": 505.32,
+      "en": "So you can install it in the following way npm install maintenance g at Angular Slash.",
+      "zh": "可以這樣安裝：npm install -g @angular/cli。"
+    },
+    {
+      "start": 506.34,
+      "end": 516.34,
+      "en": "This command is going to take a couple of minutes to complete, but once it completes successfully, you should have here the N.G. executable in your development machine.",
+      "zh": "需要幾分鐘，成功後，本機就應有 ng 執行檔。"
+    },
+    {
+      "start": 516.54,
+      "end": 521.38,
+      "en": "And with these, you now have all the tools that you need in order to take the rest of the course.",
+      "zh": "現在有了繼續上課需要的所有工具。"
+    },
+    {
+      "start": 521.4,
+      "end": 526.11,
+      "en": "So in the next lesson, we're going to give you a quick introduction to angular material.",
+      "zh": "下一堂快速介紹 Angular Material。"
+    },
+    {
+      "start": 526.29,
+      "end": 528.39,
+      "en": "We're going to run an Helloworld.",
+      "zh": "執行 Hello World。"
+    },
+    {
+      "start": 528.39,
+      "end": 539.1,
+      "en": "We're going to see our first angular material component in action, and we're going to discuss how should we add angular material to an existing angular application if necessary?",
+      "zh": "看到第一個元件，並討論必要時如何把 Angular Material 加入現有應用程式。"
+    },
+    {
+      "start": 539.43,
+      "end": 542.1,
+      "en": "This is coming right up in our next lesson.",
+      "zh": "下一堂就開始。"
+    }
+  ]
+}

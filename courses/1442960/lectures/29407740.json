@@ -1,0 +1,901 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29407740",
+  "title": "Angular Material Dialog - Final Implementation and Demo",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cb4b48ae2856a4b4ef17e0f23d1f7318d2968c2a9b153db399307674fc103653",
+  "cues": [
+    {
+      "start": 3.81,
+      "end": 5.94,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.3,
+      "end": 13.41,
+      "en": "These new lesson, we're going to talk about some best practices of how to use dialogues in your angle of a material application.",
+      "zh": "這一堂介紹在 Angular Material 應用程式中使用對話框的一些最佳做法。"
+    },
+    {
+      "start": 13.5,
+      "end": 20.4,
+      "en": "So in our previous lesson, we have built here a simple dialogue and we now need to somehow open it.",
+      "zh": "上一堂建立了簡單對話框，現在需要把它開啟。"
+    },
+    {
+      "start": 20.49,
+      "end": 27.63,
+      "en": "So I recommend that you always create an open dialogue function here on the same file as the dialogue.",
+      "zh": "我建議在對話框同一個檔案中建立開啟函式。"
+    },
+    {
+      "start": 27.84,
+      "end": 34.26,
+      "en": "This way, you can reuse the logic that you need for opening the dialogue in multiple places of the application.",
+      "zh": "這樣就能在應用程式多個位置，重複使用開啟對話框的邏輯，"
+    },
+    {
+      "start": 34.47,
+      "end": 35.53,
+      "en": "In case you need it.",
+      "zh": "只要有需要就能使用。"
+    },
+    {
+      "start": 35.7,
+      "end": 40.98,
+      "en": "So let's go ahead, and let's scroll here to the bottom of our dialogue component file.",
+      "zh": "捲到對話框元件檔案最下面。"
+    },
+    {
+      "start": 41.22,
+      "end": 46.47,
+      "en": "And here we're going to be creating a new function separate from the component.",
+      "zh": "在這裡建立一個與元件分開的新函式。"
+    },
+    {
+      "start": 46.62,
+      "end": 53.4,
+      "en": "We're going to call this open ended course dialog, and we're going to add inside with any logic that",
+      "zh": "名稱叫 openEditCourseDialog，把"
+    },
+    {
+      "start": 53.4,
+      "end": 59.41,
+      "en": "we need for opening the dialogue and parsing data inside it in order to open the dialogue.",
+      "zh": "開啟對話框與傳入資料所需的邏輯放進去；要開啟對話框，"
+    },
+    {
+      "start": 59.43,
+      "end": 65.46,
+      "en": "We're going to be needing a special service from angular material called MUT dialogue.",
+      "zh": "需要 Angular Material 的特殊服務 MatDialog。"
+    },
+    {
+      "start": 65.61,
+      "end": 72.46000000000001,
+      "en": "And in the particular case of our edit course dialog, we need to pass it the course that we get everything.",
+      "zh": "這個編輯課程對話框，也需要接收要編輯的課程。"
+    },
+    {
+      "start": 72.48,
+      "end": 80.58,
+      "en": "So we need to pass this data containing here the title, the description, etc. So let's have here on our open ended course.",
+      "zh": "因此必須傳入包含標題、描述等資訊的資料；在 openEditCourseDialog"
+    },
+    {
+      "start": 80.58,
+      "end": 84.51,
+      "en": "They look function any data that we need to pass to the dialogue.",
+      "zh": "函式裡定義所需的輸入資料。"
+    },
+    {
+      "start": 84.84,
+      "end": 87.18,
+      "en": "In this case, this is going to be a course.",
+      "zh": "這裡就是一個 Course。"
+    },
+    {
+      "start": 87.36,
+      "end": 90.87,
+      "en": "OK, so let's go ahead and let's implement here the logic.",
+      "zh": "開始實作邏輯。"
+    },
+    {
+      "start": 91.2,
+      "end": 95.4,
+      "en": "So we are going to start by creating a configuration object.",
+      "zh": "先建立設定物件。"
+    },
+    {
+      "start": 95.61,
+      "end": 102.87,
+      "en": "This is going to contain multiple configuration options that we have available for setting up dialogues using angular material.",
+      "zh": "它包含 Angular Material 對話框可用的各種設定。"
+    },
+    {
+      "start": 103.14,
+      "end": 109.14,
+      "en": "We have here the Mathapelo config class that we are using to instead shift our config.",
+      "zh": "使用 MatDialogConfig 類別建立 config。"
+    },
+    {
+      "start": 109.35,
+      "end": 111.9,
+      "en": "Let's see what options we have available.",
+      "zh": "看看有哪些選項。"
+    },
+    {
+      "start": 112.17,
+      "end": 115.5,
+      "en": "So as you can see, we have a lot of options available.",
+      "zh": "可以看到，選項很多。"
+    },
+    {
+      "start": 115.59,
+      "end": 119.78999999999999,
+      "en": "I'm going to show you a few common ones that I almost always use.",
+      "zh": "我會介紹幾個自己幾乎每次都使用的常見選項。"
+    },
+    {
+      "start": 120.03,
+      "end": 123.88,
+      "en": "So I'm going to set here, for example, disable close to true.",
+      "zh": "例如將 disableClose 設成 true。"
+    },
+    {
+      "start": 123.94,
+      "end": 130.35,
+      "en": "This way that they will not be automatically closed if the user accidentally clicks on escape.",
+      "zh": "這樣使用者誤按 Escape，就不會自動關閉對話框。"
+    },
+    {
+      "start": 130.53,
+      "end": 137.07,
+      "en": "And also and we have here another option that they usually use, which is auto focus.",
+      "zh": "另一個我常用的選項是 autoFocus。"
+    },
+    {
+      "start": 137.07,
+      "end": 138.87,
+      "en": "Let's set this to true.",
+      "zh": "將它設成 true。"
+    },
+    {
+      "start": 139.14,
+      "end": 149.1,
+      "en": "So if the focus was set in any element outside the dialog, when they look, let's open, the dialog is going to have the focus inside it.",
+      "zh": "如果原本焦點在對話框外的元素，開啟對話框時，就會把焦點移到裡面。"
+    },
+    {
+      "start": 149.37,
+      "end": 154.26,
+      "en": "So if the dialog has an input field, the input field is going to be focused.",
+      "zh": "例如對話框有輸入欄位，就會讓該欄位取得焦點。"
+    },
+    {
+      "start": 154.47,
+      "end": 158.28,
+      "en": "We have other options available here on the configuration object.",
+      "zh": "設定物件還有其他選項。"
+    },
+    {
+      "start": 158.31,
+      "end": 160.26,
+      "en": "Let's have a look at a few of them.",
+      "zh": "來看幾個。"
+    },
+    {
+      "start": 160.38,
+      "end": 167.61,
+      "en": "You will be using, for example, the minimum height and minimum with many times to constrain the dimensions of the dialogue.",
+      "zh": "例如 minHeight 和 minWidth，常用來限制對話框尺寸。"
+    },
+    {
+      "start": 167.64,
+      "end": 176.76,
+      "en": "You also have max height, max width, and you can also set a height and a width specifically in certain cases.",
+      "zh": "也有 maxHeight、maxWidth，某些情況還可以明確設定 height 和 width。"
+    },
+    {
+      "start": 176.94,
+      "end": 186.21,
+      "en": "So these are the most commonly used options, together with the data option that we can use to pass any data that we need to the dialogue.",
+      "zh": "這些是常用設定，還有 data，可以用來傳入對話框需要的資料。"
+    },
+    {
+      "start": 186.45,
+      "end": 193.41,
+      "en": "So we are going to be passing here our course data by copying it here inside the data object.",
+      "zh": "這裡把課程資料複製到 data 物件裡。"
+    },
+    {
+      "start": 193.65,
+      "end": 200.71,
+      "en": "So we have copied the course object using the object spread, operate it now that we have the config in place.",
+      "zh": "使用物件展開運算子複製 Course 物件；有了 config 之後，"
+    },
+    {
+      "start": 200.73,
+      "end": 207.34,
+      "en": "Let's go ahead and let's open the dialog using the dialogue service that we got here as an input parameter.",
+      "zh": "就使用透過參數取得的對話框服務，開啟對話框。"
+    },
+    {
+      "start": 207.51,
+      "end": 210.6,
+      "en": "So we are going to call here the open method on it.",
+      "zh": "呼叫它的 open 方法。"
+    },
+    {
+      "start": 210.81,
+      "end": 218.37,
+      "en": "The first parameter that we need to pass in here is the name of the class of the veil that we want to open.",
+      "zh": "第一個參數是要開啟的對話框類別。"
+    },
+    {
+      "start": 218.61,
+      "end": 222.09,
+      "en": "So in this case, it's going to be the course dialog component.",
+      "zh": "這裡就是 CourseDialogComponent。"
+    },
+    {
+      "start": 222.3,
+      "end": 231.91,
+      "en": "And the second argument that we need to pass in here is the configuration for the dialog that we have just created as the return of this open call.",
+      "zh": "第二個引數是剛建立的對話框設定；open 呼叫會回傳"
+    },
+    {
+      "start": 231.93,
+      "end": 235.29,
+      "en": "We are going to be receiving a dialogue reference.",
+      "zh": "對話框參考。"
+    },
+    {
+      "start": 235.56,
+      "end": 239.61,
+      "en": "Let's have a look at the API here of the dialogue reference.",
+      "zh": "看看對話框參考提供的 API。"
+    },
+    {
+      "start": 239.82,
+      "end": 249.39,
+      "en": "So this is going to allow us to interact with the dialogue from the component that just opened it in this case, the color here of open ended course dialogue.",
+      "zh": "開啟它的程式碼可以透過這個參考與對話框互動，這裡就是 openEditCourseDialog 的呼叫端。"
+    },
+    {
+      "start": 249.63,
+      "end": 257.19,
+      "en": "So we have here many options available, but the most interesting one is the after closed observable.",
+      "zh": "它有很多選項，但最有趣的是 afterClosed Observable。"
+    },
+    {
+      "start": 257.34,
+      "end": 265.29,
+      "en": "So these observable is going to emit a value after the dialogue has been closed, either by simply closing",
+      "zh": "它會在對話框關閉後發出值，無論是未修改資料就關閉，"
+    },
+    {
+      "start": 265.29,
+      "end": 269.91,
+      "en": "the dialogue without any data modifications or after clicking on the save button.",
+      "zh": "還是按下儲存按鈕。"
+    },
+    {
+      "start": 270.12,
+      "end": 274.29,
+      "en": "In both cases, these observable here is going to be emitting a value.",
+      "zh": "這兩種情況都會發出值。"
+    },
+    {
+      "start": 274.35,
+      "end": 281.82,
+      "en": "So what we're going to do is we're going to simply return these observable as the output of our open dialogue method.",
+      "zh": "因此直接把這個 Observable 當成開啟對話框函式的回傳值。"
+    },
+    {
+      "start": 282,
+      "end": 289.02,
+      "en": "This way, the code that actually opens the dialogue can easily interact with the dialogue by simply",
+      "zh": "如此，實際開啟對話框的程式碼，只要"
+    },
+    {
+      "start": 289.02,
+      "end": 294.65999999999997,
+      "en": "subscribing to these observable before calling this function and seeing the dialogue in action.",
+      "zh": "訂閱它就能互動；呼叫函式並查看效果之前，"
+    },
+    {
+      "start": 294.87,
+      "end": 298.46,
+      "en": "Let's see how can that they can receive this input data.",
+      "zh": "先看看對話框如何接收輸入資料。"
+    },
+    {
+      "start": 298.5,
+      "end": 299.88,
+      "en": "So we have just passed.",
+      "zh": "我們剛剛把"
+    },
+    {
+      "start": 299.96,
+      "end": 305.12,
+      "en": "The input data here to this configuration object, and we have passed it here to open.",
+      "zh": "輸入資料放進設定物件，再傳給 open。"
+    },
+    {
+      "start": 305.33,
+      "end": 310.73,
+      "en": "But how can we access this input data here inside the dialogue component?",
+      "zh": "那對話框元件裡如何取得這些資料？"
+    },
+    {
+      "start": 310.91,
+      "end": 318.02,
+      "en": "Well, it's very simple that they can receive any input data that it needs directly here in the constructor",
+      "zh": "很簡單，對話框可以直接在建構函式中，"
+    },
+    {
+      "start": 318.02,
+      "end": 326,
+      "en": "using dependency injection so we can get here our courts input object directly injected here in the constructor.",
+      "zh": "透過相依性注入，取得需要的課程輸入物件。"
+    },
+    {
+      "start": 326.09,
+      "end": 330.14,
+      "en": "However, if we would try this out as it is, this would not work.",
+      "zh": "不過目前這樣直接執行，還不會成功。"
+    },
+    {
+      "start": 330.32,
+      "end": 337.76,
+      "en": "So we need to somehow tell Angular that this is supposed to be the dialogue input data passed here via",
+      "zh": "需要告訴 Angular，這應該是透過"
+    },
+    {
+      "start": 337.76,
+      "end": 346.07,
+      "en": "the Matt de la config object, so we can do so using here as special at inject decorator.",
+      "zh": "MatDialogConfig 傳入的對話框資料；可以使用特殊的 @Inject 裝飾器。"
+    },
+    {
+      "start": 346.31,
+      "end": 350.96,
+      "en": "That is going to specify what angular should exactly inject here.",
+      "zh": "它會指定 Angular 究竟該注入什麼。"
+    },
+    {
+      "start": 351.14,
+      "end": 356.57,
+      "en": "And in our case, we want to inject here that Matt, they look data injectable.",
+      "zh": "這裡要注入 MAT_DIALOG_DATA 這個注入權杖。"
+    },
+    {
+      "start": 356.87,
+      "end": 363.95,
+      "en": "This is always going to contain the data of the dialog for any dialogue that you open to make sure that",
+      "zh": "它會包含目前開啟對話框的資料；為了"
+    },
+    {
+      "start": 363.95,
+      "end": 369.32,
+      "en": "we can use the course elsewhere in our component, let's appear the private member's variable.",
+      "zh": "在元件其他地方也能使用 course，將它設成 private 成員變數。"
+    },
+    {
+      "start": 369.53,
+      "end": 376.37,
+      "en": "And we can now access the course here, and we can use it to populate the initial values of our form.",
+      "zh": "現在就能存取 course，用它填入表單初始值。"
+    },
+    {
+      "start": 376.73,
+      "end": 381.05,
+      "en": "So let's go ahead and let's fill in here the course description.",
+      "zh": "先填入課程的 description。"
+    },
+    {
+      "start": 381.2,
+      "end": 384.86,
+      "en": "And let's also fill in here the other fields.",
+      "zh": "再填入其他欄位。"
+    },
+    {
+      "start": 384.89,
+      "end": 388.13,
+      "en": "So we're going to be filling in here, of course, category field.",
+      "zh": "包含課程的 category。"
+    },
+    {
+      "start": 388.31,
+      "end": 391.96,
+      "en": "We can leave these released at field as it is.",
+      "zh": "releasedAt 暫時維持原樣。"
+    },
+    {
+      "start": 391.97,
+      "end": 396.26,
+      "en": "So we are only going to be editing the other fields here in our form.",
+      "zh": "因此目前只會編輯表單中的其他欄位。"
+    },
+    {
+      "start": 396.47,
+      "end": 399.29,
+      "en": "Let's also fill in here the long description.",
+      "zh": "也填入 longDescription。"
+    },
+    {
+      "start": 399.44,
+      "end": 404.84000000000003,
+      "en": "And with this, we have pre-populated our form with the values that we want to edit.",
+      "zh": "這樣就用要編輯的值預先填好表單。"
+    },
+    {
+      "start": 405.11,
+      "end": 408.81,
+      "en": "And with these, our their logo is almost fully implemented.",
+      "zh": "到這裡，對話框幾乎完成。"
+    },
+    {
+      "start": 408.83,
+      "end": 412.79,
+      "en": "The only thing that is missing here is the close and safe methods.",
+      "zh": "只差 close 和 save 方法。"
+    },
+    {
+      "start": 413.09000000000003,
+      "end": 419.51,
+      "en": "So for implementing these two methods, we're going to be needing the day a local reference that we have used here.",
+      "zh": "要實作這兩個方法，需要前面提到的對話框參考。"
+    },
+    {
+      "start": 419.78,
+      "end": 425.42,
+      "en": "We are going to be using the available reference to close the dialog in both of these two situations.",
+      "zh": "這兩種情況都會利用它關閉對話框。"
+    },
+    {
+      "start": 425.66,
+      "end": 431.24,
+      "en": "We can get the handle of the dialog referenced simply by injecting it here in our constructed.",
+      "zh": "只要在建構函式中注入，就能取得對話框參考。"
+    },
+    {
+      "start": 431.57,
+      "end": 435.65,
+      "en": "We're going to be calling this the dialogue ref member variable.",
+      "zh": "將這個成員變數命名為 dialogRef。"
+    },
+    {
+      "start": 435.8,
+      "end": 438.44,
+      "en": "Let's annotated with the correct type, Matt.",
+      "zh": "加上正確型別 MatDialogRef。"
+    },
+    {
+      "start": 438.44,
+      "end": 442.03,
+      "en": "They'll look at Ref, this is going to take a parametric type.",
+      "zh": "這個型別接受一個型別參數。"
+    },
+    {
+      "start": 442.04,
+      "end": 444.83,
+      "en": "This should be the same type as the dialog.",
+      "zh": "這個型別應與對話框元件相同。"
+    },
+    {
+      "start": 445.01,
+      "end": 452.51,
+      "en": "So now we have access here to the dialogue reference, and you can use it to close the dialog in multiple different situations.",
+      "zh": "現在有了對話框參考，就能在各種情況下關閉對話框。"
+    },
+    {
+      "start": 452.69,
+      "end": 460.55,
+      "en": "Here on the close button, we want to close the dialog without any data modifications so we can go ahead",
+      "zh": "按下關閉按鈕時，不想修改任何資料，所以"
+    },
+    {
+      "start": 460.58,
+      "end": 467.57,
+      "en": "and we can call here close without any arguments past to the close method in a very similar way.",
+      "zh": "直接呼叫 close，不傳任何引數；同樣地，"
+    },
+    {
+      "start": 467.57,
+      "end": 470.12,
+      "en": "Whenever we click here on the Save button.",
+      "zh": "按下儲存按鈕時，"
+    },
+    {
+      "start": 470.33,
+      "end": 477.83,
+      "en": "We want to close the dialog, but this time around we want to pass the values that the dialog has edited",
+      "zh": "也要關閉對話框，但這次要把"
+    },
+    {
+      "start": 477.83,
+      "end": 482.66,
+      "en": "using the edit course form here to whoever has called the dialog.",
+      "zh": "編輯課程表單中的值，傳給開啟對話框的呼叫端。"
+    },
+    {
+      "start": 482.93,
+      "end": 489.86,
+      "en": "We can do so in the following way by accessing here our form, which is part here of our course dialog.",
+      "zh": "可以存取 CourseDialog 裡的 form，"
+    },
+    {
+      "start": 490.16,
+      "end": 493.41,
+      "en": "And from here we're going to be accessing the form value.",
+      "zh": "再取得表單的 value。"
+    },
+    {
+      "start": 493.46,
+      "end": 502.58,
+      "en": "So as you can see, the only difference between the close and the save button is the value that we're passing here to the dialogue reference close method.",
+      "zh": "所以關閉與儲存按鈕的唯一差別，就是傳給 dialogRef.close 的值。"
+    },
+    {
+      "start": 502.79,
+      "end": 505.19,
+      "en": "So where will this value be used?",
+      "zh": "這個值會在哪裡使用？"
+    },
+    {
+      "start": 505.37,
+      "end": 510.29,
+      "en": "This value is going to be emitted here by the after closed observable.",
+      "zh": "它會由 afterClosed Observable 發出。"
+    },
+    {
+      "start": 510.47,
+      "end": 520.07,
+      "en": "So anyone calling this method can subscribe to these observable and grab here the new form value from the after closed observable.",
+      "zh": "任何呼叫這個函式的程式碼，都能訂閱 afterClosed，取得新的表單值。"
+    },
+    {
+      "start": 520.22,
+      "end": 522.66,
+      "en": "Let's have a look at how these works in action.",
+      "zh": "看看實際如何運作。"
+    },
+    {
+      "start": 522.68,
+      "end": 532.76,
+      "en": "So we're going to call here this function, and we're going to do so here on the edit course button that we can find here under the course card, at the least component.",
+      "zh": "我們會在 CoursesCardList 元件的 Edit Course 按鈕裡呼叫這個函式。"
+    },
+    {
+      "start": 532.94,
+      "end": 538.94,
+      "en": "So this is the method that gets called here whenever we click on the edit course dialog here.",
+      "zh": "這個方法會在點擊 Edit Course 時執行。"
+    },
+    {
+      "start": 538.94,
+      "end": 542.18,
+      "en": "What we're going to be doing is we're going to open the dialog.",
+      "zh": "我們要在這裡開啟對話框。"
+    },
+    {
+      "start": 542.21,
+      "end": 547.42,
+      "en": "So for that, we're going to be calling the new function that we have just created.",
+      "zh": "因此呼叫剛建立的新函式。"
+    },
+    {
+      "start": 547.58,
+      "end": 552.17,
+      "en": "And now we need to passing here a couple of parameters.",
+      "zh": "接著傳入幾個參數。"
+    },
+    {
+      "start": 552.32,
+      "end": 557.21,
+      "en": "The first parameter that we need to pass it is the material dialog service.",
+      "zh": "第一個參數是 Material 對話框服務。"
+    },
+    {
+      "start": 557.42,
+      "end": 563.75,
+      "en": "So this is a service from the angular material library that we can get injected here in our constructor.",
+      "zh": "這是 Angular Material 的服務，可以在建構函式中注入。"
+    },
+    {
+      "start": 563.84,
+      "end": 567.32,
+      "en": "So let's go ahead and let's press this dialogue service.",
+      "zh": "將這個 dialog 服務傳進去。"
+    },
+    {
+      "start": 567.53,
+      "end": 572.27,
+      "en": "And the second element that you need to parse in here is the course that we need to edit.",
+      "zh": "第二個參數是要編輯的課程。"
+    },
+    {
+      "start": 572.42,
+      "end": 578.03,
+      "en": "So let's go ahead and let's enter it here as we have it here on the edit course, May 5th.",
+      "zh": "editCourse 方法本來就有 course，直接傳進去。"
+    },
+    {
+      "start": 578.27,
+      "end": 584.39,
+      "en": "Now, let's remember that this method is going to get this back the after closed observable.",
+      "zh": "記得這個函式會回傳 afterClosed Observable。"
+    },
+    {
+      "start": 584.42,
+      "end": 590.12,
+      "en": "So if we want to grab the values emitted by the dialog, we need to subscribe to these observable.",
+      "zh": "如果要取得對話框發出的值，就必須訂閱它。"
+    },
+    {
+      "start": 590.3,
+      "end": 594.81,
+      "en": "These observable is going to get triggered whenever we call close here.",
+      "zh": "當我們呼叫 close，"
+    },
+    {
+      "start": 594.83,
+      "end": 597.89,
+      "en": "Using the dialogue reference to save out of dialogue.",
+      "zh": "透過對話框參考儲存對話框時，它就會發出值。"
+    },
+    {
+      "start": 598.04,
+      "end": 599.81,
+      "en": "So let's say that, for example, here.",
+      "zh": "假設這裡"
+    },
+    {
+      "start": 600.1,
+      "end": 607.75,
+      "en": "We are only interested in being notified of a new event whenever the veil effectively emits a new value,",
+      "zh": "只希望在對話框真的發出新值時收到事件，"
+    },
+    {
+      "start": 607.75,
+      "end": 612.26,
+      "en": "so the user has interacted with the form and it has modified the data.",
+      "zh": "也就是使用者操作表單並修改資料。"
+    },
+    {
+      "start": 612.43,
+      "end": 619.78,
+      "en": "We can detect that situation by applying here the pipe syntax and by adding here a filter.",
+      "zh": "可以使用 pipe 語法，加入 filter 來偵測這種情況。"
+    },
+    {
+      "start": 620.05,
+      "end": 623.92,
+      "en": "So this is the standard air filter operated.",
+      "zh": "這是標準 RxJS filter 運算子。"
+    },
+    {
+      "start": 624.13,
+      "end": 630.46,
+      "en": "Let's say that we only want to receive here new values whenever the user has clicked on save.",
+      "zh": "我們只想在使用者按下儲存時收到新值。"
+    },
+    {
+      "start": 630.7,
+      "end": 636.76,
+      "en": "So let's grab here the forum value and make sure that this form value is trophy.",
+      "zh": "取得 formValue，確認它是真值，也就是 truthy。"
+    },
+    {
+      "start": 636.91,
+      "end": 648.04,
+      "en": "So this way, if the user closes the dialogue without passing any data, then these observable here will not emit any value.",
+      "zh": "這樣如果關閉對話框而沒有傳回資料，過濾後的 Observable 就不會發出值。"
+    },
+    {
+      "start": 648.25,
+      "end": 654.37,
+      "en": "Let's also print out here to the screen the new value that we have received from the Edit Course dialog.",
+      "zh": "接著把從編輯課程對話框取得的新值印出來。"
+    },
+    {
+      "start": 654.61,
+      "end": 656.65,
+      "en": "We can do so in the following way.",
+      "zh": "可以這樣做。"
+    },
+    {
+      "start": 656.68,
+      "end": 659.89,
+      "en": "Let's add here some console logging.",
+      "zh": "加入主控台記錄。"
+    },
+    {
+      "start": 660.04,
+      "end": 667.15,
+      "en": "So let's say that this is the new course value, and let's bring it out here, the forum value that we have just received.",
+      "zh": "訊息寫 New course value，並印出剛收到的 formValue。"
+    },
+    {
+      "start": 667.45,
+      "end": 671.29,
+      "en": "And with this, we have finished the implementation of our course dialog.",
+      "zh": "這樣就完成課程對話框的實作。"
+    },
+    {
+      "start": 671.32,
+      "end": 673.42,
+      "en": "So let's quickly summarize what we did.",
+      "zh": "快速回顧一下剛才做的事。"
+    },
+    {
+      "start": 673.75,
+      "end": 681.07,
+      "en": "We have encapsulated the logic of opening the dialogue here in Save a Function, the open edit course dialog function.",
+      "zh": "我們將開啟對話框的邏輯，封裝在獨立的 openEditCourseDialog 函式中。"
+    },
+    {
+      "start": 681.37,
+      "end": 686.61,
+      "en": "This makes it really easy to open the dialogue in multiple places of our application.",
+      "zh": "因此很容易從應用程式的多個地方開啟它。"
+    },
+    {
+      "start": 686.62,
+      "end": 696.13,
+      "en": "And inside this function, we are simply creating here some configuration for the dialogue, and we are using the dialogue service to open the dialogue.",
+      "zh": "函式裡只要建立設定，再透過對話框服務開啟對話框。"
+    },
+    {
+      "start": 696.34,
+      "end": 705.42,
+      "en": "The dialogue is then going to receive the data here on its constructor using these angular material injectable.",
+      "zh": "對話框的建構函式會使用 Angular Material 的注入權杖，取得輸入資料。"
+    },
+    {
+      "start": 705.43,
+      "end": 712.66,
+      "en": "And the dialogue also has access here to its own reference that it can use to interact to whoever opened",
+      "zh": "對話框也能取得自己的參考，用來與開啟它的"
+    },
+    {
+      "start": 712.66,
+      "end": 718.42,
+      "en": "the dialog using, for example, here the close method we are using here the close method to either",
+      "zh": "呼叫端互動；例如使用 close 方法，"
+    },
+    {
+      "start": 718.42,
+      "end": 725.5,
+      "en": "simply close the dialog or to pass a new value here to the color of our open dialogue function.",
+      "zh": "單純關閉對話框，或將新值傳回開啟函式的呼叫端。"
+    },
+    {
+      "start": 725.74,
+      "end": 733.56,
+      "en": "The color of our open dialogue function is going to subscribe to the after closed observable and he's going to receive here.",
+      "zh": "呼叫端會訂閱 afterClosed Observable，並接收"
+    },
+    {
+      "start": 733.57,
+      "end": 736.48,
+      "en": "The new file is emitted by the dialogue.",
+      "zh": "對話框發出的新值。"
+    },
+    {
+      "start": 736.57,
+      "end": 740.05,
+      "en": "We are now almost ready to try out our dialogue.",
+      "zh": "現在幾乎可以測試了。"
+    },
+    {
+      "start": 740.08,
+      "end": 746.62,
+      "en": "There is just one thing missing, which is to fill in here this description property, which is currently empty.",
+      "zh": "只差填入目前仍為空白的 description 屬性。"
+    },
+    {
+      "start": 746.77,
+      "end": 750.44,
+      "en": "So let's go ahead and let's do that here in our constructor.",
+      "zh": "在建構函式裡設定。"
+    },
+    {
+      "start": 750.46,
+      "end": 753.58,
+      "en": "Let's initialize these to the course title.",
+      "zh": "將它初始化為課程標題。"
+    },
+    {
+      "start": 753.79,
+      "end": 758.32,
+      "en": "So we're going to access here the course we're going to take here the description property.",
+      "zh": "也就是存取 course 的 description 屬性。"
+    },
+    {
+      "start": 758.44,
+      "end": 763.19,
+      "en": "And with this, our solution is ready to be tried out to see this in action.",
+      "zh": "這樣解決方案就能實際測試了。"
+    },
+    {
+      "start": 763.21,
+      "end": 765.67,
+      "en": "We're going to switch here to a larger window.",
+      "zh": "切換到較大的視窗。"
+    },
+    {
+      "start": 765.91,
+      "end": 769.54,
+      "en": "And let's choose here a couple of courses to edit.",
+      "zh": "選幾門課程來編輯。"
+    },
+    {
+      "start": 769.75,
+      "end": 772.69,
+      "en": "So we're going to choose the first course here in our list.",
+      "zh": "先選清單中的第一門。"
+    },
+    {
+      "start": 772.72,
+      "end": 778.09,
+      "en": "Let's click on Edit Course, and as we can see, our dialogue is working correctly.",
+      "zh": "按下 Edit Course，可以看到對話框已正常運作。"
+    },
+    {
+      "start": 778.21,
+      "end": 790.09,
+      "en": "We can see here the correct title of the dialog showing that we are editing the correct data and we can see that our simple form with four fields has been pre filled with the data of the course.",
+      "zh": "標題顯示正確的課程，表示編輯的是正確資料，含四個欄位的表單也已預先填入課程資料。"
+    },
+    {
+      "start": 790.27,
+      "end": 793.54,
+      "en": "We can see that nothing is getting edited here to the council.",
+      "zh": "目前主控台沒有新增輸出。"
+    },
+    {
+      "start": 793.75,
+      "end": 798.27,
+      "en": "If you click on the close button, nothing got emitted yet.",
+      "zh": "按下 Close，也沒有發出值。"
+    },
+    {
+      "start": 798.28,
+      "end": 806.26,
+      "en": "But now if we open here at the dialog again and we modify here some of the data and we now click here",
+      "zh": "再開啟對話框，修改部分資料，接著按下"
+    },
+    {
+      "start": 806.26,
+      "end": 812.41,
+      "en": "on the save, but then we are going to see that this time around, the new course value has been emitted",
+      "zh": "Save，這次就會看到新的課程值，透過"
+    },
+    {
+      "start": 812.41,
+      "end": 818.47,
+      "en": "by the after close observable, and we can see that it contains the new data as expected.",
+      "zh": "afterClosed Observable 發出，而且包含預期的新資料。"
+    },
+    {
+      "start": 818.74,
+      "end": 824.08,
+      "en": "And with this, we now know how to create our own custom dialogs with angular material.",
+      "zh": "到這裡，就知道如何用 Angular Material 建立自訂對話框。"
+    },
+    {
+      "start": 824.08,
+      "end": 832.03,
+      "en": "In our next lesson, we will talk about some best practices of when to use and when not to use angular material dialogs.",
+      "zh": "下一堂會談何時該用、何時不該用對話框的一些最佳做法。"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322270",
+  "title": "Marbles Introduction",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "237d14724b5e7217b8a6b665a149c99afb3d3073765318223b6c97cb8108717f",
+  "cues": [
+    {
+      "start": 1.32,
+      "end": 6.84,
+      "en": "In this part, we'll go over more details about the notifications that can be emitted by the Observable.",
+      "zh": "這部分會更詳細說明 Observable 能發出的通知。"
+    },
+    {
+      "start": 7.51,
+      "end": 15.74,
+      "en": "We will use the marble diagrams, which are a graphical way of presenting the behavior of the Observables and various Subscription scenarios.",
+      "zh": "我們會使用彈珠圖，以圖形呈現 Observable 的行為與各種訂閱情境。"
+    },
+    {
+      "start": 16.38,
+      "end": 24.51,
+      "en": "The marble diagrams are very popular, and we'll also use them in this course to make everything clear and easy to understand.",
+      "zh": "彈珠圖很常見，課程也會用它讓內容清楚、容易理解。"
+    }
+  ]
+}

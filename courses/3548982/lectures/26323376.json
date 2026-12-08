@@ -1,0 +1,337 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323376",
+  "title": "Flattening Operators - Concurrency - concatMap",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cd640ac69fcd94dc9ec198d3721d25aa0e8d262a5e9e09445a1405883a9f905f",
+  "cues": [
+    {
+      "start": 1.45,
+      "end": 9.95,
+      "en": "OK, everything that we've seen so far was true for all of the Flattening Operators. We've used the 'concatMap' operator,",
+      "zh": "目前看到的內容，對所有展平運算子都適用。雖然用了 concatMap，"
+    },
+    {
+      "start": 10.21,
+      "end": 15.83,
+      "en": "however, in all these scenarios which we saw, any of the Flattening Operators would work the same.",
+      "zh": "但先前這些情境，任何展平運算子都一樣。"
+    },
+    {
+      "start": 16.57,
+      "end": 25.06,
+      "en": "So, if you would swap 'concatMap' with any of the other ones: 'mergeMap', 'switchMap' or 'exhaustMap', the behavior would be exactly the same.",
+      "zh": "所以，換成 mergeMap、switchMap 或 exhaustMap，行為也完全相同。"
+    },
+    {
+      "start": 26.15,
+      "end": 29.6,
+      "en": "So if it is like this, why are there so many of them?",
+      "zh": "既然如此，為什麼有這麼多種？"
+    },
+    {
+      "start": 30.09,
+      "end": 30.89,
+      "en": "Let's have a look.",
+      "zh": "來看看。"
+    },
+    {
+      "start": 31.95,
+      "end": 40.54,
+      "en": "So I'll put 'food' endpoint here, for example, and if I click once on the 'Fetch' button, you can see one response.",
+      "zh": "例如輸入 food，按一次 Fetch，就看到一個回應。"
+    },
+    {
+      "start": 40.74,
+      "end": 44.93,
+      "en": "Also, notice this counter here, so it's easier to see what I mean.",
+      "zh": "也注意這個計數器，方便觀察。"
+    },
+    {
+      "start": 45.87,
+      "end": 54.48,
+      "en": "If I click fetch two more times quickly, you can see two more responses were printed out on the screen and this counter is now three.",
+      "zh": "快速再點兩次，就印出另外兩個回應，計數器變成 3。"
+    },
+    {
+      "start": 55.75,
+      "end": 63.46,
+      "en": "OK, now let me click many, many times very quickly. I'll also click loudly so you can hear when I stop.",
+      "zh": "現在非常快速地點很多次，也故意按大聲一點，讓你聽到何時停止。"
+    },
+    {
+      "start": 69.73,
+      "end": 78.64,
+      "en": "Did you see this? The responses kept coming for quite some time after I've stopped clicking. If you missed it, let me do this once more.",
+      "zh": "看到了嗎？停止點擊後，回應仍持續好一段時間。錯過的話，再示範一次。"
+    },
+    {
+      "start": 79.33,
+      "end": 82.08,
+      "en": "I'll clear the console and click 'Fetch' once.",
+      "zh": "清除主控台，先按一次 Fetch。"
+    },
+    {
+      "start": 82.81,
+      "end": 90.22,
+      "en": "Now, pay attention to this counter over here as I very quickly and loudly click many times on the 'Fetch' button and then stop.",
+      "zh": "注意計數器，我會快速、大聲點很多次，再停止。"
+    },
+    {
+      "start": 95.42,
+      "end": 100.78,
+      "en": "I've stopped clicking and the responses kept on coming for quite a long time.",
+      "zh": "我已停止，但回應仍持續很久。"
+    },
+    {
+      "start": 101.7,
+      "end": 111.12,
+      "en": "It's not because my Internet connection or the server is very slow. It's because of the behavior specific to the 'concatMap' operator.",
+      "zh": "不是網路或伺服器很慢，而是 concatMap 特有的行為。"
+    },
+    {
+      "start": 112.19,
+      "end": 118.67,
+      "en": "Each Flattening Operator has a different way of handling concurrency, in other words, when we already",
+      "zh": "每個展平運算子處理並行的方式不同。也就是已經"
+    },
+    {
+      "start": 118.67,
+      "end": 125.9,
+      "en": "have some inner Subscription still in progress and the new value comes from the source, each Flattening",
+      "zh": "有內部訂閱進行中，來源又發出新值時，每個展平"
+    },
+    {
+      "start": 125.9,
+      "end": 133.4,
+      "en": "Operator will react differently. In the case we just saw when we quickly emitted a ton of values by clicking,",
+      "zh": "運算子回應不同。剛才快速點擊發出大量值時，"
+    },
+    {
+      "start": 134.21,
+      "end": 142.25,
+      "en": "they were actually queued by the 'concatMap' operator and there was only one request in progress at once.",
+      "zh": "其實都被 concatMap 排入佇列，同時只有一個請求進行。"
+    },
+    {
+      "start": 143.03,
+      "end": 147.47,
+      "en": "To make it easier to understand, let's now have a look at this in a diagram.",
+      "zh": "用圖讓它更好理解。"
+    },
+    {
+      "start": 150.45,
+      "end": 161.88,
+      "en": "So, as I've said, everything that we've covered so far is true for all Flattening Operators, namely, the 'mergeMap', 'switchMap', 'exhaustMap' and, of course, 'concatMap' operators.",
+      "zh": "如剛才所說，目前內容對 mergeMap、switchMap、exhaustMap，當然也包括 concatMap 都成立。"
+    },
+    {
+      "start": 162.69,
+      "end": 164.32999999999998,
+      "en": "So where is the difference?",
+      "zh": "差別在哪？"
+    },
+    {
+      "start": 164.94,
+      "end": 167.94,
+      "en": "The difference is in how they handle concurrency.",
+      "zh": "在處理並行的方式。"
+    },
+    {
+      "start": 168.45,
+      "end": 180.18,
+      "en": "In other words, what would happen if multiple values would be emitted by the source Observable with not enough time between them for the previous inner Subscription to complete?",
+      "zh": "也就是來源連續發出多個值，中間沒有足夠時間讓前個內部訂閱完成時，會如何？"
+    },
+    {
+      "start": 181.33,
+      "end": 187.81,
+      "en": "So first, let's see how that would work for the 'concatMap' operator. Let's say the source Observable",
+      "zh": "先看 concatMap。假設來源"
+    },
+    {
+      "start": 187.82,
+      "end": 197.17000000000002,
+      "en": "emits value 'A'. The inner Subscription is made by 'concatMap'. And let's say two values are emitted and passed to the output.",
+      "zh": "發出 A，concatMap 建立內部訂閱，假設發出兩個值並傳到輸出。"
+    },
+    {
+      "start": 198.35,
+      "end": 210.35,
+      "en": "If the source Observable would emit another value with the previous inner Subscription made for value 'A' still running, this is where the 'concatMap' specific logic kicks in.",
+      "zh": "如果 A 的內部訂閱仍在執行時，來源又發出另一個值，就輪到 concatMap 專屬邏輯。"
+    },
+    {
+      "start": 211.1,
+      "end": 217,
+      "en": "'concatMap' will wait with handling the new value until the previous inner Subscription ends.",
+      "zh": "它會等前個內部訂閱結束，才處理新值。"
+    },
+    {
+      "start": 217.49,
+      "end": 223.7,
+      "en": "And if it would never end, like in this example, this Observable would be stuck on handling the first value.",
+      "zh": "如果永不結束，就像這個例子，Observable 會卡在第一個值。"
+    },
+    {
+      "start": 224.65,
+      "end": 230.2,
+      "en": "This might sound like a disadvantage of this operator, however, thanks to that it's the hardest to make",
+      "zh": "這聽起來像缺點，但因此比較難"
+    },
+    {
+      "start": 230.2,
+      "end": 238.99,
+      "en": "a mistake when using it by, for example, leaving active unused inner Subscriptions. If your inner Observable would not complete,",
+      "zh": "犯下例如留下有效卻不用的內部訂閱的錯誤。如果內部 Observable 不完成，"
+    },
+    {
+      "start": 239.5,
+      "end": 248.41,
+      "en": "you would notice this immediately when using the 'concatMap' operator as your code wouldn't react to any of the new values coming from the source Observable.",
+      "zh": "使用 concatMap 會立即察覺，因為程式不再回應來源新值。"
+    },
+    {
+      "start": 249.01,
+      "end": 255.16,
+      "en": "And remember that leaving active unused Subscriptions is a memory leak situation.",
+      "zh": "記得，留下有效但不再使用的訂閱，會造成記憶體洩漏。"
+    },
+    {
+      "start": 256.14,
+      "end": 263.31,
+      "en": "Let's now move on to another diagram where I'll present another important advantage of 'concatMap' operator.",
+      "zh": "再看另一張圖，說明 concatMap 的重要優點。"
+    },
+    {
+      "start": 266.46,
+      "end": 272.79,
+      "en": "Let's have a look at a similar scenario, however, in this case, let's say our inner Observable will",
+      "zh": "類似情境，但這次內部 Observable 會把"
+    },
+    {
+      "start": 272.79,
+      "end": 279.39,
+      "en": "store the value on the server in the database and return a response with the confirmation with some value.",
+      "zh": "值存到伺服器資料庫，再傳回確認回應。"
+    },
+    {
+      "start": 280.36,
+      "end": 289.01,
+      "en": "First, value 'A' will be emitted. So, the 'concatMap' operator will start a new request to store it on the server.",
+      "zh": "先發出 A，concatMap 啟動新請求，將它存到伺服器。"
+    },
+    {
+      "start": 289.84000000000003,
+      "end": 296.68,
+      "en": "Let's say this request takes a really long time to respond, which sometimes happens when using the Internet connection.",
+      "zh": "假設請求很久才回應，網路上有時會如此。"
+    },
+    {
+      "start": 297.34000000000003,
+      "end": 301.84,
+      "en": "And in the meantime, a new value was emitted by the source Observable.",
+      "zh": "期間來源發出新值。"
+    },
+    {
+      "start": 302.73,
+      "end": 311.34,
+      "en": "And, as the previous inner Subscription is still active, the 'concatMap' operator will store this value in its memory and wait.",
+      "zh": "因為前個內部訂閱仍有效，concatMap 把值存到記憶體並等待。"
+    },
+    {
+      "start": 312.54,
+      "end": 318.99,
+      "en": "Finally, the response for storing the value 'A' came. Let's say the value of this response is '1', so",
+      "zh": "最後，儲存 A 的回應抵達，假設回應值是 1，"
+    },
+    {
+      "start": 318.99,
+      "end": 326.1,
+      "en": "it will be emitted together with a complete notification. And 'concatMap' will just reemit the value '1' to the output.",
+      "zh": "以 next 發出，同時有 complete。concatMap 只將 1 傳到輸出。"
+    },
+    {
+      "start": 327.1,
+      "end": 337.53,
+      "en": "At this point, there is no active inner Subscription happening, so 'concatMap' will have a look at its memory and start handling the value 'B'.",
+      "zh": "此時沒有進行中的內部訂閱，concatMap 查看記憶體，開始處理 B。"
+    },
+    {
+      "start": 339.23,
+      "end": 343.04,
+      "en": "This time, we can see that the request took really short time.",
+      "zh": "這次請求很快，"
+    },
+    {
+      "start": 344.94,
+      "end": 353.19,
+      "en": "Like this. And if those requests would happen concurrently and would start instantly, it would be",
+      "zh": "像這樣。如果請求同時立即啟動，"
+    },
+    {
+      "start": 353.19,
+      "end": 364.59,
+      "en": "possible that the server would first store the value 'B' and then 'A'. So the value 'A' would override the latest value 'B' in the database on the server.",
+      "zh": "伺服器可能先存 B，再存 A，導致 A 覆寫資料庫裡較新的 B。"
+    },
+    {
+      "start": 365.45,
+      "end": 374.24,
+      "en": "So, a very important advantage of the 'concatMap' operator is that it waits for the previous inner Subscription to finish before handling the next one.",
+      "zh": "所以，concatMap 很重要的優點，是先等前個內部訂閱結束，再處理下一個。"
+    },
+    {
+      "start": 374.93,
+      "end": 381.19,
+      "en": "In other words, it guarantees that all incoming values are handled one after another.",
+      "zh": "換句話說，保證輸入值逐一處理。"
+    },
+    {
+      "start": 382.19,
+      "end": 387.77,
+      "en": "That's why the responses kept coming for a while after I've stopped clicking in the last coding part.",
+      "zh": "這也是上個實作停止點擊後，仍持續收到回應的原因。"
+    },
+    {
+      "start": 388.4,
+      "end": 396.29,
+      "en": "All of the values emitted by clicking on the button were queued and handled by the concatMap's logic one by one.",
+      "zh": "所有點擊值都排入佇列，由 concatMap 逐一處理。"
+    },
+    {
+      "start": 397.28,
+      "end": 404.72,
+      "en": "Such behavior is especially important if our inner Observable is, for example, an HTTP request which",
+      "zh": "如果內部 Observable 是會更改伺服器資料庫狀態的 HTTP"
+    },
+    {
+      "start": 404.72,
+      "end": 412.63,
+      "en": "changes the state in the database on the server. In such case often that we want each request to be handled one after another,",
+      "zh": "請求，這個行為特別重要，常常希望請求逐一處理，"
+    },
+    {
+      "start": 412.90999999999997,
+      "end": 417.68,
+      "en": "so we are sure that the correct latest value is actually stored on the server.",
+      "zh": "確保正確的最新值確實存到伺服器。"
+    },
+    {
+      "start": 418.8,
+      "end": 427.62,
+      "en": "So as you can see, 'concatMap' sounds like the safest choice to start with if you don't want to go into memory leak or race condition troubles.",
+      "zh": "因此，講師認為，若不想遇到記憶體洩漏或競爭條件，concatMap 是最保守的入門選擇。"
+    },
+    {
+      "start": 428.4,
+      "end": 431.88,
+      "en": "Let's now have a look at how other Flattening Operators work.",
+      "zh": "接著看其他展平運算子。"
+    }
+  ]
+}

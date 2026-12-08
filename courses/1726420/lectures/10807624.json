@@ -1,0 +1,241 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10807624",
+  "title": "The RxJs mergeMap Operator - In-Depth Explanation",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "598b882ce69dbbb568871af66713314d8bcc1b9cda72b5c06cb1c2977a3fc1eb",
+  "cues": [
+    {
+      "start": 3.85,
+      "end": 6.06,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.07,
+      "end": 12.55,
+      "en": "In the last lesson, we have covered the merge strategy for combining observables here.",
+      "zh": "上一堂課介紹了組合 Observable 的 merge 策略。"
+    },
+    {
+      "start": 12.55,
+      "end": 18.25,
+      "en": "We are going to show that merge is ideal for performing Http requests in parallel.",
+      "zh": "這裡要示範 merge 很適合平行執行 HTTP 請求。"
+    },
+    {
+      "start": 18.25,
+      "end": 27.61,
+      "en": "As we have seen before, the use of concatmap here is ensuring that our first course save is going to be completed before issuing the second one.",
+      "zh": "如先前所見，使用 concatMap 能確保第一次課程儲存完成後，才發出第二次。"
+    },
+    {
+      "start": 27.61,
+      "end": 31.87,
+      "en": "This is the logic that we want here for save operations.",
+      "zh": "這就是儲存操作想要的邏輯。"
+    },
+    {
+      "start": 31.87,
+      "end": 39.1,
+      "en": "But if you find yourself in a situation where you would like to perform multiple calls to your backend",
+      "zh": "不過，如果你遇到的情況是想向後端發出多個"
+    },
+    {
+      "start": 39.1,
+      "end": 49.57,
+      "en": "in parallel and fetch the results of each call as they arrive over time, then in that case we can instead use here the merge map.",
+      "zh": "平行呼叫，並隨著各個呼叫結果抵達就取得結果，這時可以改用 mergeMap"
+    },
+    {
+      "start": 49.57,
+      "end": 57.01,
+      "en": "Operator Let's switch over to the marble diagram of the merge map operator so that we understand how it works.",
+      "zh": "運算子。切換到 mergeMap 的彈珠圖，理解它如何運作。"
+    },
+    {
+      "start": 57.01,
+      "end": 61.34,
+      "en": "Merge map is very similar to concat map that we already covered.",
+      "zh": "mergeMap 與先前介紹過的 concatMap 很相似。"
+    },
+    {
+      "start": 61.34,
+      "end": 62.9,
+      "en": "The principle is the same.",
+      "zh": "原理是一樣的。"
+    },
+    {
+      "start": 62.9,
+      "end": 73.76,
+      "en": "We are going to take the values of the source observable and we are going to apply a mapping function that is going to take the value and it's going to produce a new observable.",
+      "zh": "我們取得來源 Observable 的值，套用映射函式，讓函式接受這個值並產生新的 Observable。"
+    },
+    {
+      "start": 73.76,
+      "end": 81.5,
+      "en": "So here the value one was taken and by running this function here, we have created here a new observable",
+      "zh": "這裡取得值 1，執行這個函式後，建立新的 Observable，"
+    },
+    {
+      "start": 81.5,
+      "end": 89.03,
+      "en": "which takes the value, multiplies it by ten and then terminates the observable, the observable gets completed.",
+      "zh": "把值乘以 10，之後就結束，也就是讓 Observable 完成。"
+    },
+    {
+      "start": 89.03,
+      "end": 98.45,
+      "en": "So as you can see here, with the first value we created this new observable, we have subscribed to it and we have used here the values in the output.",
+      "zh": "如你所見，針對第一個值，我們建立新的 Observable、訂閱它，並將它的值用在輸出中。"
+    },
+    {
+      "start": 98.47999999999999,
+      "end": 104.99000000000001,
+      "en": "Now take a look at what happens if several other values are emitted without a large gap between them.",
+      "zh": "現在注意，如果接連發出其他值，中間沒有太長間隔，會發生什麼事。"
+    },
+    {
+      "start": 104.99000000000001,
+      "end": 108.08,
+      "en": "So we are going to create here a new observable.",
+      "zh": "我們會建立新的 Observable。"
+    },
+    {
+      "start": 108.08,
+      "end": 112.1,
+      "en": "We are going to emit the first value 30, then the second value.",
+      "zh": "先發出第一個值 30，再發出第二個值。"
+    },
+    {
+      "start": 112.1,
+      "end": 120.35,
+      "en": "But have a look before the second observable that we have created has the chance to emit the last value and complete.",
+      "zh": "但注意，在第二個建立的 Observable 還沒來得及發出最後一個值並完成之前，"
+    },
+    {
+      "start": 120.35,
+      "end": 123.35,
+      "en": "Before that happens, a new value gets emitted.",
+      "zh": "也就是這件事發生前，又有新的值發出。"
+    },
+    {
+      "start": 123.35,
+      "end": 129.92,
+      "en": "Five So we are going to create a new observable using this mapping function and we are going to subscribe",
+      "zh": "這個值是 5。因此，我們用映射函式建立新的 Observable，訂閱"
+    },
+    {
+      "start": 129.92,
+      "end": 137.87,
+      "en": "to it and start emitting its values without having to wait that the previous observables all have completed.",
+      "zh": "它並開始發出它的值，不需要等之前所有 Observable 都完成。"
+    },
+    {
+      "start": 137.87,
+      "end": 149.84,
+      "en": "We are deriving from each value a new observable, subscribing to everything in parallel and outputting the values as they come from each source observable into the output.",
+      "zh": "我們從每個值衍生新的 Observable，同時訂閱它們，並在各個來源 Observable 的值抵達時輸出。"
+    },
+    {
+      "start": 149.87,
+      "end": 156.29,
+      "en": "We will only complete the output observable when the source observable has completed.",
+      "zh": "講師表示，只有當來源 Observable 完成時，輸出 Observable 才會完成。"
+    },
+    {
+      "start": 156.29,
+      "end": 161,
+      "en": "Now that we understand better how merge map works, let's see it in action.",
+      "zh": "現在更理解 mergeMap 的運作方式了，來看看實際用法。"
+    },
+    {
+      "start": 161,
+      "end": 168.44,
+      "en": "So here we are subscribing to the form value changes observable and we are applying here merge map.",
+      "zh": "這裡訂閱表單的 valueChanges Observable，並套用 mergeMap。"
+    },
+    {
+      "start": 168.44,
+      "end": 175.43,
+      "en": "So remember before we were using Concatmap so the save operations would all work sequentially.",
+      "zh": "記得，先前使用的是 concatMap，因此所有儲存操作都會依序進行。"
+    },
+    {
+      "start": 175.43,
+      "end": 182.12,
+      "en": "We would have to wait for the save to complete in order to proceed and perform the next save.",
+      "zh": "必須等儲存完成，才能繼續執行下一次儲存。"
+    },
+    {
+      "start": 182.12,
+      "end": 186.74,
+      "en": "If instead of concatmap we use merge map, the behavior is going to be different.",
+      "zh": "如果改用 mergeMap 取代 concatMap，行為就會不同。"
+    },
+    {
+      "start": 186.74,
+      "end": 192.71,
+      "en": "Let's switch over here to a larger window and try to issue several saves in parallel.",
+      "zh": "切換到較大的視窗，試著平行發出幾次儲存。"
+    },
+    {
+      "start": 192.71,
+      "end": 201.17000000000002,
+      "en": "We are here on the network tab, so let's now type in here a title of the course so that we can emit multiple observables.",
+      "zh": "現在在 Network 分頁，我們輸入課程標題，產生多個 Observable。"
+    },
+    {
+      "start": 201.17000000000002,
+      "end": 206.48,
+      "en": "As you can see here in the waterfall diagram, we have several requests running in parallel.",
+      "zh": "從瀑布圖可以看到，有幾個請求正在平行執行。"
+    },
+    {
+      "start": 206.48,
+      "end": 212.3,
+      "en": "At the same time, we are not waiting for one request to complete before launching another.",
+      "zh": "它們同時進行，不需要等一個請求完成才啟動下一個。"
+    },
+    {
+      "start": 212.3,
+      "end": 218.21,
+      "en": "So the merge map operator is ideal for performing Http requests in parallel.",
+      "zh": "所以 mergeMap 運算子很適合平行執行 HTTP 請求。"
+    },
+    {
+      "start": 218.24,
+      "end": 228.17000000000002,
+      "en": "However, in the concrete scenario of a save, we want really to make sure that the save is completed before performing a second save.",
+      "zh": "不過，對儲存這個具體情境，我們確實想確保一次儲存完成後，才執行第二次。"
+    },
+    {
+      "start": 228.17000000000002,
+      "end": 234.44,
+      "en": "So if the order of the observable values is important, then we should use Concatmap.",
+      "zh": "因此，如果 Observable 值的順序很重要，就應該使用 concatMap。"
+    },
+    {
+      "start": 234.44,
+      "end": 239.6,
+      "en": "If we want to perform our observables in parallel, then we use merge map.",
+      "zh": "如果想平行執行 Observable，就使用 mergeMap。"
+    },
+    {
+      "start": 239.6,
+      "end": 243.8,
+      "en": "And with this we have covered the concat map and the merge map operators.",
+      "zh": "到這裡，我們已介紹 concatMap 與 mergeMap 運算子。"
+    },
+    {
+      "start": 243.8,
+      "end": 252.11,
+      "en": "What we are going to do next is we are going to cover two other very commonly used mapping operators exhaust map and switch map.",
+      "zh": "接下來會介紹另外兩個非常常用的映射運算子：exhaustMap 與 switchMap。"
+    }
+  ]
+}

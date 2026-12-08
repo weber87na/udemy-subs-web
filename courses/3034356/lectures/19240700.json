@@ -1,0 +1,553 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19240700",
+  "title": "envelope with heart",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7aa61c7e8cf08efc7351a39163c5967073ba7bc916350316e82bd9ca67dd5075",
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 1.17,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.17,
+      "end": 2.74,
+      "en": "Welcome to this new lesson.",
+      "zh": "歡迎來到新的一堂。"
+    },
+    {
+      "start": 2.76,
+      "end": 10.42,
+      "en": "In the course in this lesson we are going to create this nice envelope illustration with a heart drawing that's beating on it.",
+      "zh": "這一堂製作漂亮的信封插畫，上面有一顆跳動的愛心。"
+    },
+    {
+      "start": 10.62,
+      "end": 16.2,
+      "en": "We will only use HDMI and CSF to create both the envelope and the heart.",
+      "zh": "只使用 HTML 和 CSS，製作信封與愛心。"
+    },
+    {
+      "start": 16.26,
+      "end": 20.13,
+      "en": "So before going to our code editor let's take a look at the envelope.",
+      "zh": "打開程式碼編輯器之前，先看看信封。"
+    },
+    {
+      "start": 20.16,
+      "end": 27.41,
+      "en": "You can see the envelope shape is just for borders the left and right borders are a little bigger than the top and bottom ones.",
+      "zh": "可以看到，信封只是四條邊框，左右比上下稍微大一些。"
+    },
+    {
+      "start": 27.54,
+      "end": 38.16,
+      "en": "Also the left and bottom borders have the same color which is the darkest gray tone of the envelope while the top border has the lightest grey tone and the right one has a midtown.",
+      "zh": "左邊框和下邊框是相同的深灰色，也是信封最深的灰；上邊框最淺，右邊則是中間色調。"
+    },
+    {
+      "start": 38.16,
+      "end": 40.84,
+      "en": "So creating the envelope will be very easy.",
+      "zh": "所以信封很容易製作。"
+    },
+    {
+      "start": 40.89,
+      "end": 44.01,
+      "en": "Then after that we will see how to create the heart.",
+      "zh": "完成後再看看如何製作愛心。"
+    },
+    {
+      "start": 44.01,
+      "end": 44.77,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 44.82,
+      "end": 46.4,
+      "en": "Now let's start.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 46.56,
+      "end": 52.15,
+      "en": "I will go here in my HMO at a div.",
+      "zh": "先在 HTML 加入 div。"
+    },
+    {
+      "start": 52.25,
+      "end": 53.9,
+      "en": "Give it a class of card",
+      "zh": "類別設成 card，"
+    },
+    {
+      "start": 56.55,
+      "end": 57.54,
+      "en": "then inside it.",
+      "zh": "然後在裡面"
+    },
+    {
+      "start": 57.57,
+      "end": 67.45,
+      "en": "I will add another div and give it a class of heart and this is it for the H team out then I will go",
+      "zh": "再加入 div，類別設成 heart；HTML 就這些，接著到"
+    },
+    {
+      "start": 67.45,
+      "end": 76.35,
+      "en": "to my CSF to start drawing our shape I will start by targeting the div with the class of card and I",
+      "zh": "CSS 開始畫圖。先選取 card 這個 div，"
+    },
+    {
+      "start": 76.35,
+      "end": 79.78,
+      "en": "will add width zero",
+      "zh": "加入 width: 0，"
+    },
+    {
+      "start": 83.13,
+      "end": 93.14,
+      "en": "zero because it doesn't have any width or height it's just borders then I will add Border top 100 pixels",
+      "zh": "height 也是 0，因為它沒有寬高，只有邊框；再加上 border-top: 100px"
+    },
+    {
+      "start": 94.62,
+      "end": 101.53,
+      "en": "solid and this light gray color then border right",
+      "zh": "solid，以及這個淺灰色；接著 border-right，"
+    },
+    {
+      "start": 103.82,
+      "end": 121.17,
+      "en": "170 solid and this darker gray then border bottom one hundred pixels solid and this gray color which",
+      "zh": "設為 170px solid 和較深的灰色；border-bottom 是 100px solid，以及這種灰色，"
+    },
+    {
+      "start": 121.17,
+      "end": 123.42,
+      "en": "is the darkest of them all.",
+      "zh": "也就是這裡最深的灰色。"
+    },
+    {
+      "start": 123.42,
+      "end": 137.5,
+      "en": "And finally border left one hundred seventy pixels solid and the same darker gray color.",
+      "zh": "最後 border-left 設成 170px solid，同樣使用最深的灰色。"
+    },
+    {
+      "start": 137.54,
+      "end": 138.14,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 138.26,
+      "end": 149.39,
+      "en": "So now you can see we have these four borders and with these colors and width they're giving us the exact shape of the card we're looking for it now let's learn how we can create the heart shape using",
+      "zh": "現在這四條邊框，透過顏色和寬度，形成我們要的卡片形狀；接著學習如何使用"
+    },
+    {
+      "start": 149.4,
+      "end": 152.99,
+      "en": "CSX I will target the div with the class of heart",
+      "zh": "CSS 製作愛心。先選取 heart 這個 div，"
+    },
+    {
+      "start": 156.03,
+      "end": 160.27,
+      "en": "and I will add width 32 pixels",
+      "zh": "加上 width: 32px，"
+    },
+    {
+      "start": 164.01,
+      "end": 174.96,
+      "en": "32 pixels as well to get a square shape then I will add background color this nice red color so you",
+      "zh": "height 也設成 32px，得到正方形；再將 background-color 設為漂亮的紅色。"
+    },
+    {
+      "start": 174.96,
+      "end": 184.58,
+      "en": "can see we have just a red square sitting in our div and it's growing from the center point right here horizontally to the right and vertically to the bottom.",
+      "zh": "可以看到，div 裡有個紅色正方形，從這個中心點向右、向下延伸。"
+    },
+    {
+      "start": 184.8,
+      "end": 188.85,
+      "en": "So in order to center it I will go back here and transform",
+      "zh": "要將它置中，就加入 transform，"
+    },
+    {
+      "start": 191.08,
+      "end": 198.5,
+      "en": "translate minus 50 percent and minus 50 percent",
+      "zh": "使用 translate(-50%, -50%)。"
+    },
+    {
+      "start": 201.81,
+      "end": 202.44,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 202.47,
+      "end": 206.37,
+      "en": "So now you can see the red square is now perfectly centered.",
+      "zh": "現在紅色正方形已經完全置中。"
+    },
+    {
+      "start": 206.43,
+      "end": 214.39,
+      "en": "Now we will see step by step how we can create the heart shape we will use both the before and after pseudo elements for doing that.",
+      "zh": "接著逐步製作愛心形狀，會使用 ::before 和 ::after 兩個偽元素。"
+    },
+    {
+      "start": 214.47,
+      "end": 220.15,
+      "en": "So I will go right here and add heart colon before",
+      "zh": "先加入 .heart::before，"
+    },
+    {
+      "start": 223.8,
+      "end": 232.42000000000002,
+      "en": "and I will just make the content empty then I will add position absolute",
+      "zh": "content 設成空字串，再加上 position: absolute。"
+    },
+    {
+      "start": 235.53,
+      "end": 236.04,
+      "en": "zero",
+      "zh": "將 top 設成 0，"
+    },
+    {
+      "start": 239.65,
+      "end": 252.98,
+      "en": "zero as well then width one hundred percent and height one hundred percent then I will add background",
+      "zh": "left 也設成 0，width 和 height 都設成 100%，再加入 background-"
+    },
+    {
+      "start": 252.98,
+      "end": 253.3,
+      "en": "color.",
+      "zh": "color。"
+    },
+    {
+      "start": 254.74,
+      "end": 260.22,
+      "en": "Let's add blue for now.",
+      "zh": "目前先用 blue。"
+    },
+    {
+      "start": 260.27,
+      "end": 260.93,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 260.93,
+      "end": 268.91,
+      "en": "Now you can see we just had the before sudo element with the blue background color sitting on top of our div with the class of heart.",
+      "zh": "現在有一個藍色背景的 ::before 偽元素，蓋在 heart 這個 div 上。"
+    },
+    {
+      "start": 269.03,
+      "end": 274.95,
+      "en": "So what we need to do now is we need to make the blue div move to the top by half of its height.",
+      "zh": "接著要把藍色元素向上移動自身高度的一半。"
+    },
+    {
+      "start": 275.03,
+      "end": 286.79,
+      "en": "So I will go back to my C Ss and inside the before pseudo element I will add transform translate Y minus",
+      "zh": "回到 CSS，在 ::before 裡加入 transform: translateY(-"
+    },
+    {
+      "start": 286.79,
+      "end": 290.52,
+      "en": "50 percent.",
+      "zh": "50%)。"
+    },
+    {
+      "start": 290.57,
+      "end": 296.57,
+      "en": "So now you can see the blue div moves to the top a distance equal to half of its height.",
+      "zh": "現在藍色元素已向上移動自身高度的一半。"
+    },
+    {
+      "start": 296.6,
+      "end": 297.2,
+      "en": "Great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 297.23,
+      "end": 299.06,
+      "en": "Now I will copy all of that",
+      "zh": "接著複製全部內容，"
+    },
+    {
+      "start": 303.59,
+      "end": 312.91,
+      "en": "paste it again and I will just change before to after and I will change the blue background to let's say green.",
+      "zh": "再貼一次，把 before 改成 after，並將藍色背景改成例如綠色。"
+    },
+    {
+      "start": 314.71,
+      "end": 319.79,
+      "en": "Now this time we want to move the after pseudo element to the left not to the top.",
+      "zh": "這次希望 ::after 向左移動，而不是向上。"
+    },
+    {
+      "start": 319.9,
+      "end": 327.24,
+      "en": "So I will just go right here and change translate y to translate x.",
+      "zh": "所以把 translateY 改成 translateX。"
+    },
+    {
+      "start": 327.26,
+      "end": 331.92,
+      "en": "Now you can see it moved to the left a distance equal to half of its height.",
+      "zh": "現在可以看到，它向左移動了；這裡口述為自身高度的一半。"
+    },
+    {
+      "start": 331.97,
+      "end": 332.63,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 332.63,
+      "end": 339.8,
+      "en": "Now I will go right here inside the div with the class of heart and inside the transformed declaration.",
+      "zh": "接著到 heart 這個 div 的 transform 宣告裡，"
+    },
+    {
+      "start": 339.8,
+      "end": 341.03,
+      "en": "I will add rotate",
+      "zh": "加上 rotate，"
+    },
+    {
+      "start": 344.95,
+      "end": 350.39,
+      "en": "and I will rotate it by 45 degrees.",
+      "zh": "旋轉 45 度。"
+    },
+    {
+      "start": 350.47,
+      "end": 358.75,
+      "en": "So now you can see the div is rotated by 45 degrees and both the before and after pseudo elements rotated with it.",
+      "zh": "可以看到 div 旋轉了 45 度，::before 和 ::after 也跟著旋轉。"
+    },
+    {
+      "start": 358.87,
+      "end": 364.86,
+      "en": "I think you are telling yourself that we are getting pretty close to the finished product here and that is right.",
+      "zh": "你可能覺得已經很接近成品，沒錯。"
+    },
+    {
+      "start": 364.87,
+      "end": 371.83,
+      "en": "All we need to do now to get the heart shape is to go right here to the before pseudo element and add",
+      "zh": "要得到愛心，只要在 ::before 加上"
+    },
+    {
+      "start": 371.89,
+      "end": 379.2,
+      "en": "border radius 50 percent then I will do the same for the after",
+      "zh": "border-radius: 50%，再對 ::after 做相同設定。"
+    },
+    {
+      "start": 385.01,
+      "end": 388.23,
+      "en": "and now you can see we got the heart shape we want.",
+      "zh": "現在就得到想要的愛心形狀。"
+    },
+    {
+      "start": 388.28,
+      "end": 391.79,
+      "en": "Let's go back and change the background color for both of them to read as well.",
+      "zh": "回去將兩個偽元素的背景也改成紅色。"
+    },
+    {
+      "start": 400.75,
+      "end": 406.24,
+      "en": "OK now we've got it and we need to work on the animation to make this heart beat.",
+      "zh": "好，愛心完成了，接著加入動畫，讓它跳動。"
+    },
+    {
+      "start": 406.24,
+      "end": 410.74,
+      "en": "Here is a slow demo of our animation so that we can see it better.",
+      "zh": "這是放慢的示範，方便看清楚動畫。"
+    },
+    {
+      "start": 410.83,
+      "end": 415.71,
+      "en": "I will reload the page and you can see the heart stays in its place for a while.",
+      "zh": "重新載入頁面，可以看到愛心先停留一會兒。"
+    },
+    {
+      "start": 415.9,
+      "end": 423.31,
+      "en": "Then it scales up then scales down a little then scales up again then scales down to its original size",
+      "zh": "然後放大、縮小一點、再次放大，最後縮回原本大小，"
+    },
+    {
+      "start": 423.58,
+      "end": 428.62,
+      "en": "stays that way for a while and then repeats the same process infinitely.",
+      "zh": "維持一會兒，再無限重複相同過程。"
+    },
+    {
+      "start": 428.62,
+      "end": 430.36,
+      "en": "So let's see how we can create that.",
+      "zh": "看看如何製作。"
+    },
+    {
+      "start": 430.78,
+      "end": 434.58,
+      "en": "I will go to my C Ss create a new animation.",
+      "zh": "到 CSS 建立新動畫。"
+    },
+    {
+      "start": 437.56,
+      "end": 438.16,
+      "en": "And name it.",
+      "zh": "並命名為"
+    },
+    {
+      "start": 438.16,
+      "end": 438.82,
+      "en": "Heartbeat",
+      "zh": "heartbeat。"
+    },
+    {
+      "start": 443.44,
+      "end": 449.96,
+      "en": "then at the beginning of the animation at 0 percent I will copy the transform property from the top",
+      "zh": "在動畫開始的 0%，先複製上方的 transform，"
+    },
+    {
+      "start": 450.05,
+      "end": 458.2,
+      "en": "and pasted here so that nothing would change the heart will still be centered and rotated then I will add scale",
+      "zh": "貼到這裡，保持愛心置中與旋轉的狀態，再加上 scale，"
+    },
+    {
+      "start": 460.76,
+      "end": 464.84000000000003,
+      "en": "one because we want it to start at its original size.",
+      "zh": "值設為 1，因為一開始要保持原本大小。"
+    },
+    {
+      "start": 465.11,
+      "end": 469.04,
+      "en": "Then I will copy all of that and paste it again 5 times",
+      "zh": "接著把全部內容複製，再貼上五次，"
+    },
+    {
+      "start": 475.88,
+      "end": 487.67,
+      "en": "and I will add some percent intervals so I will add 25 percent 30 percent 50 percent 70 percent and",
+      "zh": "加入各個百分比時間點，使用 25%、30%、50%、70% 和"
+    },
+    {
+      "start": 487.67,
+      "end": 490.02,
+      "en": "100 percent good.",
+      "zh": "100%，很好。"
+    },
+    {
+      "start": 490.14,
+      "end": 497.73,
+      "en": "So at 25 percent I will keep the scale the same because remember the heart doesn't change for a while before the movement starts.",
+      "zh": "25% 時維持相同縮放，因為愛心開始移動之前會先停留一段時間。"
+    },
+    {
+      "start": 497.73,
+      "end": 505.8,
+      "en": "So from 0 percent to 25 percent of the animation duration I want the heart to stay static then at 30",
+      "zh": "所以動畫的 0% 到 25% 要保持不動，接著在 30%"
+    },
+    {
+      "start": 505.8,
+      "end": 514.54,
+      "en": "percent of the animation duration I will increase the scale to one point four times its original size so that the heart gets really big.",
+      "zh": "時將 scale 增加到原本的 1.4 倍，讓愛心明顯放大。"
+    },
+    {
+      "start": 514.59,
+      "end": 521.87,
+      "en": "Then at 50 percent I will scale it down a little bit so I will make it one point to and at 70 percent.",
+      "zh": "50% 時稍微縮小，設成 1.2；到了 70%，"
+    },
+    {
+      "start": 521.87,
+      "end": 525.15,
+      "en": "I will scale it up again to one point four.",
+      "zh": "再次放大到 1.4。"
+    },
+    {
+      "start": 525.41,
+      "end": 530.07,
+      "en": "Then at 100 percent I want to scale it down to its original size of course.",
+      "zh": "最後在 100% 時，當然要縮回原本大小。"
+    },
+    {
+      "start": 530.09,
+      "end": 531.76,
+      "en": "So I will leave it like that.",
+      "zh": "所以維持這個設定。"
+    },
+    {
+      "start": 531.83,
+      "end": 539.49,
+      "en": "Now we need to add this animation to our div so I will go up here and add animation",
+      "zh": "接著將動畫加到 div，回到上方加入 animation，"
+    },
+    {
+      "start": 541.93,
+      "end": 542.5,
+      "en": "heartbeat",
+      "zh": "動畫名稱 heartbeat，"
+    },
+    {
+      "start": 545.36,
+      "end": 555.71,
+      "en": "and the animation duration one point four seconds linear and infinite of course because we want the",
+      "zh": "持續時間 1.4 秒，使用 linear 和 infinite，因為希望"
+    },
+    {
+      "start": 555.71,
+      "end": 562.08,
+      "en": "animation to be repeated forever and now you can see our heart is beating.",
+      "zh": "動畫永遠重複；現在就能看到愛心在跳動。"
+    },
+    {
+      "start": 562.2,
+      "end": 572.47,
+      "en": "It stays still for a while then gets bigger then a little smaller then bigger again then returns to its original size and so on and so forth.",
+      "zh": "它先靜止一會兒，接著變大、稍微縮小、再變大，最後回到原本大小，不斷重複。"
+    },
+    {
+      "start": 572.52,
+      "end": 575.46,
+      "en": "And that is exactly the effect we want.",
+      "zh": "這正是我們想要的效果。"
+    },
+    {
+      "start": 575.46,
+      "end": 581.16,
+      "en": "And that said everyone we've created this nice envelope or card with a nice heart on it.",
+      "zh": "各位，這樣就完成漂亮的信封或卡片，上面還有一顆漂亮愛心。"
+    }
+  ]
+}

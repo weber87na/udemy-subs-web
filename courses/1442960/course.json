@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1442960:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1442960",
+    "slug": "angular-material-course",
+    "title": "Angular Material In Depth (Angular 22)",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 42,
+    "articles": 2,
+    "cues": 3802
+  },
+  "lectures": [
+    {
+      "lectureId": "28438504",
+      "title": "IMPORTANT",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "30766196",
+      "title": "Angular Material In Depth - Helicopter View",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/30766196.json",
+      "sha256": "d88f8723fbe46ccae80d52957214fe1d568b5e8044b0d04704c46f6ba1443ad6",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "28425122",
+      "title": "How to Take this Course - Set Up Your Local Development",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/28425122.json",
+      "sha256": "5a85000820c21590d80b15d5bcbec9bba9c6c7ca18670fd56c3398ef77260031",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "28425260",
+      "title": "What is Angular Material?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/28425260.json",
+      "sha256": "7bc3a87ae8bc14b91ab84535f34614661e64d1d83d262165ef5d39919e6a80f7",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "28425420",
+      "title": "How to Add Angular Material to Your Project",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/28425420.json",
+      "sha256": "3b945cda1991244feb8570220389ad7eff03b9dd7c08d2848ebe2b675a6c339a",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "28526231",
+      "title": "Setting Up a Complete Navigation System With Angular Material",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28526231.json",
+      "sha256": "125690af451999219c2a82aab26e5cbc12d7f06252e10a23ccbed8957f0b6c54",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "28526359",
+      "title": "Angular Material Dropdown Menus",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28526359.json",
+      "sha256": "c06482173fee00ebf73acfdfa2dd598d1e9d5f628255cca3805ea836523a8c0b",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "28526523",
+      "title": "Angular Material Tab Groups",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28526523.json",
+      "sha256": "5b06a9bbf666d980ce46f03b4f66ecabfdc5d136a2183865a5f3114f0e03cca9",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "28651196",
+      "title": "Angular Material Cards - How to Use Them?",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28651196.json",
+      "sha256": "fc29dbfff3d869525ce5ef9475319c9ef9ff129b548c6b606b8fa7dc4ebd1edc",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "28651918",
+      "title": "Angular Material Stepper - Multi-Step Forms",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28651918.json",
+      "sha256": "9f049cc92463a5cdb63c530bea96b90bae5c7646a587b4d18cd82eb14d0fbcb7",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "28652516",
+      "title": "Angular Material Input Field: Lots Of Useful Options",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28652516.json",
+      "sha256": "1a52a6b7ee9164c8993e84c133abe5b1c85f723a1e15e591947e6d0284c13cb1",
+      "cueCount": 138
+    },
+    {
+      "lectureId": "28719572",
+      "title": "Angular Material Radio Button",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28719572.json",
+      "sha256": "b2bf52ac884ef175e02949041a3d582b622e457bc996282c1c0a9720cabd6be3",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "28719588",
+      "title": "Angular Material Select Box",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28719588.json",
+      "sha256": "f18b0a9774e30dc2b1e28c58a024381e2f23f78b583f5a79c8b9da09d89f6cbf",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "28719594",
+      "title": "Angular Material Date Picker",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28719594.json",
+      "sha256": "33be32c2ce61c3a4ee89264056edfdec2303f3bd4b23a812f7d0f0b974ebcec2",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "28863636",
+      "title": "Angular Material Date Picker - Highlighting a Calendar Date",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28863636.json",
+      "sha256": "8db7b8ce4676429ed2eacefebe595df96ad668c364a82bb1b7c21f484f9ec6de",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "28863666",
+      "title": "Angular Material Check Box",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28863666.json",
+      "sha256": "e557a226b83298d1f57f922f2f18b15511d72dd2ebde49cd7160661572aee7ad",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "28863870",
+      "title": "Angular Material Text Area",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28863870.json",
+      "sha256": "f443a73a903912289e63c7cf90f4f25b9d600d9c9400bcd7d32789822ba47cce",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "28983044",
+      "title": "Angular Material Tooltip - Several Useful Options",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28983044.json",
+      "sha256": "4ab736f1ec71c56a97f26ab15143c01e6bed24a5271d419dd898fb15e19d3346",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "28983364",
+      "title": "Angular Material Data Table - Complete Example With Simplified DataSource",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28983364.json",
+      "sha256": "8fe96aed6ac4af1363e9975b5614180efefd1dab0f959c1ce6e23ded079a7b16",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "28983428",
+      "title": "How To Style The Columns of an Angular Material Data Table",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/28983428.json",
+      "sha256": "3839f2f4fc8b186c909827e72277e83445c28fd49c2d8154c33d091cfc91d902",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "29043626",
+      "title": "Angular Material Data Table - Loading Data From the Backend",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29043626.json",
+      "sha256": "dc43fde95502b99726b08d01a4ea84b2cb1834ea2051b234490aec948ebef047",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "29074490",
+      "title": "Angular Material Loading Indicator",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29074490.json",
+      "sha256": "13a9f00c84d8bf2cadc9ccf42eb369ef896fa6866164501706628d81d9142221",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "29074572",
+      "title": "Angular Material Data Table Paginator",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29074572.json",
+      "sha256": "6dc65593e8c84780aaf43eb6416c9eda135d5d482c0a2ab938d1ab6d32acea07",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "29206580",
+      "title": "Angular Material Data Table - Sorting Data",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29206580.json",
+      "sha256": "b76205b7ea5d02dde0381e8f74d2bec87931572af19ec1a9837247d755c435f5",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "29206722",
+      "title": "Angular Material Data Table - Multi-Template Data Rows and Expandable Rows",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29206722.json",
+      "sha256": "fdc724e5855c1ffa8cc9c7f0264d3209e13d3063f2e5620fc5224687df35e6ab",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "29306096",
+      "title": "Angular Material Data Table Data Selection",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29306096.json",
+      "sha256": "818ad24f84e81c298a606bf55c701159404d44b32272bbf49ef387233559f0ba",
+      "cueCount": 154
+    },
+    {
+      "lectureId": "29306102",
+      "title": "Angular Material Data Table - Sticky Header and Sticky Columns",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29306102.json",
+      "sha256": "082656a8b0bb5228bcfc6c10eb36d8a726429fe9fc9f152beeaf7ba9fa1fe72d",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "29406184",
+      "title": "Angular Material Dialogs - How To Create a Dialog",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/29406184.json",
+      "sha256": "edc8f38041805db90968d36a4b4e9f3ea725a88421188a93d2131bb1c39bd44c",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "29407740",
+      "title": "Angular Material Dialog - Final Implementation and Demo",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/29407740.json",
+      "sha256": "e320cd10175bb5553a53aa6f533b7efa7b00a14c2802e469907796fd9f79b05e",
+      "cueCount": 148
+    },
+    {
+      "lectureId": "29407884",
+      "title": "Angular Material Dialog - Best Practices, Patterns and Anti-Patterns",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/29407884.json",
+      "sha256": "b6f0057fb2240256eb5e100f8b73f599eee6a1cda9c2adf5a2d6af1bde7cba60",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "29550456",
+      "title": "Angular Material Drag and Drop - Complete Step-by-Step Example",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/29550456.json",
+      "sha256": "b42649784a5275d79b7fbc5c9c97a462235dbbd7dcef49fe888fd7f4c5e8d427",
+      "cueCount": 187
+    },
+    {
+      "lectureId": "29550668",
+      "title": "Angular Material Drag and Drop Between Different Lists",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/29550668.json",
+      "sha256": "acbf2e70312189f76865412bd7fb3ec5d76fb11e905f5e2801ba0d0cab475647",
+      "cueCount": 102
+    },
+    {
+      "lectureId": "29985504",
+      "title": "Introduction To Responsive Design With Angular Material",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29985504.json",
+      "sha256": "c60b3da0e71b400488e517eb878a3d6cde9a51dacd0118240f0796a1b8e98b13",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "29985506",
+      "title": "The Angular Material mat-grid-list Component",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29985506.json",
+      "sha256": "3296f1d6665a5864dfb39a50ba901b941008c9bc47c047b8e443c841f9ab4e14",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "30044208",
+      "title": "The Angular Material Responsive Breakpoint Observer Service",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/30044208.json",
+      "sha256": "d102635ea47fe85c54dd081afce3fd809103b02344d80531179adbf23b49be72",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "30044212",
+      "title": "Writing Responsive CSS for Angular Material Components",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/30044212.json",
+      "sha256": "4aeaab7204953c92698d659259fa5af21a3d4e5056e71393f53034d07370a55d",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "30405044",
+      "title": "Angular Material Responsive Dialogs",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/30405044.json",
+      "sha256": "841d85490f831e562e3f3adf07adb0ed09fd6cb30cf44557626c2b8fb73406b9",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "30405166",
+      "title": "Introduction to The Angular Material Tree Component",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/30405166.json",
+      "sha256": "c63498c314c8f492970d0f0ba15dfe1f1f3a232dfe05adcbb42056c6ea1e9506",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "30405524",
+      "title": "Angular Material Nested Tree - Step-by-Step Example",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/30405524.json",
+      "sha256": "ac9c1d013d61d32ea6eb55e5acb0f0994871d8b943130e29eae46851cf6e03df",
+      "cueCount": 203
+    },
+    {
+      "lectureId": "30507822",
+      "title": "Angular Material Flat Trees",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/30507822.json",
+      "sha256": "19c19a1bb66a517a213054d8015119c703473d7cc31c991e6095fd4266187db6",
+      "cueCount": 195
+    },
+    {
+      "lectureId": "30727338",
+      "title": "Angular Material Virtual Scrolling",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/30727338.json",
+      "sha256": "764ace0529b2d9eeee6af8de02ee31d6e36b2d3d3cb560d747d445f814b13911",
+      "cueCount": 126
+    },
+    {
+      "lectureId": "30727344",
+      "title": "Angular Material Custom Theme",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/30727344.json",
+      "sha256": "30670bc162b1f71b63418aadd069c4226168377bdd1f1ece211a1a150c13a8d1",
+      "cueCount": 136
+    },
+    {
+      "lectureId": "12606958",
+      "title": "Bonus Lecture (Updated November 2026)",
+      "section": 8,
+      "status": "article"
+    },
+    {
+      "lectureId": "30766552",
+      "title": "Angular Material In Depth - Conclusions & Key Takeaways",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/30766552.json",
+      "sha256": "08c030ec0bf7f55d29045341ebbf7dc07605ebebf45d11abd71b7ec537aa2ef4",
+      "cueCount": 64
+    }
+  ]
+}

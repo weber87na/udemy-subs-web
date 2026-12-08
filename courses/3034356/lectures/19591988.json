@@ -1,0 +1,367 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19591988",
+  "title": "Brackets logo",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "90d61b66c3c4614c0edbc7fc68b24a4cead5f6e489bf43ca6ccaed155838b91c",
+  "cues": [
+    {
+      "start": 0.42,
+      "end": 1.29,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.29,
+      "end": 3.81,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.81,
+      "end": 15.49,
+      "en": "In this lesson we are going to create the logo of the Adobe text editor brackets so you can see it's just a white background with a blue border around it and a darker one at the bottom.",
+      "zh": "這一堂製作 Adobe 文字編輯器 Brackets 的標誌：白色背景、周圍藍色邊框，以及底下較深的藍色部分。"
+    },
+    {
+      "start": 15.54,
+      "end": 22.26,
+      "en": "We will create those two blue borders using the box shadow property and inside the white background.",
+      "zh": "我們會使用 box-shadow 製作兩層藍色邊框，白色背景裡"
+    },
+    {
+      "start": 22.26,
+      "end": 26.13,
+      "en": "It has these dark gray brackets and we will learn how we can create them.",
+      "zh": "則有深灰色括號，也會學習如何製作。"
+    },
+    {
+      "start": 26.13,
+      "end": 28.15,
+      "en": "So let's start doing that.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 28.17,
+      "end": 33.2,
+      "en": "I will go here in my HDMI out and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 33.4,
+      "end": 35.47,
+      "en": "Give it a class of brackets",
+      "zh": "類別設為 brackets。"
+    },
+    {
+      "start": 38.06,
+      "end": 49.43,
+      "en": "then I will go to my CSX target the div with the class of brackets and I will add width 200 pixels",
+      "zh": "接著到 CSS 選取 brackets，加入 width: 200px，"
+    },
+    {
+      "start": 52.25,
+      "end": 56.49,
+      "en": "175 pixels background color",
+      "zh": "height: 175px，再設定背景色，"
+    },
+    {
+      "start": 61.28,
+      "end": 65.82,
+      "en": "and border radius 31 pixels",
+      "zh": "以及 border-radius: 31px。"
+    },
+    {
+      "start": 69.15,
+      "end": 74.61,
+      "en": "so you can see we just have a white background with some border radius around it.",
+      "zh": "現在只有一個四角帶圓弧的白色背景。"
+    },
+    {
+      "start": 74.64,
+      "end": 78.71000000000001,
+      "en": "Now let's create the light blue border that surrounds the logo.",
+      "zh": "接著製作包住標誌的淺藍色邊框。"
+    },
+    {
+      "start": 78.75,
+      "end": 82.05,
+      "en": "We will create it using the box shadow property.",
+      "zh": "使用 box-shadow。"
+    },
+    {
+      "start": 82.05,
+      "end": 92.16,
+      "en": "So I will go right here and add box shadow and I will add a horizontal distance of zero then a vertical",
+      "zh": "加入 box-shadow，水平距離設為 0，垂直"
+    },
+    {
+      "start": 92.16,
+      "end": 99.97999999999999,
+      "en": "distance of zero as well because I don't want it to be shifted horizontally or vertically from the white background.",
+      "zh": "距離也設為 0，因為不希望相對白色背景有任何水平或垂直位移。"
+    },
+    {
+      "start": 100.22999999999999,
+      "end": 107.55,
+      "en": "Then I will add zero blur as well because I don't want it to be sharp not blurry then I will add a shadow",
+      "zh": "模糊值也設為 0，讓陰影清晰、不模糊；接著將陰影"
+    },
+    {
+      "start": 107.55,
+      "end": 116,
+      "en": "thickness of 28 pixels and finally I will add this light blue color of the shadow.",
+      "zh": "厚度設為 28px，最後使用這個淺藍色。"
+    },
+    {
+      "start": 116.03,
+      "end": 127.01,
+      "en": "So now you can see the white background has a box shadow all around it with twenty eight pixels thickness or density and a light blue color cool.",
+      "zh": "現在白色背景周圍有一圈厚度或擴張範圍為 28px 的淺藍色陰影。"
+    },
+    {
+      "start": 127.04,
+      "end": 133.2,
+      "en": "Now let's create the other box shadow with the dark blue color that is shifted to the bottom.",
+      "zh": "接著製作另一個深藍色、往下偏移的陰影。"
+    },
+    {
+      "start": 133.22,
+      "end": 142.69,
+      "en": "I will go right here add a comma and I will add zero because we don't want to shift it horizontally then 28 pixels.",
+      "zh": "加入逗號，先設定 0，不要水平位移，再設定 28px。"
+    },
+    {
+      "start": 142.7,
+      "end": 150.95,
+      "en": "So it will be moved to the bottom by 28 pixels and zero as well to be sharp not blurry then the thickness",
+      "zh": "因此它會向下移 28px，模糊值也設為 0，保持清晰；陰影厚度"
+    },
+    {
+      "start": 151.07,
+      "end": 154.91,
+      "en": "of the shadow will be 28 pixels as well.",
+      "zh": "同樣是 28px。"
+    },
+    {
+      "start": 154.91,
+      "end": 159.09,
+      "en": "And finally we will add this dark blue color for the shadow.",
+      "zh": "最後使用這個深藍色。"
+    },
+    {
+      "start": 159.2,
+      "end": 165.29,
+      "en": "So what will happen here is that the second shadow will be identical to the first one but because we",
+      "zh": "第二個陰影與第一個相同，只是因為"
+    },
+    {
+      "start": 165.29,
+      "end": 172.76,
+      "en": "moved it to the bottom by 28 pixels it will appear below the first shadow if this 28 pixels was just",
+      "zh": "向下移動了 28px，所以出現在第一個下面；如果這個 28px 改成"
+    },
+    {
+      "start": 172.76,
+      "end": 178.55,
+      "en": "zero like the first shadow then they would be identical and covering each other up.",
+      "zh": "0，和第一個相同，兩者就會完全重疊。"
+    },
+    {
+      "start": 178.55,
+      "end": 179.1,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 179.18,
+      "end": 189.5,
+      "en": "Now I will go and reload and now you can see the second shadow appears below the first one and we're getting closer to the logo shape we want.",
+      "zh": "重新載入，第二個陰影出現在第一個下面，更接近想要的標誌形狀。"
+    },
+    {
+      "start": 189.5,
+      "end": 193.06,
+      "en": "Now let's work on the two brackets inside the logo.",
+      "zh": "接著做標誌裡的兩個括號。"
+    },
+    {
+      "start": 193.07,
+      "end": 197.45,
+      "en": "We will create them using the before and after pseudo elements.",
+      "zh": "使用 ::before 和 ::after 偽元素。"
+    },
+    {
+      "start": 197.45,
+      "end": 201.92000000000002,
+      "en": "I will go here and target the before pseudo element of the brackets div",
+      "zh": "選取 brackets 這個 div 的 ::before，"
+    },
+    {
+      "start": 205.2,
+      "end": 208.35,
+      "en": "and I will add content empty strings",
+      "zh": "加入 content: 空字串，"
+    },
+    {
+      "start": 212.19,
+      "end": 213.15,
+      "en": "50 percent",
+      "zh": "尺寸設為 50%，"
+    },
+    {
+      "start": 216.4,
+      "end": 222.32999999999998,
+      "en": "44 percent and I will add a temporary background of red",
+      "zh": "另一個尺寸為 44%，再暫時用紅色背景。"
+    },
+    {
+      "start": 225.51,
+      "end": 229.42000000000002,
+      "en": "then in order to position it in the center of the white background.",
+      "zh": "為了置中於白色背景，"
+    },
+    {
+      "start": 229.47,
+      "end": 232.26,
+      "en": "I will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 235.92000000000002,
+      "end": 236.85,
+      "en": "50 percent",
+      "zh": "定位值設為 50%，"
+    },
+    {
+      "start": 240.32,
+      "end": 253.71,
+      "en": "50 percent and transform translate minus 50 percent and minus 50 percent",
+      "zh": "另一個也是 50%，再加上 transform: translate(-50%, -50%)。"
+    },
+    {
+      "start": 256.52,
+      "end": 267.25,
+      "en": "then finally I will go up here and add position relative.",
+      "zh": "最後到上方容器加上 position: relative。"
+    },
+    {
+      "start": 267.37,
+      "end": 272.92,
+      "en": "So now you can see we have a red background centered perfectly inside the white background.",
+      "zh": "現在紅色背景已經完全置中於白色背景。"
+    },
+    {
+      "start": 273.31,
+      "end": 278.02,
+      "en": "OK let's now add the dark gray border around the white background.",
+      "zh": "接著加入深灰色邊框，這裡口述提到白色背景。"
+    },
+    {
+      "start": 278.05,
+      "end": 294.37,
+      "en": "I will go right here and add Border 28 pixels solid and this gray color.",
+      "zh": "加入 border: 28px solid，使用這個灰色。"
+    },
+    {
+      "start": 294.40999999999997,
+      "end": 298.79,
+      "en": "So now the dark gray border is surrounding the red background.",
+      "zh": "現在深灰色邊框包住紅色背景。"
+    },
+    {
+      "start": 298.85,
+      "end": 305.6,
+      "en": "Now in order to get the shape of the two brackets we will use the after pseudo element to create a white",
+      "zh": "要得到兩個括號的形狀，使用 ::after 製作一塊白色"
+    },
+    {
+      "start": 305.6,
+      "end": 312.7,
+      "en": "background that splits the red background into two halves giving us the shape of the two brackets we want.",
+      "zh": "背景，將紅色背景切成兩半，形成想要的括號。"
+    },
+    {
+      "start": 312.71,
+      "end": 316.46,
+      "en": "So I will go right here and say brackets",
+      "zh": "在這裡加入 brackets"
+    },
+    {
+      "start": 319.39,
+      "end": 320.53,
+      "en": "colon after",
+      "zh": "的 ::after，"
+    },
+    {
+      "start": 323.22,
+      "end": 328.03,
+      "en": "and inside that I will add content empty strings",
+      "zh": "裡面設定 content: 空字串，"
+    },
+    {
+      "start": 332.26,
+      "end": 333.07,
+      "en": "10 percent",
+      "zh": "尺寸設為 10%，"
+    },
+    {
+      "start": 337.4,
+      "end": 344.49,
+      "en": "100 percent background color green for now",
+      "zh": "另一個尺寸設為 100%，背景暫時用綠色，"
+    },
+    {
+      "start": 347.35,
+      "end": 354.79,
+      "en": "and position absolute.",
+      "zh": "再加上 position: absolute。"
+    },
+    {
+      "start": 354.82,
+      "end": 365.23,
+      "en": "So now you can see we have a green background that sits in the top left corner and has the same height of the white background because we said its height to 100 percent.",
+      "zh": "現在綠色背景位於左上角，和白色背景一樣高，因為 height 設為 100%。"
+    },
+    {
+      "start": 365.89,
+      "end": 376.22,
+      "en": "So what we will do is we will move it to the center and we will change its color to white so that it will split the red background and the gray border into two halves.",
+      "zh": "接著將它移到中央，再改成白色，將紅色背景與灰色邊框分成兩半。"
+    },
+    {
+      "start": 376.24,
+      "end": 386.25,
+      "en": "So I will go right here and add left 50 percent then transform translate X",
+      "zh": "加入 left: 50%，再加上 transform: translateX("
+    },
+    {
+      "start": 389.56,
+      "end": 400.55,
+      "en": "minus 50 percent and I will also change the background color to white.",
+      "zh": "-50%)，也將背景改成白色。"
+    },
+    {
+      "start": 400.57,
+      "end": 410.71,
+      "en": "So now the white background moved to the center and we now have the two brackets shape we want the only thing left is to remove this red background here.",
+      "zh": "現在白色背景已移到中央，形成兩個括號；只剩移除這個紅色背景。"
+    },
+    {
+      "start": 410.74,
+      "end": 417.58,
+      "en": "So I will go back inside that before pseudo element and I will remove this line responsible for adding",
+      "zh": "回到 ::before，移除負責加入"
+    },
+    {
+      "start": 417.58,
+      "end": 424.62,
+      "en": "the red background and now you can see the logo is perfect and it looks exactly the way we want.",
+      "zh": "紅色背景的這一行，現在標誌已經完成，完全符合想要的樣子。"
+    }
+  ]
+}

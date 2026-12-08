@@ -1,0 +1,127 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323406",
+  "title": "BehaviorSubject - Concept",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8c466f5db9976d8aa3aa9ddd9401474ea38cf815f29033e3da4812e0705b7fa5",
+  "cues": [
+    {
+      "start": 1.51,
+      "end": 9.97,
+      "en": "In this part, we'll see how the BehaviorSubject works. In general, it's a minor but important extension of the regular Subject.",
+      "zh": "這部分看 BehaviorSubject 如何運作，大致上是一般 Subject 的小幅、但重要的擴充。"
+    },
+    {
+      "start": 10.78,
+      "end": 16.51,
+      "en": "But before we talk about the BehaviorSubject, let's start with the case we had a while ago where we've",
+      "zh": "不過之前，先回到剛才的情況，我們"
+    },
+    {
+      "start": 16.51,
+      "end": 25.15,
+      "en": "used a regular Subject to multicast the event of a goal. Let's say we have two Observers watching the match from the beginning.",
+      "zh": "用一般 Subject 多播進球事件。假設有兩個 Observer 從頭看比賽，"
+    },
+    {
+      "start": 25.48,
+      "end": 29.95,
+      "en": "So they were able to know the score, to count the goals.",
+      "zh": "所以能計算進球，知道比分。"
+    },
+    {
+      "start": 30.07,
+      "end": 32.38,
+      "en": "So they are aware of the score of the game.",
+      "zh": "因此，知道比賽得分。"
+    },
+    {
+      "start": 33.46,
+      "end": 38.92,
+      "en": "If a new Observer would join in, it would not be aware of the current state of the match.",
+      "zh": "如果新的 Observer 加入，不知道目前比賽狀態。"
+    },
+    {
+      "start": 39.99,
+      "end": 49.68,
+      "en": "If we are not interested in single events of something happening, but more in the state of something like the score of the match, we can change our approach,",
+      "zh": "若不關心單一事件，而更關心某種狀態，例如比分，就能改變方式，"
+    },
+    {
+      "start": 50.01,
+      "end": 56.9,
+      "en": "and instead of emitting single events of a goal, we can emit the updated score each time it changes.",
+      "zh": "不發出單次進球事件，改為每次變化都發出更新比分。"
+    },
+    {
+      "start": 57.6,
+      "end": 64.02,
+      "en": "So, the new Observer would also be provided with the latest score as soon as it gets emitted.",
+      "zh": "這樣，新 Observer 也會在下次比分發出時取得最新值。"
+    },
+    {
+      "start": 65.12,
+      "end": 71.33,
+      "en": "Still, in such a case of adding an Observer in the middle of the game, this new Observer still needs",
+      "zh": "不過，中途加入的 Observer，仍然必須"
+    },
+    {
+      "start": 71.33,
+      "end": 81.19,
+      "en": "to wait for the score to get emitted in order to have any data to work with. Before that, it would just wait without any information to react to.",
+      "zh": "等比分發出，才能有資料可用。在那之前，只能等待，沒有資訊可回應。"
+    },
+    {
+      "start": 82.27,
+      "end": 85.57,
+      "en": "The solution in this case is the BehaviorSubject.",
+      "zh": "解法是 BehaviorSubject。"
+    },
+    {
+      "start": 86.44,
+      "end": 89.5,
+      "en": "It works like putting the score on the screen.",
+      "zh": "就像把比分放在畫面上。"
+    },
+    {
+      "start": 90.13,
+      "end": 97.35,
+      "en": "So, whenever a new Observer is added, it will receive a next notification with the latest emitted",
+      "zh": "每次加入新 Observer，立刻收到包含最近發出"
+    },
+    {
+      "start": 97.36,
+      "end": 107.53,
+      "en": "value. So, it will instantly know the most recent state of the game and will have some data to react to. After the initial emission,",
+      "zh": "值的 next，因此立即知道最新比賽狀態，有資料可回應。初始通知之後，"
+    },
+    {
+      "start": 107.68,
+      "end": 110.5,
+      "en": "it will go on the way a regular Subject works.",
+      "zh": "則和一般 Subject 一樣運作。"
+    },
+    {
+      "start": 111.25,
+      "end": 116.97999999999999,
+      "en": "In other words, the BehaviorSubject stores the latest emitted value in its memory",
+      "zh": "換句話說，BehaviorSubject 在記憶體保留最近發出的值，"
+    },
+    {
+      "start": 117.13,
+      "end": 124.1,
+      "en": "and whenever a new Subscription is made, it emits that latest value to this new Subscription instantly.",
+      "zh": "每個新訂閱建立時，立即把它發給新訂閱。"
+    },
+    {
+      "start": 124.96,
+      "end": 126.73,
+      "en": "Let's now see this in a diagram.",
+      "zh": "用圖看看。"
+    }
+  ]
+}

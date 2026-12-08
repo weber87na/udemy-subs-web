@@ -1,0 +1,721 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10810514",
+  "title": "Finishing the Search Typeahead - The switchMap Operator",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "75786855a0de509b74309fac0ff3e960dad25d999642882a210a0e45b51cc7a5",
+  "cues": [
+    {
+      "start": 3.7,
+      "end": 5.82,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.83,
+      "end": 13.15,
+      "en": "In this lesson, we are going to take here our stream of search terms and we are going to transform it into a backend request.",
+      "zh": "這堂課要將搜尋字串串流轉成後端請求。"
+    },
+    {
+      "start": 13.18,
+      "end": 16.81,
+      "en": "We are going to lower the lessons according to the search term.",
+      "zh": "我們會依搜尋字串載入課堂。"
+    },
+    {
+      "start": 16.81,
+      "end": 22.93,
+      "en": "So as you can see, what we want to do is something very similar to the Http request that we made here.",
+      "zh": "如你所見，這與先前的 HTTP 請求非常相似。"
+    },
+    {
+      "start": 22.93,
+      "end": 27.16,
+      "en": "But we want to add here an extra filtering parameter.",
+      "zh": "但我們想多加一個篩選參數。"
+    },
+    {
+      "start": 27.19,
+      "end": 37.3,
+      "en": "The first thing that we're going to do in order to do that is to refactor this code here a bit in order to reuse this same logic for doing an Http request.",
+      "zh": "首先，稍微重構這段程式碼，以重用相同的 HTTP 請求邏輯，"
+    },
+    {
+      "start": 37.3,
+      "end": 42.79,
+      "en": "Also here in our search logic, let's then create here one extra function.",
+      "zh": "也用在搜尋邏輯裡。我們來建立另一個函式。"
+    },
+    {
+      "start": 42.79,
+      "end": 49.51,
+      "en": "We're going to call it load lessons and we are going to use it to do this Http request here.",
+      "zh": "稱為 loadLessons，用它來執行這個 HTTP 請求。"
+    },
+    {
+      "start": 49.51,
+      "end": 51.46,
+      "en": "So let's take this code.",
+      "zh": "把這段程式碼拿過來。"
+    },
+    {
+      "start": 51.46,
+      "end": 58.33,
+      "en": "We are going to paste it here and we are going to return this Http observable notice that we need here",
+      "zh": "貼在這裡，並傳回 HTTP Observable。注意，這裡需要"
+    },
+    {
+      "start": 58.33,
+      "end": 63.68,
+      "en": "the course ID, which we will also be needing here in mg after view init.",
+      "zh": "courseId，ngAfterViewInit 也會需要它。"
+    },
+    {
+      "start": 63.68,
+      "end": 65.72,
+      "en": "So let's now refactor this.",
+      "zh": "因此，現在來重構。"
+    },
+    {
+      "start": 65.75,
+      "end": 70.07,
+      "en": "We are going to add this as a member variable to our component.",
+      "zh": "把它加入元件，作為成員變數。"
+    },
+    {
+      "start": 70.1,
+      "end": 72.53,
+      "en": "Let's declare it here as a string.",
+      "zh": "這裡宣告為 string。"
+    },
+    {
+      "start": 72.56,
+      "end": 82.07,
+      "en": "We are going to initialize it here in NG on init and this way we will have the course id available here in load lessons.",
+      "zh": "在 ngOnInit 中初始化，如此在 loadLessons 裡就可以取得 courseId。"
+    },
+    {
+      "start": 82.07,
+      "end": 85.85,
+      "en": "So now this method is returning here an http request.",
+      "zh": "現在這個方法會傳回代表 HTTP 請求的 Observable。"
+    },
+    {
+      "start": 85.88,
+      "end": 92.24000000000001,
+      "en": "Let's then call it and assign it here to the initial lessons that we have here.",
+      "zh": "接著呼叫它，指定給這裡的初始課堂。"
+    },
+    {
+      "start": 92.24000000000001,
+      "end": 98.18,
+      "en": "So this will load us an initial batch of lessons without any filtering applied.",
+      "zh": "這會載入第一批課堂，不套用任何篩選。"
+    },
+    {
+      "start": 98.21000000000001,
+      "end": 107.69,
+      "en": "Now that we have here the load lessons function, let's then transform here our stream of search terms into a stream of backend calls.",
+      "zh": "現在有了 loadLessons 函式，就把搜尋字串串流轉成後端呼叫串流。"
+    },
+    {
+      "start": 107.69,
+      "end": 111.44,
+      "en": "And as usual, we are going to be using a mapping operator for that.",
+      "zh": "一如往常，使用映射運算子來完成。"
+    },
+    {
+      "start": 111.44,
+      "end": 115.61,
+      "en": "Let's first try to use some of the already known operators.",
+      "zh": "先試試已經學過的運算子。"
+    },
+    {
+      "start": 115.61,
+      "end": 120.32,
+      "en": "A natural choice that we might be tempted to use is Concatmap.",
+      "zh": "一個可能直覺想用的選擇是 concatMap。"
+    },
+    {
+      "start": 120.32,
+      "end": 126.62,
+      "en": "Let's see why a Concatmap does not give the behavior that we need for this particular case.",
+      "zh": "看看為什麼 concatMap 無法提供這個情境需要的行為。"
+    },
+    {
+      "start": 126.65,
+      "end": 131.57,
+      "en": "We are going to apply concatmap and we are going to take here the search term.",
+      "zh": "套用 concatMap，取得搜尋字串，"
+    },
+    {
+      "start": 131.57,
+      "end": 137.81,
+      "en": "That is the output of this observable here and we are going to use it to call the backend.",
+      "zh": "也就是這個 Observable 的輸出，然後用它呼叫後端。"
+    },
+    {
+      "start": 137.84,
+      "end": 141.77,
+      "en": "We are going to call load lessons and we are going to pass it here.",
+      "zh": "呼叫 loadLessons，並傳入"
+    },
+    {
+      "start": 141.77,
+      "end": 151.67000000000002,
+      "en": "The search term, let's add here as a parameter, a string called search that has a default value as the empty string.",
+      "zh": "搜尋字串。我們加入名為 search 的字串參數，預設值是空字串。"
+    },
+    {
+      "start": 151.7,
+      "end": 155.45,
+      "en": "Now we are going to use it here while building our backend request.",
+      "zh": "接著，在建置後端請求時使用它。"
+    },
+    {
+      "start": 155.48,
+      "end": 163.57999999999998,
+      "en": "We are going to add here another filter parameter and we are going to assign it here, the search input parameter.",
+      "zh": "新增 filter 參數，並將 search 輸入參數指定給它。"
+    },
+    {
+      "start": 163.57999999999998,
+      "end": 166.94,
+      "en": "Let's see if this new version of our program is working.",
+      "zh": "看看新版程式是否正常運作。"
+    },
+    {
+      "start": 166.94,
+      "end": 173.48,
+      "en": "We are going to switch here to the network tab in the console and we are going to start typing here a search term.",
+      "zh": "切到開發者工具的 Network 分頁，開始輸入搜尋字串。"
+    },
+    {
+      "start": 173.48,
+      "end": 180.62,
+      "en": "Let's say that, for example, we are searching for the welcome to the Rxjs in practice course we could type here.",
+      "zh": "例如，我們要搜尋「Welcome to the RxJS in practice course」，可以輸入"
+    },
+    {
+      "start": 180.62,
+      "end": 181.52,
+      "en": "Welcome.",
+      "zh": "Welcome。"
+    },
+    {
+      "start": 181.52,
+      "end": 192.89,
+      "en": "And then if we wait for a second, we are going to see that we start emitting here multiple requests, one after the other as expected, while using the concatmap operator.",
+      "zh": "等一下，就會看到多個請求依序發出，這符合使用 concatMap 時的預期。"
+    },
+    {
+      "start": 192.89,
+      "end": 200.45,
+      "en": "But we can see that even though we are using a couple of operators like distinct until changed and debounce",
+      "zh": "不過可以看到，即使用了 distinctUntilChanged 與 debounceTime"
+    },
+    {
+      "start": 200.45,
+      "end": 208.19,
+      "en": "time to reduce the number of search requests to the backend, we would still prefer that if the user",
+      "zh": "這些運算子，減少送往後端的搜尋請求數量，我們仍然希望，若使用者"
+    },
+    {
+      "start": 208.19,
+      "end": 215.42000000000002,
+      "en": "typed a new search request while the current search is still ongoing, we would prefer that the current",
+      "zh": "在目前搜尋仍在進行時，又輸入新的搜尋，能讓目前的"
+    },
+    {
+      "start": 215.42000000000002,
+      "end": 220.94,
+      "en": "search gets immediately canceled and then we emit a new search.",
+      "zh": "搜尋立即取消，再發出新的搜尋。"
+    },
+    {
+      "start": 220.94,
+      "end": 225.35,
+      "en": "So this behavior here with Concatmap is not what we are looking for.",
+      "zh": "因此，concatMap 的這個行為並不是我們想要的。"
+    },
+    {
+      "start": 225.38,
+      "end": 229.37,
+      "en": "The main logic that we are looking for here is cancellation.",
+      "zh": "我們想要的主要邏輯是取消。"
+    },
+    {
+      "start": 229.37,
+      "end": 237.5,
+      "en": "We want to cancel the ongoing Http request immediately and then switch to a new Http request.",
+      "zh": "希望立即取消正在進行的 HTTP 請求，再切換到新的 HTTP 請求。"
+    },
+    {
+      "start": 237.5,
+      "end": 243.08,
+      "en": "So instead of the concatmap operator, what we need is instead the switch map.",
+      "zh": "所以，這裡需要的不是 concatMap，而是 switchMap"
+    },
+    {
+      "start": 243.08,
+      "end": 249.32,
+      "en": "Operator Let's have a look at the marble diagram of this operator so that we know how it works.",
+      "zh": "運算子。我們來看這個運算子的彈珠圖，理解如何運作。"
+    },
+    {
+      "start": 249.35,
+      "end": 255.29,
+      "en": "You can see here that we have here the input observable that is emitting these values one, three and five.",
+      "zh": "這裡有輸入 Observable，發出 1、3、5 等值，"
+    },
+    {
+      "start": 255.32,
+      "end": 256.13,
+      "en": "ET cetera.",
+      "zh": "依此類推。"
+    },
+    {
+      "start": 256.13,
+      "end": 260,
+      "en": "Now we have here a mapping function just like we had before.",
+      "zh": "然後，和先前一樣，有映射函式，"
+    },
+    {
+      "start": 260.03,
+      "end": 264.83,
+      "en": "That takes one value of the stream and creates here an observable.",
+      "zh": "接受串流的一個值，建立 Observable。"
+    },
+    {
+      "start": 264.83,
+      "end": 272.45,
+      "en": "So this example here is taking the value, multiplying it by ten and emitting it three times and then completing.",
+      "zh": "這個例子把值乘以 10，發出三次後就完成。"
+    },
+    {
+      "start": 272.45,
+      "end": 275.84000000000003,
+      "en": "Now have a look at what happens here in the output of Switchmap.",
+      "zh": "現在看看 switchMap 輸出中發生什麼事。"
+    },
+    {
+      "start": 275.84000000000003,
+      "end": 279.23,
+      "en": "What is happening here is that we are taking the input value.",
+      "zh": "我們取出輸入值，"
+    },
+    {
+      "start": 279.26,
+      "end": 288.59000000000003,
+      "en": "We create a new observable and we subscribe to it and we start emitting the values here to the output observable as they arrive over time.",
+      "zh": "建立新的 Observable 並訂閱它，再隨著值抵達，將它們發到輸出 Observable。"
+    },
+    {
+      "start": 288.59000000000003,
+      "end": 300.59,
+      "en": "But take a look at what happens whenever we complete this initial observable well, if that's the case and the values have been already all emitted, we won't see here any.",
+      "zh": "如果這個初始 Observable 完成，而且所有值都已發出，這裡就看不出任何"
+    },
+    {
+      "start": 300.62,
+      "end": 302.3,
+      "en": "Difference in the output.",
+      "zh": "輸出上的差異。"
+    },
+    {
+      "start": 302.3,
+      "end": 303.41,
+      "en": "But now take a look.",
+      "zh": "但接著注意看。"
+    },
+    {
+      "start": 303.44,
+      "end": 304.85,
+      "en": "A new value here.",
+      "zh": "有一個新值"
+    },
+    {
+      "start": 304.85,
+      "end": 311.27,
+      "en": "Arrived value number three we created here by using this function a new derived observable.",
+      "zh": "3 抵達，我們用這個函式建立新的衍生 Observable。"
+    },
+    {
+      "start": 311.27,
+      "end": 316.46,
+      "en": "And we started emitting the values we have here, the first value, the second value.",
+      "zh": "然後開始發出值，這裡有第一個值、第二個值。"
+    },
+    {
+      "start": 316.46,
+      "end": 327.98,
+      "en": "But now, unlike what happened here, now, before the first value gets emitted, what happens is that the source observable emits yet another value.",
+      "zh": "但這次與剛才不同，在後續值發出之前，來源 Observable 又發出了另一個新值。"
+    },
+    {
+      "start": 328.1,
+      "end": 337.76,
+      "en": "What Switchmap is going to do is it's going to unsubscribe from this second observable that was emitting 330 values.",
+      "zh": "switchMap 會取消訂閱這個正在發出 30 的第二個 Observable。"
+    },
+    {
+      "start": 337.79,
+      "end": 348.35,
+      "en": "It's going to unsubscribe from that observable and instead it's going to switch to this new observable that created here with three values of 50.",
+      "zh": "它會取消訂閱，改切換到這個新的 Observable，也就是會發出三個 50 的 Observable。"
+    },
+    {
+      "start": 348.38,
+      "end": 356.06,
+      "en": "So now we start emitting here the three values of 50 until this third observable completes.",
+      "zh": "因此，現在開始發出三個 50，直到第三個 Observable 完成。"
+    },
+    {
+      "start": 356.09000000000003,
+      "end": 362.01,
+      "en": "When the input stream completes, then the switchmap output stream completes.",
+      "zh": "輸入串流完成時，switchMap 的輸出串流也會完成。"
+    },
+    {
+      "start": 362.01,
+      "end": 366.51,
+      "en": "So as you can see, Switchmap is all about this unsubscription logic.",
+      "zh": "可見，switchMap 的重點就是這個取消訂閱的邏輯。"
+    },
+    {
+      "start": 366.51,
+      "end": 370.24,
+      "en": "So let's say that these values here are the values of our type.",
+      "zh": "假設這些值就是即時"
+    },
+    {
+      "start": 370.29,
+      "end": 373.41,
+      "en": "Ahead here we have a new search term.",
+      "zh": "搜尋輸入框的值，這裡有新的搜尋字串。"
+    },
+    {
+      "start": 373.41,
+      "end": 377.43,
+      "en": "We are going to do a backend request and we are going to get the new value.",
+      "zh": "我們會發出後端請求，取得新的值。"
+    },
+    {
+      "start": 377.43,
+      "end": 386.73,
+      "en": "But if by some reason we get here a new search term, while the previous Http request was still ongoing,",
+      "zh": "不過，如果先前 HTTP 請求還在進行時，又收到新的搜尋字串，"
+    },
+    {
+      "start": 386.73,
+      "end": 393.03,
+      "en": "then Switchmap is going to unsubscribe from the search that was still ongoing.",
+      "zh": "switchMap 就會取消訂閱仍在進行中的搜尋。"
+    },
+    {
+      "start": 393.03,
+      "end": 398.37,
+      "en": "That is an outdated search and the Http request is going to be canceled.",
+      "zh": "那已經是過時的搜尋，因此 HTTP 請求會被取消。"
+    },
+    {
+      "start": 398.37,
+      "end": 405.18,
+      "en": "Switchmap is then going to emit a new Http request and it's going to wait for that result to complete.",
+      "zh": "switchMap 接著發出新的 HTTP 請求，等待它的結果完成。"
+    },
+    {
+      "start": 405.18,
+      "end": 406.59000000000003,
+      "en": "Let's see this in action.",
+      "zh": "來看看實際運作。"
+    },
+    {
+      "start": 406.59000000000003,
+      "end": 415.98,
+      "en": "We are going to switch here to our program and we are going to use here the Switchmap operator instead of the Concatmap operator.",
+      "zh": "切回程式，用 switchMap 取代 concatMap。"
+    },
+    {
+      "start": 415.98,
+      "end": 419.25,
+      "en": "Let's try out this new logic to see how it works.",
+      "zh": "測試這個新邏輯，看看如何運作。"
+    },
+    {
+      "start": 419.25,
+      "end": 426.21,
+      "en": "We are going to go here to our type ahead and we're going to start searching here, for example, for the value Hello world.",
+      "zh": "在即時搜尋框開始搜尋，例如輸入 Hello world。"
+    },
+    {
+      "start": 426.21,
+      "end": 433.05,
+      "en": "So in this case, no cancellation was triggered, but let's say that I start typing a bit more quickly.",
+      "zh": "這次沒有觸發取消，但假設我再稍微加快輸入速度，"
+    },
+    {
+      "start": 433.05,
+      "end": 434.91,
+      "en": "We can see that already here.",
+      "zh": "就可以看到，"
+    },
+    {
+      "start": 434.91,
+      "end": 439.71,
+      "en": "We are getting a couple of Http requests that are getting canceled.",
+      "zh": "已經有幾個 HTTP 請求被取消。"
+    },
+    {
+      "start": 439.71,
+      "end": 446.64,
+      "en": "This means that this search will be aborted it and the server no longer needs to handle this search.",
+      "zh": "講師表示，這代表搜尋會被中止，伺服器不再需要處理該搜尋。"
+    },
+    {
+      "start": 446.67,
+      "end": 458.46,
+      "en": "Our backend can then abandon this search here that is no longer needed by the client program and it can instead use the server resources to perform this new search.",
+      "zh": "後端便可放棄用戶端不再需要的搜尋，改用伺服器資源執行新的搜尋。"
+    },
+    {
+      "start": 458.46,
+      "end": 468.96,
+      "en": "We now can see that our cancellation logic is working as expected, but we are not displaying yet here on the screen the result of typing here a new search.",
+      "zh": "現在，取消邏輯確實如預期運作，但畫面還沒顯示輸入新搜尋後的結果。"
+    },
+    {
+      "start": 468.96,
+      "end": 470.43,
+      "en": "So let's implement that.",
+      "zh": "接著實作這部分。"
+    },
+    {
+      "start": 470.43,
+      "end": 476.94,
+      "en": "We are going to switch here to our program and we are going to refactor it in order to work in the following way.",
+      "zh": "回到程式，重構成以下方式。"
+    },
+    {
+      "start": 476.94,
+      "end": 481.23,
+      "en": "We have here this lessons observable that is emitted here.",
+      "zh": "這裡有 lessons Observable。"
+    },
+    {
+      "start": 481.23,
+      "end": 488.52,
+      "en": "What we want to do is to make these lessons observable, a combination of two different observables.",
+      "zh": "我們想讓 lessons Observable 成為兩個不同 Observable 的組合。"
+    },
+    {
+      "start": 488.52,
+      "end": 492.18,
+      "en": "We want it to initially have the value here.",
+      "zh": "希望它最初的值來自這裡的"
+    },
+    {
+      "start": 492.18,
+      "end": 493.23,
+      "en": "Lower lessons.",
+      "zh": "loadLessons。"
+    },
+    {
+      "start": 493.23,
+      "end": 496.26,
+      "en": "This is an initial lessons observable.",
+      "zh": "這是初始課堂 Observable。"
+    },
+    {
+      "start": 496.26,
+      "end": 505.38,
+      "en": "Next, when the user starts typing here in this search box, we want to switch to the output of this second stream here.",
+      "zh": "接著，使用者在搜尋框開始輸入時，就切換成第二個串流的輸出。"
+    },
+    {
+      "start": 505.38,
+      "end": 509.73,
+      "en": "So what we want to do here is to combine two different observables.",
+      "zh": "所以，我們想組合兩個不同的 Observable。"
+    },
+    {
+      "start": 509.73,
+      "end": 513.81,
+      "en": "And the logic that we want to apply here is concatenation.",
+      "zh": "這裡想套用的邏輯是串接。"
+    },
+    {
+      "start": 513.81,
+      "end": 522,
+      "en": "We want the first initial observable to get loaded, and only then should we start responding here to user searches.",
+      "zh": "先載入初始 Observable，之後才開始回應使用者搜尋。"
+    },
+    {
+      "start": 522,
+      "end": 524.79,
+      "en": "So let's see how we are going to implement that.",
+      "zh": "看看如何實作。"
+    },
+    {
+      "start": 524.82,
+      "end": 534.42,
+      "en": "We are going to implement this concatenation logic here in NG after viewing it because that's where we have here this search stream.",
+      "zh": "我們會在 ngAfterViewInit 裡實作串接邏輯，因為搜尋串流就在那裡。"
+    },
+    {
+      "start": 534.42,
+      "end": 540.72,
+      "en": "We are going to take the initialization of lessons and move that here inside NG after viewing it.",
+      "zh": "把 lessons 的初始化搬到 ngAfterViewInit 裡面。"
+    },
+    {
+      "start": 540.75,
+      "end": 547.26,
+      "en": "Now these lessons observable will no longer be only equal to calling load lessons.",
+      "zh": "現在，lessons Observable 不再只是等於呼叫 loadLessons 的結果。"
+    },
+    {
+      "start": 547.26,
+      "end": 558.6,
+      "en": "Instead, we are going to call this the initial lessons observable to make the difference with this other observable that we are going to assign here a new value.",
+      "zh": "先把它稱為初始課堂 Observable，與另一個將指定新值的 Observable 區別。"
+    },
+    {
+      "start": 558.63,
+      "end": 562.56,
+      "en": "We are going to call it the search lessons observable.",
+      "zh": "另一個稱為搜尋課堂 Observable。"
+    },
+    {
+      "start": 562.56,
+      "end": 572.88,
+      "en": "So as you can see, we have defined here two observables that we now want to combine together and we can do so using the Concat method.",
+      "zh": "如你所見，我們定義了兩個要組合的 Observable，可以用 concat 方法完成。"
+    },
+    {
+      "start": 572.88,
+      "end": 581.01,
+      "en": "So we are going to concatenate here the initial lessons observable with the search lessons observable.",
+      "zh": "因此，將初始課堂 Observable 與搜尋課堂 Observable 串接。"
+    },
+    {
+      "start": 581.04,
+      "end": 592.59,
+      "en": "Before trying this out, we want to make sure that these concatenated observable is compatible here with the type of lessons observable which emits values of lesson array.",
+      "zh": "測試前，先確保串接後的 Observable，與會發出課堂陣列的 lessons Observable 型別相容。"
+    },
+    {
+      "start": 592.59,
+      "end": 596.04,
+      "en": "So let's add here a type annotation to load lessons.",
+      "zh": "所以替 loadLessons 加上型別註記。"
+    },
+    {
+      "start": 596.04,
+      "end": 600.54,
+      "en": "We are going to say that the result of this function call also returns.",
+      "zh": "我們指定這個函式呼叫的結果也會傳回"
+    },
+    {
+      "start": 600.56,
+      "end": 603.79,
+      "en": "Earns an observable of a lesson array.",
+      "zh": "課堂陣列的 Observable。"
+    },
+    {
+      "start": 603.8,
+      "end": 612.62,
+      "en": "So this way the concatenation of two observables of this type is going to be compatible here with the lessons observable.",
+      "zh": "這樣，兩個這種型別的 Observable 串接後，就會與 lessons Observable 相容。"
+    },
+    {
+      "start": 612.62,
+      "end": 614.3,
+      "en": "Let's now see this in action.",
+      "zh": "現在看看實際運作。"
+    },
+    {
+      "start": 614.3,
+      "end": 624.77,
+      "en": "We are going to switch here to a larger window and we are going to refresh our application to make sure that our initial lessons observable is being populated as expected.",
+      "zh": "切換到較大的視窗，重新整理應用程式，確認初始課堂 Observable 如預期填入資料。"
+    },
+    {
+      "start": 624.77,
+      "end": 629.78,
+      "en": "Now, let's clear here the network log and let's start typing here some search.",
+      "zh": "接著清除網路記錄，開始輸入搜尋。"
+    },
+    {
+      "start": 629.78,
+      "end": 632.57,
+      "en": "Let's say that we are looking for this lesson.",
+      "zh": "假設我們要找這堂課，"
+    },
+    {
+      "start": 632.57,
+      "end": 635.54,
+      "en": "Welcome to the Rxjs in practice course.",
+      "zh": "「Welcome to the RxJS in practice course」。"
+    },
+    {
+      "start": 635.54,
+      "end": 641.6,
+      "en": "If we type welcome, we're going to see that eventually we do a request to the backend to the lessons",
+      "zh": "如果輸入 welcome，最後會對後端的 lessons"
+    },
+    {
+      "start": 641.63,
+      "end": 648.47,
+      "en": "API endpoint and that we get back only one result containing this particular lesson.",
+      "zh": "API 端點發出請求，只傳回包含這堂特定課堂的一個結果。"
+    },
+    {
+      "start": 648.47,
+      "end": 653.5,
+      "en": "If we clear this out, we're going to get back the initial list of results.",
+      "zh": "清空搜尋後，就會再次取得初始結果清單。"
+    },
+    {
+      "start": 653.51,
+      "end": 660.08,
+      "en": "If we now search, for example, for the map operator, we are now going to be getting two results.",
+      "zh": "如果改搜尋 map 運算子，現在會取得兩個結果，"
+    },
+    {
+      "start": 660.08,
+      "end": 660.93,
+      "en": "As expected.",
+      "zh": "符合預期。"
+    },
+    {
+      "start": 660.93,
+      "end": 667.74,
+      "en": "ID now that we have a good overview on how the multiple mapping operators work, let's talk about error handling.",
+      "zh": "現在已經充分了解各種映射運算子的運作方式，接著談錯誤處理。"
+    },
+    {
+      "start": 667.74,
+      "end": 671.07,
+      "en": "What happens if an observable error is out.",
+      "zh": "Observable 以錯誤結束時，會發生什麼事？"
+    },
+    {
+      "start": 671.07,
+      "end": 681.36,
+      "en": "As we have mentioned before, the observable can either complete and it can also error out and in that case it will no longer emit any further values.",
+      "zh": "如先前所說，Observable 可以完成，也可以以錯誤結束，而後者同樣不會再發出任何值。"
+    },
+    {
+      "start": 681.39,
+      "end": 686.61,
+      "en": "Let's learn about a couple of common strategies useful for doing error handling.",
+      "zh": "我們來學幾種常見且實用的錯誤處理策略。"
+    }
+  ]
+}

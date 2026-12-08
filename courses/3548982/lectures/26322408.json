@@ -1,0 +1,25 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322408",
+  "title": "Full Observer",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "70c861d8fa8fc7306f5a85b162524884a7027642d6af8d3c648a2e152c07e7e0",
+  "cues": [
+    {
+      "start": 2.89,
+      "end": 13.15,
+      "en": "Before we continue, here you can see an example of the Observer object which has the handlers provided for every notification type - the next, error and complete notification.",
+      "zh": "繼續之前，這裡展示完整 Observer 物件，提供了每種通知的處理函式：next、error 與 complete。"
+    },
+    {
+      "start": 14.62,
+      "end": 23.91,
+      "en": "Let's now have a look at what would happen, if we would try to mix up the order a little bit and emit something after the Subscription ends.",
+      "zh": "接著看看稍微打亂順序，試圖在訂閱結束後發出通知，會發生什麼事。"
+    }
+  ]
+}

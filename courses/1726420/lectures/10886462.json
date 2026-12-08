@@ -1,0 +1,439 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10886462",
+  "title": "The RxJs Debug Operator - Implementation Conclusion",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ae0f4903816038a4a02d401f7aaa590eeca7825563bfa571fcec012411e50e1e",
+  "cues": [
+    {
+      "start": 4.09,
+      "end": 6.34,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.37,
+      "end": 12.71,
+      "en": "In the last lesson we have set up here, the skeleton of our custom Rxjs debug operator.",
+      "zh": "上一堂課已建立自訂 RxJS debug 運算子的骨架。"
+    },
+    {
+      "start": 12.73,
+      "end": 18.01,
+      "en": "We are now going to implement the logging logic in this current version of the operator.",
+      "zh": "現在來實作記錄邏輯。在目前的運算子版本中，"
+    },
+    {
+      "start": 18.04,
+      "end": 23.42,
+      "en": "The logging message would be always printed out as the observable gets executed.",
+      "zh": "只要 Observable 執行，就一定會印出記錄訊息。"
+    },
+    {
+      "start": 23.44,
+      "end": 34.27,
+      "en": "So what we want to do is we want to conditionally output this message depending on the logging level of the message and of the logging level of the application.",
+      "zh": "我們希望依照訊息的記錄層級，以及應用程式的記錄層級，有條件地輸出訊息。"
+    },
+    {
+      "start": 34.27,
+      "end": 45.25,
+      "en": "In order to implement this logging logic, we are going to need to define here the multiple logging levels and we are going to do that using an enum called Rxjs Logging level.",
+      "zh": "為此，需要定義多個記錄層級，我們使用名為 RxJsLoggingLevel 的 enum。"
+    },
+    {
+      "start": 45.25,
+      "end": 50.74,
+      "en": "We are going to define the most detailed logging level first, which is going to be trace.",
+      "zh": "先定義最詳細的層級，也就是 TRACE。"
+    },
+    {
+      "start": 50.77,
+      "end": 57.1,
+      "en": "This is going to be the level of debugging that we are going to be using the most often the debug level",
+      "zh": "這個是最常使用的偵錯層級，也就是 DEBUG。"
+    },
+    {
+      "start": 57.1,
+      "end": 63.48,
+      "en": "info is for informational messages only and error is for errors only.",
+      "zh": "INFO 只用於資訊訊息，ERROR 則只用於錯誤。"
+    },
+    {
+      "start": 63.5,
+      "end": 70.13,
+      "en": "Each of the calls to the debug operator needs to specify what is the logging level of the message.",
+      "zh": "每次呼叫 debug 運算子，都需要指定訊息的記錄層級。"
+    },
+    {
+      "start": 70.13,
+      "end": 76.78999999999999,
+      "en": "So here for example, we are passing in here the info logging level that we can already import.",
+      "zh": "例如這裡傳入 INFO 層級，現在已經能匯入它。"
+    },
+    {
+      "start": 76.78999999999999,
+      "end": 87.59,
+      "en": "Then in the implementation of our debug operator, we need to compare the application logging level with the logging level of the message.",
+      "zh": "接著在 debug 運算子的實作中，需要比較應用程式的記錄層級與訊息層級。"
+    },
+    {
+      "start": 87.59,
+      "end": 95.18,
+      "en": "We are going to output the logging message to the console only if the logging level of the message is",
+      "zh": "只有訊息的記錄層級"
+    },
+    {
+      "start": 95.18,
+      "end": 103.52000000000001,
+      "en": "greater than or equal to the rxjs application logging level, which we have not defined yet anywhere.",
+      "zh": "大於或等於 RxJS 應用程式的記錄層級，才輸出訊息。應用程式層級目前還沒定義。"
+    },
+    {
+      "start": 103.52000000000001,
+      "end": 112.19,
+      "en": "So we are going to do that here using a variable that we are going to define here at the level of this file, but we are not going to export it.",
+      "zh": "因此，現在於這個檔案層級定義一個變數，但不匯出。"
+    },
+    {
+      "start": 112.22,
+      "end": 115.75999999999999,
+      "en": "We are going to make it private to this file.",
+      "zh": "讓它只在這個檔案內可用。"
+    },
+    {
+      "start": 115.75999999999999,
+      "end": 124.46,
+      "en": "We are going to call to this variable rxjs logging level and we are going to initialize it with the default value of info.",
+      "zh": "稱為 rxjsLoggingLevel，初始預設值設為 INFO。"
+    },
+    {
+      "start": 124.46,
+      "end": 132.92,
+      "en": "So this is the variable that we need to compare with the logging level of the message we are going to output here.",
+      "zh": "它就是需要拿來與訊息記錄層級比較的變數。只有在"
+    },
+    {
+      "start": 132.92,
+      "end": 142.21,
+      "en": "The message to the console only if the level of the message is greater than or equal to the rxjs global logging level.",
+      "zh": "訊息層級大於或等於 RxJS 全域記錄層級時，才輸出到主控台。"
+    },
+    {
+      "start": 142.22,
+      "end": 153.82999999999998,
+      "en": "Notice that because this variable is private to this file, we also need to give to the rest of the application a way of modifying this in order to decrease or increase the logging level.",
+      "zh": "注意，因為這個變數只在檔案內可用，還需要提供方法，讓應用程式其他部分能修改它，調高或調低記錄層級。"
+    },
+    {
+      "start": 153.82999999999998,
+      "end": 160.61,
+      "en": "So let's define here a function that we are going to call set rxjs logging level.",
+      "zh": "因此定義一個函式，稱為 setRxJsLoggingLevel。"
+    },
+    {
+      "start": 160.61,
+      "end": 166.19,
+      "en": "And this is what is going to allow the rest of the application to modify the default logging level.",
+      "zh": "它讓應用程式其他部分能修改預設記錄層級。"
+    },
+    {
+      "start": 166.19,
+      "end": 172.67000000000002,
+      "en": "This function takes one argument called level, which is of type rxjs logging level.",
+      "zh": "函式接受一個名為 level 的引數，型別是 RxJsLoggingLevel。"
+    },
+    {
+      "start": 172.67000000000002,
+      "end": 179.93,
+      "en": "And here inside we simply assign this to the global variable that we have defined here.",
+      "zh": "函式內只要把它指定給這裡定義的全域變數。"
+    },
+    {
+      "start": 179.93,
+      "end": 183.59,
+      "en": "And with this we have completed the implementation of our debugging.",
+      "zh": "這樣就完成了偵錯"
+    },
+    {
+      "start": 183.59,
+      "end": 187.28,
+      "en": "Operator Let's try this out with a couple of examples.",
+      "zh": "運算子的實作。用幾個例子測試。"
+    },
+    {
+      "start": 187.28,
+      "end": 196.19,
+      "en": "We can now import here our debug operator and we are already using it here to output an info message.",
+      "zh": "現在可以匯入 debug 運算子，這裡已用它輸出 INFO 訊息。"
+    },
+    {
+      "start": 196.19,
+      "end": 202.67000000000002,
+      "en": "Let's also use it here at the level of the course observable to output the course itself.",
+      "zh": "也在 course Observable 層級使用它，輸出課程本身。"
+    },
+    {
+      "start": 202.67000000000002,
+      "end": 210.35,
+      "en": "So instead of tap, we are going to add here a debugging message and we are going to add here the message course value.",
+      "zh": "因此，改掉 tap，加入偵錯訊息，訊息文字是 course value。"
+    },
+    {
+      "start": 210.38,
+      "end": 217.73,
+      "en": "We can also add here an extra logging statement to the output here of the Switchmap backend call.",
+      "zh": "另外也可以在 switchMap 後端呼叫的輸出端，加入一個記錄敘述。"
+    },
+    {
+      "start": 217.73,
+      "end": 222.23,
+      "en": "So we are going to add here the logging message lessons value.",
+      "zh": "訊息文字設為 lessons value。"
+    },
+    {
+      "start": 222.23,
+      "end": 228.53,
+      "en": "So this is going to output the result of calling the backend, which should contain a lessons array.",
+      "zh": "這會輸出後端呼叫的結果，應該包含課堂陣列。"
+    },
+    {
+      "start": 228.56,
+      "end": 235.73,
+      "en": "Before trying this out, let's quickly fix here a small issue in our implementation of the debug operator.",
+      "zh": "測試之前，快速修正 debug 運算子實作的一個小問題。"
+    },
+    {
+      "start": 235.76,
+      "end": 247.22,
+      "en": "Instead of concatenating here the value as a string, let's instead log this to the console directly instead of concatenating it this way, our error message will be a lot more readable.",
+      "zh": "不要把值轉成字串串接，改成直接交給主控台記錄。這樣記錄訊息會更容易閱讀。"
+    },
+    {
+      "start": 247.22,
+      "end": 249.11,
+      "en": "Let's now see this in action.",
+      "zh": "現在看看實際運作。"
+    },
+    {
+      "start": 249.11,
+      "end": 254.54,
+      "en": "If we inspect the console, we are going to see that we have here indeed three logging statements.",
+      "zh": "查看主控台，就會看到三則記錄。"
+    },
+    {
+      "start": 254.54,
+      "end": 264.38,
+      "en": "So the first logging statement that we have here corresponds to this search that is getting made to the backend containing the empty string due to the use of with.",
+      "zh": "第一則對應到使用 startWith 產生的空字串後端搜尋。"
+    },
+    {
+      "start": 264.41,
+      "end": 270.62,
+      "en": "Then we have here the course value logging statement which is coming here from the course observable.",
+      "zh": "接著是 course value 記錄，來自 course Observable。"
+    },
+    {
+      "start": 270.62,
+      "end": 282.44,
+      "en": "And we also get back here in the console the course object that we can inspect and the last value that we have here in the console is the lessons value logging statement.",
+      "zh": "主控台也收到可以檢查的課程物件。最後一個值是 lessons value 記錄。"
+    },
+    {
+      "start": 282.44,
+      "end": 285.56,
+      "en": "That is the output here of the Switchmap call.",
+      "zh": "它是 switchMap 呼叫的輸出。"
+    },
+    {
+      "start": 285.56,
+      "end": 288.44,
+      "en": "So this contains the array of lessons.",
+      "zh": "因此，包含課堂陣列。"
+    },
+    {
+      "start": 288.44,
+      "end": 292.31,
+      "en": "If we now type in here, for example, welcome.",
+      "zh": "如果現在輸入例如 welcome，"
+    },
+    {
+      "start": 292.31,
+      "end": 298.52,
+      "en": "We are going to see that we have here the multiple statements getting logged to the console.",
+      "zh": "會看到主控台記錄多則訊息。"
+    },
+    {
+      "start": 298.52,
+      "end": 300.56,
+      "en": "So as you can see, these really helps.",
+      "zh": "如你所見，這確實"
+    },
+    {
+      "start": 300.65,
+      "end": 303.08,
+      "en": "Sets out to debug what's going on here.",
+      "zh": "有助於偵錯，了解這裡發生什麼事。"
+    },
+    {
+      "start": 303.08,
+      "end": 307.55,
+      "en": "We can see each and every stream we can get here.",
+      "zh": "我們能觀察每個串流，並取得"
+    },
+    {
+      "start": 307.55,
+      "end": 311.57,
+      "en": "A collapsible value with the output of the observable.",
+      "zh": "可展開收合的值，查看 Observable 的輸出。"
+    },
+    {
+      "start": 311.6,
+      "end": 315.96,
+      "en": "Making our observable chain much easier to understand.",
+      "zh": "讓 Observable 鏈容易理解得多。"
+    },
+    {
+      "start": 315.98,
+      "end": 320.06,
+      "en": "However, as we can see, this can be a lot of information.",
+      "zh": "不過，可以看到，這樣可能有大量資訊。"
+    },
+    {
+      "start": 320.06,
+      "end": 326.21,
+      "en": "For example, here the output of the search string and the output here of the lessons value.",
+      "zh": "例如搜尋字串的輸出，以及 lessons value 的輸出。"
+    },
+    {
+      "start": 326.24,
+      "end": 330.98,
+      "en": "These should probably be on different logging levels other than info.",
+      "zh": "它們可能應該使用 INFO 以外的不同記錄層級。"
+    },
+    {
+      "start": 330.98,
+      "end": 339.65,
+      "en": "So I would say that here the lessons value should be at level debug and here the values typed here by",
+      "zh": "所以，我會把 lessons value 設為 DEBUG，而使用者"
+    },
+    {
+      "start": 339.65,
+      "end": 343.37,
+      "en": "the user in the typeahead should be at the level of trace.",
+      "zh": "在即時搜尋框輸入的值則設為 TRACE。"
+    },
+    {
+      "start": 343.37,
+      "end": 345.8,
+      "en": "For example, let's try this out.",
+      "zh": "例如，我們來測試。"
+    },
+    {
+      "start": 345.8,
+      "end": 349.43,
+      "en": "So the default logging level is going to be info.",
+      "zh": "預設記錄層級是 INFO。"
+    },
+    {
+      "start": 349.43,
+      "end": 357.8,
+      "en": "So this means that whenever we reload here the application we should only get here one logging statement",
+      "zh": "因此，重新載入應用程式時，應該只會得到一則記錄，"
+    },
+    {
+      "start": 357.8,
+      "end": 362.46,
+      "en": "corresponding to the info logging statement of the course observable.",
+      "zh": "對應 course Observable 的 INFO 記錄。"
+    },
+    {
+      "start": 362.46,
+      "end": 369.21,
+      "en": "The other logging statements that we have put here are not getting outputted as expected.",
+      "zh": "其他記錄如預期都不會輸出。"
+    },
+    {
+      "start": 369.21,
+      "end": 375.93,
+      "en": "But let's say that now we found here an issue with the type of head and we would like to get here more logging information.",
+      "zh": "但假設現在發現即時搜尋有問題，希望取得更多記錄資訊，"
+    },
+    {
+      "start": 375.93,
+      "end": 383.55,
+      "en": "We can do so by increasing here the logging level using this function here set rxjs logging level.",
+      "zh": "就可以使用 setRxJsLoggingLevel 函式，增加記錄的詳細程度。"
+    },
+    {
+      "start": 383.55,
+      "end": 389.88,
+      "en": "Let's then use this function and increase, for example, the logging level to the debug level.",
+      "zh": "例如，用它將記錄層級改為 DEBUG。"
+    },
+    {
+      "start": 389.88,
+      "end": 394.83,
+      "en": "With the debug level, we should see here this message at the level of the debug.",
+      "zh": "在 DEBUG 層級，應該能看到這個 DEBUG 訊息，"
+    },
+    {
+      "start": 394.83,
+      "end": 399.81,
+      "en": "So the lessons value, but we should not see here the multiple searches.",
+      "zh": "也就是 lessons value，但不會看到各次搜尋字串。"
+    },
+    {
+      "start": 399.81,
+      "end": 401.19,
+      "en": "Let's try this out.",
+      "zh": "來測試。"
+    },
+    {
+      "start": 401.19,
+      "end": 408.81,
+      "en": "So as you can see, we now get here the course logging statement and the lessons logging statement which",
+      "zh": "如你所見，現在有 course 記錄與 lessons 記錄，"
+    },
+    {
+      "start": 408.81,
+      "end": 417.6,
+      "en": "are both at the level of debug or below, but we don't get here the trace logging message, because",
+      "zh": "它們都符合目前 DEBUG 設定，但沒有 TRACE 記錄，因為"
+    },
+    {
+      "start": 417.6,
+      "end": 427.88,
+      "en": "if we type in here a search, we are going to see that nothing is getting logged here except the lessons value containing the result of the search.",
+      "zh": "輸入搜尋時，除了包含搜尋結果的 lessons value，其他內容都不會記錄。"
+    },
+    {
+      "start": 427.89,
+      "end": 432.57,
+      "en": "Let's now see what happens if we increase this to the trace logging level.",
+      "zh": "接著看看改為 TRACE 層級會發生什麼事。"
+    },
+    {
+      "start": 432.57,
+      "end": 437.88,
+      "en": "So as you can see, we now get here the course logging statement at the level of info.",
+      "zh": "如你所見，現在有 INFO 層級的 course 記錄，"
+    },
+    {
+      "start": 437.91,
+      "end": 441,
+      "en": "We have the lessons value at the level of debug.",
+      "zh": "以及 DEBUG 層級的 lessons value。"
+    },
+    {
+      "start": 441,
+      "end": 451.92,
+      "en": "And now if we start typing here on the type of head, we are also going to get here the search string getting logged to the console at the trace level as expected.",
+      "zh": "而且開始在即時搜尋框輸入時，也會如預期以 TRACE 層級記錄搜尋字串。"
+    }
+  ]
+}

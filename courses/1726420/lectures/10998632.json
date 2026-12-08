@@ -1,0 +1,265 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10998632",
+  "title": "The RxJs forkJoin Operator - In-Depth Explanation and Practical Example",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b3b506a3a07a9b7259f69cd2c747d146a4d52f32740a00665f2ff3df9dafe85a",
+  "cues": [
+    {
+      "start": 3.67,
+      "end": 5.97,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 5.98,
+      "end": 10.77,
+      "en": "In this lesson, we are going to introduce the Rxjs Forkjoin operator.",
+      "zh": "這堂課要介紹 RxJS 的 forkJoin 運算子。"
+    },
+    {
+      "start": 10.78,
+      "end": 17.11,
+      "en": "The Forkjoin operator allows us to launch several tasks in parallel, wait for those tasks to complete,",
+      "zh": "forkJoin 讓我們平行啟動多個工作，等待這些工作完成，"
+    },
+    {
+      "start": 17.11,
+      "end": 23.86,
+      "en": "and then we can get back the result of each task and use those combined results together.",
+      "zh": "再取得各項工作的結果，合併使用。"
+    },
+    {
+      "start": 23.86,
+      "end": 33.43,
+      "en": "We are going to be using here the course component to give an example of how Forkjoin might be used with Http requests, let's do the following.",
+      "zh": "我們會用 Course 元件，示範如何把 forkJoin 用在 HTTP 請求。做法如下。"
+    },
+    {
+      "start": 33.43,
+      "end": 45.22,
+      "en": "We are going to launch here one course observable that is going to fetch the course from this http URL and then we are going to create here a second observable.",
+      "zh": "啟動 course Observable，從這個 HTTP 網址取得課程，再建立第二個 Observable。"
+    },
+    {
+      "start": 45.22,
+      "end": 47.89,
+      "en": "That is going to be the lessons observable.",
+      "zh": "也就是 lessons Observable。"
+    },
+    {
+      "start": 47.89,
+      "end": 52.24,
+      "en": "This observable is going to fetch from the backend a list of lessons.",
+      "zh": "它會向後端取得課堂清單。"
+    },
+    {
+      "start": 52.24,
+      "end": 59.26,
+      "en": "So we are going to define here a lessons variable and we are going to call here the lowest lessons method.",
+      "zh": "因此定義 lessons 變數，呼叫 loadLessons 方法。"
+    },
+    {
+      "start": 59.26,
+      "end": 65.36,
+      "en": "Let's say that we would like to trigger these two Http requests at the same time, send them both to",
+      "zh": "假設我們想同時觸發這兩個 HTTP 請求，同時送往"
+    },
+    {
+      "start": 65.36,
+      "end": 72.05,
+      "en": "the backend at the same time, have the backend, serve each request in parallel and then wait for the",
+      "zh": "後端，讓後端平行處理各個請求，然後等待"
+    },
+    {
+      "start": 72.05,
+      "end": 79.28,
+      "en": "result of both the course observable and the lessons observable to return from the backend.",
+      "zh": "course Observable 與 lessons Observable 的結果都從後端傳回。"
+    },
+    {
+      "start": 79.28,
+      "end": 87.38,
+      "en": "And only at that moment we would like to trigger some extra logic when we have the course and the lessons.",
+      "zh": "只有到那個時候，課程與課堂都有了，才想觸發額外邏輯。"
+    },
+    {
+      "start": 87.41,
+      "end": 91.22,
+      "en": "This type of logic can be easily implemented using the fork.",
+      "zh": "這種邏輯可以用 forkJoin"
+    },
+    {
+      "start": 91.22,
+      "end": 92.63,
+      "en": "Join Operator.",
+      "zh": "運算子輕鬆實作。"
+    },
+    {
+      "start": 92.63,
+      "end": 99.89,
+      "en": "So the name of the operator comes from the fact that we are forking here two streams and then we are",
+      "zh": "它的名稱來自這裡先分出兩個串流，接著在"
+    },
+    {
+      "start": 99.89,
+      "end": 105.32,
+      "en": "joining the results of the streams together when both requests are completed.",
+      "zh": "兩個請求都完成時，再把串流結果合併。"
+    },
+    {
+      "start": 105.32,
+      "end": 109.07,
+      "en": "So as usual, we need to subscribe here to the fork.",
+      "zh": "一如往常，必須訂閱 forkJoin"
+    },
+    {
+      "start": 109.07,
+      "end": 116.36,
+      "en": "Join observable, otherwise nothing will happen and neither of these Http requests will be triggered.",
+      "zh": "Observable，否則什麼事都不會發生，兩個 HTTP 請求也都不會被觸發。"
+    },
+    {
+      "start": 116.36,
+      "end": 127.76,
+      "en": "Now what we get back here in subscribe is a tuple value that contains as both the output of the course observable and the output of the lessons observable.",
+      "zh": "這裡 subscribe 收到的是 tuple 值，同時包含 course Observable 與 lessons Observable 的輸出。"
+    },
+    {
+      "start": 127.76,
+      "end": 131.36,
+      "en": "Let's have a look at what this tuple value looks like.",
+      "zh": "看看這個 tuple 值的樣貌。"
+    },
+    {
+      "start": 131.36,
+      "end": 137.54,
+      "en": "In order to do that, we are going to pipe this fork, join observable with the tap operator.",
+      "zh": "為此，在 forkJoin Observable 後透過 pipe 接上 tap。"
+    },
+    {
+      "start": 137.54,
+      "end": 143.54,
+      "en": "So the tuple value that we get here is a TypeScript type that looks like an array.",
+      "zh": "這裡收到的 tuple 是 TypeScript 型別，看起來像陣列。"
+    },
+    {
+      "start": 143.57,
+      "end": 147.38,
+      "en": "This is very similar to an array with two elements.",
+      "zh": "非常類似包含兩個元素的陣列。"
+    },
+    {
+      "start": 147.38,
+      "end": 154.88,
+      "en": "The first element is going to be the course that is the output of the first observable that we are passing to fork join.",
+      "zh": "第一個元素是 course，也就是傳給 forkJoin 的第一個 Observable 的輸出。"
+    },
+    {
+      "start": 154.88,
+      "end": 159.44,
+      "en": "And the second value is going to be the value emitted by the lessons observable.",
+      "zh": "第二個則是 lessons Observable 發出的值。"
+    },
+    {
+      "start": 159.44,
+      "end": 162.68,
+      "en": "So this is going to be an array of lessons.",
+      "zh": "因此，它會是課堂陣列。"
+    },
+    {
+      "start": 162.68,
+      "end": 170.3,
+      "en": "Let's now log these two values to the console so that we confirm that indeed this operator works as one would expect.",
+      "zh": "現在把這兩個值記錄到主控台，確認運算子如預期運作。"
+    },
+    {
+      "start": 170.3,
+      "end": 172.31,
+      "en": "Let's have a look at this in action.",
+      "zh": "來看實際情形。"
+    },
+    {
+      "start": 172.31,
+      "end": 180.68,
+      "en": "If we reload here, our component and we have a look here at the console, we are going to see that we have indeed here two logging statements.",
+      "zh": "重新載入元件，查看主控台，確實有兩則記錄。"
+    },
+    {
+      "start": 180.68,
+      "end": 189.41,
+      "en": "The first logging statement contains the course object as expected, and the second contains our array of lessons.",
+      "zh": "第一則如預期包含課程物件，第二則包含課堂陣列。"
+    },
+    {
+      "start": 189.41,
+      "end": 198.74,
+      "en": "So these two Http requests were performed in parallel, but this tuple value was only emitted when both",
+      "zh": "因此，這兩個 HTTP 請求平行執行，但只有等兩個"
+    },
+    {
+      "start": 198.74,
+      "end": 200.81,
+      "en": "of these observables completed.",
+      "zh": "Observable 都完成，才會發出這個 tuple 值。"
+    },
+    {
+      "start": 200.81,
+      "end": 208.04,
+      "en": "If any of these two observables does not complete, then no tuple value will ever be emitted.",
+      "zh": "如果其中任何一個 Observable 不完成，就永遠不會發出 tuple 值。"
+    },
+    {
+      "start": 208.07,
+      "end": 215.21,
+      "en": "If by some reason one of these observables emits multiple values and then completes the value that we",
+      "zh": "如果某個 Observable 因某種原因發出多個值後才完成，這裡"
+    },
+    {
+      "start": 215.21,
+      "end": 220.67000000000002,
+      "en": "are going to get here is going to be the last value emitted before completion.",
+      "zh": "取得的會是它完成前發出的最後一個值。"
+    },
+    {
+      "start": 220.67000000000002,
+      "end": 228.02,
+      "en": "So fork join is ideal for, for example, handling parallel Http requests or performing long running",
+      "zh": "因此，forkJoin 很適合處理平行 HTTP 請求，或平行執行"
+    },
+    {
+      "start": 228.02,
+      "end": 235.1,
+      "en": "calculations in parallel that might emit multiple values and then eventually emit a final value.",
+      "zh": "長時間計算；這些計算可能發出多個值，最後才發出最終值，"
+    },
+    {
+      "start": 235.1,
+      "end": 236.84,
+      "en": "And then they complete.",
+      "zh": "然後完成。"
+    },
+    {
+      "start": 236.84,
+      "end": 242.33,
+      "en": "And with this, we have reached the end of this section, but not the end of our operator catalog.",
+      "zh": "到這裡，本章結束了，但運算子的介紹還沒結束。"
+    },
+    {
+      "start": 242.33,
+      "end": 246.41,
+      "en": "We are still going to be covering several other Rxjs operators.",
+      "zh": "我們仍會介紹幾個其他 RxJS 運算子。"
+    },
+    {
+      "start": 246.41,
+      "end": 252.95,
+      "en": "Right now we are going to first introduce a new Rxjs concept, which is the notion of subject.",
+      "zh": "現在先介紹新的 RxJS 概念，也就是 Subject。"
+    }
+  ]
+}

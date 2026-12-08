@@ -1,0 +1,103 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322124",
+  "title": "RxJS Overview",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ca6ae708bddb5bbb819b20d4c2e3e0a62709fdc9c14495f50eae96d9aa6c3827",
+  "cues": [
+    {
+      "start": 1.48,
+      "end": 11,
+      "en": "Let's start by having a look at the RxJS library itself. RxJS stands for Reactive Extensions for JavaScript.",
+      "zh": "先看看 RxJS 函式庫本身。RxJS 是 Reactive Extensions for JavaScript 的縮寫。"
+    },
+    {
+      "start": 11.71,
+      "end": 21.37,
+      "en": "It's a very popular library and as of April 2021 it has almost 25 million weekly downloads and keeps growing quickly.",
+      "zh": "這是非常受歡迎的函式庫，截至 2021 年 4 月，每週下載量接近 2,500 萬次，而且仍快速成長。"
+    },
+    {
+      "start": 22.28,
+      "end": 30.47,
+      "en": "At the time of recording of this video, the most recent version of RxJS is 7, and that's the version we will use in this course.",
+      "zh": "錄製這支影片時，RxJS 最新版本是 7，這也是課程將使用的版本。"
+    },
+    {
+      "start": 31.41,
+      "end": 35.94,
+      "en": "Let's now have a look at how the RxJS docs describe this library.",
+      "zh": "看看 RxJS 文件如何描述這個函式庫。"
+    },
+    {
+      "start": 39.03,
+      "end": 48.42,
+      "en": "In the introduction of RxJS docs, we can read: \"RxJS is a library for composing asynchronous and event-based programs",
+      "zh": "RxJS 文件的簡介寫道：「RxJS 是透過可觀察序列，組合非同步與事件驅動程式的"
+    },
+    {
+      "start": 48.66,
+      "end": 53.22,
+      "en": "by using observable sequences. It provides one core type,",
+      "zh": "函式庫。它提供一個核心型別，"
+    },
+    {
+      "start": 53.43,
+      "end": 62.31,
+      "en": "the Observable, satellite types (Observer, Schedulers, Subjects) and operators inspired by Array#extras (map,",
+      "zh": "也就是 Observable，以及相關型別 Observer、Scheduler、Subject，還有受到陣列擴充方法啟發的運算子，例如 map、"
+    },
+    {
+      "start": 62.31,
+      "end": 69.27,
+      "en": "filter, reduce, every, etc) to allow handling asynchronous events as collections.\"",
+      "zh": "filter、reduce、every 等，讓我們能像處理集合一樣處理非同步事件。」"
+    },
+    {
+      "start": 70.26,
+      "end": 79.41,
+      "en": "Then we can see a quote: \"Think of RxJS as Lodash for events.\" and then, \"ReactiveX combines the",
+      "zh": "接著有一句：「把 RxJS 想成事件版的 Lodash。」然後是：「ReactiveX 結合"
+    },
+    {
+      "start": 79.41,
+      "end": 89.88,
+      "en": "Observer pattern with the Iterator pattern and functional programming with collections to feel the need for an ideal way of managing sequences of events.",
+      "zh": "Observer 模式、Iterator 模式與集合的函數式程式設計，滿足以理想方式管理事件序列的需求。」"
+    },
+    {
+      "start": 90.96000000000001,
+      "end": 100.86,
+      "en": "I know this sounds like a lot of difficult to understand keywords as it's a description of a complex library squeezed into a few short sentences.",
+      "zh": "我知道這聽起來像一堆難懂的關鍵字，因為把複雜函式庫的描述濃縮成了幾個短句。"
+    },
+    {
+      "start": 101.78999999999999,
+      "end": 113.52000000000001,
+      "en": "Putting the above into simple words, RxJS's main purpose is to conveniently handle asynchronous code and RxJS provides lots of tools to do so.",
+      "zh": "簡單說，RxJS 的主要目的，是方便處理非同步程式碼，並提供許多工具來完成。"
+    },
+    {
+      "start": 114.27000000000001,
+      "end": 117.42,
+      "en": "We'll go through all essential features in this course.",
+      "zh": "這門課會介紹所有重要功能。"
+    },
+    {
+      "start": 117.9,
+      "end": 124.5,
+      "en": "But before we do that, let's have a Quick Start section where we'll use the key elements of RxJS:",
+      "zh": "但在那之前，先進入快速入門，使用 RxJS 的關鍵元素："
+    },
+    {
+      "start": 124.5,
+      "end": 132.44,
+      "en": "an Observable, a Subscription and an Observer, so we can see it in action and have an idea what are we talking about.",
+      "zh": "Observable、Subscription 與 Observer，看看實際運作，先對主題有個概念。"
+    }
+  ]
+}

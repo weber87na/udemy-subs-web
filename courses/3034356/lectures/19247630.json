@@ -1,0 +1,781 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19247630",
+  "title": "beaver part 1",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9942cac9ddd6dfc03148692daa3ee3dc627afd888ae3687f0638b4d3a5b8464c",
+  "cues": [
+    {
+      "start": 0.65,
+      "end": 1.7,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.7,
+      "end": 3.89,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.89,
+      "end": 15.53,
+      "en": "In this lesson we will start creating this nice beaver drawing using ECMO and CSI as you can see this drawing is a little advanced which means it will be a great example to learn and practice drawing with",
+      "zh": "這一堂開始用 HTML 和 CSS 製作漂亮的海狸圖案；它稍微進階，很適合學習和練習"
+    },
+    {
+      "start": 15.53,
+      "end": 16.85,
+      "en": "CSF.",
+      "zh": "CSS 繪圖。"
+    },
+    {
+      "start": 16.94,
+      "end": 21.53,
+      "en": "We will start creating it in this lesson and we'll continue in the next few lessons until we finish it.",
+      "zh": "這一堂先開始，接下來幾堂會持續製作直到完成。"
+    },
+    {
+      "start": 22.1,
+      "end": 22.72,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 22.85,
+      "end": 26.07,
+      "en": "In this lesson we will create the frame the body of the Beaver.",
+      "zh": "這一堂製作外框、海狸身體、"
+    },
+    {
+      "start": 26.15,
+      "end": 30.08,
+      "en": "The bow on its head the arms and the heart that it is holding.",
+      "zh": "頭上的蝴蝶結、手臂，以及手裡抱著的愛心。"
+    },
+    {
+      "start": 30.11,
+      "end": 41.94,
+      "en": "We will work on the other parts in the next lessons so I will start here in my ECMO by adding a div and giving it a class of frame.",
+      "zh": "其他部分留到後面；先在 HTML 加入 div，類別設為 frame。"
+    },
+    {
+      "start": 41.95,
+      "end": 45.9,
+      "en": "This will be the frame of our drawing that contains everything inside it.",
+      "zh": "它是繪圖外框，包含所有內容。"
+    },
+    {
+      "start": 46.18,
+      "end": 56.42,
+      "en": "Then inside of that div I will add another div and give it a class of body then inside that body div",
+      "zh": "裡面再加入 div，類別設為 body，在 body 裡"
+    },
+    {
+      "start": 56.66,
+      "end": 59.16,
+      "en": "we will add four divs for our four parts.",
+      "zh": "加入四個 div，分別代表四個部分。"
+    },
+    {
+      "start": 59.24,
+      "end": 68.15,
+      "en": "So the first is will have a class of Bo then the second one will have a class of heart",
+      "zh": "第一個類別為 bow，第二個為 heart。"
+    },
+    {
+      "start": 72.5,
+      "end": 76.67,
+      "en": "then we will add two more divs one will have a class of arm left",
+      "zh": "再加入兩個 div，其中一個為 arm-left，"
+    },
+    {
+      "start": 80.83,
+      "end": 83.28999999999999,
+      "en": "and the second will have a class of arm right",
+      "zh": "另一個為 arm-right。"
+    },
+    {
+      "start": 89.05,
+      "end": 89.76,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 89.77,
+      "end": 93.56,
+      "en": "Now let's go to our CSF to start creating our drawing.",
+      "zh": "接著到 CSS 開始畫圖。"
+    },
+    {
+      "start": 93.67,
+      "end": 100.03,
+      "en": "I will target the div with the class of frame and I will add width.",
+      "zh": "選取 frame，加入 width，"
+    },
+    {
+      "start": 100.34,
+      "end": 101.92,
+      "en": "Three hundred and fifty pixels",
+      "zh": "設為 350px。"
+    },
+    {
+      "start": 105.02000000000001,
+      "end": 107.03,
+      "en": "420 pixels.",
+      "zh": "height 為 420px。"
+    },
+    {
+      "start": 107.36,
+      "end": 112.35,
+      "en": "Background color this nice pink color.",
+      "zh": "背景使用漂亮的粉紅色。"
+    },
+    {
+      "start": 112.37,
+      "end": 126.05,
+      "en": "Then we will add Border twenty pixels solid white and finally position relative.",
+      "zh": "再加入 border: 20px solid white，最後 position: relative。"
+    },
+    {
+      "start": 126.2,
+      "end": 129.12,
+      "en": "All right now let's work on the body of the Beaver.",
+      "zh": "接著製作海狸身體。"
+    },
+    {
+      "start": 129.2,
+      "end": 137.28,
+      "en": "I will target the div with the class of body and I will add position absolute",
+      "zh": "選取 body，加入 position: absolute，"
+    },
+    {
+      "start": 140.57999999999998,
+      "end": 153.74,
+      "en": "70 percent of the frame width height 90 percent background color this brown color so you can see we",
+      "zh": "寬度為 frame 的 70%，height: 90%，背景使用棕色；現在"
+    },
+    {
+      "start": 153.74,
+      "end": 160.76,
+      "en": "now just have a brown background that sits in the top left corner of our frame ready let's position it the way we want.",
+      "zh": "frame 左上角有一塊棕色背景，接著正確定位。"
+    },
+    {
+      "start": 161.03,
+      "end": 173.29,
+      "en": "I will go back here and add bottom 0 left 50 percent and in order to center it horizontally I will add",
+      "zh": "加入 bottom: 0、left: 50%；為了水平置中，再加入"
+    },
+    {
+      "start": 173.38,
+      "end": 178.14,
+      "en": "transform translate x 50 percent",
+      "zh": "transform: translateX(50%)，這裡原字幕口述為正 50%。"
+    },
+    {
+      "start": 180.69,
+      "end": 181.35,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 181.38,
+      "end": 186.85,
+      "en": "So now as you can see the brown square is centered horizontally and positioned the way we want.",
+      "zh": "現在可以看到，棕色方形水平置中，位於需要的位置。"
+    },
+    {
+      "start": 186.9,
+      "end": 188.21,
+      "en": "Let's do one more thing.",
+      "zh": "再做一件事。"
+    },
+    {
+      "start": 188.52,
+      "end": 197.38,
+      "en": "If we take a look at our demo you can see the body of the beaver is rounded on the top left and top right corners giving us the shape of the head.",
+      "zh": "看看示範，海狸身體左上與右上有圓角，形成頭部形狀。"
+    },
+    {
+      "start": 197.61,
+      "end": 200.19,
+      "en": "So let's go back and do that really quick.",
+      "zh": "快速回去處理。"
+    },
+    {
+      "start": 200.31,
+      "end": 209,
+      "en": "I will go right here and add border radius 50 percent on the top left corner and 50 percent on the top",
+      "zh": "加入 border-radius，左上角 50%，右上角"
+    },
+    {
+      "start": 209,
+      "end": 213.2,
+      "en": "right one as well then zero and zero on the bottom corners.",
+      "zh": "也為 50%，底下兩個角都是 0。"
+    },
+    {
+      "start": 215.34,
+      "end": 215.85,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 215.89,
+      "end": 219.75,
+      "en": "So now we have the same shape in the body we want for our beaver.",
+      "zh": "現在身體形狀符合海狸需要的樣子。"
+    },
+    {
+      "start": 219.78,
+      "end": 224.36,
+      "en": "OK next step we will start working on the arms of the Beaver.",
+      "zh": "接著製作手臂。"
+    },
+    {
+      "start": 224.44,
+      "end": 237.23,
+      "en": "I will target the div the class of arm left and I will add position absolute width 45 percent of the",
+      "zh": "選取 arm-left，加入 position: absolute，寬度為 body"
+    },
+    {
+      "start": 237.23,
+      "end": 238.01,
+      "en": "body width",
+      "zh": "寬度的 45%，"
+    },
+    {
+      "start": 240.96,
+      "end": 244.68,
+      "en": "20 percent background color.",
+      "zh": "height: 20%，background-color"
+    },
+    {
+      "start": 244.93,
+      "end": 248.69,
+      "en": "This darker brown color.",
+      "zh": "使用較深棕色。"
+    },
+    {
+      "start": 248.8,
+      "end": 253.66,
+      "en": "So now we have this dark brown background sitting on the upper left of the beaver body.",
+      "zh": "現在身體左上角有深棕色背景。"
+    },
+    {
+      "start": 253.69,
+      "end": 255.77,
+      "en": "Let's go back and position it right.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 255.79,
+      "end": 264.79,
+      "en": "I will add left zero and bottom 10 percent.",
+      "zh": "加入 left: 0、bottom: 10%。"
+    },
+    {
+      "start": 264.86,
+      "end": 267.88,
+      "en": "So now you can see it's positioned in the right place.",
+      "zh": "現在就在需要的位置。"
+    },
+    {
+      "start": 267.89,
+      "end": 273.18,
+      "en": "Let's add some border radius to the top and bottom right corners to give it the shape of the arm.",
+      "zh": "替右上與右下角加上圓角，形成手臂。"
+    },
+    {
+      "start": 273.2,
+      "end": 287.58,
+      "en": "I will add border radius zero 50 pixels 50 pixels and zero so here you can see it now has these rounded",
+      "zh": "加入 border-radius: 0 50px 50px 0，現在有了這些圓"
+    },
+    {
+      "start": 287.58,
+      "end": 289.36,
+      "en": "corners which look good.",
+      "zh": "角，看起來很好。"
+    },
+    {
+      "start": 289.38,
+      "end": 296.15999999999997,
+      "en": "Now if we take another look at our demo you can see the arms are not exactly horizontal.",
+      "zh": "再看示範，手臂並不完全水平。"
+    },
+    {
+      "start": 296.19,
+      "end": 297.6,
+      "en": "They're actually skewed a little.",
+      "zh": "而是稍微傾斜。"
+    },
+    {
+      "start": 297.6,
+      "end": 300.76,
+      "en": "So let's go back and do that for the left arm.",
+      "zh": "回去處理左手臂。"
+    },
+    {
+      "start": 300.78,
+      "end": 306.8,
+      "en": "I will add transform SKU Y five degrees",
+      "zh": "加入 transform: skewY(5deg)。"
+    },
+    {
+      "start": 309.73,
+      "end": 313.76,
+      "en": "so here you can see the left arm is now skewed a little and looks cool.",
+      "zh": "左手臂現在稍微傾斜，看起來很棒。"
+    },
+    {
+      "start": 313.81,
+      "end": 318.07,
+      "en": "Let's go ahead and quickly create the right arm the same way.",
+      "zh": "右手臂用同樣方法快速製作。"
+    },
+    {
+      "start": 318.07,
+      "end": 324.5,
+      "en": "I will copy all of that paste it again and change left to right",
+      "zh": "複製全部內容再貼上，將 left 改成 right。"
+    },
+    {
+      "start": 327.15,
+      "end": 328.91,
+      "en": "then to position it on the right.",
+      "zh": "為了放在右側，"
+    },
+    {
+      "start": 328.95,
+      "end": 335.33,
+      "en": "I will change left here to right and to adjust the border radius.",
+      "zh": "定位的 left 也改成 right，再調整 border-radius。"
+    },
+    {
+      "start": 335.33,
+      "end": 349.25,
+      "en": "I will change it to 50 pixels zero zero 50 pixels and finally I will change the skew to minus five degrees",
+      "zh": "改成 50px 0 0 50px，最後 skew 從 5 度改為 -5 度，"
+    },
+    {
+      "start": 349.28,
+      "end": 353,
+      "en": "instead of five and just like that.",
+      "zh": "就這樣，"
+    },
+    {
+      "start": 353.03,
+      "end": 355.49,
+      "en": "The right arm is now created as well.",
+      "zh": "右手臂也完成了。"
+    },
+    {
+      "start": 355.52,
+      "end": 356.4,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 356.4,
+      "end": 362.53,
+      "en": "Now let's work on the bow that's in the upper right area of the beaver head and figure out how we can create it.",
+      "zh": "接著做頭部右上方的蝴蝶結，看看如何製作。"
+    },
+    {
+      "start": 362.57,
+      "end": 375.19,
+      "en": "I will target the div with the class of Bo and I will add position absolute width 30 pixels",
+      "zh": "選取 bow，加入 position: absolute、width: 30px，"
+    },
+    {
+      "start": 378.88,
+      "end": 385.96,
+      "en": "25 pixels background color this nice pink color.",
+      "zh": "height: 25px，背景使用漂亮粉紅色。"
+    },
+    {
+      "start": 385.98,
+      "end": 398.94,
+      "en": "Then in order to position it near the top right I will add right 25 percent and top eight percent and",
+      "zh": "為了放在右上附近，加入 right: 25%、top: 8%，"
+    },
+    {
+      "start": 398.94,
+      "end": 403.37,
+      "en": "here you can see we just have a small pink background sitting in the top right corner.",
+      "zh": "現在右上角有一塊小粉紅色背景。"
+    },
+    {
+      "start": 403.44,
+      "end": 404.99,
+      "en": "Not done yet.",
+      "zh": "還沒完成。"
+    },
+    {
+      "start": 405.03,
+      "end": 413.46,
+      "en": "I will go right here and add border radius 50 percent from the top left corner 15 percent on the top",
+      "zh": "加入 border-radius，左上角 50%，右上角"
+    },
+    {
+      "start": 413.46,
+      "end": 417.25,
+      "en": "right corner 15 percent as well on the bottom right corner.",
+      "zh": "15%，右下角也為 15%，"
+    },
+    {
+      "start": 417.48,
+      "end": 421.57,
+      "en": "And finally 50 percent on the bottom left corner.",
+      "zh": "最後左下角 50%。"
+    },
+    {
+      "start": 421.62,
+      "end": 425.95,
+      "en": "So now you can see the bow has rounded corners which looks much better.",
+      "zh": "現在蝴蝶結有圓角，好看多了。"
+    },
+    {
+      "start": 425.97,
+      "end": 429.42,
+      "en": "So this is actually just the first part of the bow.",
+      "zh": "這其實只是蝴蝶結的第一部分。"
+    },
+    {
+      "start": 429.42,
+      "end": 433.61,
+      "en": "We will create another identical part using that before pseudo element.",
+      "zh": "會使用 ::before 製作另一個相同部分。"
+    },
+    {
+      "start": 433.64,
+      "end": 443.77,
+      "en": "I will go right here and target that before pseudo element of the bow div and I will add content empty",
+      "zh": "選取 bow 的 ::before，加入 content: 空"
+    },
+    {
+      "start": 443.77,
+      "end": 460.15999999999997,
+      "en": "strings position absolute width 100 percent and height 100 percent then I will add background color",
+      "zh": "字串、position: absolute、width: 100%、height: 100%，再加入 background-color，"
+    },
+    {
+      "start": 461.37,
+      "end": 476.58,
+      "en": "the same pink color then border radius 15 percent 50 percent 50 percent 15 percent and finally to make",
+      "zh": "使用相同粉紅色；border-radius: 15% 50% 50% 15%，最後為了"
+    },
+    {
+      "start": 476.58,
+      "end": 486.1,
+      "en": "it sit on the left side of the first part we will add left minus 30 pixels.",
+      "zh": "放在第一部分左邊，加入 left: -30px。"
+    },
+    {
+      "start": 486.21,
+      "end": 487.07,
+      "en": "There we go.",
+      "zh": "就這樣。"
+    },
+    {
+      "start": 487.08,
+      "end": 492.15,
+      "en": "We now have the two parts of the bow and together they look exactly the way we want.",
+      "zh": "蝴蝶結有了兩部分，組合後正是想要的樣子。"
+    },
+    {
+      "start": 492.18,
+      "end": 493.85,
+      "en": "Let's do one last thing.",
+      "zh": "最後再做一件事。"
+    },
+    {
+      "start": 493.95,
+      "end": 495.54,
+      "en": "Let's just rotate the bow a little.",
+      "zh": "稍微旋轉蝴蝶結，"
+    },
+    {
+      "start": 495.54,
+      "end": 507.51,
+      "en": "To make it look cuter I will go up here and add transform rotate just 10 degrees and there it is the",
+      "zh": "讓它更可愛；到上方加入 transform: rotate(10deg)，蝴蝶結"
+    },
+    {
+      "start": 507.51,
+      "end": 507.77,
+      "en": "bow.",
+      "zh": "就好了。"
+    },
+    {
+      "start": 507.77,
+      "end": 510.28,
+      "en": "Now it looks exactly how we want.",
+      "zh": "現在正是想要的樣子。"
+    },
+    {
+      "start": 510.36,
+      "end": 514.53,
+      "en": "Now we have one thing left to do and that is creating the heart shape.",
+      "zh": "只剩最後一件事，就是製作愛心。"
+    },
+    {
+      "start": 514.56,
+      "end": 516.59,
+      "en": "So let's learn how we can do that.",
+      "zh": "看看怎麼做。"
+    },
+    {
+      "start": 516.59,
+      "end": 523.78,
+      "en": "We'll target our div with the class of heart and I will add some styles to it.",
+      "zh": "選取 heart，加入樣式。"
+    },
+    {
+      "start": 523.8,
+      "end": 532.67,
+      "en": "I'll start by adding position absolute then width eighty five pixels",
+      "zh": "先加入 position: absolute、width: 85px，"
+    },
+    {
+      "start": 535.77,
+      "end": 544.09,
+      "en": "eighty five pixels as well background color our pink color.",
+      "zh": "height: 85px，背景使用粉紅色。"
+    },
+    {
+      "start": 544.29,
+      "end": 544.95,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 544.98,
+      "end": 551.37,
+      "en": "Now you can see this is just a normal div with the pink background sitting in the top left area of the beaver body.",
+      "zh": "現在 body 左上方只有一般的粉紅色 div。"
+    },
+    {
+      "start": 551.4,
+      "end": 554.48,
+      "en": "So let's first go ahead and position it in the right place.",
+      "zh": "先正確定位。"
+    },
+    {
+      "start": 554.82,
+      "end": 563.78,
+      "en": "And we'll go back here and add top 70 percent then in order to center it horizontally.",
+      "zh": "加入 top: 70%，再為了水平置中，"
+    },
+    {
+      "start": 563.78,
+      "end": 574.16,
+      "en": "I will add left 50 percent and transform translate X minus 50 percent",
+      "zh": "加入 left: 50%、transform: translateX(-50%)。"
+    },
+    {
+      "start": 577.06,
+      "end": 577.86,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 577.87,
+      "end": 581.95,
+      "en": "So now you can see the pink square is now in the position we want it to be.",
+      "zh": "粉紅正方形現在就在需要的位置。"
+    },
+    {
+      "start": 582.13,
+      "end": 582.73,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 582.76,
+      "end": 584.6,
+      "en": "So we just have to think Square.",
+      "zh": "目前只有粉紅正方形。"
+    },
+    {
+      "start": 584.6,
+      "end": 587.64,
+      "en": "Now let's see how we can turn this into the heart shape.",
+      "zh": "看看如何變成愛心。"
+    },
+    {
+      "start": 587.68,
+      "end": 593.1,
+      "en": "I will go right here and we're going to use both the before and the after pseudo elements to make the heart.",
+      "zh": "會使用 ::before 和 ::after 製作。"
+    },
+    {
+      "start": 593.44,
+      "end": 596.32,
+      "en": "So I will start with the before pseudo element right here",
+      "zh": "先從 ::before 開始。"
+    },
+    {
+      "start": 599.94,
+      "end": 602.07,
+      "en": "and I will just make the content empty",
+      "zh": "content 設為空字串。"
+    },
+    {
+      "start": 604.96,
+      "end": 608.49,
+      "en": "then I will add position absolute",
+      "zh": "再加上 position: absolute。"
+    },
+    {
+      "start": 611.59,
+      "end": 612.22,
+      "en": "zero",
+      "zh": "top 設為 0，"
+    },
+    {
+      "start": 615.15,
+      "end": 631,
+      "en": "zero as well then width 100 percent and height 100 percent then I will add background color and let's",
+      "zh": "left 也是 0，width 和 height 都是 100%，再設定背景色，"
+    },
+    {
+      "start": 631,
+      "end": 632.11,
+      "en": "add white for now",
+      "zh": "暫時使用白色。"
+    },
+    {
+      "start": 634.8,
+      "end": 635.45,
+      "en": "good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 635.46,
+      "end": 642.69,
+      "en": "Now you can see we just have our before pseudo element with the white background color sitting on top of our div with the class of heart.",
+      "zh": "現在白色背景的 ::before 蓋在 heart 上。"
+    },
+    {
+      "start": 643.26,
+      "end": 649.5,
+      "en": "So what we need to do now is we need to make the white div move toward the top by half of its height.",
+      "zh": "接著讓白色 div 向上移動自身高度的一半。"
+    },
+    {
+      "start": 649.53,
+      "end": 660.15,
+      "en": "I will go back to my C Ss and inside the before pseudo element I will add transform translate Y minus",
+      "zh": "回到 CSS，在 ::before 加入 transform: translateY(-"
+    },
+    {
+      "start": 660.15,
+      "end": 669.6,
+      "en": "50 percent and now you can see that the White div move toward the top by a distance equal to half of its height.",
+      "zh": "50%)，白色 div 就會向上移動自身高度的一半。"
+    },
+    {
+      "start": 669.64,
+      "end": 670.15,
+      "en": "Great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 670.15,
+      "end": 671.95,
+      "en": "Now I will copy all of that",
+      "zh": "複製全部內容，"
+    },
+    {
+      "start": 675.21,
+      "end": 686.27,
+      "en": "paste it again and I will just change before to after and I will change the white background to let's say green.",
+      "zh": "再貼上，將 before 改為 after，白色背景改為例如綠色。"
+    },
+    {
+      "start": 686.39,
+      "end": 691.34,
+      "en": "Now this time we want to move the after pseudo element to the left not to the top.",
+      "zh": "這次 ::after 要向左，不是向上。"
+    },
+    {
+      "start": 691.55,
+      "end": 702.85,
+      "en": "So I will just go right here and change translate y to translate X and you can now see it move to the left a distance equal to half of its width.",
+      "zh": "所以把 translateY 改為 translateX，現在它向左移動自身寬度的一半。"
+    },
+    {
+      "start": 703.13,
+      "end": 703.75,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 703.79,
+      "end": 709.88,
+      "en": "Now I will go right here in the div with the class of heart and in the transformed declaration I will",
+      "zh": "接著到 heart 的 transform 宣告，"
+    },
+    {
+      "start": 709.88,
+      "end": 716.21,
+      "en": "add rotate and I will rotate it by 45 degrees.",
+      "zh": "加上 rotate，旋轉 45 度。"
+    },
+    {
+      "start": 716.29,
+      "end": 724.12,
+      "en": "So now you can see the div has been rotated by 45 degrees and both the before and after pseudo elements were rotated with it.",
+      "zh": "現在 div 旋轉了 45 度，::before 和 ::after 也跟著旋轉。"
+    },
+    {
+      "start": 724.36,
+      "end": 729.22,
+      "en": "Maybe now you're thinking that we're getting pretty close to perfect and you'd be right.",
+      "zh": "你可能覺得已經很接近完成，沒錯。"
+    },
+    {
+      "start": 729.22,
+      "end": 735.85,
+      "en": "All we need to do now to get the heart shape is to go right here to the before pseudo element and add",
+      "zh": "要得到愛心，只要在 ::before 加上"
+    },
+    {
+      "start": 735.91,
+      "end": 742.52,
+      "en": "border radius 50 percent then I will do the same for the after",
+      "zh": "border-radius: 50%，::after 也做相同設定。"
+    },
+    {
+      "start": 749.18,
+      "end": 752.48,
+      "en": "and now you can see we've got the heart shape we want.",
+      "zh": "現在就得到需要的愛心。"
+    },
+    {
+      "start": 752.48,
+      "end": 756.44,
+      "en": "Let's go back and change the background color for both of them to pink as well",
+      "zh": "回去把兩個偽元素背景都改成粉紅色。"
+    },
+    {
+      "start": 763.66,
+      "end": 772.8,
+      "en": "and here it is folks we have our heart shape and with that we have finished the first lesson we will continue working on this illustration and the next one.",
+      "zh": "各位，愛心完成，第一堂也結束了，下一堂繼續製作這個插畫。"
+    },
+    {
+      "start": 772.93,
+      "end": 773.61,
+      "en": "See you there.",
+      "zh": "到時見。"
+    }
+  ]
+}

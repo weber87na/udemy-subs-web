@@ -1,0 +1,589 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322236",
+  "title": "Warm-up Observable - Observable, Observer, Subscription",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6b07328617e88ea186ac83085d61417f147178329e7430c3351c82e355df8e60",
+  "cues": [
+    {
+      "start": 2.74,
+      "end": 5.5,
+      "en": "First, let's say we have some Observable defined.",
+      "zh": "首先，假設已經定義某個 Observable。"
+    },
+    {
+      "start": 6.18,
+      "end": 15.76,
+      "en": "As we already know, the Observable doesn't do anything by itself. It just has some logic stored inside and we need to subscribe to it to make it work.",
+      "zh": "我們知道，Observable 本身不會做任何事，只是儲存邏輯，需要訂閱才會運作。"
+    },
+    {
+      "start": 16.02,
+      "end": 17.06,
+      "en": "So let's do that.",
+      "zh": "所以來訂閱它。"
+    },
+    {
+      "start": 18.24,
+      "end": 24.62,
+      "en": "This creates a new Subscription, which executes the Observable with the provided Observer.",
+      "zh": "這會建立新的 Subscription，搭配提供的 Observer 執行 Observable。"
+    },
+    {
+      "start": 25.11,
+      "end": 33.38,
+      "en": "So each time a next notification is emitted by the Observable, the next callback is run on the Observer that we've provided when subscribing.",
+      "zh": "因此，每當 Observable 發出 next 通知，訂閱時提供的 Observer 就會執行 next 回呼。"
+    },
+    {
+      "start": 33.72,
+      "end": 37.84,
+      "en": "And this would go on and on as long as the Subscription is active.",
+      "zh": "只要訂閱仍有效，就會持續如此。"
+    },
+    {
+      "start": 38.61,
+      "end": 49.2,
+      "en": "It's important to make sure that the Subscriptions that we don't use anymore, that we don't need anymore are closed, so they won't cause any unwanted side effects or memory leaks.",
+      "zh": "務必確保不再使用、不再需要的訂閱已關閉，才不會造成非預期副作用或記憶體洩漏。"
+    },
+    {
+      "start": 49.74,
+      "end": 52.32,
+      "en": "The Subscription can end in a few ways.",
+      "zh": "訂閱有幾種結束方式。"
+    },
+    {
+      "start": 52.83,
+      "end": 60.9,
+      "en": "It can get closed automatically by the Observable's logic itself, by emitting error or complete notifications, which we will cover later,",
+      "zh": "Observable 的邏輯可以藉由發出 error 或 complete 通知自動關閉訂閱，後面會介紹，"
+    },
+    {
+      "start": 61.38,
+      "end": 65.25,
+      "en": "or you can cancel the Subscription on your own by unsubscribing.",
+      "zh": "也可以自行取消訂閱。"
+    },
+    {
+      "start": 65.94,
+      "end": 77.19,
+      "en": "Unsubscribing can be compared to saying: \"I don't want to receive any more data\" or, in other words, if we're no longer interested in receiving the data, we should unsubscribe.",
+      "zh": "取消訂閱就像表示「我不想再接收資料」。換句話說，不再有興趣接收資料時，就應取消訂閱。"
+    },
+    {
+      "start": 77.67,
+      "end": 82.2,
+      "en": "And this can be done by using the unsubscribe method on the Subscription.",
+      "zh": "可以對 Subscription 使用 unsubscribe 方法。"
+    },
+    {
+      "start": 83.36,
+      "end": 85.78999999999999,
+      "en": "How can we get a reference to the Subscription object?",
+      "zh": "如何取得 Subscription 物件的參考？"
+    },
+    {
+      "start": 86,
+      "end": 87.56,
+      "en": "Well, it's very simple.",
+      "zh": "很簡單。"
+    },
+    {
+      "start": 87.56,
+      "end": 92.12,
+      "en": "When we call subscribe on the Observable, the Subscription object is returned.",
+      "zh": "對 Observable 呼叫 subscribe 時，會傳回 Subscription 物件。"
+    },
+    {
+      "start": 92.15,
+      "end": 97.37,
+      "en": "So if you would like to have the ability to cancel the Subscription, you should keep the reference to it.",
+      "zh": "因此，如果希望之後能取消訂閱，就應保留它的參考。"
+    },
+    {
+      "start": 98.37,
+      "end": 102.09,
+      "en": "Let's try all of these things and do some coding.",
+      "zh": "來寫程式試試這些操作。"
+    },
+    {
+      "start": 103.06,
+      "end": 109.84,
+      "en": "First, we'll use the 'new Observable' constructor to create a new Observable. We'll define an Observer",
+      "zh": "首先，用 new Observable 建構函式建立 Observable，定義包含 next 通知處理函式的"
+    },
+    {
+      "start": 109.84,
+      "end": 120.45,
+      "en": "object with the handler for the next notifications. And then, we'll create a new Subscription by subscribing to our Observable. And finally, we'll unsubscribe from it.",
+      "zh": "Observer 物件，接著訂閱 Observable，建立新的 Subscription，最後取消訂閱。"
+    },
+    {
+      "start": 124.48,
+      "end": 130.9,
+      "en": "First, let's create a new Observable. Let's use the 'new Observable' constructor for that.",
+      "zh": "先建立新的 Observable，使用 new Observable 建構函式。"
+    },
+    {
+      "start": 131.75,
+      "end": 138.8,
+      "en": "And of course, we need to import it from RxJS. If we hover on the Observable type,",
+      "zh": "當然，需要從 RxJS 匯入。把滑鼠移到 Observable 型別上，"
+    },
+    {
+      "start": 139.04,
+      "end": 148.7,
+      "en": "we see that it's a generic type and it allows us to provide the type of the emitted values by the Observable. As we are using",
+      "zh": "會看到它是泛型，可以指定 Observable 發出的值的型別。因為使用"
+    },
+    {
+      "start": 148.7,
+      "end": 153.59,
+      "en": "TypeScript, let's provide the type and let's use the string type in our example.",
+      "zh": "TypeScript，我們來指定型別，這個例子使用 string。"
+    },
+    {
+      "start": 154.67000000000002,
+      "end": 159.87,
+      "en": "Now, if you hover on the Observable type once more, we can see some docs over here.",
+      "zh": "再次把滑鼠移到 Observable 型別，可以看到文件。"
+    },
+    {
+      "start": 160.7,
+      "end": 166.97,
+      "en": "It says that the 'new Observable' constructor accepts a function which is run when we subscribe to this Observable.",
+      "zh": "上面說，new Observable 建構函式接受一個函式，訂閱時就會執行。"
+    },
+    {
+      "start": 167.69,
+      "end": 175.92000000000002,
+      "en": "It also mentions that this function will be provided with a subscriber object on which we can call the next method, for example, to emit values.",
+      "zh": "也提到，這個函式會收到 subscriber 物件，可以對它呼叫例如 next 方法來發出值。"
+    },
+    {
+      "start": 176.3,
+      "end": 182.72,
+      "en": "Let's try this and implement a function which will be used as this Observable's logic when we subscribe.",
+      "zh": "我們來實作訂閱時要作為 Observable 邏輯的函式。"
+    },
+    {
+      "start": 183.5,
+      "end": 187.82,
+      "en": "So as we've just read, this function will be provided with a subscriber object.",
+      "zh": "如剛才讀到的，它會收到 subscriber 物件。"
+    },
+    {
+      "start": 188.06,
+      "end": 192.59,
+      "en": "So let's type it in and let's provide the logic for this function.",
+      "zh": "把它寫下來，並提供函式邏輯。"
+    },
+    {
+      "start": 194.16,
+      "end": 196.3,
+      "en": "Let's start with something simple.",
+      "zh": "先從簡單的做起。"
+    },
+    {
+      "start": 196.8,
+      "end": 205.91,
+      "en": "We'll emit three string values here. As we now know, we can emit values by emitting next notifications, so let's do that.",
+      "zh": "這裡發出三個字串值。我們知道，可以透過 next 通知發出值，來試試。"
+    },
+    {
+      "start": 206.46,
+      "end": 215.21,
+      "en": "We'll use the provided subscriber object and first we'll emit the value 'Alice' by using the next method.",
+      "zh": "使用提供的 subscriber 物件，先以 next 方法發出 Alice。"
+    },
+    {
+      "start": 215.94,
+      "end": 223.82,
+      "en": "Then we'll use the subscriber next and emit value 'Ben'. And lastly, we'll emit",
+      "zh": "接著用 subscriber.next 發出 Ben，最後發出"
+    },
+    {
+      "start": 225.02,
+      "end": 226.13,
+      "en": "value 'Charlie'.",
+      "zh": "Charlie。"
+    },
+    {
+      "start": 227.61,
+      "end": 236.04,
+      "en": "OK, we have defined the logic of our Observable. It will simply generate three values, one after another.",
+      "zh": "現在定義好了 Observable 的邏輯，就是依序產生三個值。"
+    },
+    {
+      "start": 237.03,
+      "end": 246.47,
+      "en": "Let's also add a console log inside of this function so we can see when it's actually executed.",
+      "zh": "在函式內加上 console.log，觀察它實際何時執行。"
+    },
+    {
+      "start": 248.91,
+      "end": 251.49,
+      "en": "OK, so if we save right now...",
+      "zh": "現在儲存的話……"
+    },
+    {
+      "start": 254.39,
+      "end": 263.23,
+      "en": "...nothing happens as we had only defined the Observable. We need to subscribe to it to run the logic, this logic inside of the Observable.",
+      "zh": "什麼事都不會發生，因為只是定義 Observable。必須訂閱，才能執行裡面的邏輯。"
+    },
+    {
+      "start": 263.84,
+      "end": 265.25,
+      "en": "So let's do this now.",
+      "zh": "現在來做。"
+    },
+    {
+      "start": 265.43,
+      "end": 271,
+      "en": "We can subscribe to it by calling the subscribe method on our Observable, like so.",
+      "zh": "對 Observable 呼叫 subscribe，就能訂閱，像這樣。"
+    },
+    {
+      "start": 271.28,
+      "end": 278.93,
+      "en": "However, for better readability, let's remove this and add a const over here.",
+      "zh": "不過為了更容易閱讀，先移除這裡的寫法，加入 const，"
+    },
+    {
+      "start": 281.01,
+      "end": 283.98,
+      "en": "And make the actual subscription",
+      "zh": "然後在這裡實際"
+    },
+    {
+      "start": 286.97,
+      "end": 287.75,
+      "en": "over here.",
+      "zh": "進行訂閱。"
+    },
+    {
+      "start": 288.83,
+      "end": 290.5,
+      "en": "OK, let's run this now.",
+      "zh": "執行看看。"
+    },
+    {
+      "start": 293.6,
+      "end": 302.29,
+      "en": "So this logic inside of our Observable was indeed executed this time, however, still nothing else happens even though we emitted three values.",
+      "zh": "這次 Observable 裡的邏輯確實執行了，不過即使發出三個值，仍沒有其他事情發生。"
+    },
+    {
+      "start": 302.99,
+      "end": 306.65,
+      "en": "And that's because, right now, we don't do anything with these values.",
+      "zh": "因為目前沒有對這些值做任何處理。"
+    },
+    {
+      "start": 307.1,
+      "end": 312.88,
+      "en": "To provide some reaction, we need to create a handler for those next notifications.",
+      "zh": "要提供反應，就需要建立 next 通知的處理函式。"
+    },
+    {
+      "start": 312.88,
+      "end": 318.14,
+      "en": "So let's create an Observer object which would have this handler specified.",
+      "zh": "因此，建立指定這個處理函式的 Observer 物件。"
+    },
+    {
+      "start": 319.79,
+      "end": 331.52,
+      "en": "Our Observer will be very simple. For each next notification, it will just console log the value.",
+      "zh": "Observer 很簡單，每個 next 通知都只記錄值到主控台。"
+    },
+    {
+      "start": 332.63,
+      "end": 333.32,
+      "en": "Like so.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 334.24,
+      "end": 341.85,
+      "en": "OK, now we need to pass our Observer to the subscribe method to execute the Observable's logic with our new Observer.",
+      "zh": "現在要把 Observer 傳給 subscribe，讓 Observable 邏輯搭配新的 Observer 執行。"
+    },
+    {
+      "start": 342.76,
+      "end": 344.92,
+      "en": "Let's save our app now.",
+      "zh": "儲存應用程式。"
+    },
+    {
+      "start": 348.33,
+      "end": 355.74,
+      "en": "OK, now it works! We can see all of the emitted values that they were console logged. As a side note, you might",
+      "zh": "現在有用了！所有發出的值都印到主控台。順帶一提，你可能"
+    },
+    {
+      "start": 355.74,
+      "end": 364.92,
+      "en": "have noticed that we provide an Observer object to the subscribe method, but in the function with the Observable's logic, we have a subscriber object instead.",
+      "zh": "注意到，傳給 subscribe 的是 Observer 物件，但 Observable 邏輯函式裡卻是 subscriber 物件。"
+    },
+    {
+      "start": 365.49,
+      "end": 372.03,
+      "en": "This is because when we subscribe, our Observer gets wrapped into a subscriber object and this is done",
+      "zh": "因為訂閱時，Observer 會包裝成 subscriber，這是為了"
+    },
+    {
+      "start": 372.03,
+      "end": 378.24,
+      "en": "to provide some of the Observable interface guarantees, like not delivering notifications after the",
+      "zh": "提供 Observable 介面的一些保證，例如訂閱"
+    },
+    {
+      "start": 378.24,
+      "end": 385.41,
+      "en": "Subscription gets closed or providing default handlers for the notification types which are not covered by our Observer.",
+      "zh": "關閉後不再傳送通知，或替 Observer 未涵蓋的通知類型提供預設處理函式。"
+    },
+    {
+      "start": 386.16,
+      "end": 393.15,
+      "en": "To put it in a simple way, it's a transparent step which makes the Observables more predictable and easier to use.",
+      "zh": "簡單說，這是透明的步驟，讓 Observable 更可預期，也更容易使用。"
+    },
+    {
+      "start": 393.15,
+      "end": 397.51,
+      "en": "And that's done automatically by RxJS, so we don't need to worry about that step.",
+      "zh": "RxJS 會自動完成，不需要我們操心。"
+    },
+    {
+      "start": 398.58,
+      "end": 402.02,
+      "en": "OK, before we move on, let's stop here for a second.",
+      "zh": "繼續之前，先停一下。"
+    },
+    {
+      "start": 402.75,
+      "end": 410.34000000000003,
+      "en": "For now, we're only handling the next notifications. It's best to use the shorthand version",
+      "zh": "目前只處理 next 通知。如果只使用這種通知，最好用簡寫，"
+    },
+    {
+      "start": 410.34000000000003,
+      "end": 416.22,
+      "en": "if we use them only. Instead of passing the whole Observer object, we could do something like this.",
+      "zh": "不必傳入完整 Observer 物件，可以像這樣。"
+    },
+    {
+      "start": 416.94,
+      "end": 417.84000000000003,
+      "en": "That's the same.",
+      "zh": "兩者一樣。"
+    },
+    {
+      "start": 420.39,
+      "end": 428.46,
+      "en": "So instead of passing the Observer object, we can simply pass a single function to the subscribe method, like so.",
+      "zh": "也就是不傳 Observer 物件，改成只向 subscribe 傳入單一函式。"
+    },
+    {
+      "start": 429.53,
+      "end": 438.29,
+      "en": "And this function will act as the next notification handler. So, let's clear the console now and see if the outcome is the same.",
+      "zh": "這個函式會作為 next 通知的處理函式。清除主控台，看看結果是否相同。"
+    },
+    {
+      "start": 441.15,
+      "end": 449.56,
+      "en": "So as we can see, the result is exactly the same, and this shorthand version, this shorthand way looks less complicated and it's much easier to read.",
+      "zh": "可以看到，結果完全相同，但這個簡寫方式比較不複雜，也更容易閱讀。"
+    },
+    {
+      "start": 450,
+      "end": 459.99,
+      "en": "So it's really convenient to use it, if you're interested in reacting to the next notifications only and in real life situations it will be like this very often.",
+      "zh": "因此，如果只想回應 next 通知，就很方便；實務上經常如此。"
+    },
+    {
+      "start": 461.2,
+      "end": 465.49,
+      "en": "OK, let's try one more thing here, unsubscribing.",
+      "zh": "這裡再試一件事：取消訂閱。"
+    },
+    {
+      "start": 466.38,
+      "end": 471.9,
+      "en": "If we are no longer interested in receiving values from the Observable, we should unsubscribe.",
+      "zh": "如果不再有興趣接收 Observable 的值，就應取消訂閱。"
+    },
+    {
+      "start": 472.56,
+      "end": 479.43,
+      "en": "In our current case, unsubscribing wouldn't cause any spectacular effect as all three values are emitted",
+      "zh": "目前的情況，取消訂閱不會有明顯效果，因為三個值都在"
+    },
+    {
+      "start": 479.61,
+      "end": 487.53,
+      "en": "immediately after subscribing. To better see the unsubscribing in action, let's modify our Observable",
+      "zh": "訂閱後立即發出。為了看清取消訂閱的作用，稍微修改 Observable，"
+    },
+    {
+      "start": 487.68,
+      "end": 492.33,
+      "en": "a bit and spread the values in time by using 'setTimeout'.",
+      "zh": "使用 setTimeout，讓值分散在不同時間發出。"
+    },
+    {
+      "start": 493.26,
+      "end": 497.19,
+      "en": "So, the first value will be emitted immediately.",
+      "zh": "第一個值立即發出。"
+    },
+    {
+      "start": 497.9,
+      "end": 503.94,
+      "en": "Then, the second will be emitted after 2000 milliseconds.",
+      "zh": "第二個在 2000 毫秒後發出。"
+    },
+    {
+      "start": 504.6,
+      "end": 505.92,
+      "en": "And the last one",
+      "zh": "最後一個"
+    },
+    {
+      "start": 509.11,
+      "end": 512.53,
+      "en": "will be emitted after 4000 milliseconds.",
+      "zh": "在 4000 毫秒後發出。"
+    },
+    {
+      "start": 513.69,
+      "end": 518.64,
+      "en": "OK, let's run this to have a preview of how the values are emitted right now.",
+      "zh": "執行看看，先觀察目前值的發出方式。"
+    },
+    {
+      "start": 526.13,
+      "end": 530.12,
+      "en": "We see that the values are the same, but emitted with a time delay.",
+      "zh": "可以看到值一樣，但有時間延遲。"
+    },
+    {
+      "start": 530.6,
+      "end": 534.71,
+      "en": "OK, so right now we'll be able to see the unsubscribing in action.",
+      "zh": "現在就能觀察取消訂閱的實際效果。"
+    },
+    {
+      "start": 535.28,
+      "end": 538.67,
+      "en": "Let's cancel our Subscription after three seconds.",
+      "zh": "在三秒後取消訂閱。"
+    },
+    {
+      "start": 538.95,
+      "end": 548.14,
+      "en": "This means that we should receive the first two emissions, but not the third one, as it happens, four seconds after subscribing.",
+      "zh": "表示應該收到前兩次發出，但收不到第三次，因為它發生在訂閱四秒後。"
+    },
+    {
+      "start": 548.78,
+      "end": 558.19,
+      "en": "So in order to unsubscribe, we need to get to the reference to our Subscription. The Subscription is returned by the subscribe method.",
+      "zh": "要取消訂閱，必須取得 Subscription 的參考，它由 subscribe 方法傳回。"
+    },
+    {
+      "start": 558.2,
+      "end": 561.17,
+      "en": "So we simply need to keep our Subscription.",
+      "zh": "因此，只要保留 Subscription，"
+    },
+    {
+      "start": 562.67,
+      "end": 563.3,
+      "en": "Like so.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 564.32,
+      "end": 567.23,
+      "en": "Now, let's add a 'setTimeout' over here.",
+      "zh": "接著新增 setTimeout。"
+    },
+    {
+      "start": 570.25,
+      "end": 580.24,
+      "en": "And use our Subscription, and run the unsubscribe method on our Subscription after 3000",
+      "zh": "使用 Subscription，在 3000"
+    },
+    {
+      "start": 580.24,
+      "end": 590.87,
+      "en": "milliseconds. And let's also add console log over here, so we can see at which point we unsubscribe.",
+      "zh": "毫秒後對它呼叫 unsubscribe。也加入 console.log，觀察取消訂閱的時間點。"
+    },
+    {
+      "start": 592.39,
+      "end": 593.83,
+      "en": "OK, let's run this code.",
+      "zh": "執行程式。"
+    },
+    {
+      "start": 599.39,
+      "end": 611.35,
+      "en": "And we can see that we have successfully unsubscribed, and because of that, we didn't receive the third value. In our example, the Subscription gets closed before the third next notification gets",
+      "zh": "可以看到成功取消訂閱，因此沒有收到第三個值。這個例子的訂閱在第三個 next 通知"
+    },
+    {
+      "start": 611.35,
+      "end": 613.7,
+      "en": "emitted, so it's not passed to the Observer.",
+      "zh": "發出之前就已關閉，所以通知不會傳給 Observer。"
+    },
+    {
+      "start": 614.52,
+      "end": 620.82,
+      "en": "As a side note, we shouldn't leave any code running like this after we unsubscribe. We should probably",
+      "zh": "順帶一提，取消訂閱後，不應像這樣留下程式碼繼續執行。我們應該"
+    },
+    {
+      "start": 621,
+      "end": 632.75,
+      "en": "cancel the remaining setTimeouts after unsubscribing, so as not to risk any unwanted side effects or memory leaks, but we'll touch this topic later in the course. For the purpose of this example,",
+      "zh": "取消剩餘的 setTimeout，避免非預期副作用或記憶體洩漏，後面會再談。為了這個例子，"
+    },
+    {
+      "start": 632.76,
+      "end": 634.02,
+      "en": "let's leave it like this.",
+      "zh": "先保持這樣。"
+    },
+    {
+      "start": 635.3,
+      "end": 645.39,
+      "en": "OK, we saw how can we create a new Observable, how can we subscribe to it to run the code inside of it and how to react to the values by providing the Observer.",
+      "zh": "我們看到如何建立 Observable、透過訂閱執行內部程式碼，以及透過 Observer 回應發出的值。"
+    },
+    {
+      "start": 646.16,
+      "end": 651.12,
+      "en": "We've also learned about a very useful single function shorthand version of the Observer.",
+      "zh": "也學會了非常實用的 Observer 單一函式簡寫方式。"
+    },
+    {
+      "start": 651.92,
+      "end": 654.62,
+      "en": "Let's now have a look at one more scenario.",
+      "zh": "接著再看一種情境。"
+    }
+  ]
+}

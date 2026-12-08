@@ -1,0 +1,1027 @@
+{
+  "courseId": "3034356",
+  "lectureId": "42419694",
+  "title": "pikachu drawing",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "66bac120cf0af84a30f5888db2b6603dcb2e02645bee9ab743ba1bd72eb89ffa",
+  "cues": [
+    {
+      "start": 0.85,
+      "end": 4.24,
+      "en": "Hey there everyone, we've got another new lesson for you.",
+      "zh": "嗨，各位，又有新的一堂課了。"
+    },
+    {
+      "start": 4.24,
+      "end": 9.97,
+      "en": "In this lesson we are going to create a new cool CSS Pikachu drawing.",
+      "zh": "這一堂製作很棒的 CSS 皮卡丘圖案。"
+    },
+    {
+      "start": 9.97,
+      "end": 18.19,
+      "en": "As you can see, this drawing consists of two black eyes and white eyeballs that move horizontally inside the eyes.",
+      "zh": "它有兩隻黑色眼睛，裡面的白色眼球會水平移動。"
+    },
+    {
+      "start": 18.49,
+      "end": 25.15,
+      "en": "We also have a little nose and two red circles as the cheeks, and this shape at the bottom as the mouth.",
+      "zh": "另外還有小鼻子、兩個代表臉頰的紅色圓形，以及底下的嘴巴。"
+    },
+    {
+      "start": 25.33,
+      "end": 29.86,
+      "en": "Let's start working step by step on this project and see how we can create it.",
+      "zh": "一步一步製作，看看如何完成。"
+    },
+    {
+      "start": 30.01,
+      "end": 33.31,
+      "en": "I will begin here in our HTML and add a div.",
+      "zh": "先在 HTML 加入 div，"
+    },
+    {
+      "start": 34.1,
+      "end": 36.2,
+      "en": "With the class of container.",
+      "zh": "類別設為 container。"
+    },
+    {
+      "start": 37.87,
+      "end": 41.47,
+      "en": "So this will be the div that contains all of the drawing parts.",
+      "zh": "它會包含圖案的全部零件。"
+    },
+    {
+      "start": 41.47,
+      "end": 44.35,
+      "en": "Then inside it we will start by adding the eyes.",
+      "zh": "先在裡面加入眼睛。"
+    },
+    {
+      "start": 44.35,
+      "end": 46.18,
+      "en": "So I will add a new div.",
+      "zh": "新增 div，"
+    },
+    {
+      "start": 46.78,
+      "end": 48.19,
+      "en": "With the class of I.",
+      "zh": "類別設為 eye。"
+    },
+    {
+      "start": 49.34,
+      "end": 53.6,
+      "en": "I will also add a class of R to indicate that this is the right eye.",
+      "zh": "也加入 r 類別，表示右眼。"
+    },
+    {
+      "start": 53.63,
+      "end": 59.18,
+      "en": "Then I'll duplicate that and change R to L, so this will be the left eye.",
+      "zh": "複製後將 r 改成 l，作為左眼。"
+    },
+    {
+      "start": 59.42,
+      "end": 61.25,
+      "en": "Then I'll go to my CS.",
+      "zh": "接著到 CSS。"
+    },
+    {
+      "start": 61.28,
+      "end": 65,
+      "en": "Go here inside the body and add background color.",
+      "zh": "在 body 加入 background-color，"
+    },
+    {
+      "start": 66.73,
+      "end": 68.02,
+      "en": "This yellow color.",
+      "zh": "使用這個黃色。"
+    },
+    {
+      "start": 71.34,
+      "end": 76.71000000000001,
+      "en": "Then below that I will target the container div and add position.",
+      "zh": "下面選取 container，加入 position，"
+    },
+    {
+      "start": 77.36,
+      "end": 80.9,
+      "en": "Relative so that we can position its children relative to it.",
+      "zh": "設為 relative，讓子元素能相對它定位。"
+    },
+    {
+      "start": 80.93,
+      "end": 84.8,
+      "en": "Then I'll add width 350 pixels.",
+      "zh": "再加入 width: 350px。"
+    },
+    {
+      "start": 85.69,
+      "end": 86.44,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 87.53,
+      "end": 91.1,
+      "en": "600 pixels and background color.",
+      "zh": "設為 600px，再加入 background-color，"
+    },
+    {
+      "start": 93.02000000000001,
+      "end": 95.21000000000001,
+      "en": "A temporary green background.",
+      "zh": "暫時使用綠色背景。"
+    },
+    {
+      "start": 95.57,
+      "end": 100.52000000000001,
+      "en": "And as you can see, we have this green background that we can use to position our elements.",
+      "zh": "這個綠色背景能幫助我們定位元素。"
+    },
+    {
+      "start": 100.52000000000001,
+      "end": 102.02000000000001,
+      "en": "Let's create the eyes.",
+      "zh": "接著做眼睛。"
+    },
+    {
+      "start": 102.05,
+      "end": 108.74000000000001,
+      "en": "I will target the divs with a class of eye, then add width 64 pixels.",
+      "zh": "選取 eye 這些 div，加入 width: 64px。"
+    },
+    {
+      "start": 110.2,
+      "end": 110.97999999999999,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 111.61,
+      "end": 113.71000000000001,
+      "en": "64 pixels as well.",
+      "zh": "也是 64px。"
+    },
+    {
+      "start": 114.07,
+      "end": 115.06,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 116.18,
+      "end": 116.87,
+      "en": "Black.",
+      "zh": "設為 black。"
+    },
+    {
+      "start": 118.63,
+      "end": 123.49,
+      "en": "Then to have a circle, I will add border radius 50%.",
+      "zh": "再加入 border-radius: 50%，形成圓形。"
+    },
+    {
+      "start": 124.7,
+      "end": 130.67,
+      "en": "And as you can see, we have these two black circles in the top left corner to change their position",
+      "zh": "現在左上角有兩個黑色圓形；為了改變它們在"
+    },
+    {
+      "start": 130.67,
+      "end": 140.87,
+      "en": "inside the green background I will add position absolute, then top 30% and left 13%.",
+      "zh": "綠色背景中的位置，加入 position: absolute，再設 top: 30%、left: 13%。"
+    },
+    {
+      "start": 140.87,
+      "end": 148.76,
+      "en": "And now you can see it has been moved to this new position and they are stacked on top of each other, so they appear as one circle.",
+      "zh": "現在移到新位置，但兩者疊在一起，所以看起來像一個圓形。"
+    },
+    {
+      "start": 148.94,
+      "end": 155.21,
+      "en": "And if you're wondering how I can accurately specify these values, I just use the inspector here by",
+      "zh": "如果好奇我如何精準決定這些值，其實只是使用檢查工具，"
+    },
+    {
+      "start": 155.21,
+      "end": 161.6,
+      "en": "inspecting the element I want, then changing the top and left values on the fly, as you can see.",
+      "zh": "選取需要的元素，再即時修改 top 和 left。"
+    },
+    {
+      "start": 166.47,
+      "end": 170.43,
+      "en": "Then choose these values I want and add them to my CSS.",
+      "zh": "接著挑選想要的值，寫到 CSS。"
+    },
+    {
+      "start": 170.79,
+      "end": 174.09,
+      "en": "Okay, let's position the right eye on the right side.",
+      "zh": "接著把右眼放到右側。"
+    },
+    {
+      "start": 174.54,
+      "end": 176.37,
+      "en": "I will target the eye div.",
+      "zh": "選取 eye，"
+    },
+    {
+      "start": 177.95,
+      "end": 180.77,
+      "en": "And when it also has a class of R.",
+      "zh": "而且同時具有 r 類別的 div。"
+    },
+    {
+      "start": 182.28,
+      "end": 185.58,
+      "en": "I will add left 65%.",
+      "zh": "加入 left: 65%。"
+    },
+    {
+      "start": 186,
+      "end": 188.94,
+      "en": "And as you can see we have this eye on the right.",
+      "zh": "現在右邊就有一隻眼睛。"
+    },
+    {
+      "start": 188.94,
+      "end": 196.2,
+      "en": "So this selector here just means that we are selecting the element that must have both the eye class and the AR class.",
+      "zh": "這個選擇器表示，選取同時具有 eye 和 r 兩個類別的元素。"
+    },
+    {
+      "start": 196.62,
+      "end": 200.07,
+      "en": "Now let's go back to our HTML to add the eyeballs.",
+      "zh": "回到 HTML 加入眼球。"
+    },
+    {
+      "start": 200.1,
+      "end": 204.27,
+      "en": "I will go here inside the right eye and add a new div.",
+      "zh": "在右眼裡加入 div，"
+    },
+    {
+      "start": 205.05,
+      "end": 207.18,
+      "en": "With a class of eyeball.",
+      "zh": "類別設為 eyeball。"
+    },
+    {
+      "start": 208.32,
+      "end": 210.32999999999998,
+      "en": "I will also duplicate that.",
+      "zh": "再複製，"
+    },
+    {
+      "start": 211.76,
+      "end": 218.63,
+      "en": "And add here inside the left eye, I will go back to our CSS and target the eyeball div.",
+      "zh": "放到左眼裡；回到 CSS 選取 eyeball。"
+    },
+    {
+      "start": 223.04,
+      "end": 225.26,
+      "en": "Then inside it I will add width.",
+      "zh": "在裡面加入 width，"
+    },
+    {
+      "start": 226.29,
+      "end": 227.82,
+      "en": "24 pixels.",
+      "zh": "設為 24px。"
+    },
+    {
+      "start": 228.78,
+      "end": 229.44,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 230.53,
+      "end": 232.42000000000002,
+      "en": "24 pixels as well.",
+      "zh": "也是 24px。"
+    },
+    {
+      "start": 232.78,
+      "end": 235.63,
+      "en": "Then background color white.",
+      "zh": "背景設為 white。"
+    },
+    {
+      "start": 236.28,
+      "end": 243.6,
+      "en": "I will also add border radius 50% and to change their position I will add position.",
+      "zh": "再加上 border-radius: 50%，並加入 position 改變位置。"
+    },
+    {
+      "start": 244.44,
+      "end": 251.55,
+      "en": "Absolute left 44%, then top 13%.",
+      "zh": "設為 absolute，left: 44%、top: 13%。"
+    },
+    {
+      "start": 251.85,
+      "end": 254.34,
+      "en": "And as you can see, the eyes look really cool.",
+      "zh": "現在眼睛看起來很棒。"
+    },
+    {
+      "start": 254.85,
+      "end": 255.48,
+      "en": "Great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 255.48,
+      "end": 262.8,
+      "en": "Let's go back to our HTML and below the eye div I will add a new div with a class of nose.",
+      "zh": "回到 HTML，在 eye 下方加入類別為 nose 的 div。"
+    },
+    {
+      "start": 263.16,
+      "end": 266.19,
+      "en": "Then I will go back to my CSS and target it.",
+      "zh": "回到 CSS 選取它。"
+    },
+    {
+      "start": 270.37,
+      "end": 271.78,
+      "en": "Then add width.",
+      "zh": "加入 width，"
+    },
+    {
+      "start": 273.65,
+      "end": 275,
+      "en": "16 pixels.",
+      "zh": "設為 16px。"
+    },
+    {
+      "start": 276.06,
+      "end": 276.81,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 277.73,
+      "end": 279.65,
+      "en": "16 pixels as well.",
+      "zh": "也是 16px。"
+    },
+    {
+      "start": 280.01,
+      "end": 282.83,
+      "en": "Then background color black.",
+      "zh": "背景設為 black。"
+    },
+    {
+      "start": 282.92,
+      "end": 286.55,
+      "en": "As you can see, we have this little square in the top left corner.",
+      "zh": "現在左上角有一個小正方形。"
+    },
+    {
+      "start": 286.58,
+      "end": 288.47,
+      "en": "Let's change its position.",
+      "zh": "接著改變位置。"
+    },
+    {
+      "start": 288.47,
+      "end": 292.37,
+      "en": "I will add position absolute, then left.",
+      "zh": "加入 position: absolute，再加入 left，"
+    },
+    {
+      "start": 293.09000000000003,
+      "end": 294.62,
+      "en": "47%.",
+      "zh": "設為 47%。"
+    },
+    {
+      "start": 296.62,
+      "end": 300.49,
+      "en": "44%, then I will add border radius.",
+      "zh": "top 設為 44%，再加入 border-radius。"
+    },
+    {
+      "start": 301.42,
+      "end": 307.69,
+      "en": "Eight pixels in the top left corner and the top right corner, then 16 pixels in the bottom corners.",
+      "zh": "左上和右上角為 8px，底下兩個角則為 16px。"
+    },
+    {
+      "start": 308.49,
+      "end": 311.07,
+      "en": "And as you can see, we have finished the nose.",
+      "zh": "鼻子完成了。"
+    },
+    {
+      "start": 311.07,
+      "end": 312.48,
+      "en": "Let's work on the cheeks.",
+      "zh": "接著做臉頰。"
+    },
+    {
+      "start": 312.48,
+      "end": 318.18,
+      "en": "As you can see, they are just two red circles, one on the left and one on the right.",
+      "zh": "它們只是兩個紅色圓形，左右各一個。"
+    },
+    {
+      "start": 318.18,
+      "end": 320.88,
+      "en": "First, let's add them inside our HTML.",
+      "zh": "先加到 HTML。"
+    },
+    {
+      "start": 320.88,
+      "end": 322.98,
+      "en": "I will go here and add a new div.",
+      "zh": "新增 div，"
+    },
+    {
+      "start": 324.94,
+      "end": 326.53,
+      "en": "With a class of cheek.",
+      "zh": "類別設為 cheek，"
+    },
+    {
+      "start": 327.3,
+      "end": 329.13,
+      "en": "And another class are.",
+      "zh": "另外加上 r。"
+    },
+    {
+      "start": 331.12,
+      "end": 334.87,
+      "en": "Then I'll duplicate that and add L instead of R.",
+      "zh": "再複製，把 r 改為 l。"
+    },
+    {
+      "start": 334.9,
+      "end": 339.13,
+      "en": "Then I'll go to the CSS file and target the cheek class.",
+      "zh": "到 CSS 選取 cheek。"
+    },
+    {
+      "start": 341.93,
+      "end": 343.25,
+      "en": "And add width.",
+      "zh": "加入 width，"
+    },
+    {
+      "start": 344.02,
+      "end": 345.49,
+      "en": "48 pixels.",
+      "zh": "設為 48px。"
+    },
+    {
+      "start": 346.2,
+      "end": 346.83,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 347.75,
+      "end": 349.67,
+      "en": "48 pixels as well.",
+      "zh": "也是 48px。"
+    },
+    {
+      "start": 349.90999999999997,
+      "end": 351.53,
+      "en": "Then background color.",
+      "zh": "再設定 background-color，"
+    },
+    {
+      "start": 352.72,
+      "end": 354.19,
+      "en": "This reddish color.",
+      "zh": "使用這個偏紅的顏色。"
+    },
+    {
+      "start": 357.38,
+      "end": 361.13,
+      "en": "Then I'll add border radius 50%.",
+      "zh": "加入 border-radius: 50%。"
+    },
+    {
+      "start": 361.37,
+      "end": 365.42,
+      "en": "And now you can see we have two red circles in the top left corner.",
+      "zh": "現在左上角有兩個紅色圓形。"
+    },
+    {
+      "start": 365.69,
+      "end": 367.7,
+      "en": "I will go and add position.",
+      "zh": "再加入 position，"
+    },
+    {
+      "start": 369.04,
+      "end": 374.59,
+      "en": "Absolute then top 48% and left.",
+      "zh": "設為 absolute，top: 48%，left"
+    },
+    {
+      "start": 375.5,
+      "end": 376.79,
+      "en": "4%.",
+      "zh": "設為 4%。"
+    },
+    {
+      "start": 377.18,
+      "end": 379.37,
+      "en": "Then I will target the right cheek.",
+      "zh": "接著選取右臉頰，"
+    },
+    {
+      "start": 383.7,
+      "end": 387.63,
+      "en": "And add left 80% instead of 4%.",
+      "zh": "將 left 從 4% 改成 80%。"
+    },
+    {
+      "start": 387.96,
+      "end": 390.99,
+      "en": "And as you can see, the cheeks look much better.",
+      "zh": "現在臉頰看起來好多了。"
+    },
+    {
+      "start": 391.02,
+      "end": 395.4,
+      "en": "Finally, let's work on the most complex part, which is the mouth.",
+      "zh": "最後做最複雜的嘴巴。"
+    },
+    {
+      "start": 395.49,
+      "end": 403.40999999999997,
+      "en": "If we take a look at the finished project, you can see it consists of this light circle at the bottom, which is the tongue, and this darker red part.",
+      "zh": "看看完成的作品，它由底下的淺色圓形，也就是舌頭，以及較深紅色部分組成。"
+    },
+    {
+      "start": 404.25,
+      "end": 407.01,
+      "en": "So let's go to our HTML.",
+      "zh": "回到 HTML，"
+    },
+    {
+      "start": 408.39,
+      "end": 409.8,
+      "en": "And added div.",
+      "zh": "加入 div，"
+    },
+    {
+      "start": 410.56,
+      "end": 412.6,
+      "en": "With the class of mouth.",
+      "zh": "類別設為 mouth。"
+    },
+    {
+      "start": 413.84000000000003,
+      "end": 418.76,
+      "en": "Then inside it I will add another div with a class of tongue.",
+      "zh": "裡面再加入類別為 tongue 的 div。"
+    },
+    {
+      "start": 421.13,
+      "end": 424.79,
+      "en": "Then I'll go to my CSS and target the mouth div.",
+      "zh": "到 CSS 選取 mouth。"
+    },
+    {
+      "start": 427.88,
+      "end": 432.68,
+      "en": "And add width 96 pixels, then height.",
+      "zh": "加入 width: 96px，再加入 height，"
+    },
+    {
+      "start": 433.43,
+      "end": 435.38,
+      "en": "96 pixels as well.",
+      "zh": "同樣設為 96px。"
+    },
+    {
+      "start": 436.01,
+      "end": 438.89,
+      "en": "Background color this dark red color.",
+      "zh": "背景使用深紅色。"
+    },
+    {
+      "start": 441.32,
+      "end": 443,
+      "en": "Then border radius.",
+      "zh": "再加入 border-radius，"
+    },
+    {
+      "start": 444.05,
+      "end": 446.63,
+      "en": "16 pixels in the top corners.",
+      "zh": "上面兩個角為 16px，"
+    },
+    {
+      "start": 448.68,
+      "end": 451.14,
+      "en": "And 50% in the bottom corners.",
+      "zh": "底下兩個角為 50%。"
+    },
+    {
+      "start": 451.14,
+      "end": 458.73,
+      "en": "And as you can see, we have small curves at the top and circular ones at the bottom, giving us the exact shape we want.",
+      "zh": "現在上方是小圓角，下方是較大的圓弧，正是想要的形狀。"
+    },
+    {
+      "start": 459.03,
+      "end": 460.74,
+      "en": "Let's position it really quickly.",
+      "zh": "快速定位。"
+    },
+    {
+      "start": 460.74,
+      "end": 462.93,
+      "en": "I will go back and add position.",
+      "zh": "回去加入 position，"
+    },
+    {
+      "start": 463.79,
+      "end": 464.81,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 466.61,
+      "end": 471.26,
+      "en": "36% and top 50%.",
+      "zh": "這裡的水平定位值為 36%，top: 50%。"
+    },
+    {
+      "start": 471.65,
+      "end": 474.35,
+      "en": "And now it's sitting perfectly in its position.",
+      "zh": "現在就在需要的位置。"
+    },
+    {
+      "start": 474.38,
+      "end": 476.9,
+      "en": "Okay, I will target the tongue div.",
+      "zh": "接著選取 tongue。"
+    },
+    {
+      "start": 481.46,
+      "end": 482.72,
+      "en": "And add width.",
+      "zh": "加入 width，"
+    },
+    {
+      "start": 483.65,
+      "end": 485.09,
+      "en": "64 pixels.",
+      "zh": "設為 64px。"
+    },
+    {
+      "start": 487.28,
+      "end": 487.91,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 488.97,
+      "end": 491.07,
+      "en": "64 pixels as well.",
+      "zh": "也是 64px。"
+    },
+    {
+      "start": 491.1,
+      "end": 492.66,
+      "en": "Then background.",
+      "zh": "再設定 background，"
+    },
+    {
+      "start": 493.48,
+      "end": 495.1,
+      "en": "This light red color.",
+      "zh": "使用淺紅色。"
+    },
+    {
+      "start": 498.25,
+      "end": 499.78,
+      "en": "And border radius.",
+      "zh": "加入 border-radius，"
+    },
+    {
+      "start": 500.65,
+      "end": 505.57,
+      "en": "50%, then to position it in its place, I will add position.",
+      "zh": "設為 50%；為了定位，加入 position，"
+    },
+    {
+      "start": 506.45,
+      "end": 508.34,
+      "en": "Absolute top.",
+      "zh": "設為 absolute，top"
+    },
+    {
+      "start": 509.03,
+      "end": 510.53,
+      "en": "61%.",
+      "zh": "設為 61%，"
+    },
+    {
+      "start": 511.53,
+      "end": 514.44,
+      "en": "And left 16%.",
+      "zh": "left: 16%。"
+    },
+    {
+      "start": 514.86,
+      "end": 519.21,
+      "en": "And as you can see, we have it here to remove this part outside the mouth.",
+      "zh": "現在它出現在這裡；要移除超出嘴巴的部分，"
+    },
+    {
+      "start": 519.21,
+      "end": 522.96,
+      "en": "I will go inside the mouth div and add overflow.",
+      "zh": "到 mouth 加入 overflow，"
+    },
+    {
+      "start": 523.63,
+      "end": 524.44,
+      "en": "Hidden.",
+      "zh": "設為 hidden。"
+    },
+    {
+      "start": 524.95,
+      "end": 528.55,
+      "en": "And now, as you can see, the tongue looks exactly the way we want.",
+      "zh": "舌頭就符合想要的樣子。"
+    },
+    {
+      "start": 528.76,
+      "end": 532.45,
+      "en": "But let's remove this overflow hidden for now.",
+      "zh": "不過先暫時移除 overflow: hidden。"
+    },
+    {
+      "start": 533.06,
+      "end": 540.62,
+      "en": "If we go back to our project, you can see at the top of the mouth we have these two curves, one on the left half and the other is on the right.",
+      "zh": "看看原作品，嘴巴頂端有兩個弧形，左右各一個。"
+    },
+    {
+      "start": 540.65,
+      "end": 543.68,
+      "en": "Let's see how we can create these curves in our project.",
+      "zh": "來看看如何製作這些曲線。"
+    },
+    {
+      "start": 543.68,
+      "end": 547.94,
+      "en": "I will go back and target the after pseudo element of the mouth div.",
+      "zh": "選取 mouth 的 ::after 偽元素。"
+    },
+    {
+      "start": 551.66,
+      "end": 553.49,
+      "en": "Then add content.",
+      "zh": "加入 content，"
+    },
+    {
+      "start": 554.17,
+      "end": 555.4,
+      "en": "Empty strings.",
+      "zh": "使用空字串。"
+    },
+    {
+      "start": 555.93,
+      "end": 556.8,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 557.5,
+      "end": 558.91,
+      "en": "64 pixels.",
+      "zh": "設為 64px。"
+    },
+    {
+      "start": 561.91,
+      "end": 563.71,
+      "en": "64 pixels as well.",
+      "zh": "height 也設為 64px。"
+    },
+    {
+      "start": 563.98,
+      "end": 565.3,
+      "en": "Then background.",
+      "zh": "再設定 background，"
+    },
+    {
+      "start": 566.89,
+      "end": 569.74,
+      "en": "The same yellow color as the body background.",
+      "zh": "使用和 body 相同的黃色。"
+    },
+    {
+      "start": 569.77,
+      "end": 573.22,
+      "en": "Then border radius 50%.",
+      "zh": "加入 border-radius: 50%。"
+    },
+    {
+      "start": 573.97,
+      "end": 575.62,
+      "en": "Then I'll add position.",
+      "zh": "再加入 position，"
+    },
+    {
+      "start": 576.16,
+      "end": 578.29,
+      "en": "Absolute top.",
+      "zh": "設為 absolute，top"
+    },
+    {
+      "start": 578.75,
+      "end": 583.7,
+      "en": "-39% and left 19%.",
+      "zh": "設為 -39%，left: 19%。"
+    },
+    {
+      "start": 584.96,
+      "end": 589.19,
+      "en": "As you can see, we have this blue circle in the top left corner of the mouth.",
+      "zh": "可以看到嘴巴左上方有個圓形，這裡口述為藍色。"
+    },
+    {
+      "start": 589.31,
+      "end": 590.72,
+      "en": "Let's duplicate that.",
+      "zh": "複製這段，"
+    },
+    {
+      "start": 593.14,
+      "end": 596.17,
+      "en": "And select the before pseudo element this time.",
+      "zh": "這次選取 ::before。"
+    },
+    {
+      "start": 596.74,
+      "end": 599.65,
+      "en": "Then just change left to 46%.",
+      "zh": "只要將 left 改為 46%。"
+    },
+    {
+      "start": 600.44,
+      "end": 602.99,
+      "en": "And as you can see, we have the second circle.",
+      "zh": "第二個圓形就出現了。"
+    },
+    {
+      "start": 603.02,
+      "end": 603.83,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 603.83,
+      "end": 609.02,
+      "en": "I will go up here inside the mouth div and set overflow to hidden again.",
+      "zh": "回到 mouth，再把 overflow 設成 hidden。"
+    },
+    {
+      "start": 609.26,
+      "end": 611.57,
+      "en": "Let's also remove this green background.",
+      "zh": "也移除這個綠色背景。"
+    },
+    {
+      "start": 613.7,
+      "end": 617.06,
+      "en": "And now you can see the mouth looks exactly the way we want.",
+      "zh": "嘴巴現在正是想要的樣子。"
+    },
+    {
+      "start": 617.06,
+      "end": 619.67,
+      "en": "And now we've finished this cool drawing.",
+      "zh": "這個漂亮圖案已經完成。"
+    },
+    {
+      "start": 620,
+      "end": 623.66,
+      "en": "Let's just add some simple animation to make it look even cooler.",
+      "zh": "再加上一點簡單動畫，讓它更有趣。"
+    },
+    {
+      "start": 623.93,
+      "end": 625.67,
+      "en": "I will create a new animation.",
+      "zh": "建立新動畫，"
+    },
+    {
+      "start": 630.51,
+      "end": 631.86,
+      "en": "Name it eyes.",
+      "zh": "命名為 eyes。"
+    },
+    {
+      "start": 634.84,
+      "end": 639.28,
+      "en": "Then inside it I will add at 0% of the animation duration.",
+      "zh": "在動畫的 0%，"
+    },
+    {
+      "start": 639.28,
+      "end": 646.3,
+      "en": "I will add left 44% to start moving from its position, then at 50%.",
+      "zh": "加入 left: 44%，從目前的位置開始移動；到了 50%，"
+    },
+    {
+      "start": 647.11,
+      "end": 648.4,
+      "en": "I will set left.",
+      "zh": "將 left"
+    },
+    {
+      "start": 649,
+      "end": 650.32,
+      "en": "To 15%.",
+      "zh": "設為 15%。"
+    },
+    {
+      "start": 650.93,
+      "end": 652.67,
+      "en": "Then at 100%.",
+      "zh": "到了 100%，"
+    },
+    {
+      "start": 653.7,
+      "end": 656.04,
+      "en": "I will send it back to 44%.",
+      "zh": "再回到 44%。"
+    },
+    {
+      "start": 656.49,
+      "end": 659.4,
+      "en": "Then I'll go up here inside the eyeball div.",
+      "zh": "接著到上方的 eyeball，"
+    },
+    {
+      "start": 662.43,
+      "end": 664.11,
+      "en": "And add animation.",
+      "zh": "加入 animation，"
+    },
+    {
+      "start": 665.01,
+      "end": 665.64,
+      "en": "Eyes.",
+      "zh": "名稱 eyes，"
+    },
+    {
+      "start": 666.2,
+      "end": 670.25,
+      "en": "Two seconds as the animation duration is.",
+      "zh": "持續時間 2 秒，"
+    },
+    {
+      "start": 670.93,
+      "end": 673.75,
+      "en": "Infinite, so it will loop indefinitely.",
+      "zh": "使用 infinite，無限循環。"
+    },
+    {
+      "start": 673.75,
+      "end": 681.55,
+      "en": "And as you can see now, the eyes are moving horizontally from left to right in a loop, giving us the effect we want.",
+      "zh": "眼睛就會持續水平來回移動，呈現想要的效果。"
+    },
+    {
+      "start": 681.58,
+      "end": 685.21,
+      "en": "And with that, everyone, we have finished this cool example.",
+      "zh": "各位，這樣就完成這個範例。"
+    },
+    {
+      "start": 685.21,
+      "end": 689.8,
+      "en": "I hope you really enjoyed it and I'm looking forward to seeing you in the next one.",
+      "zh": "希望你喜歡，期待下一堂再見。"
+    }
+  ]
+}

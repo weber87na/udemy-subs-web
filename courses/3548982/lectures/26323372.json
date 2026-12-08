@@ -1,0 +1,355 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323372",
+  "title": "Flattening Operators - Error Handling - First Solution",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "33c87f111a128aecff49cd8b5feeb1774e3569ff49f33e044861414629c9e2ea",
+  "cues": [
+    {
+      "start": 1.48,
+      "end": 11.68,
+      "en": "What would happen if we would provide some endpoint, which doesn't exist. Before we try this, let's provide a handler for the error notifications.",
+      "zh": "如果提供不存在的端點，會如何？測試前先提供 error 處理函式。"
+    },
+    {
+      "start": 12.04,
+      "end": 21.01,
+      "en": "So, let's pass the Observer object over here. And let's make it our next notification handler.",
+      "zh": "傳入 Observer 物件，把這裡作為 next 處理函式。"
+    },
+    {
+      "start": 21.95,
+      "end": 31.98,
+      "en": "And let's add the error handler over here. And for each error we'll console log 'Error:', err.",
+      "zh": "再加入 error 處理函式，每次錯誤記錄「Error:」與 err。"
+    },
+    {
+      "start": 32.24,
+      "end": 38.23,
+      "en": "So we'll have all the error details printed out to the console in case such error happens.",
+      "zh": "這樣發生時，就能在主控台看到完整錯誤。"
+    },
+    {
+      "start": 39.08,
+      "end": 48.56,
+      "en": "So I'll save, and now let's type in some 'not-existing-endpoint', like this.",
+      "zh": "儲存，輸入 not-existing-endpoint，像這樣。"
+    },
+    {
+      "start": 49.04,
+      "end": 57.75,
+      "en": "So if I would click 'Fetch', this value would be put into the URL template string which we've defined over here.",
+      "zh": "點 Fetch，這個值會放入這裡定義的 URL 樣板字串。"
+    },
+    {
+      "start": 58.61,
+      "end": 61.89,
+      "en": "So, what will happen if we would make such a request?",
+      "zh": "發出這樣的請求，會發生什麼？"
+    },
+    {
+      "start": 62.39,
+      "end": 63.23,
+      "en": "Let's have a look.",
+      "zh": "看看。"
+    },
+    {
+      "start": 66.13,
+      "end": 77.23,
+      "en": "So, we can see that we've received a 404 error and, what is worse, if I type in some correct value, for example, 'food' and click 'Fetch',",
+      "zh": "收到 404，更糟的是，改成正確值，例如 food，再點 Fetch，"
+    },
+    {
+      "start": 79.09,
+      "end": 82.87,
+      "en": "nothing will happen as the Subscription doesn't work anymore.",
+      "zh": "沒有任何事發生，因為訂閱已不再運作。"
+    },
+    {
+      "start": 83.47,
+      "end": 90.1,
+      "en": "That's because we had an error and this error ended our main/outer Subscription.",
+      "zh": "因為錯誤結束了主要、外層訂閱。"
+    },
+    {
+      "start": 90.61,
+      "end": 93.00999999999999,
+      "en": "So we clearly need to address this issue.",
+      "zh": "顯然必須處理。"
+    },
+    {
+      "start": 93.78999999999999,
+      "end": 103.12,
+      "en": "To do so, let's learn a bit more how the errors are handled by Flattening Operators and how can we live with them and control them in our favor.",
+      "zh": "進一步學習展平運算子如何處理錯誤，以及如何掌控與運用。"
+    },
+    {
+      "start": 106.44,
+      "end": 114.6,
+      "en": "Let's now have a look at what happens when the inner Observable provided to 'concatMap' operator emits an error.",
+      "zh": "先看看 concatMap 的內部 Observable 發出 error 會怎樣。"
+    },
+    {
+      "start": 115.25999999999999,
+      "end": 122.46,
+      "en": "As a side note, the behavior presented here will be the same for all Flattening Operators, not only 'concatMap'.",
+      "zh": "順帶一提，這裡的行為對所有展平運算子都相同，不只是 concatMap。"
+    },
+    {
+      "start": 123.53,
+      "end": 135.18,
+      "en": "Let's have a look at this example. So, the source Observable emits a value which reaches the Flattening Operator. In this example, let it be the 'concatMap' operator.",
+      "zh": "這個例子，來源發出值，抵達展平運算子，這裡使用 concatMap。"
+    },
+    {
+      "start": 135.74,
+      "end": 143.87,
+      "en": "So, a new inner Subscription is made to the Observable created using the 'getDataObservable' function.",
+      "zh": "它對 getDataObservable 產生的 Observable 建立新的內部訂閱。"
+    },
+    {
+      "start": 144.44,
+      "end": 150.46,
+      "en": "And let's say that this time this inner Observable emits an error after some time.",
+      "zh": "假設這次過一段時間，內部 Observable 發出 error。"
+    },
+    {
+      "start": 151.28,
+      "end": 152.32999999999998,
+      "en": "What happens now?",
+      "zh": "現在會怎樣？"
+    },
+    {
+      "start": 153.5,
+      "end": 160.38,
+      "en": "Previously, we saw that in case of the complete notification, 'concatMap' didn't reemit it to the output.",
+      "zh": "先前看到，內部 complete 不會由 concatMap 重新發到輸出。"
+    },
+    {
+      "start": 161.06,
+      "end": 164.32,
+      "en": "This is different for the error notifications.",
+      "zh": "error 不一樣。"
+    },
+    {
+      "start": 164.72,
+      "end": 170.66,
+      "en": "In this case, the inner Observable's error will be reemitted to the output.",
+      "zh": "這時，內部 error 會傳到輸出。"
+    },
+    {
+      "start": 171.59,
+      "end": 181.19,
+      "en": "This is important to remember as the error will also end our main/outer Subscription, so everything will stop working.",
+      "zh": "這很重要，因為錯誤也會結束主要、外層訂閱，所以全部停止。"
+    },
+    {
+      "start": 181.55,
+      "end": 185.69,
+      "en": "And this is exactly what we've experienced in the coding section we just saw.",
+      "zh": "正是剛才實作遇到的情況。"
+    },
+    {
+      "start": 186.53,
+      "end": 197.89,
+      "en": "As a side note, the Flattening Operator will also unsubscribe from the source Observable at this point, as it's no longer relevant to keep it because nothing more will happen there.",
+      "zh": "順帶一提，展平運算子此時也會取消對來源的訂閱，因為不會再有後續，保留已沒意義。"
+    },
+    {
+      "start": 198.82999999999998,
+      "end": 204.2,
+      "en": "Let's now see how can we prevent this error from stopping our main Subscription?",
+      "zh": "如何避免 error 停止主訂閱？"
+    },
+    {
+      "start": 207.53,
+      "end": 214.65,
+      "en": "Let's say we'd like to mask the error and hide it from the output, so our Observer wouldn't get this error.",
+      "zh": "假設想遮蔽錯誤，不傳到輸出，讓 Observer 不收到它。"
+    },
+    {
+      "start": 215.32999999999998,
+      "end": 221.66,
+      "en": "We could do something like this: have the source at the top, as always, then the 'concatMap' operator",
+      "zh": "可以這樣：最上方來源，接著 concatMap，"
+    },
+    {
+      "start": 222.07999999999998,
+      "end": 233.36,
+      "en": "and then, below, add one more stage to our operators' pipeline, namely a 'catchError' operator, which would map the error to the EMPTY Observable,",
+      "zh": "下方再多加一個管線階段，也就是 catchError，將 error 映射成 EMPTY，"
+    },
+    {
+      "start": 233.57,
+      "end": 240.8,
+      "en": "which just completes immediately, so no error, but a complete notification would be passed to the output instead.",
+      "zh": "它只立即完成，所以輸出會得到 complete，而不是 error。"
+    },
+    {
+      "start": 241.85,
+      "end": 247.69,
+      "en": "So, if some value would be emitted, it would reach the 'concatMap' operator.",
+      "zh": "因此，來源發出值，抵達 concatMap，"
+    },
+    {
+      "start": 248.12,
+      "end": 253.01,
+      "en": "Then, let's say the inner Observable emits an error.",
+      "zh": "假設內部 Observable 發出 error，"
+    },
+    {
+      "start": 253.99,
+      "end": 263.08,
+      "en": "'concatMap' will reemit this error to the output. And in this case, the concatMap's output is the",
+      "zh": "concatMap 將 error 傳出，而它的輸出就是"
+    },
+    {
+      "start": 263.08,
+      "end": 264.29,
+      "en": "catchError's input.",
+      "zh": "catchError 的輸入。"
+    },
+    {
+      "start": 264.64,
+      "end": 275.59000000000003,
+      "en": "So this error will be replaced with the EMPTY Observable, which will just emit a single complete notification, which 'catchError' will pass to its output.",
+      "zh": "所以 error 被替換成 EMPTY，只發出一個 complete，再由 catchError 傳到輸出。"
+    },
+    {
+      "start": 276.34000000000003,
+      "end": 278.38,
+      "en": "Let's try this in the coding part.",
+      "zh": "在實作試試。"
+    },
+    {
+      "start": 281.52,
+      "end": 285.76,
+      "en": "OK, we're back to our code, and it's exactly the same as we left it.",
+      "zh": "回到程式，與剛才完全相同。"
+    },
+    {
+      "start": 286.38,
+      "end": 296.42,
+      "en": "So, let's try to apply the 'catchError' operator after the 'concatMap' operator to catch the error notification so it doesn't reach our Observer.",
+      "zh": "嘗試在 concatMap 後加 catchError，攔截錯誤，避免抵達 Observer。"
+    },
+    {
+      "start": 297.18,
+      "end": 303.84,
+      "en": "I'll add the 'catchError' operator, which must be imported from 'rxjs/operators'.",
+      "zh": "加入 catchError，從 rxjs/operators 匯入。"
+    },
+    {
+      "start": 304.17,
+      "end": 311.03,
+      "en": "And let's provide a fallback Observable in case an error notification reaches this 'catchError' operator.",
+      "zh": "提供備援 Observable，在錯誤抵達時使用。"
+    },
+    {
+      "start": 311.76,
+      "end": 314.79,
+      "en": "So, we don't care about the error value.",
+      "zh": "不關心錯誤值，"
+    },
+    {
+      "start": 315.75,
+      "end": 321.65,
+      "en": "We'd just like to use the EMPTY Observable as the fallback in case of an error.",
+      "zh": "只想用 EMPTY 作為備援。"
+    },
+    {
+      "start": 322.02,
+      "end": 332.1,
+      "en": "So, let's import this EMPTY Observable from 'rxjs'. And as a reminder, the EMPTY Observable emits a complete notification immediately after subscribing.",
+      "zh": "從 rxjs 匯入 EMPTY。提醒，它在訂閱後立即發出 complete，"
+    },
+    {
+      "start": 332.4,
+      "end": 333.81,
+      "en": "And that's all it does.",
+      "zh": "只做這件事。"
+    },
+    {
+      "start": 334.5,
+      "end": 336.9,
+      "en": "OK, so let's run the code now.",
+      "zh": "執行程式。"
+    },
+    {
+      "start": 337.53,
+      "end": 341.85,
+      "en": "First, let's use some valid endpoint: 'food', for example.",
+      "zh": "先用有效端點，例如 food。"
+    },
+    {
+      "start": 343.65,
+      "end": 350.18,
+      "en": "OK, it works. Let's clear the console and type in 'something-incorrect'.",
+      "zh": "正常，清除主控台，改輸入 something-incorrect。"
+    },
+    {
+      "start": 352.07,
+      "end": 358.75,
+      "en": "OK, it didn't fail. Great! So let's now type in 'food' once again.",
+      "zh": "沒有出錯，很好！再輸入 food。"
+    },
+    {
+      "start": 360.55,
+      "end": 361.33,
+      "en": "And...",
+      "zh": "接著……"
+    },
+    {
+      "start": 362.2,
+      "end": 370.45,
+      "en": "It doesn't work! Why? That's because this isn't the correct approach to achieve what we wanted. To explain",
+      "zh": "不能用了！為什麼？因為這不是達成目標的正確方式。為了解釋，"
+    },
+    {
+      "start": 370.45,
+      "end": 380.62,
+      "en": "this, let's add the complete notification handler over here, and console log 'Completed', like this.",
+      "zh": "加入 complete 處理函式，記錄「Completed」。"
+    },
+    {
+      "start": 381.01,
+      "end": 388.21,
+      "en": "Let's run our code once more and let's provide a valid 'food' endpoint.",
+      "zh": "再執行，提供有效的 food 端點。"
+    },
+    {
+      "start": 390.05,
+      "end": 401.47,
+      "en": "And we can see that it works fine, and if I type in 'something-incorrect', like this, and click 'Fetch', we can see that our main Subscription completes.",
+      "zh": "正常運作，但輸入 something-incorrect，按 Fetch，就會看到主訂閱完成。"
+    },
+    {
+      "start": 401.65999999999997,
+      "end": 410.32,
+      "en": "So even though we caught the error, we converted it into a complete notification, which still ends the main, the outer Subscription.",
+      "zh": "因此，即使攔截了錯誤，卻轉成 complete，仍然結束主要、外層訂閱。"
+    },
+    {
+      "start": 411.08,
+      "end": 419.81,
+      "en": "Sometimes that's what we want, but in this example, we'd like our app to continue working after we try to fetch the data from some incorrect endpoint.",
+      "zh": "有時這正是需求，但這個例子希望，使用錯誤端點後，應用程式仍能繼續。"
+    },
+    {
+      "start": 420.64,
+      "end": 422.86,
+      "en": "We need to take some other approach.",
+      "zh": "需要另一種做法。"
+    },
+    {
+      "start": 423.04,
+      "end": 426.42,
+      "en": "Let's now see a diagram which will address this issue.",
+      "zh": "接著用圖解決問題。"
+    }
+  ]
+}

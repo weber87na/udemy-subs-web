@@ -1,0 +1,79 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19595244",
+  "title": "course introduction",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "69cc1f29fbb3d13b86102703361083ab0a476e44a3d3782f30dbea89e96dba9e",
+  "cues": [
+    {
+      "start": 1.15,
+      "end": 12.25,
+      "en": "If you get bored in those regular CSF courses where the instructor just builds web pages and want to try something new that takes your CSF skills to the next level by using different creative approaches.",
+      "zh": "如果你已經厭倦一般 CSS 課程中，講師只是不斷製作網頁，想嘗試新東西，用不同的創意方法提升 CSS 技巧，"
+    },
+    {
+      "start": 12.25,
+      "end": 21.3,
+      "en": "Or if you just want to push all your CSF skills to their limits and learn how to use them to create shapes drawings and logos then this course is for you.",
+      "zh": "或者想挑戰 CSS 能力的極限，學習用它製作形狀、繪圖與標誌，那麼這門課就是為你準備的。"
+    },
+    {
+      "start": 21.94,
+      "end": 32.26,
+      "en": "I'm Ahmed Sadik a full stack web developer and designer with more than eight years of experience and I want to welcome you to my creative C.S. s drawing course.",
+      "zh": "我是 Ahmed Sadik，一位有超過八年經驗的全端網頁開發者與設計師，歡迎來到我的創意 CSS 繪圖課程。"
+    },
+    {
+      "start": 32.26,
+      "end": 40.12,
+      "en": "This course will help you get the most out of your CSF skills you'll create more than 20 different shapes logos and drawings.",
+      "zh": "這門課能讓你充分發揮 CSS 技巧，製作超過 20 種不同的形狀、標誌與圖案。"
+    },
+    {
+      "start": 40.12,
+      "end": 47.19,
+      "en": "Some of them are complex in ways that are different from web pages and the methods we'll use to solve these creative puzzles are also different.",
+      "zh": "其中有些作品的複雜方式和網頁不同，用來解開這些創意謎題的方法也不一樣。"
+    },
+    {
+      "start": 47.2,
+      "end": 57.57,
+      "en": "That means this course will help you open your mind to things you never knew you could create with CSX and hopefully you'll learn to see more of the fun imaginative side of CSX.",
+      "zh": "這能幫助你開拓思路，發現從未想過能用 CSS 做出的東西，也希望讓你在每堂課看見 CSS 更有趣、更富想像力的一面。"
+    },
+    {
+      "start": 57.61,
+      "end": 69.44,
+      "en": "In each lesson a very important heads up though before taking this course you should have basic knowledge of CSX things like positioning elements on the screen or adding borders and backgrounds.",
+      "zh": "不過上課前有件重要的事：你應具備 CSS 基礎，例如在畫面定位元素、加入邊框與背景。"
+    },
+    {
+      "start": 69.49,
+      "end": 70.11,
+      "en": "OK.",
+      "zh": "好。"
+    },
+    {
+      "start": 70.39,
+      "end": 75.45,
+      "en": "OK with that let's take a look at the examples we'll be creating throughout this course.",
+      "zh": "接著看看這門課會製作的範例。"
+    },
+    {
+      "start": 75.49,
+      "end": 78.34,
+      "en": "So you'll know exactly what we're going to be doing.",
+      "zh": "讓你確切知道我們要做什麼。"
+    },
+    {
+      "start": 78.37,
+      "end": 78.88,
+      "en": "Enjoy.",
+      "zh": "希望你喜歡。"
+    }
+  ]
+}

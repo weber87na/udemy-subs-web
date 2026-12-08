@@ -1,0 +1,133 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322480",
+  "title": "Module Introduction",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "58113bb68bad11d00d6cf8c4095542c7a5d092ba11485d9e20a56d227b991787",
+  "cues": [
+    {
+      "start": 2.44,
+      "end": 9.07,
+      "en": "So far, we've created the Observables manually by using the 'new Observable' constructor and passing",
+      "zh": "目前為止，我們手動使用 new Observable 建構函式建立 Observable，並把"
+    },
+    {
+      "start": 9.07,
+      "end": 20.07,
+      "en": "our logic of the Observable as a callback. Often the logic of the Observable can get quite complicated and defining it each time we'd like to create a new one might not be the best idea.",
+      "zh": "自身邏輯作為回呼傳入。邏輯可能很複雜，每次建立新 Observable 都重新定義，不一定是好做法。"
+    },
+    {
+      "start": 20.74,
+      "end": 28.78,
+      "en": "Even with a simple logic like the one in this code, there's a lot of boilerplate which we need to repeat each time we would like to create a similar Observable.",
+      "zh": "即使像這段程式碼這麼簡單的邏輯，每次建立類似 Observable，都得重複很多樣板程式碼。"
+    },
+    {
+      "start": 29.5,
+      "end": 38.77,
+      "en": "RxJS comes here with a lot of help. For all the popular and common scenarios, RxJS has an extensive set of Creation Functions.",
+      "zh": "RxJS 提供很大幫助，針對常見情境準備了豐富的建立函式。"
+    },
+    {
+      "start": 39.6,
+      "end": 45.51,
+      "en": "A Creation Function provides an easy way to create a new Observable with certain popular behavior.",
+      "zh": "建立函式讓我們輕鬆建立具備某種常見行為的新 Observable。"
+    },
+    {
+      "start": 45.93,
+      "end": 48.96,
+      "en": "And RxJS provides many Creation Functions.",
+      "zh": "RxJS 提供許多建立函式。"
+    },
+    {
+      "start": 49.41,
+      "end": 55.5,
+      "en": "We have already seen the 'ajax' function, which allows us to create Observables making HTTP calls.",
+      "zh": "已經看過 ajax，可以建立發出 HTTP 呼叫的 Observable。"
+    },
+    {
+      "start": 56.22,
+      "end": 60.6,
+      "en": "In this section, we'll cover a few of the most important and popular ones.",
+      "zh": "本章會介紹幾個最重要、最常用的。"
+    },
+    {
+      "start": 61.2,
+      "end": 67.44,
+      "en": "First, the 'of' creation function, which just emits the values provided as arguments and completes.",
+      "zh": "首先是 of，發出作為引數提供的值，然後完成。"
+    },
+    {
+      "start": 68.19,
+      "end": 70.14,
+      "en": "Next will be the 'from' function.",
+      "zh": "接著是 from。"
+    },
+    {
+      "start": 70.56,
+      "end": 75.45,
+      "en": "It can convert things like arrays, promises, iterables into an Observable.",
+      "zh": "能把陣列、Promise、可迭代物件等轉成 Observable。"
+    },
+    {
+      "start": 76.42,
+      "end": 88.21000000000001,
+      "en": "The 'fromEvent' creation function allows us to create an Observable from some event target. Subscribing and unsubscribing works here like 'add' and 'removeEventListener'.",
+      "zh": "fromEvent 能從事件目標建立 Observable，這裡訂閱與取消訂閱，就像 addEventListener 與 removeEventListener。"
+    },
+    {
+      "start": 89.22,
+      "end": 99.75,
+      "en": "'interval' and 'timer' functions will generate an Observable which emits notifications with some delay or in intervals. Just like 'setTimeout' and 'setInterval' would work.",
+      "zh": "interval 與 timer 會建立有延遲或固定間隔發出通知的 Observable，類似 setTimeout 與 setInterval。"
+    },
+    {
+      "start": 100.69,
+      "end": 110.87,
+      "en": "'forkJoin' accepts an array of Observables as input. After all these Observables complete, it emits a set of the latest values emitted by each of them.",
+      "zh": "forkJoin 接受 Observable 陣列，等它們全部完成，發出各自最近值組成的集合。"
+    },
+    {
+      "start": 111.31,
+      "end": 115.63,
+      "en": "Very useful if you need to wait for the result of a couple of HTTP calls.",
+      "zh": "需要等待幾個 HTTP 呼叫結果時很有用。"
+    },
+    {
+      "start": 116.75,
+      "end": 127.85,
+      "en": "'combineLatest' also accepts multiple input Observables. Each time any of them emits something new, a combined set of the latest values will be emitted as an array.",
+      "zh": "combineLatest 也接受多個 Observable，任何一個發出新值時，就以陣列發出組合後的最新值集合。"
+    },
+    {
+      "start": 128.72,
+      "end": 132.17,
+      "en": "There are more of these Creation Functions available in RxJS.",
+      "zh": "RxJS 還有更多建立函式。"
+    },
+    {
+      "start": 132.17,
+      "end": 135.68,
+      "en": "However, these ones make a great set to start with.",
+      "zh": "不過，這幾個已是很好的入門組合。"
+    },
+    {
+      "start": 136.13,
+      "end": 141.63,
+      "en": "As a side note, the Creation Functions are also called Creation Operators.",
+      "zh": "順帶一提，建立函式也稱為建立運算子。"
+    },
+    {
+      "start": 142.1,
+      "end": 149.15,
+      "en": "I'll keep using the term Creation Functions, so it's not confusing with the Pipeable Operators, which we will talk about later in the course.",
+      "zh": "我會持續用「建立函式」這個名稱，避免與後面介紹的可串接運算子混淆。"
+    }
+  ]
+}

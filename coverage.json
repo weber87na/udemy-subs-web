@@ -1,0 +1,59 @@
+{
+  "complete": true,
+  "courses": [
+    {
+      "courseId": "2195176",
+      "title": "Google Chrome Extension Development From Beginning",
+      "videos": 19,
+      "translated": 19,
+      "articles": 4,
+      "cues": 1491,
+      "durationSeconds": 8321.560000000001,
+      "pending": []
+    },
+    {
+      "courseId": "1726420",
+      "title": "RxJs In Practice (with FREE E-Book)",
+      "videos": 40,
+      "translated": 40,
+      "articles": 5,
+      "cues": 2601,
+      "durationSeconds": 15966.640000000003,
+      "pending": []
+    },
+    {
+      "courseId": "3548982",
+      "title": "RxJS 7 and Observables: Introduction",
+      "videos": 69,
+      "translated": 69,
+      "articles": 5,
+      "cues": 2694,
+      "durationSeconds": 19804.660000000003,
+      "pending": []
+    },
+    {
+      "courseId": "1442960",
+      "title": "Angular Material In Depth (Angular 22)",
+      "videos": 42,
+      "translated": 42,
+      "articles": 2,
+      "cues": 3802,
+      "durationSeconds": 22770.100000000002,
+      "pending": []
+    },
+    {
+      "courseId": "3034356",
+      "title": "Creative CSS Drawing Course : Make Art With CSS",
+      "videos": 41,
+      "translated": 41,
+      "articles": 1,
+      "cues": 4483,
+      "durationSeconds": 23027.340000000007,
+      "pending": []
+    }
+  ],
+  "videos": 211,
+  "cues": 15071,
+  "translator": "Codex",
+  "translationApiUsed": false
+}

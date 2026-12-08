@@ -1,0 +1,163 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323378",
+  "title": "Flattening Operators - switchMap",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "68380cb7ace99cbec17cde70cfadd675779ee2fdde7ceceaad6faa8d735d8004",
+  "cues": [
+    {
+      "start": 1.46,
+      "end": 11.75,
+      "en": "The 'concatMap' operator queued the values coming from the source Observable and handled each one of them one by one, waiting for the previous one to finish.",
+      "zh": "concatMap 將來源值排入佇列，逐一處理，等前一個結束。"
+    },
+    {
+      "start": 12.69,
+      "end": 21.16,
+      "en": "Let's now have a look at how the 'switchMap' operator handles concurrency. So, we use it in the same fashion as the 'concatMap' operator.",
+      "zh": "看看 switchMap 如何處理並行，使用方式與 concatMap 相同。"
+    },
+    {
+      "start": 21.21,
+      "end": 25.17,
+      "en": "We provide the function returning an Observable for each value.",
+      "zh": "提供函式，針對每個值傳回 Observable。"
+    },
+    {
+      "start": 26.47,
+      "end": 30.68,
+      "en": "Let's now see what will happen when the source starts emitting the values.",
+      "zh": "來源開始發出值時會如何？"
+    },
+    {
+      "start": 31.12,
+      "end": 35.86,
+      "en": "So first, let's say it emits a value 'A' which reaches the switchMap's logic.",
+      "zh": "假設先發出 A，抵達 switchMap。"
+    },
+    {
+      "start": 36.37,
+      "end": 44.89,
+      "en": "And as with all flattening operators a new inner Observable is generated and the switchMap's logic subscribes to this Observable.",
+      "zh": "和所有展平運算子一樣，產生新的內部 Observable，並訂閱它。"
+    },
+    {
+      "start": 45.94,
+      "end": 53.65,
+      "en": "The response takes some time to finish, so we wait. And suddenly, a new value 'B' is emitted by the source",
+      "zh": "回應需要時間，所以等待，忽然來源"
+    },
+    {
+      "start": 53.65,
+      "end": 60.15,
+      "en": "Observable. So, it reaches the 'switchMap' operator. And what happens next?",
+      "zh": "發出 B，抵達 switchMap，接著會怎樣？"
+    },
+    {
+      "start": 61.23,
+      "end": 70.33,
+      "en": "So, the 'concatMap' operator waited for the previous inner Subscription to finish. 'switchMap', on the other hand, doesn't wait for that to happen.",
+      "zh": "concatMap 會等前個內部訂閱結束，但 switchMap 不等。"
+    },
+    {
+      "start": 70.83,
+      "end": 79.68,
+      "en": "Instead, it just cancels the previous Subscription by unsubscribing and immediately starts a new one for the new value.",
+      "zh": "它直接取消前個訂閱，立即為新值建立新訂閱。"
+    },
+    {
+      "start": 80.62,
+      "end": 84.13,
+      "en": "We can say that it switches to the new one.",
+      "zh": "可以說，切換到新的。"
+    },
+    {
+      "start": 85.34,
+      "end": 91.61,
+      "en": "And let's say that this new one emits some value, which is passed to the output and then completes.",
+      "zh": "假設新訂閱發出值，傳到輸出，然後完成。"
+    },
+    {
+      "start": 93.4,
+      "end": 104.65,
+      "en": "So, if we're not interested in waiting for the previous Subscription to finish and would like to start the new one as quickly as possible, 'switchMap' might be a good choice.",
+      "zh": "如果不想等前個訂閱結束，希望盡快開始新的，switchMap 可能很適合。"
+    },
+    {
+      "start": 105.28,
+      "end": 113.14,
+      "en": "However, be careful of an important pitfall it might have when using HTTP request for storing data on the server.",
+      "zh": "但如果用 HTTP 請求儲存伺服器資料，要小心重要陷阱。"
+    },
+    {
+      "start": 114.03999999999999,
+      "end": 121.96,
+      "en": "Imagine a scenario in which we make such call by using 'switchMap' and when a Subscription is made,",
+      "zh": "想像用 switchMap 發出這種呼叫，訂閱建立時，"
+    },
+    {
+      "start": 122.32,
+      "end": 131.83,
+      "en": "the HTTP request starts immediately and our web browser says to the operating system to initialize the HTTP request and send some data.",
+      "zh": "HTTP 請求立刻開始，瀏覽器要求作業系統初始化請求、傳送資料。"
+    },
+    {
+      "start": 132.52,
+      "end": 136.82999999999998,
+      "en": "When we cancel such Subscription, we won't receive the response,",
+      "zh": "取消訂閱後，我們不再收到回應，"
+    },
+    {
+      "start": 137.17000000000002,
+      "end": 148.21,
+      "en": "however, the request might have already been sent and will reach the server anyway. So, unsubscribing doesn't guarantee that the request won't reach the server.",
+      "zh": "但請求可能早已送出，仍會抵達伺服器。因此，取消訂閱不保證請求不會到伺服器。"
+    },
+    {
+      "start": 149.18,
+      "end": 159.8,
+      "en": "Also, if the next HTTP request would be sent very quickly, that previous cancelled request might reach the server after our most recent request.",
+      "zh": "另外，如果下一個請求很快送出，前個已取消請求可能在最新請求之後才到伺服器。"
+    },
+    {
+      "start": 159.81,
+      "end": 162.62,
+      "en": "So the data would be out of order there.",
+      "zh": "那裡的資料順序就會錯亂。"
+    },
+    {
+      "start": 163.57,
+      "end": 172.66,
+      "en": "So, when using 'switchMap' together with HTTP requests, which save something on the server, the outcome might be unpredictable.",
+      "zh": "因此，用 switchMap 搭配儲存資料的 HTTP 請求，結果可能難以預期。"
+    },
+    {
+      "start": 173.76,
+      "end": 184.92,
+      "en": "On the other hand, the 'switchMap' flattening operator is useful if you'd like to fetch something from the server and you just care about the result of the response for the latest value coming from",
+      "zh": "另一方面，如果只是向伺服器取得資料，只關心來源"
+    },
+    {
+      "start": 184.92,
+      "end": 191.07,
+      "en": "the source Observable. In that case, using 'switchMap' will make your code react the quickest,",
+      "zh": "最新值對應的回應，switchMap 就很實用。這時它能讓程式最快回應，"
+    },
+    {
+      "start": 191.07,
+      "end": 196.95,
+      "en": "and you'll also be sure that you get the response for the latest value emitted by the source Observable.",
+      "zh": "也能確保收到的是來源最新值的結果。"
+    },
+    {
+      "start": 198.18,
+      "end": 203.34,
+      "en": "Let's now have a look at the last flattening operator we'll cover here - the 'mergeMap' operator.",
+      "zh": "接著看最後介紹的展平運算子 mergeMap。"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28719572",
+  "title": "Angular Material Radio Button",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "237899c830d797e1f4f05252b0710b1f857865e4ee6568fc91118209139b26a0",
+  "cues": [
+    {
+      "start": 3.84,
+      "end": 13.83,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to introduce another very commonly used English material form component, which is going to be the radio button.",
+      "zh": "各位好，歡迎回來；這一堂介紹另一個常用的 Angular Material 表單元件：單選按鈕。"
+    },
+    {
+      "start": 14.1,
+      "end": 20.31,
+      "en": "So let's go ahead and let's add here to this angular, reactive form radio button control.",
+      "zh": "我們仍然使用這個回應式表單。"
+    },
+    {
+      "start": 20.49,
+      "end": 25.53,
+      "en": "And we're going to do that, for example, for the category property or even.",
+      "zh": "原本提到分類，不過這裡要處理的是"
+    },
+    {
+      "start": 25.53,
+      "end": 33.06,
+      "en": "Let's take instead the coarse type properties so a course can either be a free course or a premium course in our form.",
+      "zh": "課程類型，可以是免費或付費課程。"
+    },
+    {
+      "start": 33.06,
+      "end": 36.36,
+      "en": "So these are two mutually exclusive options.",
+      "zh": "這兩個選項互斥。"
+    },
+    {
+      "start": 36.63,
+      "end": 40.59,
+      "en": "This type of field is very well modeled by a radio button.",
+      "zh": "因此非常適合使用單選按鈕。"
+    },
+    {
+      "start": 40.71,
+      "end": 48.87,
+      "en": "So let's go ahead and let's head over here to the template of our form we have here the first form field that we have covered on the previous lesson.",
+      "zh": "前一堂完成了文字輸入欄位。"
+    },
+    {
+      "start": 49.08,
+      "end": 55.2,
+      "en": "But right now, let's add here a new form field, which is going to be the course type radio button.",
+      "zh": "現在加入課程類型。"
+    },
+    {
+      "start": 55.35,
+      "end": 63.75,
+      "en": "So unlike the case of input fields, we don't need a material form field directive wrapping our radio button.",
+      "zh": "注意這次不需要 mat-form-field 容器。"
+    },
+    {
+      "start": 63.87,
+      "end": 67.17,
+      "en": "Instead, we can add it directly to the form.",
+      "zh": "直接把控制項放在表單裡。"
+    },
+    {
+      "start": 67.29,
+      "end": 73.98,
+      "en": "Let's add here a Material Review Group directive, and let's added some basic styling.",
+      "zh": "這裡使用 mat-radio-group。"
+    },
+    {
+      "start": 74.25,
+      "end": 80.4,
+      "en": "Let's adhere to the class course type, and let's already link these to our reactive form.",
+      "zh": "加上 course-type 樣式，並連結回應式表單。"
+    },
+    {
+      "start": 80.61,
+      "end": 83.67,
+      "en": "So this is the field that we want to link it to category.",
+      "zh": "這裡先提到要連結 category 欄位。"
+    },
+    {
+      "start": 83.85,
+      "end": 91.26,
+      "en": "So let's apply here the Form Control Name Directive, and let's link these to the course type form field.",
+      "zh": "接著使用 formControlName 指令，實際連到 courseType 表單欄位。"
+    },
+    {
+      "start": 91.59,
+      "end": 98.28,
+      "en": "Now you say that these radial group, we are going to be able to add the multiple options for our radio button.",
+      "zh": "接著在群組裡加入選項。"
+    },
+    {
+      "start": 98.55,
+      "end": 102.53999999999999,
+      "en": "For that, we can have here the Directive Matt review.",
+      "zh": "每個選項都使用一個 mat-radio-button。"
+    },
+    {
+      "start": 102.53999999999999,
+      "end": 107.85,
+      "en": "But then so we need one instance of this directive put option in the radio button.",
+      "zh": "這裡分別放入兩個單選按鈕。"
+    },
+    {
+      "start": 108.12,
+      "end": 112.38,
+      "en": "First, let's start by adding here the text that we want to display to the user.",
+      "zh": "按鈕之間的內容就是顯示文字。"
+    },
+    {
+      "start": 112.47,
+      "end": 117.9,
+      "en": "So a course can either be free or it can also be a premium course.",
+      "zh": "一個是 Free，另一個是 Premium。"
+    },
+    {
+      "start": 118.11,
+      "end": 127.77,
+      "en": "And when the user chooses one of these options, so this is the text that the user is going to see on the screen, then a value is going to be assigned here to this field.",
+      "zh": "選取按鈕時，會將對應的值寫入表單。"
+    },
+    {
+      "start": 128.13,
+      "end": 132.24,
+      "en": "The value can be specified here using the value property.",
+      "zh": "這個值由 value 屬性指定。"
+    },
+    {
+      "start": 132.39,
+      "end": 136.59,
+      "en": "In this case, this is going to be the value free and here.",
+      "zh": "第一個設成 free。"
+    },
+    {
+      "start": 136.62,
+      "end": 138.87,
+      "en": "The value is going to be premium.",
+      "zh": "第二個設成 premium。"
+    },
+    {
+      "start": 139.02,
+      "end": 143.15,
+      "en": "So you can see that in this case, the text and the value are very similar.",
+      "zh": "這裡的顯示文字和實際值很相近。"
+    },
+    {
+      "start": 143.16,
+      "end": 145.21,
+      "en": "But this does not have to be the case.",
+      "zh": "但這並非必要。"
+    },
+    {
+      "start": 145.23,
+      "end": 149.31,
+      "en": "The value can be completely different from the description text.",
+      "zh": "顯示文字和實際值可以完全不同。"
+    },
+    {
+      "start": 149.49,
+      "end": 155.04,
+      "en": "Let's now have a quick look at these review, but then in action, we're going to switch here to a larger window.",
+      "zh": "切換到較大的畫面測試。"
+    },
+    {
+      "start": 155.16,
+      "end": 162.72,
+      "en": "Let's go to the Create New Course screen, and as we can see, we have here our radio button with the two options available.",
+      "zh": "建立課程時，已經能看到兩個選項。"
+    },
+    {
+      "start": 162.93,
+      "end": 167.55,
+      "en": "We can see that the radio buttons are slightly too close to each other.",
+      "zh": "不過目前它們靠得太近。"
+    },
+    {
+      "start": 167.79,
+      "end": 169.87,
+      "en": "We can fix this in the following way.",
+      "zh": "我們來調整一下。"
+    },
+    {
+      "start": 169.89,
+      "end": 174.84,
+      "en": "We're going to switch back here to our step one component where our form is.",
+      "zh": "打開第一步元件的 CSS。"
+    },
+    {
+      "start": 175.02,
+      "end": 177.66,
+      "en": "And we can add here some custom cases.",
+      "zh": "加入自訂樣式。"
+    },
+    {
+      "start": 177.81,
+      "end": 184.8,
+      "en": "Let's target here the Met radio button element, and let's simply give it the right margin.",
+      "zh": "替 mat-radio-button 設定右邊距。"
+    },
+    {
+      "start": 185.04,
+      "end": 188.09,
+      "en": "Let's up here a margin of five pixels.",
+      "zh": "這裡設成 5px。"
+    },
+    {
+      "start": 188.13,
+      "end": 196.26,
+      "en": "And if you know, check how the form looks like, we can see that now the two buttons are correctly separated from each other.",
+      "zh": "現在兩個選項之間就有間距了。"
+    },
+    {
+      "start": 196.56,
+      "end": 202.26,
+      "en": "This particular component, the radio button component, does not have a lot of customization options,",
+      "zh": "這個元件只有少數幾個設定。"
+    },
+    {
+      "start": 202.41,
+      "end": 212.95,
+      "en": "but one of them that is very useful is the ability to set certain of its options as being disabled, so you can do this via the disabled property.",
+      "zh": "其中 disabled 很實用。"
+    },
+    {
+      "start": 212.97,
+      "end": 219.5,
+      "en": "So if, for example, we disable here the free option, this is going to look like this in our forum,",
+      "zh": "例如可以停用 Free 選項。"
+    },
+    {
+      "start": 219.51,
+      "end": 225.9,
+      "en": "we can see that we can no longer click here on this option, but it still remains visible to the user.",
+      "zh": "停用後仍會顯示，但無法點選。"
+    },
+    {
+      "start": 226.11,
+      "end": 237.3,
+      "en": "As you can see, the material radial button is a very simple and straightforward component with not a lot of customization options and like many of the other components that we're going to be covering",
+      "zh": "可以看到，Material 單選按鈕很簡單直接，自訂選項也不多，和接下來要介紹的許多其他元件不同，"
+    },
+    {
+      "start": 237.32999999999998,
+      "end": 238.62,
+      "en": "in the rest of the course.",
+      "zh": "後面課程會繼續介紹那些元件。"
+    },
+    {
+      "start": 238.98,
+      "end": 249.18,
+      "en": "So just as a reminder, don't forget that this component does not need to be wrapped here in the material form field, as mentioned in the beginning of this lesson.",
+      "zh": "再提醒一次，它不需要包在 mat-form-field 裡。"
+    },
+    {
+      "start": 249.3,
+      "end": 256.32,
+      "en": "And now let's move on to a component with a bit more configuration options, which is going to be the material select box.",
+      "zh": "接下來介紹下拉選單。"
+    }
+  ]
+}

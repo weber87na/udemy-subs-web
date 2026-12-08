@@ -1,0 +1,445 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323368",
+  "title": "Flattening Operators - Static Example",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3b38911619fea7dac248bb81e5430cb8cbc06a1730c9092b94c197a368c64765",
+  "cues": [
+    {
+      "start": 1.44,
+      "end": 9.87,
+      "en": "Before I show you the first scenario, let's clarify one thing. I'll use the 'concatMap' operator in the diagrams to be specific.",
+      "zh": "第一個情境前，先釐清一點，圖中會具體使用 concatMap。"
+    },
+    {
+      "start": 10.14,
+      "end": 17.23,
+      "en": "However, most of the stuff I'll show you works exactly the same for all other Flattening Operators.",
+      "zh": "但大部分內容對其他展平運算子也完全相同。"
+    },
+    {
+      "start": 17.82,
+      "end": 22.59,
+      "en": "I'll let you know when we'll get to a scenario specific to the 'concatMap' operator.",
+      "zh": "遇到 concatMap 專屬情境時會告訴你。"
+    },
+    {
+      "start": 23.49,
+      "end": 31.56,
+      "en": "OK, let's begin. As previously, let's assume that we have some source Observable to which we've applied the 'concatMap' operator.",
+      "zh": "開始，和先前一樣，有來源並套用 concatMap。"
+    },
+    {
+      "start": 32.25,
+      "end": 37.93,
+      "en": "As you can see, the 'concatMap' has a 'newStream$' Observable passed to it.",
+      "zh": "可以看到，concatMap 收到 newStream$ Observable。"
+    },
+    {
+      "start": 38.55,
+      "end": 46.66,
+      "en": "This means that it will subscribe to this 'newStream$' Observable in reaction to the next notification coming from the source above.",
+      "zh": "表示它會回應上方來源的 next，訂閱 newStream$。"
+    },
+    {
+      "start": 47.32,
+      "end": 57.99,
+      "en": "But before this happens, let's start by subscribing to this combination of the source and 'concatMap' operator and this operator will underneath subscribe to the source Observable.",
+      "zh": "但在那之前，先訂閱來源與 concatMap 的組合，運算子底層再訂閱來源。"
+    },
+    {
+      "start": 58.17,
+      "end": 69.99,
+      "en": "Once again, the timeline at the top will represent the notifications emitted by the source Observable, and the bottom one will be the output presenting the outcome emitted by the 'concatMap' operator.",
+      "zh": "同樣，上方時間軸是來源發出的通知，下方則是 concatMap 的輸出結果。"
+    },
+    {
+      "start": 71.06,
+      "end": 77.9,
+      "en": "Let's now make something happen and let's say the source Observable emits some value. This value",
+      "zh": "假設來源發出某個值，它會"
+    },
+    {
+      "start": 77.9,
+      "end": 86.15,
+      "en": "will reach the concatMap's logic and it will create an inner Subscription to the provided 'newStream$' Observable.",
+      "zh": "抵達 concatMap，建立對 newStream$ 的內部訂閱。"
+    },
+    {
+      "start": 87.28999999999999,
+      "end": 96.47999999999999,
+      "en": "Let's say this 'newStream$' Observable always emits value '1' after some time, then value '2' and then completes after some more time.",
+      "zh": "假設 newStream$ 總是過一段時間發出 1，再發出 2，再過一段時間完成。"
+    },
+    {
+      "start": 96.89,
+      "end": 97.82,
+      "en": "So let's see this.",
+      "zh": "來看看。"
+    },
+    {
+      "start": 98.71000000000001,
+      "end": 109.03,
+      "en": "The concatMap's logic will pass the values '1' and '2' to the output unchanged. Generally Flattening",
+      "zh": "concatMap 會把 1、2 原封不動傳到輸出。一般來說，展平"
+    },
+    {
+      "start": 109.03,
+      "end": 113.5,
+      "en": "Operators pass all values from the inner Subscriptions to the output.",
+      "zh": "運算子會把內部訂閱的所有值傳到輸出。"
+    },
+    {
+      "start": 114.33,
+      "end": 121.59,
+      "en": "The last notification that will be emitted by the 'newStream$' Observable will be the complete notification.",
+      "zh": "newStream$ 最後發出的是 complete。"
+    },
+    {
+      "start": 122.65,
+      "end": 129.07,
+      "en": "The complete notification won't be passed to the output. And this is logical, passing the complete",
+      "zh": "這個 complete 不會傳到輸出，這很合理，如果直接傳出，"
+    },
+    {
+      "start": 129.07,
+      "end": 138.04,
+      "en": "notification through would end the whole Subscription, and everything would stop working after handling a single value emitted by the source.",
+      "zh": "整個訂閱就會結束，只處理一個來源值就停止。"
+    },
+    {
+      "start": 138.76,
+      "end": 145.21,
+      "en": "So, the complete notifications which happen in the inner Subscriptions are not passed further.",
+      "zh": "因此，內部訂閱的 complete 不會直接向外傳。"
+    },
+    {
+      "start": 146.48,
+      "end": 152.6,
+      "en": "OK, let's see now what would happen if we would have another value emitted by the source Observable.",
+      "zh": "如果來源再發出另一個值，會怎樣？"
+    },
+    {
+      "start": 153.23,
+      "end": 161.09,
+      "en": "Let's say a value 'B' was emitted sometime later. Once again, it will reach the concatMap's logic and this",
+      "zh": "假設稍後發出 B，也抵達 concatMap，這個"
+    },
+    {
+      "start": 161.09,
+      "end": 166.37,
+      "en": "logic will create a new inner Subscription to the 'newStream$' Observable.",
+      "zh": "邏輯會再次對 newStream$ 建立內部訂閱。"
+    },
+    {
+      "start": 167.29,
+      "end": 173.68,
+      "en": "As we've said previously, this 'newStream$' Observable always emits the same notifications, so this",
+      "zh": "如先前說的，newStream$ 總是發出相同通知，所以這"
+    },
+    {
+      "start": 173.68,
+      "end": 180.51,
+      "en": "time it will also emit values '1' and 2', which will be reemitted to the output.",
+      "zh": "次也發出 1、2，傳到輸出。"
+    },
+    {
+      "start": 180.88,
+      "end": 191.5,
+      "en": "And once again, the complete notification won't be reemitted, so the whole Subscription can still work further, waiting for new values to be emitted by the source",
+      "zh": "同樣，complete 不會直接傳出，整個訂閱還能繼續，等待來源"
+    },
+    {
+      "start": 191.5,
+      "end": 192.13,
+      "en": "Observable.",
+      "zh": "Observable 發出新值。"
+    },
+    {
+      "start": 193.44,
+      "end": 201,
+      "en": "So, this is what the flattening is about in the Flattening Operators name. During the course of our main/",
+      "zh": "這就是「展平」的意思。在主要的、"
+    },
+    {
+      "start": 201.03,
+      "end": 212.28,
+      "en": "/outer Subscription, the 'concatMap' operator has created two inner Subscriptions and all the values emitted by them were flattened to the single output",
+      "zh": "外層訂閱期間，concatMap 建立了兩個內部訂閱，把它們發出的所有值展平成下方"
+    },
+    {
+      "start": 212.31,
+      "end": 213.24,
+      "en": "we can see below.",
+      "zh": "單一輸出。"
+    },
+    {
+      "start": 214.24,
+      "end": 221.82999999999998,
+      "en": "As this is one of the hardest operators to understand well, we'll have a couple of coding sections regarding the Flattening Operators.",
+      "zh": "這是較難充分理解的運算子之一，因此會有幾個實作單元。"
+    },
+    {
+      "start": 222.55,
+      "end": 228.01,
+      "en": "Let's start with the first one in which we'll have a similar scenario to the one we see on the screen right now.",
+      "zh": "先看第一個，情境和目前畫面類似。"
+    },
+    {
+      "start": 231.3,
+      "end": 237.72,
+      "en": "In this part, we'll create an Observable which will emit two values spread in time, just as it was",
+      "zh": "這部分建立在不同時間發出兩個值的 Observable，和"
+    },
+    {
+      "start": 237.72,
+      "end": 246.69,
+      "en": "in the diagram. And then, we'll use the 'concatMap' Flattening Operator to map the emitted values into another Observable.",
+      "zh": "圖上一樣，再使用 concatMap，把值映射成另一個 Observable。"
+    },
+    {
+      "start": 247.64,
+      "end": 256.64,
+      "en": "Let's start with defining our source Observable. I'll create a new const 'source$' and use the 'new Observable'",
+      "zh": "先定義來源，建立 const source$，使用 new Observable"
+    },
+    {
+      "start": 256.91,
+      "end": 258.32,
+      "en": "constructor.",
+      "zh": "建構函式。"
+    },
+    {
+      "start": 259.87,
+      "end": 261.88,
+      "en": "And as the logic,",
+      "zh": "邏輯方面，"
+    },
+    {
+      "start": 263.95,
+      "end": 275.92,
+      "en": "we'll use 'setTimeout' and call 'subscriber.next' with value 'A' after two seconds. And let's copy this",
+      "zh": "用 setTimeout，在兩秒後呼叫 subscriber.next，發出 A。再複製"
+    },
+    {
+      "start": 275.92,
+      "end": 280.27,
+      "en": "one more time to emit value 'B' after five seconds.",
+      "zh": "一次，五秒後發出 B。"
+    },
+    {
+      "start": 281.34000000000003,
+      "end": 283.84000000000003,
+      "en": "OK, we have our source Observable.",
+      "zh": "來源準備好了。"
+    },
+    {
+      "start": 283.86,
+      "end": 293.28,
+      "en": "Let's see how it works. I'll use it here and subscribe to it. And let's console log every value, like",
+      "zh": "訂閱看看，每個值都記錄，像"
+    },
+    {
+      "start": 293.28,
+      "end": 293.64,
+      "en": "this.",
+      "zh": "這樣。"
+    },
+    {
+      "start": 294.9,
+      "end": 305.13,
+      "en": "Also, we can console log that the app has started over here, so we'll have a reference point when the code starts running.",
+      "zh": "也在這裡記錄應用程式已啟動，作為時間參考點。"
+    },
+    {
+      "start": 305.49,
+      "end": 307.14,
+      "en": "OK, let's run the code now.",
+      "zh": "執行。"
+    },
+    {
+      "start": 310.41,
+      "end": 316.85,
+      "en": "And after two seconds, we can see the value 'A', and after five seconds value 'B' is printed to the screen.",
+      "zh": "兩秒後看到 A，五秒後畫面印出 B。"
+    },
+    {
+      "start": 317.75,
+      "end": 321.32,
+      "en": "We can see that our source Observable functions properly.",
+      "zh": "來源確實正常運作。"
+    },
+    {
+      "start": 321.86,
+      "end": 327.4,
+      "en": "Let's now map each emitted value by this Observable into another Observable.",
+      "zh": "接著把每個值映射成另一個 Observable。"
+    },
+    {
+      "start": 328.16,
+      "end": 332.85,
+      "en": "We can achieve this by using a Flattening Operator, for example, 'concatMap'.",
+      "zh": "可以透過展平運算子，例如 concatMap 達成。"
+    },
+    {
+      "start": 333.5,
+      "end": 339.19,
+      "en": "So let's use the 'pipe' method on our Observable.",
+      "zh": "對 Observable 使用 pipe，"
+    },
+    {
+      "start": 340.33,
+      "end": 349.06,
+      "en": "And use 'concatMap' operator, which we need to import from 'rxjs/operators'. As",
+      "zh": "加入 concatMap，從 rxjs/operators 匯入。作為"
+    },
+    {
+      "start": 349.06,
+      "end": 359.57,
+      "en": "an argument, we provide a function to which the value, the emitted value will be passed and which can return an Observable.",
+      "zh": "引數的函式，會接收發出的值，並能傳回 Observable。"
+    },
+    {
+      "start": 360.19,
+      "end": 369.58,
+      "en": "So for now, let's make this inner Observable simple. We'll return here an Observable created by using the 'of' function,",
+      "zh": "目前讓內部 Observable 簡單一點，傳回用 of 建立的 Observable，"
+    },
+    {
+      "start": 370.9,
+      "end": 375.52,
+      "en": "which will emit values '1' and '2' and then complete.",
+      "zh": "發出 1、2 後完成。"
+    },
+    {
+      "start": 377.21,
+      "end": 381.58,
+      "en": "OK, before we run this, let's go through the code step by step.",
+      "zh": "執行前，逐步看程式。"
+    },
+    {
+      "start": 382.22,
+      "end": 393.11,
+      "en": "So first we have this source Observable, which will emit string value 'A' after two seconds. This next",
+      "zh": "先有來源，兩秒後發出字串 A。這個 next"
+    },
+    {
+      "start": 393.11,
+      "end": 398.12,
+      "en": "notification will reach the 'concatMap' Flattening Operator.",
+      "zh": "會抵達 concatMap 展平運算子。"
+    },
+    {
+      "start": 398.42,
+      "end": 407.63,
+      "en": "At this point, concatMap's logic will run the function we provide over here, which will generate a",
+      "zh": "此時，concatMap 執行這裡提供的函式，產生"
+    },
+    {
+      "start": 407.63,
+      "end": 413.06,
+      "en": "new inner Observable to which the concatMap operator will subscribe underneath.",
+      "zh": "新的內部 Observable，並在底層訂閱它。"
+    },
+    {
+      "start": 413.75,
+      "end": 421.97,
+      "en": "So in our case, concatMap's logic will subscribe to the Observable created using the 'of' function, over here.",
+      "zh": "這裡會訂閱 of 建立的 Observable。"
+    },
+    {
+      "start": 422.81,
+      "end": 430.36,
+      "en": "The values emitted by this inner Subscription to this inner Observable will then be flattened to the output.",
+      "zh": "這個內部訂閱發出的值，會展平到輸出。"
+    },
+    {
+      "start": 430.37,
+      "end": 439.04,
+      "en": "So our Observer will just receive those two next notifications with values '1' and '2' without knowing",
+      "zh": "Observer 因此只收到值為 1、2 的兩個 next，不知道"
+    },
+    {
+      "start": 439.04,
+      "end": 442.58,
+      "en": "that there were some additional Subscriptions happening above.",
+      "zh": "上方其實還有額外訂閱。"
+    },
+    {
+      "start": 444,
+      "end": 451.98,
+      "en": "And later on, after three more seconds, value 'B' will be emitted by the source and this next notification",
+      "zh": "再過三秒，來源發出 B，這個 next"
+    },
+    {
+      "start": 452.25,
+      "end": 459.42,
+      "en": "will, once again, reach the concatMap's logic, which will again call the function over here and create",
+      "zh": "再次抵達 concatMap，再次呼叫函式，建立"
+    },
+    {
+      "start": 459.42,
+      "end": 466.29,
+      "en": "an inner Subscription to the returned 'of' Observable. And once again, the emitted values",
+      "zh": "對傳回的 of Observable 的內部訂閱。同樣地，發出的"
+    },
+    {
+      "start": 466.29,
+      "end": 473.31,
+      "en": "'1' and '2' will be handled by the concatMap's logic, which will reemit them to the output.",
+      "zh": "1、2 由 concatMap 處理，再傳到輸出。"
+    },
+    {
+      "start": 474.54,
+      "end": 486.21,
+      "en": "As a side note, you may have noticed that we don't use the value emitted by the source Observable, and this is to keep things as simple as possible in this example. In the later examples we'll use",
+      "zh": "順帶一提，你可能注意到沒有使用來源值，是為了讓例子盡量簡單。後面的例子會用"
+    },
+    {
+      "start": 486.21,
+      "end": 488.88,
+      "en": "it to dynamically generate the inner Observable.",
+      "zh": "它動態產生內部 Observable。"
+    },
+    {
+      "start": 490.01,
+      "end": 492.8,
+      "en": "OK, enough talking, let's run this code.",
+      "zh": "說得夠多了，執行。"
+    },
+    {
+      "start": 498.47,
+      "end": 505.73,
+      "en": "That's for the value A... and that's for value 'B'. Great! So we can see that the next notifications emitted",
+      "zh": "這是 A 的結果，這是 B 的結果。很好，可以看到來源發出的 next"
+    },
+    {
+      "start": 505.73,
+      "end": 512.2,
+      "en": "by the source Observable were mapped into other Observables by using 'concatMap' operator.",
+      "zh": "透過 concatMap，映射成其他 Observable。"
+    },
+    {
+      "start": 512.84,
+      "end": 520.52,
+      "en": "Each of the two values caused a new inner Subscription to be made to the 'of' Observable, and all of",
+      "zh": "兩個值各自讓 of Observable 建立新的內部訂閱，所有"
+    },
+    {
+      "start": 520.52,
+      "end": 530.07,
+      "en": "the values emitted by those inner Subscriptions were flattened to our single output, whichs final results we can see in the console.",
+      "zh": "內部值都展平到單一輸出，主控台能看到最終結果。"
+    },
+    {
+      "start": 531.17,
+      "end": 541.55,
+      "en": "Let's now see a scenario in which the inner Observable provided to the 'concatMap' operator is dynamically generated based on the value emitted by the source Observable.",
+      "zh": "接著看根據來源值，動態產生傳給 concatMap 的內部 Observable 的情境。"
+    }
+  ]
+}

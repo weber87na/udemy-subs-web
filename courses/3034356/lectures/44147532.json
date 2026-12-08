@@ -1,0 +1,949 @@
+{
+  "courseId": "3034356",
+  "lectureId": "44147532",
+  "title": "bear drawing",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6bc8a2a2283b29ee8d9d2ee9ef9c306cb977414823ecc6c4f8302aef6df24aa4",
+  "cues": [
+    {
+      "start": 0.54,
+      "end": 4.32,
+      "en": "Hey there everybody, welcome to another new lesson in this course.",
+      "zh": "嗨，各位，歡迎來到新的一堂課。"
+    },
+    {
+      "start": 4.32,
+      "end": 8.76,
+      "en": "In this lesson we're going to create this really cool polar bear head drawing.",
+      "zh": "這一堂製作很棒的北極熊頭部圖案。"
+    },
+    {
+      "start": 8.76,
+      "end": 14.22,
+      "en": "You can see it consists of the head, the ears, the eyes, the nose and the mouth.",
+      "zh": "它包含頭、耳朵、眼睛、鼻子與嘴巴。"
+    },
+    {
+      "start": 14.4,
+      "end": 19.05,
+      "en": "This is going to be a simple but pretty cool lesson, so let's see how we can create it.",
+      "zh": "這一堂簡單但很有趣，看看怎麼做。"
+    },
+    {
+      "start": 19.32,
+      "end": 22.38,
+      "en": "I will start here in my HTML by adding a div.",
+      "zh": "先在 HTML 加入 div，"
+    },
+    {
+      "start": 22.83,
+      "end": 24.72,
+      "en": "Give it a class of container.",
+      "zh": "類別設為 container。"
+    },
+    {
+      "start": 26.06,
+      "end": 31.01,
+      "en": "Then inside it I will add another div with a class of head.",
+      "zh": "再在裡面加入類別為 head 的 div。"
+    },
+    {
+      "start": 31.75,
+      "end": 35.26,
+      "en": "Then I'll go to my CSS and target the container div.",
+      "zh": "到 CSS 選取 container。"
+    },
+    {
+      "start": 37.56,
+      "end": 44.04,
+      "en": "Then add position relative width 450 pixels.",
+      "zh": "加入 position: relative、width: 450px。"
+    },
+    {
+      "start": 44.95,
+      "end": 45.58,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 46.53,
+      "end": 48.03,
+      "en": "400 pixels.",
+      "zh": "設為 400px。"
+    },
+    {
+      "start": 48.51,
+      "end": 49.56,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 51.06,
+      "end": 52.65,
+      "en": "This light blue color.",
+      "zh": "使用這個淺藍色。"
+    },
+    {
+      "start": 54.22,
+      "end": 55.78,
+      "en": "Border radius.",
+      "zh": "border-radius"
+    },
+    {
+      "start": 56.55,
+      "end": 57.9,
+      "en": "25%.",
+      "zh": "設為 25%。"
+    },
+    {
+      "start": 58.11,
+      "end": 61.35,
+      "en": "As you can see, we have this light blue background.",
+      "zh": "現在有淺藍色背景。"
+    },
+    {
+      "start": 61.89,
+      "end": 63.6,
+      "en": "Let's target the head div.",
+      "zh": "選取 head，"
+    },
+    {
+      "start": 66.17,
+      "end": 67.64,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 68.21000000000001,
+      "end": 69.26,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 69.77,
+      "end": 70.61,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 71.02,
+      "end": 72.78999999999999,
+      "en": "240 pixels.",
+      "zh": "設為 240px。"
+    },
+    {
+      "start": 75.55,
+      "end": 77.08,
+      "en": "300 pixels.",
+      "zh": "height 為 300px。"
+    },
+    {
+      "start": 79.13,
+      "end": 80.21000000000001,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 81.03999999999999,
+      "end": 82.84,
+      "en": "This off white color.",
+      "zh": "使用這個米白色。"
+    },
+    {
+      "start": 83.81,
+      "end": 87.68,
+      "en": "Then to have some curve at the top left and bottom left corners.",
+      "zh": "接著口述要在左上與左下加入圓弧，"
+    },
+    {
+      "start": 87.68,
+      "end": 96.35,
+      "en": "I will add border radius 90 pixels at the top left and top right corners, then zero at the bottom left",
+      "zh": "實際設定則是 border-radius：左上和右上 90px，左下"
+    },
+    {
+      "start": 96.35,
+      "end": 102.17,
+      "en": "and bottom right corners, and to position the head at the bottom center of the blue background.",
+      "zh": "與右下為 0；為了將頭部放到藍色背景底部中央，"
+    },
+    {
+      "start": 102.17,
+      "end": 105.97999999999999,
+      "en": "We will go up here and add display flex.",
+      "zh": "到上方加入 display: flex，"
+    },
+    {
+      "start": 106.87,
+      "end": 109.84,
+      "en": "Justify content center.",
+      "zh": "justify-content: center，"
+    },
+    {
+      "start": 111.8,
+      "end": 113.09,
+      "en": "Align items.",
+      "zh": "align-items"
+    },
+    {
+      "start": 113.42,
+      "end": 114.77000000000001,
+      "en": "Flex end.",
+      "zh": "設為 flex-end。"
+    },
+    {
+      "start": 115.31,
+      "end": 115.91,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 115.91,
+      "end": 117.62,
+      "en": "Let's go back to our HTML.",
+      "zh": "回到 HTML。"
+    },
+    {
+      "start": 117.62,
+      "end": 120.71,
+      "en": "And inside the head div I will add another div.",
+      "zh": "在 head 裡加入 div，"
+    },
+    {
+      "start": 121.98,
+      "end": 124.05,
+      "en": "With the class of ear left.",
+      "zh": "類別設為 ear-left。"
+    },
+    {
+      "start": 125.91,
+      "end": 129.33,
+      "en": "Then I'll duplicate it and change the class name to ear.",
+      "zh": "複製，將類別改成 ear-"
+    },
+    {
+      "start": 129.36,
+      "end": 130.2,
+      "en": "Right.",
+      "zh": "right。"
+    },
+    {
+      "start": 130.59,
+      "end": 134.01,
+      "en": "Then I'll go to my CSS and target the ear left.",
+      "zh": "到 CSS 同時選取 ear-left，"
+    },
+    {
+      "start": 139.01,
+      "end": 141.23,
+      "en": "As well as the ear right div.",
+      "zh": "以及 ear-right。"
+    },
+    {
+      "start": 146.07999999999998,
+      "end": 148.72,
+      "en": "Then inside it I will add position.",
+      "zh": "在裡面加入 position，"
+    },
+    {
+      "start": 149.57999999999998,
+      "end": 150.6,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 151.2,
+      "end": 152.1,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 153.64,
+      "end": 155.44,
+      "en": "75 pixels.",
+      "zh": "設為 75px。"
+    },
+    {
+      "start": 156.19,
+      "end": 156.88,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 157.63,
+      "end": 159.37,
+      "en": "75 pixels.",
+      "zh": "也是 75px。"
+    },
+    {
+      "start": 160.6,
+      "end": 161.74,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 162.44,
+      "end": 164.18,
+      "en": "This pale blue color.",
+      "zh": "使用這個淡藍色。"
+    },
+    {
+      "start": 166.72,
+      "end": 170.35,
+      "en": "Then I'll add border 15 pixels.",
+      "zh": "再加入 border: 15px，"
+    },
+    {
+      "start": 171.76,
+      "end": 172.72,
+      "en": "Solid.",
+      "zh": "類型 solid，"
+    },
+    {
+      "start": 173.48,
+      "end": 175.43,
+      "en": "The same color as the head.",
+      "zh": "使用和頭部相同的顏色。"
+    },
+    {
+      "start": 176.1,
+      "end": 180.51,
+      "en": "Now let's position the ears on the left and the right eye will target the ear.",
+      "zh": "接著把耳朵放到左右兩側，先選取 ear-"
+    },
+    {
+      "start": 180.54,
+      "end": 181.5,
+      "en": "Left div.",
+      "zh": "left，"
+    },
+    {
+      "start": 185.73,
+      "end": 187.05,
+      "en": "And add left.",
+      "zh": "加入 left，"
+    },
+    {
+      "start": 187.66,
+      "end": 189.52,
+      "en": "-15%.",
+      "zh": "設為 -15%。"
+    },
+    {
+      "start": 189.82,
+      "end": 191.14,
+      "en": "Then I'll target the ear.",
+      "zh": "再選取 ear-"
+    },
+    {
+      "start": 191.17,
+      "end": 191.77,
+      "en": "Right.",
+      "zh": "right，"
+    },
+    {
+      "start": 193.58,
+      "end": 197.03,
+      "en": "And add right -15%.",
+      "zh": "加入 right: -15%。"
+    },
+    {
+      "start": 198.97,
+      "end": 203.14,
+      "en": "As you can see, they are positioned in the exact places we want.",
+      "zh": "現在就位於需要的位置。"
+    },
+    {
+      "start": 203.14,
+      "end": 207.67000000000002,
+      "en": "But as you can see, the ears are kind of appearing in front of the head.",
+      "zh": "但耳朵看起來蓋在頭部前方。"
+    },
+    {
+      "start": 207.67000000000002,
+      "end": 212.82999999999998,
+      "en": "And this is because it's a child of the head, so they appear in front of it by default.",
+      "zh": "因為耳朵是 head 的子元素，預設出現在前面。"
+    },
+    {
+      "start": 213.19,
+      "end": 223.63,
+      "en": "In order to make the head appear in front of or on top of the ears, we can create a new copy of the head with the same styles and make it a sibling of the ears.",
+      "zh": "要讓頭部蓋在耳朵前面，可以建立樣式相同的頭部副本，讓它和耳朵成為兄弟元素。"
+    },
+    {
+      "start": 223.63,
+      "end": 230.92000000000002,
+      "en": "Then, using the Z-index property, we can make the head appear in front of or on top of the ears.",
+      "zh": "再透過 z-index，將頭部放在耳朵前方。"
+    },
+    {
+      "start": 231.59,
+      "end": 236.54,
+      "en": "So I will go to my HTML and inside the head div I will add another div.",
+      "zh": "到 HTML，在 head 裡加入 div，"
+    },
+    {
+      "start": 237.16,
+      "end": 239.44,
+      "en": "With the class of head copy.",
+      "zh": "類別設為 head-copy。"
+    },
+    {
+      "start": 241.19,
+      "end": 245.12,
+      "en": "Then I'll go back to my CSS and target that head copy div.",
+      "zh": "回到 CSS 選取 head-copy。"
+    },
+    {
+      "start": 249.43,
+      "end": 250.63,
+      "en": "Add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 251.61,
+      "end": 252.63,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 253,
+      "end": 253.9,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 254.51,
+      "end": 255.86,
+      "en": "100%.",
+      "zh": "設為 100%。"
+    },
+    {
+      "start": 257.08,
+      "end": 257.77,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 258.65,
+      "end": 260.03,
+      "en": "100%.",
+      "zh": "也是 100%。"
+    },
+    {
+      "start": 261.06,
+      "end": 268.44,
+      "en": "Background the same color as the head, then border radius the same as the head again.",
+      "zh": "背景與頭部相同，border-radius 也與頭部相同。"
+    },
+    {
+      "start": 271.81,
+      "end": 277.96,
+      "en": "Then, in order to make it appear in front of the ears, I will add z index for.",
+      "zh": "為了蓋在耳朵前方，加入 z-index: 4。"
+    },
+    {
+      "start": 278.53,
+      "end": 282.19,
+      "en": "Then inside the ears I will add z index.",
+      "zh": "耳朵則加入 z-index，"
+    },
+    {
+      "start": 284.54,
+      "end": 285.40999999999997,
+      "en": "Three.",
+      "zh": "設為 3。"
+    },
+    {
+      "start": 285.68,
+      "end": 291.8,
+      "en": "And now you can see the head is now appearing in front of or on top of the ears.",
+      "zh": "現在頭部就蓋在耳朵前方。"
+    },
+    {
+      "start": 291.89,
+      "end": 292.61,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 292.61,
+      "end": 294.40999999999997,
+      "en": "Now let's add the eyes.",
+      "zh": "接著加入眼睛。"
+    },
+    {
+      "start": 294.44,
+      "end": 301.16,
+      "en": "I will go back to our HTML and below the ears I will add a new div with a class of left eye.",
+      "zh": "回到 HTML，在耳朵下面新增類別為 left-eye 的 div。"
+    },
+    {
+      "start": 303.16,
+      "end": 306.37,
+      "en": "Then I will duplicate it and target the right eye.",
+      "zh": "複製後改成右眼。"
+    },
+    {
+      "start": 307.91,
+      "end": 311.54,
+      "en": "Then I'll go to my CSS and target both the left eye.",
+      "zh": "到 CSS 同時選取 left-eye，"
+    },
+    {
+      "start": 315.04,
+      "end": 316.42,
+      "en": "And the right I.",
+      "zh": "以及 right-eye。"
+    },
+    {
+      "start": 321.36,
+      "end": 324.12,
+      "en": "Then inside them I will add position.",
+      "zh": "在裡面加入 position，"
+    },
+    {
+      "start": 325.23,
+      "end": 327.36,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 328.37,
+      "end": 329.78,
+      "en": "24 pixels.",
+      "zh": "設為 24px。"
+    },
+    {
+      "start": 330.68,
+      "end": 331.52,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 332.31,
+      "end": 333.81,
+      "en": "24 pixels.",
+      "zh": "也是 24px。"
+    },
+    {
+      "start": 334.48,
+      "end": 335.56,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 336.22,
+      "end": 337.87,
+      "en": "This dark gray color.",
+      "zh": "使用這個深灰色。"
+    },
+    {
+      "start": 339.64,
+      "end": 345.88,
+      "en": "Z index a higher value than the head copy, let's say six.",
+      "zh": "z-index 要高於 head-copy，例如設為 6。"
+    },
+    {
+      "start": 346.09000000000003,
+      "end": 349.33,
+      "en": "Then border radius 50%.",
+      "zh": "再加入 border-radius: 50%，"
+    },
+    {
+      "start": 349.33,
+      "end": 354.4,
+      "en": "To make them circles, I will also add top 25%.",
+      "zh": "讓它們變成圓形，也加入 top: 25%。"
+    },
+    {
+      "start": 355.06,
+      "end": 356.68,
+      "en": "Then to change their positions.",
+      "zh": "接著改變位置。"
+    },
+    {
+      "start": 356.68,
+      "end": 362.74,
+      "en": "I will target the left eye only and add left 25%.",
+      "zh": "只選取左眼，加入 left: 25%。"
+    },
+    {
+      "start": 363.29,
+      "end": 365.33,
+      "en": "Then I'll target the right eye.",
+      "zh": "再選取右眼，"
+    },
+    {
+      "start": 366.43,
+      "end": 367.72,
+      "en": "And add, right?",
+      "zh": "加入 right，"
+    },
+    {
+      "start": 368.42,
+      "end": 369.68,
+      "en": "25%.",
+      "zh": "設為 25%。"
+    },
+    {
+      "start": 370.25,
+      "end": 374.48,
+      "en": "And as you can see, everyone, the eyes look exactly the way we want them to.",
+      "zh": "各位，眼睛現在正是想要的樣子。"
+    },
+    {
+      "start": 374.87,
+      "end": 377.72,
+      "en": "Next, let's create the mouth and the nose.",
+      "zh": "接著做嘴巴與鼻子。"
+    },
+    {
+      "start": 377.72,
+      "end": 384.59,
+      "en": "As you can see in the finished example, it consists of four parts the outer gray part here and three",
+      "zh": "看看完成範例，由四部分組成：外面的灰色部分，以及三個"
+    },
+    {
+      "start": 384.59,
+      "end": 390.98,
+      "en": "inner black parts the nose, the line between the nose and the mouth, then the mouth at the bottom.",
+      "zh": "裡面的黑色部分，也就是鼻子、鼻子與嘴巴之間的線，以及底下的嘴巴。"
+    },
+    {
+      "start": 391.49,
+      "end": 397.34000000000003,
+      "en": "Let's go back to our HTML and below the I write div I will add another div.",
+      "zh": "回到 HTML，在右眼 div 下面加入 div，"
+    },
+    {
+      "start": 398.12,
+      "end": 399.86,
+      "en": "With a class of muzzle.",
+      "zh": "類別設為 muzzle。"
+    },
+    {
+      "start": 401.65,
+      "end": 404.62,
+      "en": "Then inside it I will add another div.",
+      "zh": "再在裡面加入 div，"
+    },
+    {
+      "start": 405.28,
+      "end": 407.35,
+      "en": "With a class of nos.",
+      "zh": "類別設為 nose。"
+    },
+    {
+      "start": 408.73,
+      "end": 414.01,
+      "en": "Then I'll duplicate it twice and change the class names to Bottom Nose.",
+      "zh": "複製兩次，分別改成 bottom-nose，"
+    },
+    {
+      "start": 415.82,
+      "end": 416.65999999999997,
+      "en": "And mouth.",
+      "zh": "以及 mouth。"
+    },
+    {
+      "start": 417.94,
+      "end": 422.23,
+      "en": "Then I'll go to our CSS and start by targeting the muzzle div.",
+      "zh": "到 CSS，先選取 muzzle。"
+    },
+    {
+      "start": 424.34,
+      "end": 426.11,
+      "en": "Then adding position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 426.85,
+      "end": 428.98,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 429.58,
+      "end": 431.29,
+      "en": "72 pixels.",
+      "zh": "設為 72px。"
+    },
+    {
+      "start": 432.13,
+      "end": 432.88,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 433.55,
+      "end": 435.32,
+      "en": "75 pixels.",
+      "zh": "設為 75px。"
+    },
+    {
+      "start": 435.89,
+      "end": 437.09,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 438.09,
+      "end": 439.14,
+      "en": "This gray color.",
+      "zh": "使用這個灰色。"
+    },
+    {
+      "start": 441.44,
+      "end": 447.62,
+      "en": "Then to appear above or in front of the face, I will add z index seven.",
+      "zh": "為了顯示在臉部前面，加入 z-index: 7。"
+    },
+    {
+      "start": 448.45,
+      "end": 457.51,
+      "en": "Then border radius 45%, and to change its position I will add top 28%.",
+      "zh": "再加上 border-radius: 45%，top: 28%，改變位置。"
+    },
+    {
+      "start": 458.93,
+      "end": 463.79,
+      "en": "Then to center it horizontally I will add left 50%.",
+      "zh": "接著加入 left: 50%，讓它水平置中。"
+    },
+    {
+      "start": 464.56,
+      "end": 465.7,
+      "en": "Transform.",
+      "zh": "再加上 transform，"
+    },
+    {
+      "start": 466.36,
+      "end": 469.81,
+      "en": "Translate x -50%.",
+      "zh": "使用 translateX(-50%)。"
+    },
+    {
+      "start": 470.6,
+      "end": 473.42,
+      "en": "Then below it I will target the nose div.",
+      "zh": "下面選取 nose，"
+    },
+    {
+      "start": 474.42,
+      "end": 476.04,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 476.28,
+      "end": 478.59000000000003,
+      "en": "Absolute background.",
+      "zh": "設為 absolute，background"
+    },
+    {
+      "start": 479.62,
+      "end": 481.24,
+      "en": "This dark gray color.",
+      "zh": "使用深灰色。"
+    },
+    {
+      "start": 483.84,
+      "end": 485.01,
+      "en": "Then with.",
+      "zh": "再加入 width，"
+    },
+    {
+      "start": 486.33,
+      "end": 487.86,
+      "en": "32 pixels.",
+      "zh": "設為 32px。"
+    },
+    {
+      "start": 490.01,
+      "end": 491.15,
+      "en": "20 pixels.",
+      "zh": "height 為 20px。"
+    },
+    {
+      "start": 491.83,
+      "end": 493.3,
+      "en": "Border radius.",
+      "zh": "border-radius"
+    },
+    {
+      "start": 493.63,
+      "end": 494.92,
+      "en": "40%.",
+      "zh": "設為 40%。"
+    },
+    {
+      "start": 495.57,
+      "end": 496.68,
+      "en": "Then top.",
+      "zh": "再加入 top，"
+    },
+    {
+      "start": 497.15,
+      "end": 504.98,
+      "en": "15%, and in order to center it horizontally inside the muzzle div, I will go here and add display.",
+      "zh": "設為 15%；為了讓它在 muzzle 裡水平置中，到這裡加入 display，"
+    },
+    {
+      "start": 505.59,
+      "end": 506.43,
+      "en": "Flex.",
+      "zh": "設為 flex。"
+    },
+    {
+      "start": 507.21,
+      "end": 508.95,
+      "en": "Justify content.",
+      "zh": "justify-content"
+    },
+    {
+      "start": 509.5,
+      "end": 510.46,
+      "en": "Center.",
+      "zh": "設為 center。"
+    },
+    {
+      "start": 515.33,
+      "end": 518,
+      "en": "And now you can see it is centered.",
+      "zh": "現在它就置中了。"
+    },
+    {
+      "start": 518.27,
+      "end": 521.3,
+      "en": "Next we will target the bottom nose div.",
+      "zh": "接著選取 bottom-nose，"
+    },
+    {
+      "start": 526.04,
+      "end": 527.57,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 528.54,
+      "end": 529.59,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 530.07,
+      "end": 530.97,
+      "en": "Width.",
+      "zh": "width"
+    },
+    {
+      "start": 532.84,
+      "end": 534.16,
+      "en": "Seven pixels.",
+      "zh": "設為 7px。"
+    },
+    {
+      "start": 535.51,
+      "end": 536.29,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 537.14,
+      "end": 538.58,
+      "en": "30 pixels.",
+      "zh": "設為 30px。"
+    },
+    {
+      "start": 538.94,
+      "end": 539.99,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 540.79,
+      "end": 542.32,
+      "en": "The dark gray color.",
+      "zh": "使用深灰色。"
+    },
+    {
+      "start": 542.96,
+      "end": 546.59,
+      "en": "Then finally below that we will target the mouth div.",
+      "zh": "最後在下面選取 mouth，"
+    },
+    {
+      "start": 547.37,
+      "end": 548.84,
+      "en": "And add position.",
+      "zh": "加入 position，"
+    },
+    {
+      "start": 549.66,
+      "end": 551.91,
+      "en": "Absolute width.",
+      "zh": "設為 absolute，width"
+    },
+    {
+      "start": 552.9,
+      "end": 554.52,
+      "en": "36 pixels.",
+      "zh": "設為 36px。"
+    },
+    {
+      "start": 555.18,
+      "end": 555.99,
+      "en": "Height.",
+      "zh": "height"
+    },
+    {
+      "start": 556.63,
+      "end": 558.07,
+      "en": "Seven pixels.",
+      "zh": "設為 7px。"
+    },
+    {
+      "start": 558.89,
+      "end": 560.06,
+      "en": "Background.",
+      "zh": "background"
+    },
+    {
+      "start": 560.74,
+      "end": 562.33,
+      "en": "The dark gray color.",
+      "zh": "使用深灰色。"
+    },
+    {
+      "start": 564.34,
+      "end": 569.56,
+      "en": "65%, then border radius ten pixels.",
+      "zh": "這裡的定位值是 65%，再加入 border-radius: 10px。"
+    },
+    {
+      "start": 569.92,
+      "end": 572.89,
+      "en": "And as you can see, everyone we have created the mouth.",
+      "zh": "各位，嘴巴完成了。"
+    },
+    {
+      "start": 572.89,
+      "end": 575.71,
+      "en": "And by doing that, we've finished our example.",
+      "zh": "這樣就完成這個範例。"
+    },
+    {
+      "start": 576.1,
+      "end": 579.37,
+      "en": "I hope you liked it and I will see you in the next one.",
+      "zh": "希望你喜歡，下一堂見。"
+    }
+  ]
+}

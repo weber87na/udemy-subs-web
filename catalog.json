@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "title": "Udemy 繁中字幕：前端／Angular／RxJS／Web",
+  "courses": [
+    {
+      "courseId": "2195176",
+      "slug": "chrome-extension-development-course-for-everyone",
+      "title": "Google Chrome Extension Development From Beginning",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 19,
+        "articles": 4,
+        "cues": 1491
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-web/releases/download/course-2195176-v1.0.0/course-2195176-zh-Hant-v1.0.0.zip",
+        "sha256": "0f9a29ba7a1551ea5e83ffdd53345191c5660adb97b12c763e8827f6bde5719e",
+        "bytes": 121273
+      }
+    },
+    {
+      "courseId": "1726420",
+      "slug": "rxjs-course",
+      "title": "RxJs In Practice (with FREE E-Book)",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 40,
+        "articles": 5,
+        "cues": 2601
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-web/releases/download/course-1726420-v1.0.0/course-1726420-zh-Hant-v1.0.0.zip",
+        "sha256": "af12fd8b2a303da9174159198583142fae9b6e65f16a7dc9ac66e0a9d9934bf0",
+        "bytes": 216587
+      }
+    },
+    {
+      "courseId": "3548982",
+      "slug": "rxjs-and-observables",
+      "title": "RxJS 7 and Observables: Introduction",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 69,
+        "articles": 5,
+        "cues": 2694
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-web/releases/download/course-3548982-v1.0.0/course-3548982-zh-Hant-v1.0.0.zip",
+        "sha256": "cce04e784dc7d3dc9717a2e4a8bd25e06fa2ed6680197c771a20b58199b91b55",
+        "bytes": 254799
+      }
+    },
+    {
+      "courseId": "1442960",
+      "slug": "angular-material-course",
+      "title": "Angular Material In Depth (Angular 22)",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 42,
+        "articles": 2,
+        "cues": 3802
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-web/releases/download/course-1442960-v1.0.0/course-1442960-zh-Hant-v1.0.0.zip",
+        "sha256": "d2796a7497c29a6b9ef8e4813b63e7035289717a76b772d73f886578d86376b1",
+        "bytes": 296040
+      }
+    },
+    {
+      "courseId": "3034356",
+      "slug": "creative-css-drawing-course-make-art-with-css",
+      "title": "Creative CSS Drawing Course : Make Art With CSS",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 41,
+        "articles": 1,
+        "cues": 4483
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-web/releases/download/course-3034356-v1.0.0/course-3034356-zh-Hant-v1.0.0.zip",
+        "sha256": "cd26b452c10a5db3edffe835af7ba868fffef2a80a4961d483c85113a6559514",
+        "bytes": 229503
+      }
+    }
+  ]
+}

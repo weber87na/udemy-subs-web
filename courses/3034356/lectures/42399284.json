@@ -1,0 +1,943 @@
+{
+  "courseId": "3034356",
+  "lectureId": "42399284",
+  "title": "ice cream drawing",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6da4b670253717b5a93e030021061191255e6cc4af078c6abfff1163376bfaa7",
+  "cues": [
+    {
+      "start": 1.08,
+      "end": 2.07,
+      "en": "Hey there everyone.",
+      "zh": "嗨，各位。"
+    },
+    {
+      "start": 2.07,
+      "end": 3,
+      "en": "Welcome back.",
+      "zh": "歡迎回來。"
+    },
+    {
+      "start": 3,
+      "end": 5.07,
+      "en": "We've got a new lesson in the course for you.",
+      "zh": "課程又有新的一堂了。"
+    },
+    {
+      "start": 5.07,
+      "end": 9.3,
+      "en": "In this lesson, we are going to create this cool ice cream illustration art.",
+      "zh": "這一堂製作很棒的冰棒插畫。"
+    },
+    {
+      "start": 9.3,
+      "end": 13.77,
+      "en": "You can see when reloading the page we have this nice ice cream drawing.",
+      "zh": "重新載入頁面，可以看到漂亮的冰棒。"
+    },
+    {
+      "start": 13.77,
+      "end": 17.28,
+      "en": "We also have three bites that happen one after the other.",
+      "zh": "也有三個一口接著一口被咬掉的效果。"
+    },
+    {
+      "start": 17.64,
+      "end": 21.39,
+      "en": "You can also see that we have these two melting parts at the bottom.",
+      "zh": "底下還有兩個融化的部分。"
+    },
+    {
+      "start": 21.39,
+      "end": 27.06,
+      "en": "We will use CSS animation to create the biting animation and the melting parts animation as well.",
+      "zh": "會使用 CSS 動畫製作咬痕與融化效果。"
+    },
+    {
+      "start": 27.06,
+      "end": 29.46,
+      "en": "So let's start creating that.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 30.06,
+      "end": 33.18,
+      "en": "Here in our HTML, I will start by adding a div.",
+      "zh": "先在 HTML 加入 div，"
+    },
+    {
+      "start": 34.12,
+      "end": 39.7,
+      "en": "With a glass of ice cream, so this div will contain all of the drawing parts inside it.",
+      "zh": "類別設為 ice-cream，裡面會放圖案的所有部分。"
+    },
+    {
+      "start": 39.73,
+      "end": 43.39,
+      "en": "Then I'll go to my CSS and start by targeting the body.",
+      "zh": "接著到 CSS，先選取 body。"
+    },
+    {
+      "start": 43.39,
+      "end": 46.39,
+      "en": "Then below that I will target the ice cream div.",
+      "zh": "再在下面選取 ice-cream。"
+    },
+    {
+      "start": 47.47,
+      "end": 49.36,
+      "en": "Then add background color.",
+      "zh": "加入 background-color，"
+    },
+    {
+      "start": 50.71,
+      "end": 52.45,
+      "en": "This nice green color.",
+      "zh": "使用這個漂亮綠色。"
+    },
+    {
+      "start": 55.58,
+      "end": 56.54,
+      "en": "Then width.",
+      "zh": "再加入 width，"
+    },
+    {
+      "start": 57.56,
+      "end": 59.57,
+      "en": "250 pixels.",
+      "zh": "設為 250px。"
+    },
+    {
+      "start": 60.3,
+      "end": 62.64,
+      "en": "And height 400 pixels.",
+      "zh": "height 設為 400px。"
+    },
+    {
+      "start": 63.41,
+      "end": 67.82,
+      "en": "Then to get the curves around the corners, I will add border radius.",
+      "zh": "要讓四角帶圓弧，加入 border-radius。"
+    },
+    {
+      "start": 68.6,
+      "end": 76.97,
+      "en": "45% at the top left corner and the top right corner, then 10% at both the bottom left corner and bottom right corner.",
+      "zh": "左上與右上設為 45%，左下與右下設為 10%。"
+    },
+    {
+      "start": 77,
+      "end": 79.22,
+      "en": "Now you can see we have these nice curves.",
+      "zh": "現在有了漂亮的圓角。"
+    },
+    {
+      "start": 79.22,
+      "end": 81.14,
+      "en": "I will also add position.",
+      "zh": "再加入 position，"
+    },
+    {
+      "start": 81.93,
+      "end": 86.31,
+      "en": "Relative so that we can position all the elements relative to this div.",
+      "zh": "設為 relative，讓其他元素能相對於這個 div 定位。"
+    },
+    {
+      "start": 86.31,
+      "end": 91.8,
+      "en": "Let's go back to our HTML and let's create the ice cream stick at the bottom.",
+      "zh": "回到 HTML，製作底下的冰棒棍。"
+    },
+    {
+      "start": 91.8,
+      "end": 97.44,
+      "en": "I will go inside the ice cream div and add a new div with a class of stick.",
+      "zh": "在 ice-cream 裡加入 div，類別設為 stick。"
+    },
+    {
+      "start": 98.63,
+      "end": 102.14,
+      "en": "Then go back to CSS and target this stick div.",
+      "zh": "回到 CSS 選取 stick。"
+    },
+    {
+      "start": 105.21000000000001,
+      "end": 107.16,
+      "en": "Add a width of 50 pixels.",
+      "zh": "寬度設為 50px。"
+    },
+    {
+      "start": 108.75,
+      "end": 111.99000000000001,
+      "en": "Then a height of 275 pixels.",
+      "zh": "高度設為 275px。"
+    },
+    {
+      "start": 114.64,
+      "end": 118.6,
+      "en": "Then background color this light brown color.",
+      "zh": "背景使用淺棕色。"
+    },
+    {
+      "start": 123.03,
+      "end": 128.1,
+      "en": "I will also add border radius 40% to have curves around the corners.",
+      "zh": "再加入 border-radius: 40%，讓角落有圓弧。"
+    },
+    {
+      "start": 129.57,
+      "end": 133.68,
+      "en": "Then to position it at the bottom of the ice cream, I will add position.",
+      "zh": "為了放在冰棒底下，加入 position，"
+    },
+    {
+      "start": 134.59,
+      "end": 135.43,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 139.88,
+      "end": 142.4,
+      "en": "80% to shift it to the bottom.",
+      "zh": "top 設為 80%，讓它往下移。"
+    },
+    {
+      "start": 143.67000000000002,
+      "end": 150.32999999999998,
+      "en": "Then to center it horizontally I will add left 50%, then transform.",
+      "zh": "接著用 left: 50% 水平置中，再加入 transform，"
+    },
+    {
+      "start": 151.57,
+      "end": 154.66,
+      "en": "Translate x -50%.",
+      "zh": "使用 translateX(-50%)。"
+    },
+    {
+      "start": 155.3,
+      "end": 161.75,
+      "en": "And in order to hide it behind the green part, I will add a z index negative one.",
+      "zh": "為了藏在綠色部分後面，加入 z-index: -1。"
+    },
+    {
+      "start": 161.75,
+      "end": 165.62,
+      "en": "And as you can see everyone, we've got the stick looking the way we want.",
+      "zh": "各位，冰棒棍已經符合預期。"
+    },
+    {
+      "start": 165.62,
+      "end": 171.07999999999998,
+      "en": "If we look at the finished example, you can see we have these two parts here with a lighter green color.",
+      "zh": "看看完成範例，有兩塊較淺綠色的部分。"
+    },
+    {
+      "start": 171.07999999999998,
+      "end": 175.04,
+      "en": "To give a more realistic look to the drawing, let's go to our HTML.",
+      "zh": "它們能讓圖案更真實，回到 HTML，"
+    },
+    {
+      "start": 175.04,
+      "end": 175.79,
+      "en": "To add it.",
+      "zh": "加入它們。"
+    },
+    {
+      "start": 176,
+      "end": 177.47,
+      "en": "I will add a new div.",
+      "zh": "新增 div，"
+    },
+    {
+      "start": 179.62,
+      "end": 181.39,
+      "en": "With the class of side.",
+      "zh": "類別設為 side。"
+    },
+    {
+      "start": 182.18,
+      "end": 185.03,
+      "en": "Then I'll duplicate it and add another class.",
+      "zh": "複製，再加上另一個類別，"
+    },
+    {
+      "start": 185.03,
+      "end": 186.23,
+      "en": "Side two.",
+      "zh": "叫 side2。"
+    },
+    {
+      "start": 186.32,
+      "end": 190.1,
+      "en": "Then I'll go to my CSS and target the side class.",
+      "zh": "到 CSS 選取 side。"
+    },
+    {
+      "start": 191.95,
+      "end": 193.21,
+      "en": "And add height.",
+      "zh": "加入 height，"
+    },
+    {
+      "start": 193.96,
+      "end": 195.79,
+      "en": "240 pixels.",
+      "zh": "設為 240px。"
+    },
+    {
+      "start": 196.21,
+      "end": 196.99,
+      "en": "Width.",
+      "zh": "再加入 width，"
+    },
+    {
+      "start": 197.42000000000002,
+      "end": 198.8,
+      "en": "60 pixels.",
+      "zh": "設為 60px。"
+    },
+    {
+      "start": 199.35,
+      "end": 200.79,
+      "en": "Then background color.",
+      "zh": "再設定 background-color，"
+    },
+    {
+      "start": 201.57,
+      "end": 203.43,
+      "en": "The lighter green color.",
+      "zh": "使用較淺的綠色。"
+    },
+    {
+      "start": 205.17000000000002,
+      "end": 207.54,
+      "en": "I will also add border radius.",
+      "zh": "也加入 border-radius，"
+    },
+    {
+      "start": 208.57999999999998,
+      "end": 216.47,
+      "en": "40%, then to position it in its place, I will add position absolute, then left.",
+      "zh": "設為 40%；要正確定位，加入 position: absolute，以及 left，"
+    },
+    {
+      "start": 217.19,
+      "end": 221.63,
+      "en": "40 pixels and top 100 pixels.",
+      "zh": "設為 40px，top 設為 100px。"
+    },
+    {
+      "start": 221.63,
+      "end": 224.99,
+      "en": "You can see we have this light green part on the left side.",
+      "zh": "現在左側有一塊淺綠色部分。"
+    },
+    {
+      "start": 224.99,
+      "end": 226.94,
+      "en": "It's actually two parts.",
+      "zh": "實際上有兩塊。"
+    },
+    {
+      "start": 227.32999999999998,
+      "end": 229.61,
+      "en": "Let's move the second part to the right side.",
+      "zh": "把第二塊移到右邊，"
+    },
+    {
+      "start": 229.61,
+      "end": 230.66,
+      "en": "In order to see it.",
+      "zh": "才能看得到它。"
+    },
+    {
+      "start": 230.66,
+      "end": 233.78,
+      "en": "I will target the div with the class of side two.",
+      "zh": "選取 side2，"
+    },
+    {
+      "start": 234.48,
+      "end": 238.38,
+      "en": "And add left 150 pixels.",
+      "zh": "加入 left: 150px。"
+    },
+    {
+      "start": 238.71,
+      "end": 243.27,
+      "en": "You can see now that we have two parts and the overall drawing looks better.",
+      "zh": "現在有兩塊，整體圖案看起來更好。"
+    },
+    {
+      "start": 243.81,
+      "end": 249.09,
+      "en": "Okay, let's create the two melting parts, the bottom here and animate them.",
+      "zh": "接著製作底下兩塊融化部分，並加上動畫。"
+    },
+    {
+      "start": 249.12,
+      "end": 254.13,
+      "en": "I will go to our HTML and add a new div with the class of melting.",
+      "zh": "到 HTML 加入 div，類別設為 melting。"
+    },
+    {
+      "start": 255.66,
+      "end": 259.71,
+      "en": "Duplicate that and add another class of melting two.",
+      "zh": "複製，再加入另一個 melting2 類別。"
+    },
+    {
+      "start": 260.81,
+      "end": 265.1,
+      "en": "Then I'll go to my CSS and target the div with a class of melting.",
+      "zh": "到 CSS 選取 melting。"
+    },
+    {
+      "start": 268.11,
+      "end": 270.45,
+      "en": "Then add width 30 pixels.",
+      "zh": "加入 width: 30px。"
+    },
+    {
+      "start": 272.55,
+      "end": 274.14,
+      "en": "Height 60 pixels.",
+      "zh": "height: 60px。"
+    },
+    {
+      "start": 275.5,
+      "end": 276.88,
+      "en": "Background color.",
+      "zh": "設定 background-color，"
+    },
+    {
+      "start": 278.01,
+      "end": 279.36,
+      "en": "White for now.",
+      "zh": "暫時用 white。"
+    },
+    {
+      "start": 279.78,
+      "end": 287.01,
+      "en": "Then border radius 30 pixels, and in order to position them, I will add position.",
+      "zh": "再加上 border-radius: 30px；為了定位，加入 position，"
+    },
+    {
+      "start": 287.94,
+      "end": 288.78,
+      "en": "Absolute.",
+      "zh": "設為 absolute。"
+    },
+    {
+      "start": 288.78,
+      "end": 293.76,
+      "en": "Then to position them at the bottom, I will say bottom zero.",
+      "zh": "要放在底下，加入 bottom: 0。"
+    },
+    {
+      "start": 293.94,
+      "end": 295.17,
+      "en": "Then left.",
+      "zh": "再加入 left，"
+    },
+    {
+      "start": 295.65,
+      "end": 296.97,
+      "en": "50 pixels.",
+      "zh": "設為 50px。"
+    },
+    {
+      "start": 297.58,
+      "end": 301.87,
+      "en": "And as you can see, we have this white part at the bottom on the left side.",
+      "zh": "現在左下方有這塊白色部分。"
+    },
+    {
+      "start": 301.87,
+      "end": 304.36,
+      "en": "Let's position the second one on the right.",
+      "zh": "接著把第二塊移到右邊。"
+    },
+    {
+      "start": 304.87,
+      "end": 307.42,
+      "en": "I will target the melting two div.",
+      "zh": "選取 melting2，"
+    },
+    {
+      "start": 308.7,
+      "end": 312.57,
+      "en": "Then set left to 180 pixels.",
+      "zh": "將 left 設為 180px。"
+    },
+    {
+      "start": 312.57,
+      "end": 316.71,
+      "en": "As you can see, the second white part is located here on the right.",
+      "zh": "第二塊白色部分現在位於右側。"
+    },
+    {
+      "start": 316.74,
+      "end": 320.37,
+      "en": "Now let's create the animation for these two parts.",
+      "zh": "接著製作這兩塊的動畫。"
+    },
+    {
+      "start": 320.37,
+      "end": 322.59,
+      "en": "I will create a new animation.",
+      "zh": "建立新動畫，"
+    },
+    {
+      "start": 324.26,
+      "end": 325.76,
+      "en": "Name it melting.",
+      "zh": "命名為 melting。"
+    },
+    {
+      "start": 327.11,
+      "end": 331.1,
+      "en": "Then inside it at 0% of the animation duration.",
+      "zh": "裡面在動畫時間的 0%，"
+    },
+    {
+      "start": 331.1,
+      "end": 333.83,
+      "en": "At its beginning, I will set bottom.",
+      "zh": "也就是開頭，將 bottom"
+    },
+    {
+      "start": 334.53,
+      "end": 344.13,
+      "en": "To ten pixels, then at 100% of the animation duration, meaning at its end I will add bottom -30 pixels.",
+      "zh": "設為 10px；到了 100%，也就是結尾，加入 bottom: -30px。"
+    },
+    {
+      "start": 345.12,
+      "end": 354.45,
+      "en": "So the two parts will start moving from ten pixels above the bottom edge of their container, the ice cream div, until they move 30 pixels below that div.",
+      "zh": "所以兩塊會從容器，也就是 ice-cream 底邊上方 10px，移動到底邊下方 30px。"
+    },
+    {
+      "start": 354.81,
+      "end": 358.38,
+      "en": "Okay, let's go up here and add this animation to them.",
+      "zh": "接著到上方，將動畫加到它們。"
+    },
+    {
+      "start": 358.38,
+      "end": 360.87,
+      "en": "I will go here and add animation.",
+      "zh": "加入 animation，"
+    },
+    {
+      "start": 361.78,
+      "end": 363.94,
+      "en": "Melting as the animation name.",
+      "zh": "動畫名稱 melting，"
+    },
+    {
+      "start": 365.14,
+      "end": 373.9,
+      "en": "Then six seconds as the animation duration ease and finally infinite so that the animation will repeat itself.",
+      "zh": "時間 6 秒，使用 ease，最後 infinite，讓動畫不斷重複。"
+    },
+    {
+      "start": 374.29,
+      "end": 379.84,
+      "en": "And as you can see, the two white parts are moving in this vertical motion in a loop.",
+      "zh": "現在兩塊白色部分會循環垂直移動。"
+    },
+    {
+      "start": 383.56,
+      "end": 384.37,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 384.37,
+      "end": 387.43,
+      "en": "Let's go here and add animation delay.",
+      "zh": "接著加入 animation-delay，"
+    },
+    {
+      "start": 389.06,
+      "end": 390.32,
+      "en": "Three seconds.",
+      "zh": "設為 3 秒。"
+    },
+    {
+      "start": 390.32,
+      "end": 392.09000000000003,
+      "en": "Then add the second part.",
+      "zh": "第二塊則"
+    },
+    {
+      "start": 392.09000000000003,
+      "end": 394.01,
+      "en": "I will add animation delay.",
+      "zh": "加入 animation-delay，"
+    },
+    {
+      "start": 396.01,
+      "end": 397.87,
+      "en": "Just one second.",
+      "zh": "只設為 1 秒。"
+    },
+    {
+      "start": 398.68,
+      "end": 406.45,
+      "en": "And as you can see, when we reload, the second part waits one second before it starts moving, while the first one waits three seconds.",
+      "zh": "重新載入，第二塊等待一秒才開始移動，第一塊則等三秒。"
+    },
+    {
+      "start": 408.06,
+      "end": 408.75,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 408.75,
+      "end": 417.72,
+      "en": "In order to hide these parts behind the green part, we can go here inside the melting div and add z index negative ten.",
+      "zh": "要把這些部分藏在綠色後面，到 melting 加入 z-index: -10。"
+    },
+    {
+      "start": 418.43,
+      "end": 422.09,
+      "en": "And as you can see, they are now behind the green part.",
+      "zh": "現在它們就在綠色部分後面。"
+    },
+    {
+      "start": 422.51,
+      "end": 428.69,
+      "en": "We have one thing left, and that is changing the color of the white parts to the same color as the green part.",
+      "zh": "只剩把白色改成與綠色部分相同的顏色。"
+    },
+    {
+      "start": 428.72,
+      "end": 430.49,
+      "en": "I will do that really quickly.",
+      "zh": "快速修改。"
+    },
+    {
+      "start": 435.52,
+      "end": 441.58,
+      "en": "And now, as you can see, we've finished creating these two melting parts and they look exactly like our project.",
+      "zh": "現在兩塊融化部分已經完成，正是範例中的樣子。"
+    },
+    {
+      "start": 441.61,
+      "end": 447.58,
+      "en": "Finally, we want to create the biting animation, as you can see in the finished example.",
+      "zh": "最後製作咬痕動畫，看看完成範例。"
+    },
+    {
+      "start": 452.58,
+      "end": 457.14,
+      "en": "We have three parts that are removed, so let's see how we can create those.",
+      "zh": "有三塊被移除，來看看怎麼做。"
+    },
+    {
+      "start": 457.17,
+      "end": 459.15,
+      "en": "I will go back to our HTML.",
+      "zh": "回到 HTML，"
+    },
+    {
+      "start": 460.02,
+      "end": 461.01,
+      "en": "Add a div.",
+      "zh": "加入 div，"
+    },
+    {
+      "start": 463.81,
+      "end": 473.11,
+      "en": "With the class of byte, then duplicate it twice, then add a new class here byte two and here byte",
+      "zh": "類別設為 bite，再複製兩次，這裡再加入 bite2，這裡則是 bite-"
+    },
+    {
+      "start": 473.11,
+      "end": 473.86,
+      "en": "three.",
+      "zh": "3。"
+    },
+    {
+      "start": 476.23,
+      "end": 480.61,
+      "en": "Then I'll go to our CSS target, the div with a class of byte.",
+      "zh": "接著到 CSS 選取 bite。"
+    },
+    {
+      "start": 482.45,
+      "end": 483.8,
+      "en": "Then add height.",
+      "zh": "加入 height，"
+    },
+    {
+      "start": 484.58,
+      "end": 486.65,
+      "en": "120 pixels.",
+      "zh": "設為 120px。"
+    },
+    {
+      "start": 486.74,
+      "end": 487.67,
+      "en": "Width.",
+      "zh": "再加入 width，"
+    },
+    {
+      "start": 488.25,
+      "end": 492.3,
+      "en": "120 pixels as well, then background color.",
+      "zh": "同樣為 120px，再設定 background-color。"
+    },
+    {
+      "start": 493.04,
+      "end": 499.52,
+      "en": "White for now, and we want the bite to have a circle shape, so we'll add border radius.",
+      "zh": "目前先用白色，咬痕要做成圓形，所以加入 border-radius，"
+    },
+    {
+      "start": 500.07,
+      "end": 501.39,
+      "en": "50%.",
+      "zh": "設為 50%。"
+    },
+    {
+      "start": 502.76,
+      "end": 509.27,
+      "en": "Then I will add position absolute so we can position them relative to the ice cream div.",
+      "zh": "再加入 position: absolute，讓它們相對於 ice-cream 定位。"
+    },
+    {
+      "start": 509.3,
+      "end": 518.24,
+      "en": "I will also add left 150 pixels and as you can see this white circle is located here on the left.",
+      "zh": "也加入 left: 150px；這裡字幕口述，白色圓形位於左邊。"
+    },
+    {
+      "start": 518.24,
+      "end": 521.66,
+      "en": "As you already know, there are three circles, not one.",
+      "zh": "你已經知道，這裡其實有三個圓形，不是一個。"
+    },
+    {
+      "start": 521.66,
+      "end": 525.26,
+      "en": "So let's change the position of the other two circles.",
+      "zh": "改變另外兩個圓形的位置。"
+    },
+    {
+      "start": 525.26,
+      "end": 528.56,
+      "en": "I will target the div with the class of bite two.",
+      "zh": "選取 bite2，"
+    },
+    {
+      "start": 529.49,
+      "end": 532.19,
+      "en": "Then add left 67 pixels.",
+      "zh": "加入 left: 67px，"
+    },
+    {
+      "start": 533.91,
+      "end": 537.21,
+      "en": "And top -15 pixels.",
+      "zh": "以及 top: -15px。"
+    },
+    {
+      "start": 537.42,
+      "end": 540.27,
+      "en": "And now we have this second circle in the center.",
+      "zh": "第二個圓形現在位於中央。"
+    },
+    {
+      "start": 540.27,
+      "end": 541.92,
+      "en": "Let's duplicate that.",
+      "zh": "複製這段，"
+    },
+    {
+      "start": 543.6,
+      "end": 544.11,
+      "en": "Target.",
+      "zh": "改選"
+    },
+    {
+      "start": 544.11,
+      "end": 545.31,
+      "en": "Bite three.",
+      "zh": "bite3。"
+    },
+    {
+      "start": 547.03,
+      "end": 550.03,
+      "en": "And change left to negative ten pixels.",
+      "zh": "把 left 改成 -10px。"
+    },
+    {
+      "start": 550.15,
+      "end": 551.98,
+      "en": "And we have the third circle.",
+      "zh": "第三個圓形就出現了。"
+    },
+    {
+      "start": 552.01,
+      "end": 552.85,
+      "en": "Great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 552.85,
+      "end": 555.64,
+      "en": "It's time to create the animation for them.",
+      "zh": "接著替它們建立動畫。"
+    },
+    {
+      "start": 555.64,
+      "end": 558.97,
+      "en": "We want them to be invisible then fade in.",
+      "zh": "希望一開始不可見，再淡入。"
+    },
+    {
+      "start": 559,
+      "end": 561.55,
+      "en": "To do that I will add opacity.",
+      "zh": "因此加入 opacity，"
+    },
+    {
+      "start": 564.66,
+      "end": 567.57,
+      "en": "Zero here so that they will be invisible.",
+      "zh": "設為 0，讓它們隱藏。"
+    },
+    {
+      "start": 567.72,
+      "end": 571.89,
+      "en": "Then to make them fade in, I will create a new animation.",
+      "zh": "為了淡入，再建立新動畫，"
+    },
+    {
+      "start": 573.03,
+      "end": 573.57,
+      "en": "Name it.",
+      "zh": "命名為"
+    },
+    {
+      "start": 573.57,
+      "end": 574.35,
+      "en": "Bite.",
+      "zh": "bite。"
+    },
+    {
+      "start": 575.17,
+      "end": 577.78,
+      "en": "And inside it at 100%.",
+      "zh": "在裡面的 100%，"
+    },
+    {
+      "start": 579.04,
+      "end": 582.04,
+      "en": "I will add opacity one.",
+      "zh": "加入 opacity: 1。"
+    },
+    {
+      "start": 583.1,
+      "end": 587.57,
+      "en": "So the opacity property will be animated from 0 to 1.",
+      "zh": "所以 opacity 會從 0 動畫變成 1。"
+    },
+    {
+      "start": 588.14,
+      "end": 591.83,
+      "en": "To add the animation I will go here and add animation.",
+      "zh": "要套用動畫，加入 animation，"
+    },
+    {
+      "start": 592.75,
+      "end": 593.68,
+      "en": "Bite.",
+      "zh": "動畫名稱 bite。"
+    },
+    {
+      "start": 594.13,
+      "end": 600.34,
+      "en": "One second as the animation duration, then we want this animation to happen only one time.",
+      "zh": "持續時間 1 秒，而且只播放一次。"
+    },
+    {
+      "start": 600.34,
+      "end": 603.46,
+      "en": "We don't want it to repeat, so I will add forwards.",
+      "zh": "不希望重複，所以這裡加上 forwards。"
+    },
+    {
+      "start": 604.21,
+      "end": 606.73,
+      "en": "I will also add animation delay.",
+      "zh": "再加入 animation-delay，"
+    },
+    {
+      "start": 608.66,
+      "end": 610.04,
+      "en": "Two seconds.",
+      "zh": "設為 2 秒。"
+    },
+    {
+      "start": 610.25,
+      "end": 614.18,
+      "en": "Then for the second circle I will set the animation delay.",
+      "zh": "第二個圓形的 animation-delay，"
+    },
+    {
+      "start": 615.27,
+      "end": 619.59,
+      "en": "Two four seconds, then six seconds for the third circle.",
+      "zh": "設為 4 秒，第三個則為 6 秒。"
+    },
+    {
+      "start": 624.73,
+      "end": 630.76,
+      "en": "And now when we reload, you can see everyone that the circles fade in one after the other.",
+      "zh": "重新載入後，各位可以看到圓形一個接一個淡入。"
+    },
+    {
+      "start": 630.79,
+      "end": 637.87,
+      "en": "The only thing left now is to change their color to the same color as the background, so that it creates some negative space.",
+      "zh": "最後只要將它們改成與背景相同的顏色，形成負空間。"
+    },
+    {
+      "start": 637.87,
+      "end": 641.32,
+      "en": "I will go here and add background this navy color.",
+      "zh": "加入 background，使用這個深藍色。"
+    },
+    {
+      "start": 646.52,
+      "end": 651.71,
+      "en": "And now, as you can see everyone, it looks like the ice cream has some big bites taken out of it.",
+      "zh": "現在冰棒看起來就像被咬了幾大口。"
+    },
+    {
+      "start": 651.71,
+      "end": 655.31,
+      "en": "And with that, we are finished with this cool example.",
+      "zh": "這樣就完成這個很棒的範例。"
+    },
+    {
+      "start": 655.31,
+      "end": 660.35,
+      "en": "I really hope you enjoyed it and learned something from it, and I'll see you in the next one.",
+      "zh": "希望你喜歡並學到東西，我們下一堂見。"
+    }
+  ]
+}

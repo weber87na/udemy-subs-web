@@ -1,0 +1,541 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10807892",
+  "title": "The RxJs exhaustMap Operator - In-Depth Explanation",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4b651b836065ef0ae43b2c40b4291da9db52c83e16e70c1bb2a21ba5124020d3",
+  "cues": [
+    {
+      "start": 3.85,
+      "end": 6.06,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.07,
+      "end": 9.22,
+      "en": "In this lesson, we are going to cover the exhaust map.",
+      "zh": "這堂課要介紹 exhaustMap"
+    },
+    {
+      "start": 9.22,
+      "end": 15.01,
+      "en": "Operator, Let's give a concrete example of when this operator could be useful.",
+      "zh": "運算子。我們來看一個具體例子，了解它何時有用。"
+    },
+    {
+      "start": 15.01,
+      "end": 19.69,
+      "en": "Let's see, for example, the edit course dialog that we have been using so far.",
+      "zh": "例如，先前一直使用的編輯課程對話框。"
+    },
+    {
+      "start": 19.69,
+      "end": 22.09,
+      "en": "We have here a save button.",
+      "zh": "這裡有儲存按鈕。"
+    },
+    {
+      "start": 22.09,
+      "end": 29.92,
+      "en": "Now, whenever we click on the save button, we want to trigger this save method that we have here on the back end.",
+      "zh": "每當按下儲存按鈕，就希望觸發後端的儲存方法。"
+    },
+    {
+      "start": 29.95,
+      "end": 41.35,
+      "en": "One common feature that we want to implement in this cases is to prevent the user from hitting the save button multiple times and trigger multiple parallel calls to the back end.",
+      "zh": "這種情況常想實作的功能，是避免使用者多次按下儲存按鈕，觸發多個平行的後端呼叫。"
+    },
+    {
+      "start": 41.38,
+      "end": 48.04,
+      "en": "Notice that the clicks that we do here on the save button, this is also a stream of values.",
+      "zh": "注意，這裡儲存按鈕的點擊，本身也是數值串流。"
+    },
+    {
+      "start": 48.04,
+      "end": 51.25,
+      "en": "Let's then implement this functionality in the following way.",
+      "zh": "接著用以下方式實作這個功能。"
+    },
+    {
+      "start": 51.25,
+      "end": 58.06,
+      "en": "As an example, let's subscribe here to this stream of click values, and whenever we get a click,",
+      "zh": "例如，訂閱這個點擊串流，每當收到點擊，"
+    },
+    {
+      "start": 58.06,
+      "end": 64.22,
+      "en": "we are going to map that click value into an observable using a mapping operation.",
+      "zh": "就透過映射操作，將點擊值轉成 Observable。"
+    },
+    {
+      "start": 64.22,
+      "end": 73.13,
+      "en": "Let's say that, for example, we were using Concatmap so that we are sure that the Save operations are sequential like we are doing here.",
+      "zh": "假設使用 concatMap，就能像這裡一樣，確保儲存操作依序進行。"
+    },
+    {
+      "start": 73.13,
+      "end": 74.9,
+      "en": "Here is what this would look like.",
+      "zh": "寫法如下。"
+    },
+    {
+      "start": 74.9,
+      "end": 78.47,
+      "en": "We are going to need a reference to the button that we have here.",
+      "zh": "我們需要這個按鈕的參考。"
+    },
+    {
+      "start": 78.47,
+      "end": 83.87,
+      "en": "And notice that this button here has this special name with a hash save button.",
+      "zh": "注意，按鈕有個特別名稱，也就是 #saveButton。"
+    },
+    {
+      "start": 83.87,
+      "end": 88.31,
+      "en": "This save button is available here in our component.",
+      "zh": "元件中可以取得這個儲存按鈕。"
+    },
+    {
+      "start": 88.31,
+      "end": 92,
+      "en": "We have it available here via this member variable.",
+      "zh": "透過這個成員變數就可以取得。"
+    },
+    {
+      "start": 92,
+      "end": 100.43,
+      "en": "The member variable is being populated because we are querying the view with this decorator and passing in here the name of the element.",
+      "zh": "這個成員變數會有值，是因為使用這個裝飾器查詢視圖，並傳入元素名稱。"
+    },
+    {
+      "start": 100.46000000000001,
+      "end": 103.52000000000001,
+      "en": "Now we have this button here available.",
+      "zh": "現在可以取得這個按鈕了。"
+    },
+    {
+      "start": 103.52000000000001,
+      "end": 108.5,
+      "en": "We have it available here in this method and after viewing it.",
+      "zh": "在 ngAfterViewInit 方法中也能取得它。"
+    },
+    {
+      "start": 108.5,
+      "end": 115.13,
+      "en": "So what we are going to do here is we are going to define an observable that models this stream of clicks.",
+      "zh": "接著定義 Observable，來描述這個點擊串流。"
+    },
+    {
+      "start": 115.13,
+      "end": 120.53,
+      "en": "We are going to do that using the from event method that we have presented before.",
+      "zh": "使用先前介紹的 fromEvent 方法。"
+    },
+    {
+      "start": 120.56,
+      "end": 126.83,
+      "en": "The first thing that we need to pass it is a reference to the native save button element.",
+      "zh": "首先要傳入原生儲存按鈕元素的參考。"
+    },
+    {
+      "start": 126.83,
+      "end": 132.14,
+      "en": "So we have here a reference to the native Dom element of this button.",
+      "zh": "這裡就是這個按鈕的原生 DOM 元素參考。"
+    },
+    {
+      "start": 132.14,
+      "end": 136.7,
+      "en": "Now we need to specify here the events that we want to subscribe to.",
+      "zh": "現在需要指定要訂閱的事件。"
+    },
+    {
+      "start": 136.73,
+      "end": 139.28,
+      "en": "In this case it's the click event.",
+      "zh": "這裡是 click 事件。"
+    },
+    {
+      "start": 139.28,
+      "end": 147.32,
+      "en": "So we have here a stream of clicks specific of the save button and not anywhere else on the page.",
+      "zh": "因此，這個點擊串流只來自儲存按鈕，而不是頁面上的其他位置。"
+    },
+    {
+      "start": 147.32,
+      "end": 155.69,
+      "en": "Now what we want to do whenever the user clicks the button is we want to map the click value into a request made to the back end.",
+      "zh": "當使用者按下按鈕時，我們想把點擊值映射成送往後端的請求。"
+    },
+    {
+      "start": 155.69,
+      "end": 158.09,
+      "en": "Let's implement that by applying here.",
+      "zh": "我們套用這裡的"
+    },
+    {
+      "start": 158.09,
+      "end": 163.01,
+      "en": "The Concatmap operator that is going to be very similar to what we did here.",
+      "zh": "concatMap 運算子來實作，和先前的做法非常相似。"
+    },
+    {
+      "start": 163.01,
+      "end": 167.84,
+      "en": "So this time around we are not receiving here a changes object.",
+      "zh": "這次收到的不是 changes 物件。"
+    },
+    {
+      "start": 167.87,
+      "end": 173.15,
+      "en": "We are going to be accessing the changes via the reference to the form.",
+      "zh": "我們會透過表單的參考來取得變更。"
+    },
+    {
+      "start": 173.15,
+      "end": 180.23,
+      "en": "So the form value property contains the latest changes made to the form by the user.",
+      "zh": "因此，表單的 value 屬性包含使用者對表單所做的最新變更。"
+    },
+    {
+      "start": 180.23,
+      "end": 186.95,
+      "en": "So we subscribe to the stream of clicks and for each click we are going to call the back end, save the course.",
+      "zh": "我們訂閱點擊串流，針對每次點擊呼叫後端，儲存課程。"
+    },
+    {
+      "start": 186.95,
+      "end": 193.4,
+      "en": "And if the user clicks multiple times we are going to be emitting multiple save requests.",
+      "zh": "如果使用者點擊多次，就會發出多個儲存請求。"
+    },
+    {
+      "start": 193.4,
+      "end": 199.7,
+      "en": "But using concatmap in this particular situation causes a problem in order to understand it.",
+      "zh": "不過，在這個特定情境使用 concatMap 會造成問題。為了理解，"
+    },
+    {
+      "start": 199.7,
+      "end": 201.32,
+      "en": "Let's see it on the screen.",
+      "zh": "我們直接看畫面。"
+    },
+    {
+      "start": 201.32,
+      "end": 206.24,
+      "en": "So first let's call here subscribe so that something happens.",
+      "zh": "先呼叫 subscribe，讓它確實執行。"
+    },
+    {
+      "start": 206.24,
+      "end": 212.66,
+      "en": "Because if we don't subscribe to this observable chain as usual, no request is going to be triggered.",
+      "zh": "因為一如往常，如果不訂閱這個 Observable 鏈，就不會觸發請求。"
+    },
+    {
+      "start": 212.66,
+      "end": 218.12,
+      "en": "Let's now switch to a larger window and see why this might be a problematic situation.",
+      "zh": "現在切到較大的視窗，看看為什麼這可能造成問題。"
+    },
+    {
+      "start": 218.12,
+      "end": 220.79,
+      "en": "So we have here the course dialog.",
+      "zh": "這裡是課程對話框。"
+    },
+    {
+      "start": 220.79,
+      "end": 226.57999999999998,
+      "en": "Let's click Save, but let's click Save multiple times in fast succession.",
+      "zh": "按下儲存，而且快速連續按好幾次。"
+    },
+    {
+      "start": 226.57999999999998,
+      "end": 229.46,
+      "en": "So we are going to hit here, save multiple times.",
+      "zh": "我們多次按下儲存。"
+    },
+    {
+      "start": 229.46,
+      "end": 233.18,
+      "en": "And as you can see, I have clicked on the button maybe ten times.",
+      "zh": "如你所見，我大概按了十次按鈕。"
+    },
+    {
+      "start": 233.18,
+      "end": 234.92000000000002,
+      "en": "Take a look at what is happening.",
+      "zh": "看看現在發生什麼事。"
+    },
+    {
+      "start": 234.92000000000002,
+      "end": 242.72,
+      "en": "We can see that the multiple clicks of the user are all being transformed sequentially into a request.",
+      "zh": "可以看到，使用者的多次點擊全部依序轉成請求。"
+    },
+    {
+      "start": 242.75,
+      "end": 245.45,
+      "en": "We are waiting for the first request to complete.",
+      "zh": "我們等待第一個請求完成。"
+    },
+    {
+      "start": 245.45,
+      "end": 248.09,
+      "en": "Then we are going to handle the second click.",
+      "zh": "然後處理第二次點擊，"
+    },
+    {
+      "start": 248.12,
+      "end": 248.87,
+      "en": "ET cetera.",
+      "zh": "以此類推。"
+    },
+    {
+      "start": 248.87,
+      "end": 258.68,
+      "en": "In the case of saving form drafts, as we are editing the form, that's the functionality that we want to implement because we want to make sure that we save the last value.",
+      "zh": "編輯表單時儲存草稿，這是我們想實作的功能，因為要確保最後一個值被儲存。"
+    },
+    {
+      "start": 258.68,
+      "end": 270.53,
+      "en": "But here it would make a lot more sense to simply ignore these repeated clicks so we can do that by using an alternative operator to the Concatmap operator.",
+      "zh": "不過在這裡，直接忽略重複點擊更合理，可以改用 concatMap 以外的運算子。"
+    },
+    {
+      "start": 270.53,
+      "end": 278.33,
+      "en": "We can obtain the functionality of ignoring all the clicks made in the save button while a save is already",
+      "zh": "如果希望在儲存操作已經"
+    },
+    {
+      "start": 278.33,
+      "end": 284.03,
+      "en": "ongoing by using the exhaust map operator instead of concatmap.",
+      "zh": "進行時，忽略儲存按鈕的所有點擊，可以用 exhaustMap 取代 concatMap。"
+    },
+    {
+      "start": 284.03,
+      "end": 288.56,
+      "en": "So let's apply here this new operator called Exhaust map.",
+      "zh": "因此，這裡套用新的 exhaustMap 運算子。"
+    },
+    {
+      "start": 288.56,
+      "end": 295.46,
+      "en": "In order to understand how this operator works, let's have a look here at the Marvel diagram of this operator.",
+      "zh": "為了理解它的運作方式，我們來看這個運算子的彈珠圖。"
+    },
+    {
+      "start": 295.49,
+      "end": 300.17,
+      "en": "So here we have the source observable that is emitting multiple values.",
+      "zh": "這裡有來源 Observable，發出多個值，"
+    },
+    {
+      "start": 300.17,
+      "end": 300.59,
+      "en": "One.",
+      "zh": "包括 1、"
+    },
+    {
+      "start": 300.72,
+      "end": 301.89,
+      "en": "Three and five.",
+      "zh": "3 和 5。"
+    },
+    {
+      "start": 301.92,
+      "end": 312.06,
+      "en": "As usual, each value is going to be transformed into a separate observable using here the mapping function that takes a value and returns an observable.",
+      "zh": "一如往常，透過接受值並傳回 Observable 的映射函式，將每個值轉成獨立的 Observable。"
+    },
+    {
+      "start": 312.06,
+      "end": 318.75,
+      "en": "This observable is going to emit multiple values and then complete the values emitted by this observable",
+      "zh": "這個 Observable 會發出多個值，然後完成。它發出的值"
+    },
+    {
+      "start": 318.75,
+      "end": 325.74,
+      "en": "are going to be passed to the output of exhaust map and these observable will eventually complete.",
+      "zh": "會傳到 exhaustMap 的輸出，而這個 Observable 最後會完成。"
+    },
+    {
+      "start": 325.74,
+      "end": 332.61,
+      "en": "The critical thing here is if meanwhile, while this observable is still active, if we would have here",
+      "zh": "關鍵在於，如果這段期間，當這個 Observable 仍然作用時，"
+    },
+    {
+      "start": 332.61,
+      "end": 338.28,
+      "en": "other values emitted by the source observable, those values would essentially be ignored.",
+      "zh": "來源 Observable 又發出其他值，這些值基本上會被忽略。"
+    },
+    {
+      "start": 338.31,
+      "end": 338.84000000000003,
+      "en": "Take a look.",
+      "zh": "注意看。"
+    },
+    {
+      "start": 338.85,
+      "end": 341.04,
+      "en": "That's exactly the case that happens here.",
+      "zh": "這裡正是這種情況。"
+    },
+    {
+      "start": 341.04,
+      "end": 344.58,
+      "en": "So we have emitted here the value three in the source observable.",
+      "zh": "來源 Observable 發出了值 3。"
+    },
+    {
+      "start": 344.58,
+      "end": 350.7,
+      "en": "We apply the exhaust map and we got here a second sequence of values like this one.",
+      "zh": "我們套用 exhaustMap，得到第二組像這樣的數值序列。"
+    },
+    {
+      "start": 350.7,
+      "end": 356.61,
+      "en": "We got here a second observable that we subscribe to and that started emitting here these values.",
+      "zh": "建立了第二個 Observable，訂閱它，然後開始發出這些值，"
+    },
+    {
+      "start": 356.61,
+      "end": 358.68,
+      "en": "30, 30, 30.",
+      "zh": "也就是 30、30、30。"
+    },
+    {
+      "start": 358.71,
+      "end": 365.8,
+      "en": "Now notice the following this second observable derived from the input value three was still running",
+      "zh": "現在注意，由輸入值 3 衍生出的第二個 Observable，仍在運作，"
+    },
+    {
+      "start": 365.8,
+      "end": 370.96,
+      "en": "and emitting values when a new value arrived in the input observable.",
+      "zh": "並發出值時，輸入 Observable 又有新值抵達。"
+    },
+    {
+      "start": 370.96,
+      "end": 377.79,
+      "en": "So the value five arrived while the observable derived from three was still ongoing.",
+      "zh": "因此，值 5 抵達時，從 3 衍生出的 Observable 還在運作。"
+    },
+    {
+      "start": 377.8,
+      "end": 385.39,
+      "en": "Notice that because the observable derived from three was still ongoing, the value five ended up being ignored.",
+      "zh": "注意，因為從 3 衍生的 Observable 還在運作，所以值 5 最後被忽略了。"
+    },
+    {
+      "start": 385.39,
+      "end": 391.12,
+      "en": "We did not create a new observable with values 5050, 50.",
+      "zh": "我們沒有建立會發出 50、50、50 的新 Observable。"
+    },
+    {
+      "start": 391.15,
+      "end": 392.53,
+      "en": "That did not happen.",
+      "zh": "這件事沒有發生。"
+    },
+    {
+      "start": 392.53,
+      "end": 399.7,
+      "en": "So the new values are being ignored as long as the ongoing observable is not yet completed.",
+      "zh": "因此，只要目前運作的 Observable 還沒完成，就會忽略新值。"
+    },
+    {
+      "start": 399.7,
+      "end": 408.15999999999997,
+      "en": "So as you can see, the critical notion involved here is ignoring extra values while the current observable",
+      "zh": "可見，這裡的關鍵概念，就是當前 Observable"
+    },
+    {
+      "start": 408.15999999999997,
+      "end": 415.03,
+      "en": "is still ongoing, which is exactly what we would like to apply here in the stream of clicks we want",
+      "zh": "仍在運作時，忽略額外的值。這正是我們想套用到點擊串流的邏輯："
+    },
+    {
+      "start": 415.03,
+      "end": 424.51,
+      "en": "to handle one click, trigger a back end request and then if multiple clicks are issued while the save request is still ongoing, those clicks are going to be ignored.",
+      "zh": "處理一次點擊，觸發後端請求，如果儲存請求仍在進行時又出現多次點擊，就忽略那些點擊。"
+    },
+    {
+      "start": 424.51,
+      "end": 425.56,
+      "en": "Let's try this out.",
+      "zh": "來試試看。"
+    },
+    {
+      "start": 425.59,
+      "end": 430.96,
+      "en": "We are going to reload here the application and we're going to switch to our larger window.",
+      "zh": "重新載入應用程式，切換到較大的視窗。"
+    },
+    {
+      "start": 430.96,
+      "end": 435.16,
+      "en": "Let's open here, edit course dialog and hit the save button.",
+      "zh": "開啟編輯課程對話框，按下儲存按鈕。"
+    },
+    {
+      "start": 435.16,
+      "end": 442.96,
+      "en": "I'm going to click here maybe ten times in order to make sure that we did click on Save while a save request is still ongoing.",
+      "zh": "我大概點十次，確保儲存請求仍在進行時，也確實按了儲存。"
+    },
+    {
+      "start": 442.96,
+      "end": 446.59,
+      "en": "So as you can see, all my clicks have been ignored.",
+      "zh": "如你所見，我的這些點擊都被忽略了。"
+    },
+    {
+      "start": 446.59,
+      "end": 454.09000000000003,
+      "en": "I just kept on clicking during the whole save process, so we eventually got here a second save request,",
+      "zh": "不過我在整個儲存過程中持續點擊，所以最後又出現第二個儲存請求。"
+    },
+    {
+      "start": 454.09000000000003,
+      "end": 461.08,
+      "en": "and with this we have covered several observable combination strategies merge, concat and exhaust.",
+      "zh": "到這裡，我們已介紹幾種 Observable 組合策略：merge、concat 與 exhaust。"
+    },
+    {
+      "start": 461.11,
+      "end": 466.06,
+      "en": "We are now going to cover another strategy, which is going to be the switch strategy.",
+      "zh": "接著要介紹另一種策略，也就是 switch。"
+    },
+    {
+      "start": 466.06,
+      "end": 474.21,
+      "en": "In order to do that, let's talk about observable unsubscription and let's make our Http observable and subscribable.",
+      "zh": "為此，我們先談 Observable 的取消訂閱，並讓 HTTP Observable 支援取消訂閱。"
+    }
+  ]
+}

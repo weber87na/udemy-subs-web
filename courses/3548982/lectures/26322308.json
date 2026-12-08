@@ -1,0 +1,61 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322308",
+  "title": "Marbles - Docs",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e5d9ecf7141553320af7e9fd230d84afec5f4c977db315c648e1d1df6071f971",
+  "cues": [
+    {
+      "start": 1.21,
+      "end": 8.53,
+      "en": "To wrap up this part, I'd like to show you a few examples from the Internet, so you can see how those marble diagrams can look like.",
+      "zh": "結束這部分前，我想展示幾個網路上的例子，讓你看看彈珠圖可能有哪些樣貌。"
+    },
+    {
+      "start": 9.37,
+      "end": 12.9,
+      "en": "I really recommend the rxmarbles.com site.",
+      "zh": "我很推薦 rxmarbles.com。"
+    },
+    {
+      "start": 13.15,
+      "end": 16.68,
+      "en": "It allows us to see various RxJS operators in action.",
+      "zh": "它讓我們看到各種 RxJS 運算子的實際行為。"
+    },
+    {
+      "start": 17.53,
+      "end": 22.63,
+      "en": "The best feature here is that you can move the marbles around and see how the outcome changes.",
+      "zh": "最棒的是可以移動彈珠，觀察結果如何改變。"
+    },
+    {
+      "start": 23.95,
+      "end": 30.89,
+      "en": "Thing to note here is that this page uses RxJS 5, so some of the data here is outdated.",
+      "zh": "要注意，這個網站使用 RxJS 5，因此部分資料已過時。"
+    },
+    {
+      "start": 30.91,
+      "end": 32.47,
+      "en": "It's done differently right now.",
+      "zh": "現在的做法有所不同。"
+    },
+    {
+      "start": 33.42,
+      "end": 41.28,
+      "en": "But for the operators section and just experimenting, it's still the same, so you can use it and it's fun to play with.",
+      "zh": "但用來了解運算子和實驗，概念仍相同，可以使用，也很有趣。"
+    },
+    {
+      "start": 43.97,
+      "end": 55.28,
+      "en": "Another useful source of knowledge is the RxJS documentation. It keeps on improving, and you can also find some marble diagrams there which explain various RxJS operators.",
+      "zh": "另一個實用知識來源是 RxJS 文件，持續改進中，也有彈珠圖說明各種運算子。"
+    }
+  ]
+}

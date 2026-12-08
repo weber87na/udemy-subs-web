@@ -1,0 +1,331 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19582292",
+  "title": "adidas logo",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d850662f8229b2a03573d666ccabe0e9be612b266c4f516ac0616ca691f48790",
+  "cues": [
+    {
+      "start": 0.39,
+      "end": 1.41,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.41,
+      "end": 3.49,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.54,
+      "end": 7.65,
+      "en": "In this lesson we are going to create the famous logo of Adidas.",
+      "zh": "這一堂製作知名的 Adidas 標誌。"
+    },
+    {
+      "start": 7.65,
+      "end": 16.51,
+      "en": "You can see it consists of just three rotated lines that have different sizes to the left one is the shortest and the right one is the longest.",
+      "zh": "它只由三條旋轉過、大小不同的線條組成，左邊最短，右邊最長。"
+    },
+    {
+      "start": 16.53,
+      "end": 18.05,
+      "en": "This will be an easy lesson.",
+      "zh": "這一堂很簡單。"
+    },
+    {
+      "start": 18.12,
+      "end": 20.05,
+      "en": "So let's see how we can do it.",
+      "zh": "看看怎麼做。"
+    },
+    {
+      "start": 20.07,
+      "end": 25.3,
+      "en": "I will go right here in my HMO and I will add a div.",
+      "zh": "到 HTML 加入 div，"
+    },
+    {
+      "start": 25.52,
+      "end": 27.83,
+      "en": "Give it a class of Adidas.",
+      "zh": "類別設為 adidas。"
+    },
+    {
+      "start": 27.83,
+      "end": 31.67,
+      "en": "So this will be the div that contains all three lines.",
+      "zh": "它會包含全部三條線。"
+    },
+    {
+      "start": 31.73,
+      "end": 36.34,
+      "en": "Then inside that I will add another div.",
+      "zh": "再在裡面加入 div，"
+    },
+    {
+      "start": 36.53,
+      "end": 43.22,
+      "en": "Give it a class of shape and also another class of S one.",
+      "zh": "類別設為 shape，另外再加上 s1。"
+    },
+    {
+      "start": 43.26,
+      "end": 55.27,
+      "en": "Then I will copy this div paste it again two times and I will change S1 to S2 in the second div and",
+      "zh": "複製這個 div，再貼上兩次，第二個把 s1 改成 s2，"
+    },
+    {
+      "start": 55.27,
+      "end": 57.75,
+      "en": "to S3 in the third div.",
+      "zh": "第三個改成 s3。"
+    },
+    {
+      "start": 57.94,
+      "end": 63.88,
+      "en": "So the shape class here will be responsible for the styles that we will apply to the three lines.",
+      "zh": "shape 類別負責三條線共用的樣式。"
+    },
+    {
+      "start": 63.88,
+      "end": 73.05,
+      "en": "And we will target the other classes here as one as two and s three to add unique styles to any of the three divs.",
+      "zh": "其他 s1、s2、s3 則用來替各個 div 加上專屬樣式。"
+    },
+    {
+      "start": 73.06,
+      "end": 77.81,
+      "en": "OK now I will go to my C S S to start creating the logo.",
+      "zh": "接著到 CSS 開始製作標誌。"
+    },
+    {
+      "start": 78.01,
+      "end": 82.6,
+      "en": "First I will target the container div that has the class of Adidas",
+      "zh": "先選取 adidas 這個容器，"
+    },
+    {
+      "start": 85.56,
+      "end": 91.16,
+      "en": "and inside that I will add width 206 pixels",
+      "zh": "加入 width: 206px，"
+    },
+    {
+      "start": 94.47999999999999,
+      "end": 106.41,
+      "en": "120 pixels and we will add a temporary background of red then we will add position relative",
+      "zh": "height: 120px，暫時用紅色背景，再加入 position: relative。"
+    },
+    {
+      "start": 109.09,
+      "end": 114.2,
+      "en": "so here you can see we just have a red background sitting in the browser.",
+      "zh": "現在瀏覽器中只有紅色背景。"
+    },
+    {
+      "start": 114.34,
+      "end": 116.36,
+      "en": "All right let's keep going.",
+      "zh": "好，繼續。"
+    },
+    {
+      "start": 116.44,
+      "end": 119.28999999999999,
+      "en": "I will target the div with the class of shape",
+      "zh": "選取 shape，"
+    },
+    {
+      "start": 122.68,
+      "end": 127.3,
+      "en": "and inside that I will add width 46 pixels",
+      "zh": "加入 width: 46px，"
+    },
+    {
+      "start": 130.61,
+      "end": 139.44,
+      "en": "150 pixels and background color this black color.",
+      "zh": "height: 150px，背景使用黑色。"
+    },
+    {
+      "start": 142.79,
+      "end": 150.56,
+      "en": "So here you can see we have this long rectangle which is actually the three divs sitting on top of each other.",
+      "zh": "現在看到一個長方形，實際上是三個 div 疊在一起。"
+    },
+    {
+      "start": 150.59,
+      "end": 152.66,
+      "en": "So let's go back and keep going.",
+      "zh": "回去繼續。"
+    },
+    {
+      "start": 152.75,
+      "end": 156.68,
+      "en": "I will go here and add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 159.75,
+      "end": 168.14,
+      "en": "and now you can see the three divs are sitting on top of each other and appearing as one div and they're ready to be positioned the way we want.",
+      "zh": "現在三個 div 疊在一起，看起來像一個，接著就能定位到需要的位置。"
+    },
+    {
+      "start": 168.15,
+      "end": 169.7,
+      "en": "So let's do that.",
+      "zh": "開始處理。"
+    },
+    {
+      "start": 169.71,
+      "end": 174.12,
+      "en": "Let's target each div individually and position it the way we want.",
+      "zh": "分別選取各個 div，設定位置。"
+    },
+    {
+      "start": 174.9,
+      "end": 184.38,
+      "en": "I will go here and target the div with the class of S. 1 and I will add top eighty six pixels",
+      "zh": "選取 s1，加入 top: 86px，"
+    },
+    {
+      "start": 188.37,
+      "end": 199.42000000000002,
+      "en": "36 pixels and background color blue for now.",
+      "zh": "另一個定位值是 36px，背景暫時用藍色。"
+    },
+    {
+      "start": 199.44,
+      "end": 205.5,
+      "en": "So now you can see the first div now has a blue background and it moved to its new position.",
+      "zh": "第一個 div 現在是藍色，也移到了新位置。"
+    },
+    {
+      "start": 205.5,
+      "end": 207.99,
+      "en": "Let's also move the other two Divs.",
+      "zh": "接著移動另外兩個 div。"
+    },
+    {
+      "start": 208.05,
+      "end": 216.96,
+      "en": "I will go back and target the div with the class of s to and I will add top forty five pixels",
+      "zh": "回去選取 s2，加入 top: 45px，"
+    },
+    {
+      "start": 221.02,
+      "end": 222.16,
+      "en": "82 pixels",
+      "zh": "另一個定位值是 82px，"
+    },
+    {
+      "start": 225.11,
+      "end": 239.46,
+      "en": "and background color yellow then I will copy this code paste it again and target the third shape and",
+      "zh": "背景改成黃色；再複製貼上，改選第三個形狀，"
+    },
+    {
+      "start": 239.49,
+      "end": 248.96,
+      "en": "I will change top here to four pixels and left to one hundred twenty nine pixels.",
+      "zh": "將 top 改成 4px，left 改成 129px。"
+    },
+    {
+      "start": 248.98,
+      "end": 254.34,
+      "en": "So now you can see the three divs are sitting side by side in different positions.",
+      "zh": "現在三個 div 並排，位於不同位置。"
+    },
+    {
+      "start": 254.41,
+      "end": 258.7,
+      "en": "Let's now ROTATE THEM TO THE LEFT TO GET THE LOGO shape we want.",
+      "zh": "接著向左旋轉，得到想要的標誌形狀。"
+    },
+    {
+      "start": 258.7,
+      "end": 269.44,
+      "en": "I will go right here inside the div with the class of shape and I will add transform rotate minus 31",
+      "zh": "在 shape 裡加入 transform: rotate(-31"
+    },
+    {
+      "start": 269.44,
+      "end": 270.06,
+      "en": "degrees",
+      "zh": "deg)。"
+    },
+    {
+      "start": 273.17,
+      "end": 273.98,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 274.01,
+      "end": 280.22,
+      "en": "Now the three divs are rotated and looking like the three lines of our logo but they're kind of flowing",
+      "zh": "三個 div 已經旋轉，看起來像標誌的三條線，但有些部分"
+    },
+    {
+      "start": 280.31,
+      "end": 291.93,
+      "en": "out of our container and that can be easily fixed by going right here inside the container div and adding overflow hidden",
+      "zh": "超出容器；只要在容器裡加入 overflow: hidden，就能輕鬆修正。"
+    },
+    {
+      "start": 295.71,
+      "end": 301.75,
+      "en": "and now you can see the three lines are staying inside the container div and they look exactly like the logo.",
+      "zh": "現在三條線都留在容器中，外觀正是標誌的樣子。"
+    },
+    {
+      "start": 301.97,
+      "end": 303.71,
+      "en": "Only two things left.",
+      "zh": "只剩兩件事。"
+    },
+    {
+      "start": 303.71,
+      "end": 307.01,
+      "en": "The first is removing the red background of the container.",
+      "zh": "首先移除容器的紅色背景。"
+    },
+    {
+      "start": 307.01,
+      "end": 315.5,
+      "en": "So I will quickly do that then the second thing is removing the colors of the second and third divs",
+      "zh": "快速刪除；第二件事是移除第二和第三個 div 的自訂顏色，"
+    },
+    {
+      "start": 315.51,
+      "end": 320.58,
+      "en": "so that all three divs will have the same black color that we added to the class shape",
+      "zh": "讓三個 div 都使用 shape 裡設定的相同黑色。"
+    },
+    {
+      "start": 324.61,
+      "end": 326.44,
+      "en": "so here you can see the three lines.",
+      "zh": "現在可以看到，三條線"
+    },
+    {
+      "start": 326.44,
+      "end": 333.06,
+      "en": "Now have the same black color and the logo is looking exactly the way we want and that's it for this lesson everyone.",
+      "zh": "都是黑色，標誌已經符合預期；這一堂就到這裡。"
+    },
+    {
+      "start": 333.07,
+      "end": 334.99,
+      "en": "And I will see you in the next one.",
+      "zh": "下一堂見。"
+    }
+  ]
+}

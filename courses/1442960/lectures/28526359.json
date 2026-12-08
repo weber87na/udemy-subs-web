@@ -1,0 +1,319 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28526359",
+  "title": "Angular Material Dropdown Menus",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f91f5b7f4f56207bb29c72a72e031dc68b42233896150ec7fca732d6772b9240",
+  "cues": [
+    {
+      "start": 3.69,
+      "end": 5.73,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6,
+      "end": 12.3,
+      "en": "In these new lesson, we're going to continue to cover some of the navigation elements available in angular material.",
+      "zh": "這堂繼續介紹 Angular Material 的導覽元素。"
+    },
+    {
+      "start": 12.39,
+      "end": 16.36,
+      "en": "So we already know about the material toolbar and the side menu.",
+      "zh": "已經了解工具列與側邊選單。"
+    },
+    {
+      "start": 16.38,
+      "end": 19.5,
+      "en": "Let's know in this lesson cover dropdown menus.",
+      "zh": "現在介紹下拉選單。"
+    },
+    {
+      "start": 19.59,
+      "end": 26.82,
+      "en": "And with this, we will have a comprehensive view of the most commonly used navigation elements in angular material.",
+      "zh": "這樣就能全面掌握最常用的 Material 導覽元素。"
+    },
+    {
+      "start": 26.94,
+      "end": 30.24,
+      "en": "Let's start by looking further into the material toolbar.",
+      "zh": "先深入看工具列。"
+    },
+    {
+      "start": 30.51,
+      "end": 34.74,
+      "en": "So here it's nice to have here these collapsible menu.",
+      "zh": "這種可收合的選單很好用。"
+    },
+    {
+      "start": 34.77,
+      "end": 42.66,
+      "en": "This is great for mobile applications, but in many desktop applications, you want to have the menu elements here directly on the toolbar.",
+      "zh": "行動應用程式很適合，但很多桌面 app 會希望選單直接放在工具列。"
+    },
+    {
+      "start": 42.75,
+      "end": 48.21,
+      "en": "For that, you can add new elements here to the toolbar after the menu icon.",
+      "zh": "可以在 menu 圖示後加入元素。"
+    },
+    {
+      "start": 48.33,
+      "end": 51.6,
+      "en": "So let's add here, for example, another anchored element.",
+      "zh": "例如再放一個 a。"
+    },
+    {
+      "start": 51.78,
+      "end": 55.8,
+      "en": "And in order for it to be displayed correctly, we need to appear the mat.",
+      "zh": "要正確顯示，需要套用 mat-"
+    },
+    {
+      "start": 55.8,
+      "end": 57.18,
+      "en": "But the directive?",
+      "zh": "button 指令。"
+    },
+    {
+      "start": 57.36,
+      "end": 59.58,
+      "en": "Let's add some context to this entry.",
+      "zh": "加入選項內容。"
+    },
+    {
+      "start": 59.59,
+      "end": 63.9,
+      "en": "Let's say, for example, that this is the registered user menu entry.",
+      "zh": "假設這是註冊使用者。"
+    },
+    {
+      "start": 64.11,
+      "end": 67.24,
+      "en": "You can also add here an icon like we did before.",
+      "zh": "也可以和之前一樣加圖示。"
+    },
+    {
+      "start": 67.26,
+      "end": 71.67,
+      "en": "So let's hear the same icon to register end user.",
+      "zh": "使用相同的註冊圖示。"
+    },
+    {
+      "start": 71.76,
+      "end": 78.16,
+      "en": "Let's go ahead, and let's have yet another entry to our toolbar this time around for the logging option.",
+      "zh": "再加入登入選項。"
+    },
+    {
+      "start": 78.18,
+      "end": 82.95,
+      "en": "So this is very similar to what we did here, so I've just pasted the code in.",
+      "zh": "這和之前很像，所以直接貼入程式。"
+    },
+    {
+      "start": 83.13,
+      "end": 88.74,
+      "en": "Besides adding new entries here to the toolbar, we also can add dropdown menus.",
+      "zh": "除了工具列項目，也能加入下拉選單。"
+    },
+    {
+      "start": 88.92,
+      "end": 95.07,
+      "en": "So let's say that we will add here another button, which is going to be the screens menu.",
+      "zh": "假設再放一個按鈕，叫 Screens。"
+    },
+    {
+      "start": 95.16,
+      "end": 106.53,
+      "en": "So this screen's menu is a dropdown menu that is going to contain one entry per each of the screens of our application, just like the other entries in our menu system.",
+      "zh": "它會開啟下拉選單，每個畫面一個項目，和其他導覽選項一樣。"
+    },
+    {
+      "start": 106.56,
+      "end": 111.21000000000001,
+      "en": "We need to adhere the Mat Button Directive in order for this to work.",
+      "zh": "需要 mat-button 才能正常顯示。"
+    },
+    {
+      "start": 111.42,
+      "end": 118.50999999999999,
+      "en": "Next, we need to link these entries in our menu system to a new material dropdown menu instance.",
+      "zh": "接著將這個項目連到新的 Material 下拉選單實例。"
+    },
+    {
+      "start": 118.65,
+      "end": 122.88,
+      "en": "We can create a dropdown menu by using the matched menu directive.",
+      "zh": "使用 mat-menu 建立。"
+    },
+    {
+      "start": 123.09,
+      "end": 134.97,
+      "en": "Let's create here the content of the dropdown menu, so each entry in the menu is going to be an HTML button that needs to have the math menu item directive applied to it.",
+      "zh": "定義選單內容，每項是 HTML button，套用 mat-menu-item。"
+    },
+    {
+      "start": 135.12,
+      "end": 141.75,
+      "en": "So the first entry in our dropdown menu is going to be the courses screen, and we can add here navigation",
+      "zh": "第一個是 Courses，可以加上導覽"
+    },
+    {
+      "start": 141.75,
+      "end": 148.41,
+      "en": "elements using, for example, the Router Link Directive, and let's link these to the root of our application.",
+      "zh": "指令，例如 routerLink，連到根路徑。"
+    },
+    {
+      "start": 148.62,
+      "end": 152.22,
+      "en": "Let's add a new entry in our dropdown menu.",
+      "zh": "再加新項目。"
+    },
+    {
+      "start": 152.43,
+      "end": 154.92000000000002,
+      "en": "This time around, the about component.",
+      "zh": "這次是 About。"
+    },
+    {
+      "start": 155.16,
+      "end": 161.61,
+      "en": "So now that we have defined here the content of the dropdown menu, we need to link it here to the screens.",
+      "zh": "內容定義好後，需要連到 Screens"
+    },
+    {
+      "start": 161.61,
+      "end": 168.16,
+      "en": "But then we can link these two elements together by giving here a name to these dropdown menu.",
+      "zh": "按鈕。先為下拉選單命名，連接兩者。"
+    },
+    {
+      "start": 168.18,
+      "end": 169.92000000000002,
+      "en": "Let's call it drop down.",
+      "zh": "名稱叫 dropdown。"
+    },
+    {
+      "start": 170.19,
+      "end": 178.2,
+      "en": "And now here at the level of the screens button, we need to apply the math menu trigger for DirecTV,",
+      "zh": "Screens 按鈕套用 matMenuTriggerFor，"
+    },
+    {
+      "start": 178.56,
+      "end": 185.4,
+      "en": "and these DirecTV takes as input a reference to the menu that we want to link this button to.",
+      "zh": "它的 input 接收要連結的選單參照。"
+    },
+    {
+      "start": 185.61,
+      "end": 191.04,
+      "en": "So this means that whenever we click here on the screens button, we're going to trigger this dropdown.",
+      "zh": "所以點 Screens 就會開啟 dropdown。"
+    },
+    {
+      "start": 191.31,
+      "end": 195.15,
+      "en": "And with these we have implemented our toolbar and dropdown menu.",
+      "zh": "工具列與下拉選單就完成了。"
+    },
+    {
+      "start": 195.18,
+      "end": 198.42000000000002,
+      "en": "Let's go ahead and let's see what this looks like in action.",
+      "zh": "看看效果。"
+    },
+    {
+      "start": 198.57,
+      "end": 203.28,
+      "en": "So as we can see, all our toolbar elements are present here and here.",
+      "zh": "所有工具列項目都在這裡。"
+    },
+    {
+      "start": 203.28,
+      "end": 207.56,
+      "en": "If we click here on the screens button, we are going to see here the dropdown.",
+      "zh": "點 Screens，就看到下拉選單。"
+    },
+    {
+      "start": 207.57,
+      "end": 211.8,
+      "en": "If we click on the About button, we are going to be taken to the about screen.",
+      "zh": "點 About，前往 About。"
+    },
+    {
+      "start": 211.8,
+      "end": 217.89,
+      "en": "And if we click here on the course button, we are going to be taken back to the screen as expected.",
+      "zh": "點 Courses，回到課程畫面，符合預期。"
+    },
+    {
+      "start": 217.95,
+      "end": 224.32,
+      "en": "As you can see, the angular material menu navigation elements are very powerful and very easy to use.",
+      "zh": "Material 選單與導覽元素很強大，也很容易用。"
+    },
+    {
+      "start": 224.34,
+      "end": 228.84,
+      "en": "It's very simple to build a navigation system with multiple levels of nesting.",
+      "zh": "很容易建立多層巢狀導覽。"
+    },
+    {
+      "start": 229.07999999999998,
+      "end": 234.69,
+      "en": "Normally, you wouldn't want to repeat the navigation elements on the side menu and on the toolbar.",
+      "zh": "通常不會在側邊選單與工具列重複相同項目。"
+    },
+    {
+      "start": 234.87,
+      "end": 237.75,
+      "en": "I did this just for demonstration purposes.",
+      "zh": "這只是示範。"
+    },
+    {
+      "start": 238.05,
+      "end": 249.69,
+      "en": "I think these navigation elements are a great entry point to angular material, but this is going to get a lot more complicated than these, where we took over some of the most advanced components in angular",
+      "zh": "這些是入門的好起點，但等介紹更進階的 Material"
+    },
+    {
+      "start": 249.69,
+      "end": 250.38,
+      "en": "material.",
+      "zh": "元件，內容會複雜得多。"
+    },
+    {
+      "start": 250.53,
+      "end": 258.06,
+      "en": "Right now, before moving on to much more complex components, let's continue covering container elements in angular material.",
+      "zh": "目前先繼續介紹容器，再進入更複雜元件。"
+    },
+    {
+      "start": 258.09,
+      "end": 259.98,
+      "en": "We're going to talk about tab groups.",
+      "zh": "會談 Tab Group。"
+    },
+    {
+      "start": 259.98,
+      "end": 266.76,
+      "en": "We're going to talk about material caps, which are some very typical design elements of material design.",
+      "zh": "以及 Material Card，都是典型的 Material Design 元素。"
+    },
+    {
+      "start": 266.97,
+      "end": 277.59000000000003,
+      "en": "We're going to use them to build a simple screen in our next lesson, which is going to be the home screen where we are going to be displaying a list of courses using angular material.",
+      "zh": "下一堂用它們建立簡單首頁，顯示課程清單。"
+    }
+  ]
+}

@@ -1,0 +1,1231 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30405524",
+  "title": "Angular Material Nested Tree - Step-by-Step Example",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1f85d4b7b92dfd2d71808a674ea677d71ffc3418d93c21e721e54d31be090459",
+  "cues": [
+    {
+      "start": 3.66,
+      "end": 5.64,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 5.71,
+      "end": 10.2,
+      "en": "India's new lesson, we're going to be introducing the angular material tree component.",
+      "zh": "這一堂開始介紹 Angular Material 樹狀元件。"
+    },
+    {
+      "start": 10.23,
+      "end": 12.41,
+      "en": "So we have here some tree data.",
+      "zh": "這裡已經有樹狀資料。"
+    },
+    {
+      "start": 12.42,
+      "end": 20.67,
+      "en": "This is nest of electrical data with multiple levels of nesting that we want to display in an angular material three component.",
+      "zh": "這是具有多層巢狀結構的階層資料，我們要用 Angular Material 樹狀元件顯示。"
+    },
+    {
+      "start": 20.85,
+      "end": 24.69,
+      "en": "And for that, we're going to be using an angular material nested tree.",
+      "zh": "為此會使用 Angular Material 巢狀樹。"
+    },
+    {
+      "start": 24.84,
+      "end": 28.05,
+      "en": "We also have available another option the flat tree.",
+      "zh": "另一個選項是平面樹。"
+    },
+    {
+      "start": 28.26,
+      "end": 35.91,
+      "en": "The flat tree is a bit more complex, so let's start with the simplest type of tree, which is the nested tree.",
+      "zh": "平面樹稍微複雜，所以先從最簡單的巢狀樹開始。"
+    },
+    {
+      "start": 36.15,
+      "end": 43.29,
+      "en": "So in the nest, the tree, the different elements of the tree are nested in the dom in save each other.",
+      "zh": "在巢狀樹裡，各個樹節點的 DOM 元素會互相巢狀包含。"
+    },
+    {
+      "start": 43.5,
+      "end": 47.19,
+      "en": "The nested tree is easier to understand and to set up.",
+      "zh": "巢狀樹比較容易理解與設定。"
+    },
+    {
+      "start": 47.43,
+      "end": 52.92,
+      "en": "So unless you have a very specific reason, it's better to use the nested tree that we are about to",
+      "zh": "因此，除非有很具體的理由，最好將即將"
+    },
+    {
+      "start": 52.92,
+      "end": 59.61,
+      "en": "show you as a default choice and only use the flat tree if you have a specific reason for it.",
+      "zh": "介紹的巢狀樹作為預設選擇，只有特定原因才用平面樹。"
+    },
+    {
+      "start": 59.85,
+      "end": 62.51,
+      "en": "Let's then start setting up our nested tree.",
+      "zh": "現在開始設定巢狀樹。"
+    },
+    {
+      "start": 62.52,
+      "end": 67.95,
+      "en": "So here in our tree there more component below here the Knesset tree there, more section.",
+      "zh": "在 TreeDemo 元件的 Nested Tree Demo 區塊下方，"
+    },
+    {
+      "start": 68.25,
+      "end": 71.16,
+      "en": "Let's go ahead and let's have here a mat tree.",
+      "zh": "加入 mat-tree"
+    },
+    {
+      "start": 71.4,
+      "end": 73.14,
+      "en": "Angular material component.",
+      "zh": "Angular Material 元件。"
+    },
+    {
+      "start": 73.5,
+      "end": 77.92,
+      "en": "This component takes as input a couple of important properties.",
+      "zh": "它接受幾個重要的輸入屬性。"
+    },
+    {
+      "start": 78.24,
+      "end": 85.59,
+      "en": "So one of the first properties that we need to provide here to the material tree component is going to be its datasource.",
+      "zh": "首先必須提供 dataSource。"
+    },
+    {
+      "start": 85.83,
+      "end": 88.95,
+      "en": "This is where the tree is going to get its data.",
+      "zh": "樹狀元件會從這裡取得資料。"
+    },
+    {
+      "start": 89.1,
+      "end": 93.86,
+      "en": "We also need to set up here a tree control property.",
+      "zh": "也需要設定 treeControl 屬性。"
+    },
+    {
+      "start": 93.93,
+      "end": 101.34,
+      "en": "The control that we're about to pass through this tree is going to be responsible for expanding or collapsing the nodes of the tree.",
+      "zh": "傳入的控制器會負責展開或收合樹的節點。"
+    },
+    {
+      "start": 101.46000000000001,
+      "end": 105.13,
+      "en": "Let's also add here to our material tree some styling.",
+      "zh": "再替 Material 樹狀元件加入樣式。"
+    },
+    {
+      "start": 105.15,
+      "end": 112.05,
+      "en": "So I'm going to add here a couple of sucess classes and we have here the example tree thesis class.",
+      "zh": "加上幾個 CSS 類別，其中包括 example-tree。"
+    },
+    {
+      "start": 112.28999999999999,
+      "end": 118.41,
+      "en": "And let's also add here and angular material standard drop shadow with an elevation of four.",
+      "zh": "另外加上 Angular Material 標準陰影，使用 elevation 等級 4。"
+    },
+    {
+      "start": 118.68,
+      "end": 121.71,
+      "en": "Now let's talk about these two main properties.",
+      "zh": "接著談這兩個主要屬性。"
+    },
+    {
+      "start": 121.9,
+      "end": 127.08,
+      "en": "We're going to set these properties up as member variables here of our class.",
+      "zh": "我們會在類別中建立對應成員變數。"
+    },
+    {
+      "start": 127.26,
+      "end": 134.22,
+      "en": "So I'm going to collapse here, our tree data, and we're going to start defining here a couple of member variables.",
+      "zh": "先把樹狀資料收合，開始定義成員變數。"
+    },
+    {
+      "start": 134.52,
+      "end": 136.62,
+      "en": "The first is going to be the data source.",
+      "zh": "第一個是資料來源。"
+    },
+    {
+      "start": 136.86,
+      "end": 145.71,
+      "en": "And because our example is going to be having two types of trees here on the same component, let's call these the nested data source.",
+      "zh": "因為這個元件會示範兩種樹，所以叫 nestedDataSource。"
+    },
+    {
+      "start": 146.04,
+      "end": 152.7,
+      "en": "We're going to create these by using the class math tree nested data source.",
+      "zh": "使用 MatTreeNestedDataSource 類別建立。"
+    },
+    {
+      "start": 152.97,
+      "end": 158.82,
+      "en": "The data source class takes in here as a generic input parameter, the type of the node.",
+      "zh": "資料來源類別的泛型參數，是節點型別。"
+    },
+    {
+      "start": 158.85,
+      "end": 161.79,
+      "en": "In this case, this is going to be our course node.",
+      "zh": "這裡就是 CourseNode。"
+    },
+    {
+      "start": 161.97,
+      "end": 168.54,
+      "en": "So this interface here defines exactly what is the structure of each node in our nested tree data.",
+      "zh": "這個介面精確定義巢狀樹資料裡每個節點的結構。"
+    },
+    {
+      "start": 168.81,
+      "end": 173.07,
+      "en": "Next to the data source, we're going to be setting up here our tree control.",
+      "zh": "資料來源旁邊，再設定樹控制器。"
+    },
+    {
+      "start": 173.16,
+      "end": 183.18,
+      "en": "So we're going to be calling this also the nested tree control so that we can distinguish it from the control of the flat tree that we're going to be implementing later on.",
+      "zh": "命名為 nestedTreeControl，以便區分稍後實作的平面樹控制器。"
+    },
+    {
+      "start": 183.36,
+      "end": 190.02,
+      "en": "And we're going to implement this by using nested tree control class from the angular Sidiqi.",
+      "zh": "使用 Angular CDK 的 NestedTreeControl 類別。"
+    },
+    {
+      "start": 190.26,
+      "end": 197.67000000000002,
+      "en": "This takes a generic input parameter, which is the type of our node, and it also needs here a function.",
+      "zh": "它接受節點型別的泛型參數，另外還需要一個函式。"
+    },
+    {
+      "start": 197.97,
+      "end": 202.07999999999998,
+      "en": "This function should be able to extract the children of a node.",
+      "zh": "這個函式必須能取得節點的子節點。"
+    },
+    {
+      "start": 202.44,
+      "end": 205.23,
+      "en": "So we're going to be implementing it in the following way.",
+      "zh": "可以這樣實作。"
+    },
+    {
+      "start": 205.26,
+      "end": 212.43,
+      "en": "We're going to take our node, which is, of course, node and we're going to be accessing here the children property.",
+      "zh": "取得 CourseNode 節點，再存取它的 children 屬性。"
+    },
+    {
+      "start": 212.61,
+      "end": 217.07999999999998,
+      "en": "This way, the control knows how to extract the children of a given node.",
+      "zh": "這樣控制器就知道如何取得特定節點的子節點。"
+    },
+    {
+      "start": 217.26,
+      "end": 220.35,
+      "en": "Remember that the node can have any structure.",
+      "zh": "記得節點的結構可以自行定義。"
+    },
+    {
+      "start": 220.35,
+      "end": 224.01,
+      "en": "It doesn't have to have this name and children structured.",
+      "zh": "不一定要使用 name 和 children。"
+    },
+    {
+      "start": 224.22,
+      "end": 226.32,
+      "en": "You can define this, however you need.",
+      "zh": "可以依需求設計。"
+    },
+    {
+      "start": 226.5,
+      "end": 232.92000000000002,
+      "en": "This data source that we currently have here is currently empty, so there is no data inside it.",
+      "zh": "目前資料來源還是空的，裡面沒有資料。"
+    },
+    {
+      "start": 233.1,
+      "end": 237.54,
+      "en": "So here, for example, in energy only need for demonstration purposes.",
+      "zh": "所以例如在 ngOnInit 中，為了示範，"
+    },
+    {
+      "start": 237.54,
+      "end": 240.9,
+      "en": "We're going to have and we're going to populate this with some data.",
+      "zh": "先填入資料。"
+    },
+    {
+      "start": 241.17,
+      "end": 248.01,
+      "en": "So let's access the data source and let's access here the data property and let's assign it here.",
+      "zh": "存取資料來源的 data 屬性，再指定"
+    },
+    {
+      "start": 248.28,
+      "end": 249.87,
+      "en": "Our tree data.",
+      "zh": "TREE_DATA。"
+    },
+    {
+      "start": 250.11,
+      "end": 258.67,
+      "en": "This is just some test data that we have here handy in order to demonstrate how the component works now that we have the data source and the tree control.",
+      "zh": "這只是現成的測試資料，用來示範元件；有了資料來源與控制器之後，"
+    },
+    {
+      "start": 258.69,
+      "end": 261.24,
+      "en": "Let's go ahead and let's plug it here in the tree.",
+      "zh": "把它們接到樹狀元件。"
+    },
+    {
+      "start": 261.27,
+      "end": 263.73,
+      "en": "So here goes the data source.",
+      "zh": "這裡傳入 dataSource。"
+    },
+    {
+      "start": 263.85,
+      "end": 270.6,
+      "en": "And here we are going to be applying our tree control now that we have the inputs of the material tree in place.",
+      "zh": "這裡傳入 treeControl；輸入屬性設定好後，"
+    },
+    {
+      "start": 270.63,
+      "end": 273.05,
+      "en": "Let's talk about how to display the nodes.",
+      "zh": "接著談如何顯示節點。"
+    },
+    {
+      "start": 273.06,
+      "end": 276.36,
+      "en": "So we're going to have two types of nodes in our tree.",
+      "zh": "這棵樹會有兩種節點。"
+    },
+    {
+      "start": 276.57,
+      "end": 279.09000000000003,
+      "en": "We're going to be having the leaf nodes.",
+      "zh": "第一種是葉節點。"
+    },
+    {
+      "start": 279.33,
+      "end": 285.78,
+      "en": "So these are the most nested nodes in our tree that don't have any children, such as, for example,",
+      "zh": "它們是樹中最末端、沒有任何子節點的節點，例如"
+    },
+    {
+      "start": 285.78,
+      "end": 291.84000000000003,
+      "en": "these ones or these ones here in this part of the tree that has more nesting.",
+      "zh": "這些，以及巢狀層級較多的這部分中的這些節點。"
+    },
+    {
+      "start": 291.87,
+      "end": 295.27,
+      "en": "So here we have several levels of nesting here.",
+      "zh": "這裡有多個巢狀層級。"
+    },
+    {
+      "start": 295.29,
+      "end": 297.6,
+      "en": "We only have one level of nesting.",
+      "zh": "這裡則只有一層。"
+    },
+    {
+      "start": 297.9,
+      "end": 299.73,
+      "en": "So here these leaf.",
+      "zh": "這些葉節點，"
+    },
+    {
+      "start": 300.2,
+      "end": 302.97,
+      "en": "Here, all these leaf nodes here.",
+      "zh": "也就是這裡所有葉節點，"
+    },
+    {
+      "start": 302.99,
+      "end": 306.05,
+      "en": "We are going to need to display them somehow on the tree.",
+      "zh": "都需要有顯示方式。"
+    },
+    {
+      "start": 306.08,
+      "end": 310.55,
+      "en": "We need a separate component for the expendable nodes.",
+      "zh": "可展開節點則需要另外的元件。"
+    },
+    {
+      "start": 310.73,
+      "end": 316.37,
+      "en": "But let's first start by defining how to display the leaf nodes that are the simplest ones.",
+      "zh": "先定義最簡單的葉節點如何顯示。"
+    },
+    {
+      "start": 316.55,
+      "end": 322.43,
+      "en": "So to display a leaf node, we need to define a material tree node component.",
+      "zh": "要顯示葉節點，使用 mat-tree-node 元件。"
+    },
+    {
+      "start": 322.7,
+      "end": 327.08,
+      "en": "These lymph nodes, by default, is not expendable or collapsible.",
+      "zh": "預設情況下，這些葉節點不能展開或收合。"
+    },
+    {
+      "start": 327.08,
+      "end": 337.98,
+      "en": "So if we want to add that property, if we want to make it expendable, if the user clicks on it, then we need to adhere the Mud Tree Node Toggle Directive.",
+      "zh": "如果要讓點擊具有切換展開狀態的行為，就必須加上 matTreeNodeToggle。"
+    },
+    {
+      "start": 338.06,
+      "end": 344.09000000000003,
+      "en": "Without this, the data will be displayed, but we won't be able to collapse the node by clicking on it.",
+      "zh": "否則資料會顯示，但點擊節點時無法切換收合狀態。"
+    },
+    {
+      "start": 344.51,
+      "end": 347.24,
+      "en": "Let's have here the content of the node.",
+      "zh": "接著加入節點內容。"
+    },
+    {
+      "start": 347.42,
+      "end": 350.93,
+      "en": "So for that, we are going to need the node name.",
+      "zh": "需要節點名稱。"
+    },
+    {
+      "start": 351.08,
+      "end": 360.92,
+      "en": "So if you remember here in our story structure, we have here the name property, we're going to be using it to display the title of the lesson here.",
+      "zh": "還記得樹狀資料裡有 name 屬性，我們用它顯示單元標題。"
+    },
+    {
+      "start": 361.19,
+      "end": 364.46,
+      "en": "But for that, we need to access the node object.",
+      "zh": "但首先必須能存取 node 物件。"
+    },
+    {
+      "start": 364.7,
+      "end": 372.53,
+      "en": "So in a very similar way to what we did with the angular material data table, we need here a special",
+      "zh": "和 Angular Material 資料表格非常相似，需要特殊的"
+    },
+    {
+      "start": 372.53,
+      "end": 377.9,
+      "en": "structural directive that is going to give us access to the data of the tree.",
+      "zh": "結構型指令，讓我們取得樹狀資料。"
+    },
+    {
+      "start": 378.02,
+      "end": 380.31,
+      "en": "In that directive is the mat tree.",
+      "zh": "這個指令就是 matTreeNodeDef。"
+    },
+    {
+      "start": 380.37,
+      "end": 382.46,
+      "en": "No, the directive.",
+      "zh": "也就是樹節點的定義指令。"
+    },
+    {
+      "start": 382.91,
+      "end": 391.25,
+      "en": "This structural directive is going to tell here the enclosing material tree that it needs access to the data of the tree.",
+      "zh": "它會告訴外層 Material 樹狀元件，這個範本需要取得樹的資料。"
+    },
+    {
+      "start": 391.55,
+      "end": 399.02,
+      "en": "So here we are going to be defining a node local variable that we're going to be using to access the node data.",
+      "zh": "定義 node 區域變數，用來存取節點資料。"
+    },
+    {
+      "start": 399.17,
+      "end": 402.74,
+      "en": "In our case, we simply want to print out the name to the screen.",
+      "zh": "這裡只需要把名稱顯示到畫面。"
+    },
+    {
+      "start": 402.89,
+      "end": 406.82,
+      "en": "And with these, we have of the leaf nodes of our tree in place.",
+      "zh": "這樣就完成葉節點的設定。"
+    },
+    {
+      "start": 406.85,
+      "end": 409.55,
+      "en": "Let's not talk about the expendable nodes.",
+      "zh": "接著談可展開節點。"
+    },
+    {
+      "start": 409.7,
+      "end": 414.53,
+      "en": "So in order to display an expendable node, we are going to need a different directive.",
+      "zh": "要顯示可展開節點，需要另一個指令。"
+    },
+    {
+      "start": 414.54,
+      "end": 419.33,
+      "en": "We're going to be doing here the math nested tree node directive.",
+      "zh": "使用 mat-nested-tree-node。"
+    },
+    {
+      "start": 419.63,
+      "end": 424.16,
+      "en": "Let's start adding here the HTML of an expendable node.",
+      "zh": "先加入可展開節點的 HTML。"
+    },
+    {
+      "start": 424.37,
+      "end": 427.67,
+      "en": "So we're going to be starting by adding here a container div.",
+      "zh": "從一個容器 div 開始。"
+    },
+    {
+      "start": 427.67,
+      "end": 429.59,
+      "en": "And let's add it here a class.",
+      "zh": "再加上類別。"
+    },
+    {
+      "start": 429.92,
+      "end": 435.47,
+      "en": "Let's adhere to the class mat tree node just to add some styling to the expendable node.",
+      "zh": "使用 mat-tree-node 類別，替可展開節點設定樣式。"
+    },
+    {
+      "start": 435.97,
+      "end": 440.63,
+      "en": "Next, the expendable node is going to be composed of two visual elements.",
+      "zh": "接著，可展開節點會包含兩個視覺元素。"
+    },
+    {
+      "start": 440.96,
+      "end": 444.71,
+      "en": "One is going to be and collapse or expend the button.",
+      "zh": "第一個是收合或展開按鈕。"
+    },
+    {
+      "start": 444.98,
+      "end": 448.91,
+      "en": "And after that, we're going to be displaying the node name as well.",
+      "zh": "按鈕後面也要顯示節點名稱。"
+    },
+    {
+      "start": 449.12,
+      "end": 451.49,
+      "en": "So let's start here with the button.",
+      "zh": "先處理按鈕。"
+    },
+    {
+      "start": 451.79,
+      "end": 456.38,
+      "en": "The button is going to be an angular material icon button.",
+      "zh": "使用 Angular Material 圖示按鈕。"
+    },
+    {
+      "start": 456.40999999999997,
+      "end": 461.27,
+      "en": "So let's go ahead and let's apply here the mat akin button directive.",
+      "zh": "因此套用 mat-icon-button 指令。"
+    },
+    {
+      "start": 461.45,
+      "end": 465.93,
+      "en": "This button is going to be used to expand or collapse here.",
+      "zh": "它會用來展開或收合"
+    },
+    {
+      "start": 465.95,
+      "end": 467.63,
+      "en": "Our expendable node.",
+      "zh": "目前這個可展開節點。"
+    },
+    {
+      "start": 467.78,
+      "end": 473.68,
+      "en": "So we are going to be applying to it the Madri Node Toggle Directive.",
+      "zh": "因此要加上 matTreeNodeToggle。"
+    },
+    {
+      "start": 473.69,
+      "end": 477.65,
+      "en": "Without these, the node won't be expendable or collapsible.",
+      "zh": "否則就不能展開或收合。"
+    },
+    {
+      "start": 477.77,
+      "end": 483.14,
+      "en": "The button can be used to display an angular material icon so we can use here.",
+      "zh": "按鈕可以顯示 Angular Material 圖示，例如使用"
+    },
+    {
+      "start": 483.14,
+      "end": 492.62,
+      "en": "For example, the expend more icon like this, and we use this icon in case the control is expanded.",
+      "zh": "expand_more，當節點已展開時顯示。"
+    },
+    {
+      "start": 492.92,
+      "end": 499.88,
+      "en": "If the control is collapsed, we want to use a different icon that is called Chevron, right?",
+      "zh": "如果目前收合，就顯示另一個 chevron_right 圖示。"
+    },
+    {
+      "start": 500.06,
+      "end": 505.61,
+      "en": "So these are just angular material design icons that are readily available to be used.",
+      "zh": "這些都是現成可用的 Material Design 圖示。"
+    },
+    {
+      "start": 505.82,
+      "end": 509.42,
+      "en": "And we showed the icon by specifying Here is three.",
+      "zh": "指定對應字串就能顯示圖示。"
+    },
+    {
+      "start": 510.29,
+      "end": 516.86,
+      "en": "So we need to display the correct akin to the user, depending on the expanded state of the node.",
+      "zh": "我們要依節點展開狀態，顯示正確圖示。"
+    },
+    {
+      "start": 517.1,
+      "end": 520.19,
+      "en": "Let's then for that apply here and expression.",
+      "zh": "因此在這裡使用運算式。"
+    },
+    {
+      "start": 520.49,
+      "end": 527.75,
+      "en": "We're going to check the state of the node by using the nested tree control, the nested tree control",
+      "zh": "透過 nestedTreeControl 檢查節點狀態；它"
+    },
+    {
+      "start": 527.75,
+      "end": 532.97,
+      "en": "as here and is expand its function to which we can pass the node.",
+      "zh": "有 isExpanded 函式，可以傳入節點。"
+    },
+    {
+      "start": 533.09,
+      "end": 538.16,
+      "en": "And this is going to return a Boolean that is going to indicate if the node is expensive or not.",
+      "zh": "會回傳布林值，表示節點目前是否展開。"
+    },
+    {
+      "start": 538.31,
+      "end": 545.78,
+      "en": "In order to be able to access here the node, we're going to need to do something like we did here in our leaf node.",
+      "zh": "要在這裡取得 node，需要像葉節點一樣處理。"
+    },
+    {
+      "start": 545.81,
+      "end": 549.05,
+      "en": "We need the Madri Node Death Directive.",
+      "zh": "使用 matTreeNodeDef 指令。"
+    },
+    {
+      "start": 549.23,
+      "end": 552.05,
+      "en": "So let's go ahead and let's apply it here.",
+      "zh": "在這裡套用它。"
+    },
+    {
+      "start": 552.38,
+      "end": 555.83,
+      "en": "So now we have EXAS here to the node.",
+      "zh": "現在就能存取 node。"
+    },
+    {
+      "start": 556.34,
+      "end": 562.55,
+      "en": "So if the node is expanded, we are going to be using the expend more icon.",
+      "zh": "如果節點已展開，使用 expand_more。"
+    },
+    {
+      "start": 562.91,
+      "end": 570.23,
+      "en": "And if the node is not expanded, we're going to be using the Chevron right angular material icon.",
+      "zh": "如果尚未展開，使用 chevron_right Material 圖示。"
+    },
+    {
+      "start": 570.32,
+      "end": 576.92,
+      "en": "So these are just two arrow icons that signal to the user that the node can be expanded or collapsed.",
+      "zh": "這兩個箭頭圖示會告訴使用者，節點能展開或收合。"
+    },
+    {
+      "start": 577.1,
+      "end": 580.97,
+      "en": "We are going to be seeing these icons in action on the screen in a moment.",
+      "zh": "稍後會在畫面上看到實際效果。"
+    },
+    {
+      "start": 581.12,
+      "end": 591.29,
+      "en": "So after the collapse or expand the button, we need to have here the name of the node, let's access here the node name property and bring these out to the screen.",
+      "zh": "展開或收合按鈕後面，要顯示節點名稱；存取 node.name，印到畫面上。"
+    },
+    {
+      "start": 591.59,
+      "end": 599.6,
+      "en": "Now you must be wondering at this point, how will the tree know when to display here these as a leaf node and when to.",
+      "zh": "你可能會想，樹狀元件如何知道何時顯示葉節點，何時"
+    },
+    {
+      "start": 599.67,
+      "end": 602.25,
+      "en": "He's played this as an expendable knows.",
+      "zh": "顯示可展開節點？"
+    },
+    {
+      "start": 602.52,
+      "end": 612.15,
+      "en": "The tree will take that decision using here when function that can be passed here to the Mat Tree No death directive.",
+      "zh": "它會利用傳給 matTreeNodeDef 的 when 函式決定。"
+    },
+    {
+      "start": 612.24,
+      "end": 621.15,
+      "en": "So here we can pass using the when key word a function that we can write in our component that is going",
+      "zh": "透過 when 關鍵字，傳入元件中的函式，"
+    },
+    {
+      "start": 621.15,
+      "end": 626.91,
+      "en": "to help the tree decide when to display a template for a given node.",
+      "zh": "協助樹狀元件判斷特定節點要使用哪個範本。"
+    },
+    {
+      "start": 627.12,
+      "end": 637.23,
+      "en": "So this function that we're going to be right thing is going to be called has nested child and it's going to be a member variable here of our tree demo component.",
+      "zh": "這個函式叫 hasNestedChild，是 TreeDemo 元件的成員。"
+    },
+    {
+      "start": 637.47,
+      "end": 643.74,
+      "en": "So before writing, the has nested child function, let's talk about how this will work in practice.",
+      "zh": "實作之前，先說明實際如何運作。"
+    },
+    {
+      "start": 643.95,
+      "end": 651.42,
+      "en": "So the tree is going to try to display a given node is going to look for all the templates that it has available.",
+      "zh": "樹狀元件要顯示某個節點時，會檢查所有可用範本。"
+    },
+    {
+      "start": 651.42,
+      "end": 655.35,
+      "en": "In this case, we can see that we have here two templates for a node.",
+      "zh": "這裡有兩個節點範本。"
+    },
+    {
+      "start": 655.59,
+      "end": 663,
+      "en": "And it's going to check the when functions of each template and pass it the node and see if that function returns true.",
+      "zh": "它會將節點傳給各範本的 when 函式，看看是否回傳 true。"
+    },
+    {
+      "start": 663.18,
+      "end": 667.14,
+      "en": "If so, then the corresponding template is going to be used.",
+      "zh": "如果是，就使用對應範本。"
+    },
+    {
+      "start": 667.29,
+      "end": 674.91,
+      "en": "If a template does not have a wedding function like here the leaf node template, then that template",
+      "zh": "如果範本沒有 when 函式，像這裡的葉節點範本，"
+    },
+    {
+      "start": 674.91,
+      "end": 680.07,
+      "en": "is going to be used in case that all the other when functions return false.",
+      "zh": "就會在其他 when 函式全部回傳 false 時使用。"
+    },
+    {
+      "start": 680.19,
+      "end": 686.5,
+      "en": "So this is going to act as our default template now that we understand better how this will work.",
+      "zh": "因此它是預設範本；理解之後，"
+    },
+    {
+      "start": 686.52,
+      "end": 690.84,
+      "en": "Let's go ahead and let's implement the has nested gelled member function.",
+      "zh": "就來實作 hasNestedChild 成員函式。"
+    },
+    {
+      "start": 690.99,
+      "end": 694.8,
+      "en": "So this is going to be a member function here of our component.",
+      "zh": "它是元件中的成員函式。"
+    },
+    {
+      "start": 695.1,
+      "end": 699.09,
+      "en": "This function is going to take as input a couple of arguments.",
+      "zh": "這個函式接受幾個引數。"
+    },
+    {
+      "start": 699.33,
+      "end": 703.38,
+      "en": "So first, this is going to be the numeric index of the node.",
+      "zh": "第一個是節點的數值索引。"
+    },
+    {
+      "start": 703.65,
+      "end": 708.27,
+      "en": "And then the second argument is going to be the node itself.",
+      "zh": "第二個是節點本身。"
+    },
+    {
+      "start": 708.3,
+      "end": 714.45,
+      "en": "So in this case, a course node, this function now needs to return a Boolean.",
+      "zh": "這裡就是 CourseNode，而函式需要回傳布林值。"
+    },
+    {
+      "start": 714.81,
+      "end": 723.63,
+      "en": "In the case of our function, we need to check here our node children property, which, by the way, might not be filled in.",
+      "zh": "先檢查 node.children，注意這個屬性可能沒有填入。"
+    },
+    {
+      "start": 723.84,
+      "end": 727.83,
+      "en": "And here we need to check the length of the array.",
+      "zh": "再檢查陣列長度。"
+    },
+    {
+      "start": 727.98,
+      "end": 734.25,
+      "en": "If this length is larger than zero, then it means that this is an expendable node.",
+      "zh": "如果長度大於 0，就表示這是可展開節點。"
+    },
+    {
+      "start": 734.28,
+      "end": 736.21,
+      "en": "So this is going to be returning true.",
+      "zh": "因此回傳 true。"
+    },
+    {
+      "start": 736.41,
+      "end": 745.53,
+      "en": "On the other hand, if the children property is not filled in and if the length is not larger than zero, this is going to be returning false.",
+      "zh": "另一方面，如果 children 沒有填入，或長度沒有大於 0，就會回傳 false。"
+    },
+    {
+      "start": 745.83,
+      "end": 749.73,
+      "en": "And so this template here is not going to be displayed.",
+      "zh": "這時不會顯示這個範本。"
+    },
+    {
+      "start": 749.85,
+      "end": 755.07,
+      "en": "Instead, the tree is going to be using the default template to display the leaf node.",
+      "zh": "而是使用預設範本，顯示葉節點。"
+    },
+    {
+      "start": 755.34,
+      "end": 759.84,
+      "en": "Now, before going any further, let's quickly fix here a couple of glitches.",
+      "zh": "繼續之前，先修正幾個小問題。"
+    },
+    {
+      "start": 760.05,
+      "end": 765.36,
+      "en": "So here is the maltreat node death directive that we need to use.",
+      "zh": "這裡要使用正確的 matTreeNodeDef 指令。"
+    },
+    {
+      "start": 765.57,
+      "end": 771.9,
+      "en": "And also this string here needs to be inside a material akin directive.",
+      "zh": "另外，這個字串必須放在 mat-icon 指令裡。"
+    },
+    {
+      "start": 772.11,
+      "end": 777.15,
+      "en": "So only like this will the button display material icon correctly.",
+      "zh": "這樣按鈕才能正確顯示 Material 圖示。"
+    },
+    {
+      "start": 777.33,
+      "end": 782.1,
+      "en": "And with these, we know way of here our initial version of our material tree.",
+      "zh": "如此就有了初版 Material 樹狀元件。"
+    },
+    {
+      "start": 782.13,
+      "end": 787.48,
+      "en": "Let's have a look at these in action in the larger screen so we can see that the data is getting displayed.",
+      "zh": "切換到較大畫面看看，可以看到資料已經顯示。"
+    },
+    {
+      "start": 787.5,
+      "end": 789.57,
+      "en": "That's a great first step.",
+      "zh": "這是很好的第一步。"
+    },
+    {
+      "start": 789.75,
+      "end": 798.51,
+      "en": "Yet if we now click here on the icon, we can see that the icon is changing depending on if we want to collapse or expend the node.",
+      "zh": "點擊圖示時，也會根據展開或收合狀態改變。"
+    },
+    {
+      "start": 798.81,
+      "end": 805.59,
+      "en": "But we can see that the children of the expendable node and not getting displayed in order to understand this.",
+      "zh": "但可展開節點的子節點沒有顯示；要理解原因，"
+    },
+    {
+      "start": 805.59,
+      "end": 811.38,
+      "en": "If we go back here to the component, we are going to see that this behavior kind of makes sense because",
+      "zh": "回到元件會發現，這其實合理，因為"
+    },
+    {
+      "start": 811.38,
+      "end": 818.09,
+      "en": "here on the template for the expendable null, we are specifying how to display the node itself.",
+      "zh": "可展開節點的範本只指定了節點本身如何顯示，"
+    },
+    {
+      "start": 818.13,
+      "end": 823.71,
+      "en": "But nowhere here we have specified how to display the children of the node, right?",
+      "zh": "卻沒有指定子節點該如何顯示，對吧？"
+    },
+    {
+      "start": 823.92,
+      "end": 830.4,
+      "en": "In order to be able to display the children of the node, we need to apply here a special Mat Tree News",
+      "zh": "要顯示子節點，需要特殊的 matTreeNodeOutlet，"
+    },
+    {
+      "start": 830.43,
+      "end": 836.31,
+      "en": "Outlet directive that is specifically designed to be able to display the children of a given node.",
+      "zh": "它是專門用來顯示特定節點子節點的指令。"
+    },
+    {
+      "start": 836.52,
+      "end": 839.6,
+      "en": "And for that, we need somewhere to apply it.",
+      "zh": "也需要一個能套用指令的位置。"
+    },
+    {
+      "start": 839.64,
+      "end": 845.85,
+      "en": "So in order not to create a new HTML element, let's go ahead and let's create here in N.G. container",
+      "zh": "為了不要產生新的 HTML 元素，先建立 ng-container，"
+    },
+    {
+      "start": 846.06,
+      "end": 852.27,
+      "en": "and let's apply here the three node outlet directive with this directive in place.",
+      "zh": "再套用 matTreeNodeOutlet；加好之後，"
+    },
+    {
+      "start": 852.3,
+      "end": 855.4,
+      "en": "Let's have a look at our nested tree in action.",
+      "zh": "看看巢狀樹的效果。"
+    },
+    {
+      "start": 855.42,
+      "end": 864.27,
+      "en": "So as we can see, we have here the content of the node, even though the node is collapsed and not expanded.",
+      "zh": "可以看到，即使節點是收合狀態，子節點內容仍然顯示。"
+    },
+    {
+      "start": 864.51,
+      "end": 872.77,
+      "en": "Also, we have here a second problem, which is there is no indentation here of the data making the tree look a little bit confusing.",
+      "zh": "另一個問題是資料沒有縮排，讓樹狀結構有點混亂。"
+    },
+    {
+      "start": 872.79,
+      "end": 874.74,
+      "en": "So how we're going to fix this?",
+      "zh": "要如何修正？"
+    },
+    {
+      "start": 874.77,
+      "end": 877.41,
+      "en": "Let's start first with the indentation problem.",
+      "zh": "先處理縮排問題。"
+    },
+    {
+      "start": 877.66,
+      "end": 882.82,
+      "en": "We're going to wrap here our energy container in a container div.",
+      "zh": "用容器 div 包住 ng-container。"
+    },
+    {
+      "start": 882.99,
+      "end": 891.45,
+      "en": "And to this day, we're going to be applying here nested node CIUSSS class and let's move the energy container inside of it.",
+      "zh": "替 div 加上 nested-node CSS 類別，再把 ng-container 移進去。"
+    },
+    {
+      "start": 891.78,
+      "end": 899.16,
+      "en": "If we shake here the thesis of our tree there more component you can see here at the bottom that we have some cases.",
+      "zh": "檢查 TreeDemo 元件 CSS，最下面已經有一段樣式。"
+    },
+    {
+      "start": 899.52,
+      "end": 911.04,
+      "en": "It is going to apply the correct bathing to our nodes, so if we now try this out, we are going to see that at least the problem of the bathing of the tree is now solved.",
+      "zh": "它會替節點加上正確內距；測試後，至少縮排問題已經解決。"
+    },
+    {
+      "start": 911.25,
+      "end": 917.79,
+      "en": "You can see here that the data is correctly invented depending on the level of the data on the tree.",
+      "zh": "可以看到，資料會依照樹中的層級正確縮排。"
+    },
+    {
+      "start": 917.97,
+      "end": 928.26,
+      "en": "But now we still have here this problem, which is the data is getting displayed independently of the collapsed or expended state here of the Nest, even though.",
+      "zh": "但目前不管巢狀節點是收合還是展開，資料都會顯示。"
+    },
+    {
+      "start": 928.44,
+      "end": 937.11,
+      "en": "So in order to fix this, we're going to be using another CIUSSS class that we have here, which is exemple tree invisible.",
+      "zh": "為了修正這點，使用另一個現成 CSS 類別 example-tree-invisible。"
+    },
+    {
+      "start": 937.26,
+      "end": 946.92,
+      "en": "And we're going to apply this here to our container for the children of each node, depending on the state of the know.",
+      "zh": "根據節點狀態，將它套在各節點的子節點容器上。"
+    },
+    {
+      "start": 947.07,
+      "end": 952.32,
+      "en": "So if the node is expensive, we are going to be removing these special CIUSSS glass.",
+      "zh": "節點展開時，移除這個特殊類別。"
+    },
+    {
+      "start": 952.32,
+      "end": 957.03,
+      "en": "And if the node is collapsed, we are going to be adding it in order to hide the elements.",
+      "zh": "節點收合時，加入這個類別，隱藏內容。"
+    },
+    {
+      "start": 957.21,
+      "end": 966.06,
+      "en": "We can do so by using this standard angle angular notation so we don't even need NC class because we are only going to be adding here one class.",
+      "zh": "可以使用標準 Angular 類別綁定，不需要 ngClass，因為只有一個類別。"
+    },
+    {
+      "start": 966.24,
+      "end": 971.87,
+      "en": "So let's see, when are you going to apply the example three invisible sucess class.",
+      "zh": "看看何時該套用 example-tree-invisible。"
+    },
+    {
+      "start": 972.01,
+      "end": 979.23,
+      "en": "We're going to be accessing our nested tree control and using here the is expanded function.",
+      "zh": "存取 nestedTreeControl，使用 isExpanded。"
+    },
+    {
+      "start": 979.23,
+      "end": 981.3,
+      "en": "We're passing the node.",
+      "zh": "傳入 node。"
+    },
+    {
+      "start": 981.45,
+      "end": 986.82,
+      "en": "So if the node is expanded, then we don't want to apply this class.",
+      "zh": "如果節點已展開，就不套用這個類別。"
+    },
+    {
+      "start": 987.09,
+      "end": 993.27,
+      "en": "And with these less small detail in place, the implementation of our nested tree is complete.",
+      "zh": "加上最後這個小細節，巢狀樹就實作完成。"
+    },
+    {
+      "start": 993.45,
+      "end": 995.01,
+      "en": "Let's have a look of it in action.",
+      "zh": "看看實際效果。"
+    },
+    {
+      "start": 995.19,
+      "end": 1002.3,
+      "en": "So here when we start the tree, we can see that the children of the expendable nodes are all heathen as expected.",
+      "zh": "一開始，可展開節點的子節點都如預期隱藏。"
+    },
+    {
+      "start": 1002.57,
+      "end": 1007.43,
+      "en": "If we now click here on the Expand button, we can see the children of this particular node.",
+      "zh": "點擊展開按鈕，就能看到這個節點的子節點。"
+    },
+    {
+      "start": 1007.58,
+      "end": 1009.77,
+      "en": "And these are all leaf nodes.",
+      "zh": "這些都是葉節點。"
+    },
+    {
+      "start": 1009.98,
+      "end": 1015.51,
+      "en": "Next, if we click here on this expand button, we're going to see here two nested nodes.",
+      "zh": "接著點擊另一個展開按鈕，會看到兩個巢狀節點。"
+    },
+    {
+      "start": 1015.74,
+      "end": 1020,
+      "en": "But these nodes by themselves are expendable as well.",
+      "zh": "而這兩個節點本身也能展開。"
+    },
+    {
+      "start": 1020,
+      "end": 1025.13,
+      "en": "So if we click here on the expand button, we can see here they're leaf nodes.",
+      "zh": "再按展開，就能看到它們的葉節點。"
+    },
+    {
+      "start": 1025.34,
+      "end": 1031.04,
+      "en": "If these nodes would be expendable, we could also expend them here with an expand button.",
+      "zh": "如果這些節點也可展開，一樣能透過展開按鈕繼續展開。"
+    },
+    {
+      "start": 1031.04,
+      "end": 1038,
+      "en": "So all of these logic is applicable independently of the number of nesting levels of the tree.",
+      "zh": "所以不管樹有多少層巢狀結構，這些邏輯都適用。"
+    },
+    {
+      "start": 1038.21,
+      "end": 1042.92,
+      "en": "We can see also that the collapse button is working correctly as expected.",
+      "zh": "收合按鈕也如預期正常運作。"
+    },
+    {
+      "start": 1043.16,
+      "end": 1048.59,
+      "en": "Now, going back to the beginning, you might be thinking, why is this called a nested tree?",
+      "zh": "回到最初的問題，為什麼叫巢狀樹？"
+    },
+    {
+      "start": 1048.62,
+      "end": 1056.57,
+      "en": "Well, if you expect this here with the dev tools, you are going to see that the nodes are nested inside each other.",
+      "zh": "使用開發人員工具檢查，就會看到節點彼此巢狀包含。"
+    },
+    {
+      "start": 1056.58,
+      "end": 1062.21,
+      "en": "So here, as we can see, we have the component for the forms, components, material, tree nodes.",
+      "zh": "這裡可以看到表單元件對應的 mat-tree-node。"
+    },
+    {
+      "start": 1062.42,
+      "end": 1073.1,
+      "en": "And if we go up, we are going to see that here we get another node which is going to be the mat nested tree node, which corresponds to this node here.",
+      "zh": "往上看，會看到另一個 mat-nested-tree-node，對應畫面上的這個節點。"
+    },
+    {
+      "start": 1073.19,
+      "end": 1079.88,
+      "en": "So as you can see, the nodes show up nested inside each other in the DOM structure.",
+      "zh": "因此，各節點會在 DOM 結構裡互相巢狀包含。"
+    },
+    {
+      "start": 1080.06,
+      "end": 1086.21,
+      "en": "Now this has some advantages and some inconvenience as we are going to discuss further in this course.",
+      "zh": "這有優點也有不方便的地方，後面會再談。"
+    },
+    {
+      "start": 1086.33,
+      "end": 1090.52,
+      "en": "But in general, this is the simplest tree to set up.",
+      "zh": "但一般來說，這是最簡單的樹狀元件設定方式。"
+    },
+    {
+      "start": 1090.53,
+      "end": 1093.41,
+      "en": "You just set up data source tree control.",
+      "zh": "只要設定 dataSource 和 treeControl，"
+    },
+    {
+      "start": 1093.68,
+      "end": 1099.05,
+      "en": "You set up a couple of templates for your nodes, display the node children, and that's it.",
+      "zh": "再設定幾個節點範本、顯示子節點，就完成了。"
+    },
+    {
+      "start": 1099.38,
+      "end": 1104.81,
+      "en": "There are certain cases, though, where maybe the nested tree is not the best choice.",
+      "zh": "不過，有些情況巢狀樹可能不是最佳選擇。"
+    },
+    {
+      "start": 1105.08,
+      "end": 1109.85,
+      "en": "So for that, we're going to be giving an alternative, which is the flat tree.",
+      "zh": "因此會提供替代方案，也就是平面樹。"
+    },
+    {
+      "start": 1110.06,
+      "end": 1115.34,
+      "en": "And we're going to be discussing in our next lesson when to use its tree and why.",
+      "zh": "下一堂也會討論何時使用哪一種樹，以及原因。"
+    }
+  ]
+}

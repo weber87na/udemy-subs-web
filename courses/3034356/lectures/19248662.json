@@ -1,0 +1,361 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19248662",
+  "title": "part 2",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "342327e1e69ba787d259887da8eaadd9ea7aa80d461499ee429f555db4e58aa8",
+  "cues": [
+    {
+      "start": 0.65,
+      "end": 3.09,
+      "en": "Hello everyone and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 3.11,
+      "end": 6.12,
+      "en": "In this lesson we will continue working on our illustration.",
+      "zh": "這一堂繼續製作插畫。"
+    },
+    {
+      "start": 6.14,
+      "end": 12.56,
+      "en": "We will create the books so you can see here we've got three books sitting beside each other with different",
+      "zh": "我們要做書；這裡三本書並排，各自有不同"
+    },
+    {
+      "start": 12.56,
+      "end": 24.44,
+      "en": "colors and different sizes and you can see they have these white ribbons near their tops and also have two different tones of the same color a light tone and a darker tone to give the feeling that the light",
+      "zh": "顏色與尺寸，上方附近有白色橫帶，同一顏色也有深淺兩種色調，營造光線"
+    },
+    {
+      "start": 24.47,
+      "end": 26.46,
+      "en": "is hitting it from an angle.",
+      "zh": "從某個角度照射的感覺。"
+    },
+    {
+      "start": 26.6,
+      "end": 36.19,
+      "en": "So let's create that I will go here in my HMO and below the clock Div I will add a div give it a class",
+      "zh": "開始製作；在 HTML 的 clock 下面新增 div，類別"
+    },
+    {
+      "start": 36.19,
+      "end": 51.88,
+      "en": "of Book 1 and I will copy that paste it again and say Book 2 for the second book and book 3 for the",
+      "zh": "設為 book1，再複製貼上，第二本用 book2，第三本用 book3。"
+    },
+    {
+      "start": 51.88,
+      "end": 63.58,
+      "en": "third book then I will go to my CSX target this div with the class of Book 1 and I will add width 40",
+      "zh": "接著到 CSS，選取 book1，加入 width: 40"
+    },
+    {
+      "start": 63.58,
+      "end": 64.12,
+      "en": "pixels",
+      "zh": "px，"
+    },
+    {
+      "start": 67.11,
+      "end": 74.91,
+      "en": "170 pixels background color this dark red color",
+      "zh": "height: 170px，背景深紅色。"
+    },
+    {
+      "start": 78.08,
+      "end": 84.08,
+      "en": "so you can see now the div is starting from the top left corner of the shelf let's go back in position",
+      "zh": "現在 div 從架子左上角開始，回去定位，"
+    },
+    {
+      "start": 84.23,
+      "end": 95.32,
+      "en": "to make it sit on the shelf next to the clock I will go back here and add position absolute left two",
+      "zh": "讓它放在架子上、時鐘旁邊；加入 position: absolute、left: 210"
+    },
+    {
+      "start": 95.32,
+      "end": 96.88,
+      "en": "hundred and ten pixels",
+      "zh": "px，"
+    },
+    {
+      "start": 100.72999999999999,
+      "end": 102.86,
+      "en": "minus one hundred and seventy pixels",
+      "zh": "top: -170px。"
+    },
+    {
+      "start": 106.09,
+      "end": 112.36,
+      "en": "and now you can see the first book is now positions next to the clock next let's work on the white ribbon",
+      "zh": "第一本書現在在時鐘旁邊；接著處理上方附近的白色橫帶。"
+    },
+    {
+      "start": 112.39,
+      "end": 118.15,
+      "en": "that is placed near the top of the book we will use that before sudo element to create that I will go",
+      "zh": "使用 ::before 製作，回去加入"
+    },
+    {
+      "start": 118.15,
+      "end": 130.54,
+      "en": "back here and say Book 1 colon before and I will add content empty strings because we don't want any",
+      "zh": ".book1::before，content: 空字串，因為不需要任何"
+    },
+    {
+      "start": 130.56,
+      "end": 138.78,
+      "en": "string or characters here then I will add width 100 percent so it will take up the full width of the",
+      "zh": "文字或字元，再將 width 設為 100%，占滿"
+    },
+    {
+      "start": 138.78,
+      "end": 153.61,
+      "en": "book then height just 20 pixels and background color this off white color then in order to place it",
+      "zh": "整本書寬度，height 只要 20px，背景使用米白色；為了放在"
+    },
+    {
+      "start": 153.61,
+      "end": 158.14,
+      "en": "near the top of the book I will add position absolute",
+      "zh": "書本上方附近，加入 position: absolute，"
+    },
+    {
+      "start": 161.17000000000002,
+      "end": 161.98,
+      "en": "twenty pixels",
+      "zh": "一個定位值為 20px，"
+    },
+    {
+      "start": 165.9,
+      "end": 169.47,
+      "en": "zero.",
+      "zh": "另一個為 0。"
+    },
+    {
+      "start": 169.57999999999998,
+      "end": 174.98,
+      "en": "So now you can see the White Ribbon is now visible and placed near the top of the book.",
+      "zh": "白色橫帶現在可見，而且位於書本上方附近。"
+    },
+    {
+      "start": 175.1,
+      "end": 175.73,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 175.82,
+      "end": 182.18,
+      "en": "Now let's work on the shadow on the book that has the full height and 50 percent of the width of the book.",
+      "zh": "接著做書的陰影，占滿高度、寬度為書本的 50%。"
+    },
+    {
+      "start": 182.48,
+      "end": 185.75,
+      "en": "The color is just the darker tone of the main book color.",
+      "zh": "顏色只是書本主色的較深色調。"
+    },
+    {
+      "start": 185.78,
+      "end": 189.2,
+      "en": "We will use the after pseudo element this time.",
+      "zh": "這次使用 ::after。"
+    },
+    {
+      "start": 189.2,
+      "end": 203.22,
+      "en": "So I will go right here and say Book 1 colon after and inside that I will add content empty strings",
+      "zh": "加入 .book1::after，content: 空字串，"
+    },
+    {
+      "start": 204.69,
+      "end": 207.6,
+      "en": "width 50 percent",
+      "zh": "width: 50%，"
+    },
+    {
+      "start": 212.01,
+      "end": 218.37,
+      "en": "100 percent background color this black",
+      "zh": "height: 100%，背景 black。"
+    },
+    {
+      "start": 221.38,
+      "end": 231.35,
+      "en": "then we wanted to have some transparency so I will add opacity zero point one five then to position",
+      "zh": "希望有點透明，所以加入 opacity: 0.15；為了定位，"
+    },
+    {
+      "start": 231.35,
+      "end": 235.41,
+      "en": "it I will add position absolute",
+      "zh": "加入 position: absolute，"
+    },
+    {
+      "start": 239.1,
+      "end": 247.49,
+      "en": "zero and because we want it to be on the right side of the book we will add right zero",
+      "zh": "一個定位值為 0，而且希望放在書本右側，所以加入 right: 0。"
+    },
+    {
+      "start": 250.85,
+      "end": 252.05,
+      "en": "so here it is.",
+      "zh": "就完成了。"
+    },
+    {
+      "start": 252.05,
+      "end": 257.79,
+      "en": "We have this darker tone that gives the appearance of a shadow on the book and makes it look more realistic.",
+      "zh": "這個較深色調呈現書本陰影，讓它更真實。"
+    },
+    {
+      "start": 257.81,
+      "end": 260.39,
+      "en": "With that we have finished the first book.",
+      "zh": "第一本書完成。"
+    },
+    {
+      "start": 260.39,
+      "end": 262.38,
+      "en": "The other two will be the same as the first one.",
+      "zh": "另外兩本和第一本相同。"
+    },
+    {
+      "start": 262.43,
+      "end": 266.63,
+      "en": "We will just change the positioning the height and the color of each book.",
+      "zh": "只要修改各本的位置、高度與顏色。"
+    },
+    {
+      "start": 266.63,
+      "end": 268.31,
+      "en": "So let's do that really quick.",
+      "zh": "快速處理。"
+    },
+    {
+      "start": 268.79,
+      "end": 278.7,
+      "en": "I will just go here and copy the first book selector paste it and change one to 2 then I will change",
+      "zh": "複製第一本書的選擇器，貼上後將 1 改成 2，接著把"
+    },
+    {
+      "start": 278.7,
+      "end": 288.15,
+      "en": "the height to 195 pixels and top two minus one hundred ninety five pixels as well and I will change",
+      "zh": "height 改為 195px，top 也改為 -195px，"
+    },
+    {
+      "start": 288.15,
+      "end": 292.07,
+      "en": "left to 250 pixels to position it next to the first book.",
+      "zh": "left 改為 250px，放在第一本旁邊。"
+    },
+    {
+      "start": 292.38,
+      "end": 298.58,
+      "en": "And of course I will change the background color to this orange color.",
+      "zh": "當然，背景也改成橘色。"
+    },
+    {
+      "start": 298.65999999999997,
+      "end": 302.61,
+      "en": "So now you can see the Orange Book sits next to the red one.",
+      "zh": "現在橘色書本在紅色旁邊。"
+    },
+    {
+      "start": 302.68,
+      "end": 304.69,
+      "en": "Let's add the third book.",
+      "zh": "接著加入第三本。"
+    },
+    {
+      "start": 304.69,
+      "end": 306.45,
+      "en": "I will copy the first book again",
+      "zh": "再複製第一本，"
+    },
+    {
+      "start": 309.55,
+      "end": 316.72,
+      "en": "paste it and change one to three and change the background color to this green color.",
+      "zh": "貼上後將 1 改成 3，背景換成綠色。"
+    },
+    {
+      "start": 317.06,
+      "end": 323.93,
+      "en": "Then change left to 290 pixels and height to 180 pixels.",
+      "zh": "left 改為 290px，height 改為 180px。"
+    },
+    {
+      "start": 323.93,
+      "end": 328.54,
+      "en": "And finally TOP TWO MINUS 180 pixels.",
+      "zh": "最後 top 改為 -180px。"
+    },
+    {
+      "start": 328.82,
+      "end": 332.56,
+      "en": "And now you can see the third book sits next to the second one.",
+      "zh": "第三本現在位於第二本旁邊。"
+    },
+    {
+      "start": 332.65999999999997,
+      "end": 339.35,
+      "en": "We now only need to create the white ribbons and the shadows for the second and third books in order to make the white ribbon.",
+      "zh": "只剩第二與第三本的白色橫帶和陰影；要製作白色橫帶，"
+    },
+    {
+      "start": 339.35,
+      "end": 344.05,
+      "en": "I will just go here next to the first white ribbon and I will add a comma.",
+      "zh": "在第一本橫帶的選擇器旁加入逗號，"
+    },
+    {
+      "start": 344.27,
+      "end": 356.13,
+      "en": "Then I will say book two colon before then another comma and book three colon before.",
+      "zh": "再加入 .book2::before，另一個逗號後加入 .book3::before。"
+    },
+    {
+      "start": 356.13,
+      "end": 360.32,
+      "en": "So now you can see the White Ribbon is also on the other two books.",
+      "zh": "白色橫帶現在也出現在另外兩本書上。"
+    },
+    {
+      "start": 360.42,
+      "end": 364.05,
+      "en": "Then I will just do the same for the after sudo element.",
+      "zh": "::after 也做同樣處理。"
+    },
+    {
+      "start": 364.05,
+      "end": 366.86,
+      "en": "I will add the second and third after pseudo elements",
+      "zh": "加入第二和第三本的 ::after 選擇器。"
+    },
+    {
+      "start": 376.51,
+      "end": 381.88,
+      "en": "and now you can see we have the three books sitting next to each other and looking exactly the way we want.",
+      "zh": "現在三本書並排，正是想要的樣子。"
+    },
+    {
+      "start": 381.97,
+      "end": 383.08,
+      "en": "Which is great.",
+      "zh": "非常好。"
+    }
+  ]
+}

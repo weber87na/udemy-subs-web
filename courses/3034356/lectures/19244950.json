@@ -1,0 +1,481 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19244950",
+  "title": "git logo",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "42801931c31837d4bf6788e7ed34c71c3d82461ab1ead2f98cab293cd1c5f26d",
+  "cues": [
+    {
+      "start": 0.42,
+      "end": 1.53,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.53,
+      "end": 3.68,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.69,
+      "end": 7.01,
+      "en": "In this lesson we're going to learn how to create this logo.",
+      "zh": "這一堂學習製作這個標誌。"
+    },
+    {
+      "start": 7.05,
+      "end": 8.77,
+      "en": "You can see it on the browser page now.",
+      "zh": "現在可以在瀏覽器頁面看到。"
+    },
+    {
+      "start": 8.79,
+      "end": 11.93,
+      "en": "And maybe you're thinking that's way too hard.",
+      "zh": "你可能覺得太難了，"
+    },
+    {
+      "start": 11.94,
+      "end": 13.29,
+      "en": "How am I going to do this.",
+      "zh": "怎麼做得出來？"
+    },
+    {
+      "start": 13.29,
+      "end": 15.42,
+      "en": "Well don't worry as always.",
+      "zh": "不用擔心，一如往常，"
+    },
+    {
+      "start": 15.42,
+      "end": 17.73,
+      "en": "We're going to take it step by step.",
+      "zh": "我們會一步一步做。"
+    },
+    {
+      "start": 17.76,
+      "end": 23.79,
+      "en": "Let's take a look at another demo of the logo and you might notice this is the same get logo.",
+      "zh": "看看另一個示範，你可能發現這是同一個 Git 標誌。"
+    },
+    {
+      "start": 23.79,
+      "end": 28.14,
+      "en": "The only difference is that the first logo was rotated by 45 degrees.",
+      "zh": "唯一差別，是第一個標誌旋轉了 45 度。"
+    },
+    {
+      "start": 28.2,
+      "end": 34.74,
+      "en": "So if we can create the shape in front of us right now using HDMI out and CSX we can then just rotated",
+      "zh": "如果能用 HTML 和 CSS 做出眼前這個形狀，再旋轉"
+    },
+    {
+      "start": 34.77,
+      "end": 40.36,
+      "en": "by 45 degrees to get the get logo we're aiming for here right.",
+      "zh": "45 度，就會得到想要的 Git 標誌，對吧？"
+    },
+    {
+      "start": 40.38,
+      "end": 42.81,
+      "en": "But how are we going to create this shape.",
+      "zh": "那這個形狀要怎麼做？"
+    },
+    {
+      "start": 42.81,
+      "end": 44.59,
+      "en": "Let's take it piece by piece.",
+      "zh": "逐一拆解。"
+    },
+    {
+      "start": 44.64,
+      "end": 49.62,
+      "en": "You can see we have an orange background with some border radius around the corners and inside it.",
+      "zh": "有一個四角帶圓角的橘色背景，裡面"
+    },
+    {
+      "start": 49.62,
+      "end": 51.12,
+      "en": "We have two lines.",
+      "zh": "有兩條線。"
+    },
+    {
+      "start": 51.36,
+      "end": 57.35,
+      "en": "The first line is just a horizontal line that is placed around 20 pixels from the top of the orange background.",
+      "zh": "第一條是水平線，距離橘色背景頂端大約 20px。"
+    },
+    {
+      "start": 57.42,
+      "end": 59.63,
+      "en": "And it has two circles placed on it.",
+      "zh": "線上有兩個圓形。"
+    },
+    {
+      "start": 59.67,
+      "end": 64.44,
+      "en": "We will use that before and after pseudo elements to create these two circles.",
+      "zh": "會使用 ::before 和 ::after 偽元素製作這兩個圓形。"
+    },
+    {
+      "start": 64.44,
+      "end": 69,
+      "en": "Then we have the second line which is attached to the first circle of the first line.",
+      "zh": "第二條線則接在第一條線的第一個圓形上。"
+    },
+    {
+      "start": 69.15,
+      "end": 71.35,
+      "en": "It sits at a 45 degree angle.",
+      "zh": "它傾斜 45 度。"
+    },
+    {
+      "start": 71.49,
+      "end": 73.88,
+      "en": "And it also has a circle at the end of it.",
+      "zh": "末端也有一個圓形。"
+    },
+    {
+      "start": 73.89,
+      "end": 75.99,
+      "en": "So that is how we're going to create this shape.",
+      "zh": "這就是我們製作這個形狀的方法。"
+    },
+    {
+      "start": 76.32,
+      "end": 81.57,
+      "en": "And after creating it we will just rotate it by 45 degrees to give us the get logo we want.",
+      "zh": "完成後，再旋轉 45 度，得到想要的 Git 標誌。"
+    },
+    {
+      "start": 81.99,
+      "end": 84.11,
+      "en": "So let's start doing that.",
+      "zh": "現在開始。"
+    },
+    {
+      "start": 84.15,
+      "end": 93.39,
+      "en": "I will go here in my H T.A. and I will start by adding a div and giving it a class of get.",
+      "zh": "到 HTML 加入 div，類別設成 git。"
+    },
+    {
+      "start": 93.53,
+      "end": 97.66,
+      "en": "This will be the orange background that contains the two lines inside it.",
+      "zh": "它是橘色背景，裡面包含兩條線。"
+    },
+    {
+      "start": 98.06,
+      "end": 107.64,
+      "en": "Then inside it I will add another div and give it a class of Line 1 and below that I will add another",
+      "zh": "再加入 div，類別設為 line1，下面再加入另一個"
+    },
+    {
+      "start": 107.64,
+      "end": 117.14,
+      "en": "div and give it a class of line to these two divs will be the two lines inside the orange background.",
+      "zh": "div，類別設為 line2；這兩個 div 就是橘色背景中的兩條線。"
+    },
+    {
+      "start": 117.14,
+      "end": 117.74000000000001,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 117.8,
+      "end": 121.67,
+      "en": "Now I will go to my C Ss to start adding some styles.",
+      "zh": "接著到 CSS 開始設定樣式。"
+    },
+    {
+      "start": 121.67,
+      "end": 128.38,
+      "en": "I will start by targeting the div with the class of get and I will add width.",
+      "zh": "先選取 git，加入 width，"
+    },
+    {
+      "start": 128.57,
+      "end": 132.53,
+      "en": "One hundred and fifty pixels.",
+      "zh": "設為 150px。"
+    },
+    {
+      "start": 132.76,
+      "end": 135.07,
+      "en": "One hundred and fifty pixels as well.",
+      "zh": "height 也設為 150px。"
+    },
+    {
+      "start": 135.43,
+      "end": 145.56,
+      "en": "Then background color our orange color then border radius 15 pixels to give it some curves on the corners.",
+      "zh": "背景使用橘色，再加入 border-radius: 15px，讓四角帶有圓弧。"
+    },
+    {
+      "start": 145.56,
+      "end": 155.44,
+      "en": "And finally position relative and now you can see we have the orange background sitting in the center of the page.",
+      "zh": "最後 position: relative，現在橘色背景已經位於頁面中央。"
+    },
+    {
+      "start": 155.49,
+      "end": 156.13,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 156.15,
+      "end": 159.2,
+      "en": "Now let's work on the lines inside this orange background.",
+      "zh": "接著製作橘色背景中的線條。"
+    },
+    {
+      "start": 159.27,
+      "end": 166.5,
+      "en": "I will target the first line and I will add width 110 pixels",
+      "zh": "選取第一條線，加入 width: 110px，"
+    },
+    {
+      "start": 169.62,
+      "end": 177.52,
+      "en": "12 pixels background color.",
+      "zh": "height: 12px，再設定背景顏色。"
+    },
+    {
+      "start": 177.57,
+      "end": 182.36,
+      "en": "So now you can see the first line appears in the top left corner of the orange background.",
+      "zh": "現在第一條線出現在橘色背景左上角。"
+    },
+    {
+      "start": 182.4,
+      "end": 186.48,
+      "en": "We need to move it a little bit to the bottom so let's go back and do that.",
+      "zh": "需要稍微往下移，回去處理。"
+    },
+    {
+      "start": 186.57,
+      "end": 196.27,
+      "en": "I will add position absolute and Top 40 pixels.",
+      "zh": "加入 position: absolute、top: 40px。"
+    },
+    {
+      "start": 196.32999999999998,
+      "end": 200.23,
+      "en": "So now you can see it move toward the bottom by 40 pixels.",
+      "zh": "現在它向下移動了 40px。"
+    },
+    {
+      "start": 200.23,
+      "end": 204.5,
+      "en": "All right let's create the two small circles that are located on this line.",
+      "zh": "接著做線上的兩個小圓形。"
+    },
+    {
+      "start": 204.7,
+      "end": 210.62,
+      "en": "As we said at the beginning of the lesson we will use the before and after pseudo elements to create those.",
+      "zh": "如開頭所說，使用 ::before 和 ::after 偽元素。"
+    },
+    {
+      "start": 210.67000000000002,
+      "end": 222.65,
+      "en": "So I will go right here and say line 1 before and I will add content empty strings",
+      "zh": "加入 .line1::before，content 設成空字串，"
+    },
+    {
+      "start": 225.73,
+      "end": 227.22,
+      "en": "30 pixels.",
+      "zh": "width: 30px，"
+    },
+    {
+      "start": 227.53,
+      "end": 231.93,
+      "en": "Height 30 pixels background color",
+      "zh": "height: 30px，再設定背景顏色。"
+    },
+    {
+      "start": 235.09,
+      "end": 240.37,
+      "en": "and in order to make it a circle we will add border radius 50 percent.",
+      "zh": "加入 border-radius: 50%，讓它變成圓形。"
+    },
+    {
+      "start": 241.61,
+      "end": 251.65,
+      "en": "Then position absolute and here you can see the white circle is located on the top left corner of our white line.",
+      "zh": "再加上 position: absolute，白色圓形就會出現在白色線條左上角。"
+    },
+    {
+      "start": 251.72,
+      "end": 254.93,
+      "en": "All right let's go back in position it the right way.",
+      "zh": "回去正確定位。"
+    },
+    {
+      "start": 254.93,
+      "end": 266.12,
+      "en": "I will go here and add left 30 pixels and top minus eight pixels and here it is.",
+      "zh": "加入 left: 30px、top: -8px，就好了。"
+    },
+    {
+      "start": 266.29,
+      "end": 269.77,
+      "en": "The circle is now located in the position we want it to be.",
+      "zh": "圓形已經位於想要的位置。"
+    },
+    {
+      "start": 269.77,
+      "end": 274.65999999999997,
+      "en": "All right let's quickly add the second circle which is attached to the end of our line.",
+      "zh": "接著快速加入第二個圓形，接在線條末端。"
+    },
+    {
+      "start": 274.69,
+      "end": 276.09000000000003,
+      "en": "I will go back.",
+      "zh": "回到程式碼，"
+    },
+    {
+      "start": 276.15999999999997,
+      "end": 280.06,
+      "en": "Copy all of this paste it again.",
+      "zh": "複製全部內容再貼上。"
+    },
+    {
+      "start": 281.62,
+      "end": 292.28,
+      "en": "And change before to after and I will also change the left value to 90 pixels instead of 30 and there",
+      "zh": "把 before 改成 after，left 從 30px 改成 90px，"
+    },
+    {
+      "start": 292.28,
+      "end": 292.97,
+      "en": "we go.",
+      "zh": "就完成了。"
+    },
+    {
+      "start": 293.12,
+      "end": 296.92,
+      "en": "The second circle is now attached to the end of the line.",
+      "zh": "第二個圓形已經接在線條末端。"
+    },
+    {
+      "start": 296.99,
+      "end": 299.3,
+      "en": "All right let's create the other line.",
+      "zh": "接著做另一條線。"
+    },
+    {
+      "start": 299.3,
+      "end": 300.77,
+      "en": "I will copy the first line",
+      "zh": "複製第一條線的"
+    },
+    {
+      "start": 303.44,
+      "end": 313.75,
+      "en": "paste the code again and target the second line instead of the first then I will change the width to 90 pixels instead of one hundred and ten pixels.",
+      "zh": "程式碼，再貼上，改選第二條線，寬度從 110px 改為 90px。"
+    },
+    {
+      "start": 314.12,
+      "end": 322.27,
+      "en": "The height will stay the same but I will change top to 70 pixels instead of 40 then I will add left",
+      "zh": "高度維持不變，top 從 40px 改為 70px，再加入 left，"
+    },
+    {
+      "start": 323.91,
+      "end": 328.15,
+      "en": "30 pixels.",
+      "zh": "設為 30px。"
+    },
+    {
+      "start": 328.16,
+      "end": 332.76,
+      "en": "So now we've got the second line sitting in the position we specified here.",
+      "zh": "現在第二條線已經放在指定的位置。"
+    },
+    {
+      "start": 332.81,
+      "end": 337.81,
+      "en": "Let's go ahead and add the last circle that will be attached to the end of this line.",
+      "zh": "接著加入最後一個圓形，接在這條線末端。"
+    },
+    {
+      "start": 337.88,
+      "end": 340.34000000000003,
+      "en": "We will use that before pseudo element.",
+      "zh": "使用 ::before 偽元素。"
+    },
+    {
+      "start": 340.34000000000003,
+      "end": 343.84000000000003,
+      "en": "So I will copy the before sudo element from the first line",
+      "zh": "複製第一條線的 ::before，"
+    },
+    {
+      "start": 346.6,
+      "end": 350.17,
+      "en": "pasted and target the before pseudo element of the second line.",
+      "zh": "貼上並改選第二條線的 ::before，"
+    },
+    {
+      "start": 350.26,
+      "end": 358.89,
+      "en": "Not the first one and I will leave everything as it is and just change left to 70 pixels and just like",
+      "zh": "不是第一條；其他設定維持不變，只把 left 改成 70px，就會"
+    },
+    {
+      "start": 358.89,
+      "end": 363.91,
+      "en": "that you can see there is a new circle added to the second line and it's attached to the end of it.",
+      "zh": "看到第二條線末端多了一個圓形。"
+    },
+    {
+      "start": 364.05,
+      "end": 367.21,
+      "en": "All right now let's go back and try something.",
+      "zh": "接著回去試試看。"
+    },
+    {
+      "start": 367.23,
+      "end": 377.81,
+      "en": "I will go inside the second line and add transform rotate 45 degrees and here you can see the start",
+      "zh": "在第二條線加入 transform: rotate(45deg)，就能看到第二條線的起點，"
+    },
+    {
+      "start": 377.81,
+      "end": 383.96,
+      "en": "of the second line is now attached to the end of the first line and the logo looks exactly the way we want.",
+      "zh": "接到第一條線的末端，標誌已經符合我們想要的樣子。"
+    },
+    {
+      "start": 384.26,
+      "end": 389.45,
+      "en": "And we have only one thing left to do and that is rotating the whole logo.",
+      "zh": "只剩一件事，也就是旋轉整個標誌。"
+    },
+    {
+      "start": 389.45,
+      "end": 401.13,
+      "en": "So I will go back to the get div selector and I will add transform rotate 45 degrees and we've got it",
+      "zh": "回到 git 這個 div 的選擇器，加入 transform: rotate(45deg)，就完成了。"
+    },
+    {
+      "start": 401.49,
+      "end": 408.87,
+      "en": "the whole logo is now rotated by 45 degrees and everything is looking exactly the way we want which is very nice.",
+      "zh": "整個標誌已經旋轉 45 度，一切正是想要的樣子，非常好看。"
+    }
+  ]
+}

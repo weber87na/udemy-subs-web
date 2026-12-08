@@ -1,0 +1,43 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322442",
+  "title": "Module Summary",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b09abb72d24ba908bd42bc512ab06de700f2d5bcd0f44f5cd3cd738a6b981e19",
+  "cues": [
+    {
+      "start": 1.51,
+      "end": 6.97,
+      "en": "In this module, we had the chance to really understand and exercise the key elements of the Observables.",
+      "zh": "本章有機會真正理解並練習 Observable 的關鍵元素。"
+    },
+    {
+      "start": 7.57,
+      "end": 17.62,
+      "en": "We could see the whole Subscription lifecycle, from the moment we subscribe, and the code inside of the Observable is run, through emitting different notifications and reacting to them by using various",
+      "zh": "我們看到了完整訂閱生命週期：從訂閱、執行內部程式碼、發出各種通知，並透過不同的"
+    },
+    {
+      "start": 17.62,
+      "end": 27.94,
+      "en": "Observer's handler functions, to ending the Subscription when the Observable emits an error or complete notification, or when we unsubscribe on our own.",
+      "zh": "Observer 處理函式回應，到 Observable 發出 error、complete，或自行取消訂閱時結束。"
+    },
+    {
+      "start": 28.63,
+      "end": 34.42,
+      "en": "We also saw that when the Subscription ends, the Teardown logic is run, so the Observable can perform",
+      "zh": "也看到訂閱結束時會執行 Teardown，讓 Observable 能"
+    },
+    {
+      "start": 34.42,
+      "end": 40.9,
+      "en": "cancellation or some clean up after itself to avoid causing memory leaks or leaving dead code running.",
+      "zh": "取消或清理，避免記憶體洩漏，或留下不必要的程式碼繼續執行。"
+    }
+  ]
+}

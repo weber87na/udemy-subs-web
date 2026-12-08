@@ -1,0 +1,829 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30727344",
+  "title": "Angular Material Custom Theme",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ce6430d3a1889f4981004d77a3d2f6f92c0b084ce29ebcde3118db97e0470648",
+  "cues": [
+    {
+      "start": 3.72,
+      "end": 5.73,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.27,
+      "end": 13.8,
+      "en": "The last lesson of the English material in that, of course, we are going to show you how to build an Anglican material custom fit.",
+      "zh": "Angular Material In Depth 的最後一堂實作，會示範如何建立自訂主題。"
+    },
+    {
+      "start": 14.25,
+      "end": 19.95,
+      "en": "Right now, our angular material application is using one of the built in themes.",
+      "zh": "目前應用程式使用內建主題之一。"
+    },
+    {
+      "start": 20.22,
+      "end": 27.48,
+      "en": "We can check that by going here to our simple application and by selecting here our styles that SS file",
+      "zh": "可以在範例應用程式的 styles.scss"
+    },
+    {
+      "start": 27.78,
+      "end": 35.37,
+      "en": "where, as we can see, we are importing here the angular material prebuilt indigo pink theme.",
+      "zh": "看到，我們匯入了 Angular Material 預先建立的 indigo-pink 主題。"
+    },
+    {
+      "start": 35.55,
+      "end": 43.32,
+      "en": "Now imagine that you are not in the position where you can use one of the default build team themes, which is what they recommend.",
+      "zh": "我建議使用內建主題，但假設目前無法使用這些預設主題，"
+    },
+    {
+      "start": 43.32,
+      "end": 48.36,
+      "en": "But by some reason you need to give your application specific colors.",
+      "zh": "因為某些原因，必須替應用程式設定特定顏色。"
+    },
+    {
+      "start": 48.54,
+      "end": 54.99,
+      "en": "Let's say, for example, that you are building a dashboard that needs to be branded according to the colours of your company.",
+      "zh": "例如製作儀表板，必須符合公司的品牌配色。"
+    },
+    {
+      "start": 55.23,
+      "end": 59.79,
+      "en": "Because the dashboard is going to be public facing, it's an internet product, for example.",
+      "zh": "因為儀表板會公開提供使用，例如是網路產品。"
+    },
+    {
+      "start": 59.94,
+      "end": 64.56,
+      "en": "In that case, it's almost for sure that you are going to need to build a custom theme.",
+      "zh": "這時幾乎一定需要建立自訂主題。"
+    },
+    {
+      "start": 64.77,
+      "end": 66.18,
+      "en": "So how do you do that?",
+      "zh": "要怎麼做？"
+    },
+    {
+      "start": 66.27,
+      "end": 72.63,
+      "en": "Well, you're going to build a custom theme in the exact same way as the prebuilt themes are built.",
+      "zh": "其實就是使用和內建主題完全相同的建立方式。"
+    },
+    {
+      "start": 72.78,
+      "end": 75.18,
+      "en": "We're going to do this step by step.",
+      "zh": "我們會逐步實作。"
+    },
+    {
+      "start": 75.27,
+      "end": 83.46000000000001,
+      "en": "So the first thing that we need to do is to include here angular material using the EU's says clause.",
+      "zh": "首先使用 Sass 的 @use 子句，載入 Angular Material。"
+    },
+    {
+      "start": 83.76,
+      "end": 89.16,
+      "en": "So this file here that you can see SC assistance for CCC ss.",
+      "zh": "這裡看到的是 .scss 檔，使用 Sass，"
+    },
+    {
+      "start": 89.4,
+      "end": 92.16,
+      "en": "So this is a CIUSSS preprocessor.",
+      "zh": "它是一種 CSS 前置處理器。"
+    },
+    {
+      "start": 92.31,
+      "end": 102.03,
+      "en": "It's like c ss, but with extra functionality in these lists, and we're going to be using multiple of these extended CCS capabilities in order to build our fit.",
+      "zh": "類似 CSS，但具有更多功能；這一堂會運用多種擴充功能來建立主題。"
+    },
+    {
+      "start": 102.3,
+      "end": 108.87,
+      "en": "So our first step is to remove here from our styles that we assess our prebuilt theme.",
+      "zh": "第一步，從 styles.scss 移除預先建立的主題。"
+    },
+    {
+      "start": 109.05,
+      "end": 116.22,
+      "en": "So now our application does not have any style associated to it, so you should not reload it at this point.",
+      "zh": "現在應用程式沒有相應樣式，所以暫時不要重新載入。"
+    },
+    {
+      "start": 116.28,
+      "end": 121.77,
+      "en": "We have already imported here all the angular material styles to our style sheet.",
+      "zh": "我們已經把 Angular Material 樣式載入樣式表。"
+    },
+    {
+      "start": 122.13,
+      "end": 131.19,
+      "en": "Now we are going to be including some core styles to our application, and we can do so by using the ET include functionality.",
+      "zh": "接著用 @include 將核心樣式引入應用程式。"
+    },
+    {
+      "start": 131.22,
+      "end": 137.22,
+      "en": "We are going to access here the angular material styles, and we're going to access the core styles.",
+      "zh": "存取 Angular Material，並引入 core 樣式。"
+    },
+    {
+      "start": 137.34,
+      "end": 145.35,
+      "en": "So as we can see in this extended CIUSSS syntax, we can do things like include other files, call functions,",
+      "zh": "這種擴充 CSS 語法可以匯入其他檔案、呼叫函式，"
+    },
+    {
+      "start": 145.35,
+      "end": 157.06,
+      "en": "defined variables, etc. just like in the standard programming language, for example, let's say that we want to define here in our theme the main color of our text.",
+      "zh": "也能定義變數，像一般程式語言一樣；例如要定義主題主要的文字顏色。"
+    },
+    {
+      "start": 157.11,
+      "end": 163.68,
+      "en": "So for example, this color here, the tone of black, it's not exactly black, but it's very close.",
+      "zh": "例如這個接近黑色、但不是純黑的色調。"
+    },
+    {
+      "start": 163.86,
+      "end": 165.99,
+      "en": "So let's see how can we define a variable?",
+      "zh": "來看看如何定義變數。"
+    },
+    {
+      "start": 166.23,
+      "end": 172.23,
+      "en": "We're going to call it dark primary text, and let's give it here a value.",
+      "zh": "命名為 dark-primary-text，並指定值。"
+    },
+    {
+      "start": 172.26,
+      "end": 175.56,
+      "en": "Let's give it this specific shade of black.",
+      "zh": "使用這個特定的黑色色調。"
+    },
+    {
+      "start": 175.74,
+      "end": 178.44,
+      "en": "We can also define here another variable.",
+      "zh": "也可以定義另一個變數。"
+    },
+    {
+      "start": 178.45,
+      "end": 185.14,
+      "en": "Let's say that we're going to call it light primary text, and let's make this white, for example.",
+      "zh": "例如 light-primary-text，將它設成白色。"
+    },
+    {
+      "start": 185.16,
+      "end": 192.51,
+      "en": "So in anywhere in our theme where we need some dark text, we are going to be using this color and wherever",
+      "zh": "主題中任何需要深色文字的地方，就用這個顏色；"
+    },
+    {
+      "start": 192.51,
+      "end": 198.24,
+      "en": "we need that light text, such as, for example, here in these buttons, we are going to be using this color.",
+      "zh": "需要淺色文字，例如這些按鈕時，就用另一個顏色。"
+    },
+    {
+      "start": 198.27,
+      "end": 200.97,
+      "en": "Now how to create an angular material theme?",
+      "zh": "那麼要如何建立 Angular Material 主題？"
+    },
+    {
+      "start": 201.06,
+      "end": 205.05,
+      "en": "Well, a theme is composed of a series of palettes.",
+      "zh": "主題由一系列調色盤組成。"
+    },
+    {
+      "start": 205.52,
+      "end": 213.45,
+      "en": "Palette is simply a group of related colors with different shades of a given color that we call hues.",
+      "zh": "調色盤就是一組相關顏色，包含同一顏色的不同深淺，這些稱為 hue。"
+    },
+    {
+      "start": 213.63,
+      "end": 219.54,
+      "en": "For example, our application here is composed of a couple of palettes that we can see here.",
+      "zh": "例如應用程式包含這裡看到的幾個調色盤。"
+    },
+    {
+      "start": 219.78,
+      "end": 226.37,
+      "en": "One is the primary palette that we are seeing in display here, so this is the primary color, this",
+      "zh": "其中一個是 primary；畫面上這種"
+    },
+    {
+      "start": 226.38,
+      "end": 232.59,
+      "en": "toll of blue in our application that is the main color of the primary palette.",
+      "zh": "藍色，是 primary 調色盤的主要顏色。"
+    },
+    {
+      "start": 232.65,
+      "end": 235.23,
+      "en": "This is the primary color of our theme.",
+      "zh": "這就是主題的主要顏色。"
+    },
+    {
+      "start": 235.53,
+      "end": 242.82,
+      "en": "This tone of blue here, we can also hear see another palette in action, which is the accent palette,",
+      "zh": "也就是這種藍；另外還能看到 accent 調色盤，"
+    },
+    {
+      "start": 243.09,
+      "end": 252.75,
+      "en": "which is not as used in our theme as the primary palette, but it's used in specific circumstances to highlight the specific element of the user interface.",
+      "zh": "它不像 primary 那麼常用，而是在特定情況強調某個介面元素。"
+    },
+    {
+      "start": 252.93,
+      "end": 260.82,
+      "en": "For example, we are using here the accent palette to highlight the add, of course button and here the edit course button.",
+      "zh": "例如用 accent 醒目顯示 Add Course 和 Edit Course 按鈕。"
+    },
+    {
+      "start": 260.91,
+      "end": 267.33,
+      "en": "But most of our page remains using the main palette, which is the primary palette.",
+      "zh": "但頁面大多數地方仍使用主要的 primary 調色盤。"
+    },
+    {
+      "start": 267.54,
+      "end": 272.49,
+      "en": "We can also use this sess syntax for defining variables for defining a map.",
+      "zh": "也能用這種 Sass 語法定義 map。"
+    },
+    {
+      "start": 272.67,
+      "end": 278.4,
+      "en": "So a map of colors that is going to be our palette is just a set of colors.",
+      "zh": "調色盤的顏色對照表，就是一組顏色，"
+    },
+    {
+      "start": 278.58,
+      "end": 288,
+      "en": "Plus, they're contracting corresponding colors in case that we want to provide to the user a background and a foreground color that work well together.",
+      "zh": "加上各自對應的對比色，讓前景與背景能適當搭配。"
+    },
+    {
+      "start": 288.12,
+      "end": 291.96,
+      "en": "So I'm going to paste in here and map of color.",
+      "zh": "我貼上一份顏色對照表。"
+    },
+    {
+      "start": 291.96,
+      "end": 296.19,
+      "en": "So this is going to be our primary palette of our theme.",
+      "zh": "這會成為主題的 primary 調色盤。"
+    },
+    {
+      "start": 296.34000000000003,
+      "end": 299.61,
+      "en": "I'm going to paste it in and we're going to review it together.",
+      "zh": "貼上之後，一起檢查。"
+    },
+    {
+      "start": 299.82,
+      "end": 310.47,
+      "en": "So this is a map we can see here that we have the keys of the map and we have here the values, which are the colors here, the color of value five 500.",
+      "zh": "這是一個 map，包含鍵與值；值就是顏色，例如 500 對應的顏色。"
+    },
+    {
+      "start": 310.47,
+      "end": 316.86,
+      "en": "So these are the different hues of the blue tone that we are using in our primary palette.",
+      "zh": "它們都是 primary 調色盤中藍色的不同深淺。"
+    },
+    {
+      "start": 317.07,
+      "end": 326.88,
+      "en": "You can see that here we have a number that corresponds the strength of the hue and we have here a value which corresponds to that color.",
+      "zh": "數字對應色調強度，值則是實際顏色。"
+    },
+    {
+      "start": 327.06,
+      "end": 334.92,
+      "en": "We can see here that we go from the lightest color to the darkest color here up until the 900 hue.",
+      "zh": "可以看到從最淺到最深，一直到 900 色階。"
+    },
+    {
+      "start": 335.1,
+      "end": 343.74,
+      "en": "Afterwards, we have here a few other colors, which are accent colors inside our primary palette.",
+      "zh": "之後還有幾個 primary 調色盤內的 accent 色階。"
+    },
+    {
+      "start": 343.89,
+      "end": 351.72,
+      "en": "So these are used in certain circumstances where we want to highlight an element, but without using the accent palette.",
+      "zh": "在某些情況下，可以用它們強調元素，而不切換到 accent 調色盤。"
+    },
+    {
+      "start": 351.87,
+      "end": 357.72,
+      "en": "So we want to highlight something while we still remain inside the primary palette.",
+      "zh": "也就是仍留在 primary 調色盤內，同時強調某些內容。"
+    },
+    {
+      "start": 357.87,
+      "end": 361.11,
+      "en": "In that case, we would be using these tones of blue here.",
+      "zh": "這時就會使用這些藍色色調。"
+    },
+    {
+      "start": 361.26,
+      "end": 369.79,
+      "en": "And besides here, the primary hues and the accent hues we have also here inside the contrast map.",
+      "zh": "除了主要色階和 accent 色階，還有內層的 contrast map。"
+    },
+    {
+      "start": 369.81,
+      "end": 377.64,
+      "en": "So this is a map inside a map we have here another set of colors, which are the contrast colors.",
+      "zh": "也就是 map 裡面又有 map，包含另一組對比色。"
+    },
+    {
+      "start": 377.79,
+      "end": 383.43,
+      "en": "So this color here 50 that we see here is our primary text.",
+      "zh": "這裡鍵為 50 的顏色，是主要文字顏色。"
+    },
+    {
+      "start": 383.58,
+      "end": 390.21,
+      "en": "This color is going to be used whenever we need a contrasting color to this one with the same number.",
+      "zh": "需要與同編號顏色形成對比時，就使用它。"
+    },
+    {
+      "start": 390.45,
+      "end": 397.44,
+      "en": "And this color here is going to be used whenever we need to add some contrasts here to this other color.",
+      "zh": "另一個顏色則用來與這個其他顏色形成對比。"
+    },
+    {
+      "start": 397.71,
+      "end": 404.76,
+      "en": "So say, for example, that our component is using a background in a part of the component that uses this colored.",
+      "zh": "例如元件某部分的背景使用了這種顏色，"
+    },
+    {
+      "start": 404.90999999999997,
+      "end": 415.01,
+      "en": "Then in that case, our material theme is going to be here the color for the text that we are going to be using in combination with that particular background.",
+      "zh": "Material 主題就會選用對應的文字顏色，搭配這個背景。"
+    },
+    {
+      "start": 415.23,
+      "end": 417.69,
+      "en": "As we can see, this is a lot of colors.",
+      "zh": "可以看到，顏色很多。"
+    },
+    {
+      "start": 417.96,
+      "end": 425.31,
+      "en": "They are all shades of the same primary color that you're going to find here at the Hue 500.",
+      "zh": "它們都是同一個主要顏色的不同深淺，主要顏色位於 500 色階。"
+    },
+    {
+      "start": 425.58,
+      "end": 432.72,
+      "en": "And now, besides our primary palette that we have defined here, we also need a second palette, which",
+      "zh": "除了剛定義的 primary 調色盤，還需要第二個，"
+    },
+    {
+      "start": 432.72,
+      "end": 439.11,
+      "en": "is going to be the accent palette to be used whenever we want to highlight an element of our user interface.",
+      "zh": "也就是 accent 調色盤，用來強調介面元素。"
+    },
+    {
+      "start": 439.32,
+      "end": 445.98,
+      "en": "So again, I'm going to paste in here the map for the accent palette and we will have a look at it together.",
+      "zh": "同樣貼上 accent 的 map，再一起檢查。"
+    },
+    {
+      "start": 446.22,
+      "end": 451.38,
+      "en": "This is very similar to the primary palette, just that the colors are different.",
+      "zh": "它和 primary 很相似，只是顏色不同。"
+    },
+    {
+      "start": 451.38,
+      "end": 456.3,
+      "en": "We can see here that this is more of a red theme that we are going to be using.",
+      "zh": "可以看到這裡比較偏紅色。"
+    },
+    {
+      "start": 456.48,
+      "end": 459.65999999999997,
+      "en": "And we also have here several tones of pink.",
+      "zh": "也有幾種粉紅色調。"
+    },
+    {
+      "start": 459.78,
+      "end": 464.19,
+      "en": "So now we have defined here two palettes for our theme.",
+      "zh": "現在主題已經定義了兩個調色盤。"
+    },
+    {
+      "start": 464.34000000000003,
+      "end": 474.33,
+      "en": "With these two palettes, we can already go ahead and define our theme, but notice that you have also potentially a the palette, which is the danger palette.",
+      "zh": "有了它們就能定義主題；注意，也可能會有第三個危險操作調色盤。"
+    },
+    {
+      "start": 474.72,
+      "end": 481.53,
+      "en": "The danger palette is used to highlight dangerous operations in our user interface and is very rarely used.",
+      "zh": "危險操作調色盤用來標示高風險操作，使用頻率很低。"
+    },
+    {
+      "start": 481.54,
+      "end": 488.88,
+      "en": "For example, a danger button such as destroy account button you want to market using the danger palette.",
+      "zh": "例如 Destroy Account 這種危險按鈕，就應使用這個調色盤。"
+    },
+    {
+      "start": 489.06,
+      "end": 498.23,
+      "en": "If we don't specify a danger palette, then it will default to the red palette, which is the most normal color associated to danger.",
+      "zh": "如果沒有指定，會預設使用紅色調色盤，因為紅色最常代表危險。"
+    },
+    {
+      "start": 498.42,
+      "end": 508.5,
+      "en": "So now all we have to do is to define our primary palette using the primary colors, define our accent palette, using the accent colors and create the theme.",
+      "zh": "接著只要用主要顏色定義 primary，用強調色定義 accent，再建立主題。"
+    },
+    {
+      "start": 508.68,
+      "end": 511.89,
+      "en": "Let's go ahead and let's define the primary palette.",
+      "zh": "先定義 primary 調色盤。"
+    },
+    {
+      "start": 512.04,
+      "end": 519.21,
+      "en": "I'm going to call it simply primary, and I'm going to define it using here the matte defined palette",
+      "zh": "變數就叫 primary，使用 mat.define-palette"
+    },
+    {
+      "start": 519.21,
+      "end": 525.93,
+      "en": "function to this defined palette function, we need to pass in the primary color map.",
+      "zh": "函式，並傳入主要顏色的 map。"
+    },
+    {
+      "start": 526.17,
+      "end": 529.5,
+      "en": "So let's go ahead and let's passin matte primary.",
+      "zh": "這裡傳入 mat-primary。"
+    },
+    {
+      "start": 529.65,
+      "end": 532.77,
+      "en": "And with this, we have defined our primary palette.",
+      "zh": "這樣就定義好了 primary 調色盤。"
+    },
+    {
+      "start": 532.98,
+      "end": 537.19,
+      "en": "Now let's go ahead, and let's define here our accent palette.",
+      "zh": "接著定義 accent 調色盤。"
+    },
+    {
+      "start": 537.21,
+      "end": 539.52,
+      "en": "I'm going to simply call it accent.",
+      "zh": "變數就叫 accent。"
+    },
+    {
+      "start": 539.76,
+      "end": 544.35,
+      "en": "Let's go ahead and let's use the same defined palette function.",
+      "zh": "同樣使用 define-palette。"
+    },
+    {
+      "start": 544.65,
+      "end": 554.7,
+      "en": "And here we are going to be passing the matte accent map containing the colors of the accent theme with these two palettes defined now.",
+      "zh": "傳入 mat-accent map，裡面包含 accent 主題顏色；兩個調色盤定義好後，"
+    },
+    {
+      "start": 554.73,
+      "end": 557.61,
+      "en": "All we have to do is to define our custom theme.",
+      "zh": "只要建立自訂主題。"
+    },
+    {
+      "start": 557.64,
+      "end": 558.66,
+      "en": "I'm going to go here.",
+      "zh": "在這裡新增"
+    },
+    {
+      "start": 558.66,
+      "end": 566.77,
+      "en": "Then we're going to call it the theme variable, and we can create either a dark theme or a light theme.",
+      "zh": "theme 變數；可以建立深色或淺色主題。"
+    },
+    {
+      "start": 566.82,
+      "end": 573.66,
+      "en": "You can choose, in our case, we are going to be defining here light theme to our application.",
+      "zh": "兩者都能選，這裡替應用程式建立淺色主題。"
+    },
+    {
+      "start": 573.84,
+      "end": 575.37,
+      "en": "You can also change.",
+      "zh": "也可以修改"
+    },
+    {
+      "start": 575.37,
+      "end": 585.75,
+      "en": "These light would appear to dark and you will be creating a dark theme using the exact same set of colors, but used, of course, in a very different way.",
+      "zh": "這裡的 light 為 dark，使用完全相同的一組顏色建立深色主題，但運用方式當然很不同。"
+    },
+    {
+      "start": 585.78,
+      "end": 595.17,
+      "en": "So now we are going to be in here first, our primary color palette and as the second argument, we're going to be passing the accent palette.",
+      "zh": "接著傳入第一個 primary 調色盤，第二個引數則傳入 accent 調色盤。"
+    },
+    {
+      "start": 595.44,
+      "end": 599.55,
+      "en": "And with these, we have defined here our theme, but we have not yet.",
+      "zh": "這樣主題已經定義好了，但還沒有"
+    },
+    {
+      "start": 599.81,
+      "end": 603.05,
+      "en": "Play the corresponding styles to our application.",
+      "zh": "替應用程式套用對應樣式。"
+    },
+    {
+      "start": 603.2,
+      "end": 610.52,
+      "en": "So the theme is just a variable that contains all the information necessary to style any component in English material.",
+      "zh": "主題只是包含所有必要資訊的變數，能用來替任何 Angular Material 元件設定樣式。"
+    },
+    {
+      "start": 610.73,
+      "end": 617.48,
+      "en": "But we have not yet added specific styles here to our style sheet, to style particular components.",
+      "zh": "但還沒有在樣式表加入特定元件所需的實際樣式。"
+    },
+    {
+      "start": 617.63,
+      "end": 623.3,
+      "en": "Let's say that we would like to configure the styles, for example, for the buttons in our interface.",
+      "zh": "例如想設定介面中的按鈕樣式。"
+    },
+    {
+      "start": 623.69,
+      "end": 625.52,
+      "en": "We could do so in the following way.",
+      "zh": "可以這樣做。"
+    },
+    {
+      "start": 625.73,
+      "end": 630.44,
+      "en": "We are going to include here some styles that we're going to generate using here.",
+      "zh": "引入透過"
+    },
+    {
+      "start": 630.59,
+      "end": 636.17,
+      "en": "The angular material styles, a reference that we have, let's say, for example, that we want to tell the button.",
+      "zh": "Angular Material 產生的樣式；例如要設定按鈕，"
+    },
+    {
+      "start": 636.17,
+      "end": 646.73,
+      "en": "In that case, we would call here the button theme function and we would pass it in here, the theme variable using this theme variable that contains the two palettes.",
+      "zh": "就呼叫 button-theme，傳入包含兩個調色盤的 theme 變數。"
+    },
+    {
+      "start": 646.94,
+      "end": 658.19,
+      "en": "Then here, this function is going to calculate the styles, the 22 style buttons using these colors, and those styles are going to be included here in our style sheet.",
+      "zh": "這個函式會計算使用這些顏色的按鈕樣式，再引入樣式表。"
+    },
+    {
+      "start": 658.61,
+      "end": 662.85,
+      "en": "These include, however, as you can see, would only include the styles for buttons.",
+      "zh": "不過這個 @include 只會引入按鈕樣式。"
+    },
+    {
+      "start": 662.85,
+      "end": 674.16,
+      "en": "So other elements here in the page, such as, for example, here our tab contain that our top menu element and even here the five button, they would not be styled.",
+      "zh": "頁面上其他元素，例如頁籤容器、頂端選單，甚至 FAB 按鈕，並不會因此全都套用需要的樣式。"
+    },
+    {
+      "start": 674.48,
+      "end": 677.27,
+      "en": "Only this button here would receive some styles.",
+      "zh": "這裡只有這個按鈕會得到樣式。"
+    },
+    {
+      "start": 677.45,
+      "end": 681.02,
+      "en": "And that's not, of course, what we want to see in our application.",
+      "zh": "當然，這不是我們想要的完整結果。"
+    },
+    {
+      "start": 681.29,
+      "end": 683,
+      "en": "We want everything to be styled.",
+      "zh": "我們希望所有元素都有樣式。"
+    },
+    {
+      "start": 683.18,
+      "end": 687.44,
+      "en": "So we have two options either we have here one by one.",
+      "zh": "所以有兩個選項：逐一加入"
+    },
+    {
+      "start": 687.68,
+      "end": 691.94,
+      "en": "Only the styles that we need for our application to work correctly.",
+      "zh": "應用程式正常運作所需的元件樣式。"
+    },
+    {
+      "start": 692.18,
+      "end": 699.08,
+      "en": "Or alternatively, if yours is a larger, angular application that uses a lot of the components, you",
+      "zh": "或者，如果是大型 Angular 應用程式，使用很多元件，"
+    },
+    {
+      "start": 699.08,
+      "end": 709.61,
+      "en": "might just go ahead and decide to include the whole styling of angular material by using instead the function all component themes this way in our style sheet.",
+      "zh": "可以改用 all-component-themes，引入 Angular Material 的全部元件樣式。"
+    },
+    {
+      "start": 709.88,
+      "end": 717.29,
+      "en": "You're going to add the styles for everything, and this includes the components that you use and the components that you don't use.",
+      "zh": "這樣樣式表會包含所有內容，無論元件有沒有使用。"
+    },
+    {
+      "start": 717.41,
+      "end": 723.14,
+      "en": "So depending on the size of your application, you might want to use either approach.",
+      "zh": "因此可以依應用程式規模選擇其中一種方式。"
+    },
+    {
+      "start": 723.35,
+      "end": 727.6,
+      "en": "Usually, the all component themes is well worth using.",
+      "zh": "通常 all-component-themes 很值得使用。"
+    },
+    {
+      "start": 727.61,
+      "end": 732.86,
+      "en": "It's a lot simpler, and the CIUSSS bundle is not that big.",
+      "zh": "它簡單許多，而且 CSS 套件大小也不算大。"
+    },
+    {
+      "start": 733.07,
+      "end": 735.65,
+      "en": "And with these, we have built our common themes.",
+      "zh": "這樣就建立好了自訂主題。"
+    },
+    {
+      "start": 735.65,
+      "end": 739.13,
+      "en": "So let's go ahead and switch to a larger window and see this in action.",
+      "zh": "切換到較大視窗，看看實際效果。"
+    },
+    {
+      "start": 739.31,
+      "end": 743.42,
+      "en": "So as we can see, this is the new theme applied here to our application.",
+      "zh": "可以看到，新的主題已套用到應用程式。"
+    },
+    {
+      "start": 743.63,
+      "end": 744.83,
+      "en": "It didn't change a lot.",
+      "zh": "改變並不大。"
+    },
+    {
+      "start": 744.83,
+      "end": 749,
+      "en": "We can see that the color that we use here, the accent color is slightly different.",
+      "zh": "可以看到 accent 顏色稍微不同。"
+    },
+    {
+      "start": 749.33,
+      "end": 754.37,
+      "en": "But let's go back here to our style sheet and let's change here a bit.",
+      "zh": "回到樣式表，再稍微修改"
+    },
+    {
+      "start": 754.4,
+      "end": 758,
+      "en": "The colors of the palette in order to create a completely different result.",
+      "zh": "調色盤的顏色，產生完全不同的結果。"
+    },
+    {
+      "start": 758.21,
+      "end": 762.17,
+      "en": "So let's say, for example, that we want to change this color to here.",
+      "zh": "例如修改這個顏色。"
+    },
+    {
+      "start": 762.44,
+      "end": 763.67,
+      "en": "Let's not make this blue.",
+      "zh": "不要再使用藍色。"
+    },
+    {
+      "start": 763.67,
+      "end": 768.83,
+      "en": "Let's make this something completely different, such as, for example, this tone here.",
+      "zh": "換成完全不同的顏色，例如這個色調。"
+    },
+    {
+      "start": 769.01,
+      "end": 773.21,
+      "en": "And let's also change here completely the accent color.",
+      "zh": "也完全改變 accent 顏色。"
+    },
+    {
+      "start": 773.45,
+      "end": 779.51,
+      "en": "So instead of this color, let's see that we want to go to some sort of yellow tone.",
+      "zh": "例如不用原本顏色，改成某種黃色調。"
+    },
+    {
+      "start": 779.84,
+      "end": 782.81,
+      "en": "Let's go ahead and let's reload the application.",
+      "zh": "接著重新載入應用程式。"
+    },
+    {
+      "start": 783.08,
+      "end": 789.86,
+      "en": "And once the new theme is built, we are going to see that the new colors are now applied to our user interface.",
+      "zh": "新主題建置完成後，就能看到新顏色已套用到介面。"
+    },
+    {
+      "start": 790.1,
+      "end": 795.77,
+      "en": "As you can see, using this method, you can style your angular application in any way that you need.",
+      "zh": "透過這個方法，就能依需要設定 Angular 應用程式的樣式。"
+    },
+    {
+      "start": 796.07,
+      "end": 800.39,
+      "en": "And with this, we have concluded our angular material in-depth course.",
+      "zh": "這樣就完成 Angular Material In Depth 課程的實作。"
+    },
+    {
+      "start": 800.57,
+      "end": 804.8,
+      "en": "So in our next lesson, we're going to talk about some of the main conclusions.",
+      "zh": "下一堂會談幾個主要結論。"
+    },
+    {
+      "start": 804.8,
+      "end": 811.41,
+      "en": "We're going to summarize everything that we have learned throughout the course, and we're going to highlight some of the key takeaways.",
+      "zh": "回顧整門課學到的內容，並強調關鍵重點。"
+    },
+    {
+      "start": 811.43,
+      "end": 815.63,
+      "en": "Some of the most important things that we have learned throughout the course.",
+      "zh": "也就是這門課最重要的收穫。"
+    }
+  ]
+}

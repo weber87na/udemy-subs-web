@@ -1,0 +1,529 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28651918",
+  "title": "Angular Material Stepper - Multi-Step Forms",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "23141d0b1f0134f5c9bfa382ee1e3865b1a4a19ea9433ceea71d9fc52f8e0172",
+  "cues": [
+    {
+      "start": 3.87,
+      "end": 11.85,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to start the implementation of a data entry form using angular material.",
+      "zh": "各位好，歡迎回來；這一堂開始使用 Angular Material 實作資料輸入表單。"
+    },
+    {
+      "start": 12,
+      "end": 16.32,
+      "en": "And we're going to introduce another container component, the stepper.",
+      "zh": "接下來看看步驟導覽器這種容器。"
+    },
+    {
+      "start": 16.53,
+      "end": 24.57,
+      "en": "We're going to be using an horizontal stepper that is going to allow us to break down our form into multiple steps that we want to complete.",
+      "zh": "水平步驟導覽器可以將表單拆成好幾個步驟。"
+    },
+    {
+      "start": 24.75,
+      "end": 32.07,
+      "en": "One at a time and only if the previous steps are valid can we then access the next step of the forum.",
+      "zh": "一次只顯示一個步驟，而且只有前一步填寫正確，才能進入下一步。"
+    },
+    {
+      "start": 32.16,
+      "end": 42.57,
+      "en": "The screen where we're going to be implementing this is going to be the create course component that is reachable via the router if you click here on the Add Course button.",
+      "zh": "我們會在 CreateCourse 元件實作；按下 Add Course 按鈕，就會透過路由器進入這個畫面。"
+    },
+    {
+      "start": 42.66,
+      "end": 51,
+      "en": "This is going to open here the create new course component that you can find here under the Create Course folder if you open here.",
+      "zh": "先打開 CreateCourse 資料夾。"
+    },
+    {
+      "start": 51.15,
+      "end": 56.31,
+      "en": "The skeleton of this component, you're going to see that the component is currently empty.",
+      "zh": "這裡有元件的空白骨架。"
+    },
+    {
+      "start": 56.46,
+      "end": 63.18,
+      "en": "If you open the template, nothing is implemented here yet, except the title that we see here on the screen.",
+      "zh": "範本目前只有一個標題。"
+    },
+    {
+      "start": 63.27,
+      "end": 67.65,
+      "en": "Let's then go ahead and let's start implementation of our multi-step form.",
+      "zh": "我們要在這裡實作多步驟表單。"
+    },
+    {
+      "start": 67.83,
+      "end": 71.22,
+      "en": "So our form is going to have two different steps.",
+      "zh": "這個表單會分成兩步。"
+    },
+    {
+      "start": 71.46000000000001,
+      "end": 76.26,
+      "en": "In step one, we are going to be adding data about the course itself.",
+      "zh": "第一步是填寫課程資料。"
+    },
+    {
+      "start": 76.38,
+      "end": 79.56,
+      "en": "This form is meant to add all the data of a given course.",
+      "zh": "也就是建立課程需要的各項資訊。"
+    },
+    {
+      "start": 79.8,
+      "end": 89.64,
+      "en": "So first, we're going to define things such as the course, title category, etc. And this is going to be the component create course step one that we can find in here.",
+      "zh": "例如課程標題與分類，這部分由 CreateCourseStep1 負責。"
+    },
+    {
+      "start": 89.91,
+      "end": 95.49000000000001,
+      "en": "And then the second step of the form is going to allow us to enter the lessons of the course.",
+      "zh": "第二步則是新增課程單元。"
+    },
+    {
+      "start": 95.75999999999999,
+      "end": 103.11,
+      "en": "So let's start by adding our container component, the material stepper here on the create course component.",
+      "zh": "首先加入 Material 步驟導覽器容器。"
+    },
+    {
+      "start": 103.44,
+      "end": 108.24000000000001,
+      "en": "We can do so by adding here the mat horizontal stepper component.",
+      "zh": "這裡使用 mat-horizontal-stepper。"
+    },
+    {
+      "start": 108.53999999999999,
+      "end": 115.08,
+      "en": "You also have an equivalent vertical stepper that works in exactly the same way.",
+      "zh": "也有運作方式完全相同的垂直步驟導覽器。"
+    },
+    {
+      "start": 115.2,
+      "end": 120.3,
+      "en": "Let's have a little bit of styling so that we can see better the stepper.",
+      "zh": "先替這個容器加上樣式。"
+    },
+    {
+      "start": 120.57,
+      "end": 126.12,
+      "en": "Let's have here the Mat Z elevation class, and let's set it to five, for example.",
+      "zh": "使用 mat-elevation-z5。"
+    },
+    {
+      "start": 126.24,
+      "end": 131.89,
+      "en": "We are going to be making this a linear stepper in our first example, a linear step.",
+      "zh": "接著將它設成線性流程。"
+    },
+    {
+      "start": 131.89,
+      "end": 137.49,
+      "en": "But it means that you need to fill in step one, for example, before accessing step two.",
+      "zh": "也就是必須先完成第一步，才能前往第二步。"
+    },
+    {
+      "start": 137.64,
+      "end": 143.88,
+      "en": "And if there are free steps, then in order to access that free, you need to first fill incorrectly.",
+      "zh": "例如有三個步驟時，"
+    },
+    {
+      "start": 143.91,
+      "end": 145.68,
+      "en": "Step one and two.",
+      "zh": "就必須先正確完成第一步和第二步，才能進入第三步。"
+    },
+    {
+      "start": 145.8,
+      "end": 148.93,
+      "en": "Let's then set the property linear to true.",
+      "zh": "因此將 linear 設成 true。"
+    },
+    {
+      "start": 149.07,
+      "end": 154.53,
+      "en": "This step is going to have some buttons that you can click on that contains some labels.",
+      "zh": "接著設定各步驟按鈕的標籤位置。"
+    },
+    {
+      "start": 154.8,
+      "end": 159.84,
+      "en": "You can configure the position of those labels using here the label position property.",
+      "zh": "可以使用 labelPosition。"
+    },
+    {
+      "start": 160.07999999999998,
+      "end": 166.66,
+      "en": "Let's display the labels at the bottom of the button now that we have the stepper component in place.",
+      "zh": "讓標籤顯示在按鈕下方。"
+    },
+    {
+      "start": 166.68,
+      "end": 169.68,
+      "en": "Let's go ahead, and let's add our two steps.",
+      "zh": "這裡加入兩個 mat-step。"
+    },
+    {
+      "start": 169.92000000000002,
+      "end": 173.43,
+      "en": "Let's start adding here the content of step one.",
+      "zh": "先設定第一個步驟。"
+    },
+    {
+      "start": 173.64,
+      "end": 183.57,
+      "en": "So here we are going to be giving the step a label subtext to clearly identify what the step is about, and we can do so by using here any template.",
+      "zh": "我們透過 ng-template 定義標籤文字。"
+    },
+    {
+      "start": 183.81,
+      "end": 187.89,
+      "en": "And by applying to it the Mat Step Label Directive.",
+      "zh": "並加上 matStepLabel。"
+    },
+    {
+      "start": 188.01,
+      "end": 194.39,
+      "en": "This is going to inform the stepper that this template here contains what should be displayed as labeled.",
+      "zh": "這會告訴步驟導覽器，這個範本是步驟的標籤。"
+    },
+    {
+      "start": 194.61,
+      "end": 201.09,
+      "en": "In our case, we are going to simply add here some simple plain text, but you could add inside this",
+      "zh": "目前先放一般文字。"
+    },
+    {
+      "start": 201.09,
+      "end": 207.09,
+      "en": "template and the angular component that you want to use as a label with the label in place.",
+      "zh": "其實也可以在這個範本中放入任何 Angular 元件。"
+    },
+    {
+      "start": 207.12,
+      "end": 210.51,
+      "en": "Let's go ahead, and let's add here the body of the step.",
+      "zh": "接著設定步驟本體。"
+    },
+    {
+      "start": 210.75,
+      "end": 214,
+      "en": "So this is going to correspond here to the create course.",
+      "zh": "這裡使用建立課程的第一步元件。"
+    },
+    {
+      "start": 214.02,
+      "end": 216.06,
+      "en": "Step one component.",
+      "zh": "也就是 CreateCourseStep1。"
+    },
+    {
+      "start": 216.18,
+      "end": 219.36,
+      "en": "Let's go ahead, and let's add it here to the template.",
+      "zh": "將它加到這裡。"
+    },
+    {
+      "start": 219.57,
+      "end": 222.84,
+      "en": "We now have here the main content of step one.",
+      "zh": "這就是第一步的內容。"
+    },
+    {
+      "start": 222.87,
+      "end": 226.11,
+      "en": "Let's go ahead and do the same here for step two.",
+      "zh": "第二步的設定方式相同。"
+    },
+    {
+      "start": 226.26,
+      "end": 228.57,
+      "en": "I'm going to copy paste these two elements.",
+      "zh": "先複製貼上。"
+    },
+    {
+      "start": 228.78,
+      "end": 232.11,
+      "en": "So here we are, going to be having a different label.",
+      "zh": "然後修改標籤文字。"
+    },
+    {
+      "start": 232.26,
+      "end": 235.2,
+      "en": "This is going to be the course lessons step.",
+      "zh": "這裡寫 Course Lessons。"
+    },
+    {
+      "start": 235.2,
+      "end": 242.31,
+      "en": "And of course, here, instead of having the step one component, we're going to have the step two component.",
+      "zh": "再加入第二步的元件。"
+    },
+    {
+      "start": 242.49,
+      "end": 246.75,
+      "en": "So these are the main elements of the step that we have filled in.",
+      "zh": "這樣主要的結構就完成了。"
+    },
+    {
+      "start": 246.93,
+      "end": 249.75,
+      "en": "Let's now up here a couple of extra details.",
+      "zh": "還有幾項額外設定。"
+    },
+    {
+      "start": 249.96,
+      "end": 260.22,
+      "en": "So if there is a problem with one of the steps and we go back to the previous step, we want to mark the step with the problem as being in error.",
+      "zh": "假設步驟無效，而使用者返回查看，我們希望標示出錯誤。"
+    },
+    {
+      "start": 260.49,
+      "end": 267.84,
+      "en": "So for that, we need to display an error message associated to each step in case that the step is in error.",
+      "zh": "可以替每個步驟提供錯誤訊息。"
+    },
+    {
+      "start": 268.05,
+      "end": 277.11,
+      "en": "For example, here on step one, we want to pass in here the text, for example, course details in effort and in a very similar way.",
+      "zh": "第一步使用 Course details in error。"
+    },
+    {
+      "start": 277.11,
+      "end": 285.24,
+      "en": "Here on step two, we want to provide here an error message, which can be, for example, of course, lessons in effort.",
+      "zh": "第二步使用 Course lessons in error。"
+    },
+    {
+      "start": 285.42,
+      "end": 292.08,
+      "en": "And this is going to help the user understand what steps need to be edited in order to complete the form correctly.",
+      "zh": "這能讓使用者知道還需要修改哪些步驟，才能正確完成表單。"
+    },
+    {
+      "start": 292.23,
+      "end": 299.97,
+      "en": "Now, all we have to do is to give the user the possibility of switching between the multiple steps using forward and then back.",
+      "zh": "接下來設定前進與返回的按鈕。"
+    },
+    {
+      "start": 300.09,
+      "end": 304.27,
+      "en": "Buttons for that, let's have here a container, Dave.",
+      "zh": "先加入一個 div。"
+    },
+    {
+      "start": 304.51,
+      "end": 306.92,
+      "en": "We're going to add it a little bit of styling.",
+      "zh": "並設定它的樣式。"
+    },
+    {
+      "start": 306.93,
+      "end": 318.72,
+      "en": "We're going to add here the class stepper buttons and inside it, we're going to add the buttons that we need in each step in the particular case of the first step of our form.",
+      "zh": "這裡使用 stepper-buttons 這個 CSS 類別。"
+    },
+    {
+      "start": 318.99,
+      "end": 323.52,
+      "en": "We just need one single button that moves us to step two.",
+      "zh": "第一步只需要一個前往下一步的按鈕。"
+    },
+    {
+      "start": 323.79,
+      "end": 327.66,
+      "en": "And the button is going to say, for example, of listens.",
+      "zh": "按鈕文字是 Add course lessons。"
+    },
+    {
+      "start": 327.99,
+      "end": 334.23,
+      "en": "So the idea is that this button is only going to be enabled whenever step one is fully completed.",
+      "zh": "只有第一步完成後，這個按鈕才應該啟用。"
+    },
+    {
+      "start": 334.44,
+      "end": 338.36,
+      "en": "Let's make these, as usual, a material raised button.",
+      "zh": "按鈕使用 mat-raised-button。"
+    },
+    {
+      "start": 338.79,
+      "end": 345.84000000000003,
+      "en": "Let's give it the primary color of the theme, and let's link this to the stepper in the following way.",
+      "zh": "並設定成 primary 配色。"
+    },
+    {
+      "start": 346.2,
+      "end": 351.15,
+      "en": "We're going to apply here the directive matte stepper next.",
+      "zh": "接著加上 matStepperNext。"
+    },
+    {
+      "start": 351.39,
+      "end": 359.90999999999997,
+      "en": "And this is going to tell the stepper component that you see here that whenever this button gets clicked, we should move on to the next step.",
+      "zh": "按下後就會前往下一個步驟。"
+    },
+    {
+      "start": 360.18,
+      "end": 363.98,
+      "en": "Let's now have here the stepper buttons of step two.",
+      "zh": "第二步則需要兩個按鈕。"
+    },
+    {
+      "start": 363.99,
+      "end": 370,
+      "en": "So just like before, we're going to add here a container div with less stepper buttons.",
+      "zh": "同樣使用帶有 stepper-buttons 類別的 div。"
+    },
+    {
+      "start": 370.02,
+      "end": 373.92,
+      "en": "And here, in this case, we're going to be adding two buttons.",
+      "zh": "裡面放兩個按鈕。"
+    },
+    {
+      "start": 374.22,
+      "end": 382.65,
+      "en": "So the first is going to allow us to go back to the previous step and the second button is going to allow us to complete the form.",
+      "zh": "第一個按鈕回到前一步，第二個按鈕用來完成表單。"
+    },
+    {
+      "start": 382.65,
+      "end": 392.64,
+      "en": "So this button should only get click if the course is ready to be created, meaning that both step one and step two were filled in correctly.",
+      "zh": "只有兩步都正確完成後，才可以建立課程。"
+    },
+    {
+      "start": 392.79,
+      "end": 397.38,
+      "en": "Let's make these two buttons material raised buttons as usual.",
+      "zh": "返回按鈕也使用凸起按鈕。"
+    },
+    {
+      "start": 397.5,
+      "end": 407.19,
+      "en": "Now, the way that we are going to link this back button to the stepper is going to be by adding here the matte stepper previous directive.",
+      "zh": "並加上 matStepperPrevious。"
+    },
+    {
+      "start": 407.37,
+      "end": 415.08,
+      "en": "So this is going to tell the stepper that whatever this button gets clicked, we should show the previous step before trying this out.",
+      "zh": "按下就能回到前一步。"
+    },
+    {
+      "start": 415.09000000000003,
+      "end": 417.55,
+      "en": "Let's quickly fix here a small error.",
+      "zh": "這裡先修正一個小錯誤。"
+    },
+    {
+      "start": 417.57,
+      "end": 421.2,
+      "en": "So this is the button element and it has here.",
+      "zh": "接著加入另一個按鈕。"
+    },
+    {
+      "start": 421.2,
+      "end": 427.49,
+      "en": "The matte raised the button prop. There is no need to add here any stepper related action to create the course.",
+      "zh": "使用 mat-raised-button；建立課程不需要步驟切換指令。"
+    },
+    {
+      "start": 427.5,
+      "end": 430.26,
+      "en": "Instead, let's highlight the button.",
+      "zh": "我們希望讓這個按鈕更顯眼。"
+    },
+    {
+      "start": 430.47,
+      "end": 435.75,
+      "en": "Let's make it a bit more noticeable by the user by applying the accent color of the film.",
+      "zh": "因此使用 accent 配色。"
+    },
+    {
+      "start": 435.99,
+      "end": 440.89,
+      "en": "And with these, we are now ready to try out our new create coarse component.",
+      "zh": "來測試一下。"
+    },
+    {
+      "start": 440.91,
+      "end": 443.11,
+      "en": "Let's switch here to a larger window.",
+      "zh": "切換到較大的視窗。"
+    },
+    {
+      "start": 443.16,
+      "end": 450.42,
+      "en": "We're going to click here on the eighth course button and now we have here the stepper clearly displayed on the screen.",
+      "zh": "按下 Add Course，就能看到步驟導覽器。"
+    },
+    {
+      "start": 450.42,
+      "end": 453.57,
+      "en": "We have here the ad course lessons button.",
+      "zh": "按下 Add course lessons。"
+    },
+    {
+      "start": 453.57,
+      "end": 461.2,
+      "en": "If we click on it, we are going to be taken to the next step and we can go back to the previous step by clicking on the back button.",
+      "zh": "可以前往下一步，也可以返回。"
+    },
+    {
+      "start": 461.22,
+      "end": 467.88,
+      "en": "We can also select here a step if it's enabled by clicking here on the step label.",
+      "zh": "如果步驟已啟用，也能直接點擊它的標籤。"
+    },
+    {
+      "start": 468.03,
+      "end": 472.59000000000003,
+      "en": "As we can see, our stepper component is working correctly as expected.",
+      "zh": "目前運作正常。"
+    },
+    {
+      "start": 472.8,
+      "end": 476.97,
+      "en": "So let's go ahead and let's continue the implementation of our form.",
+      "zh": "接下來繼續實作。"
+    },
+    {
+      "start": 477.24,
+      "end": 483.87,
+      "en": "We are going to fill in step one and we're going to be presenting a lot of commonly used form controls",
+      "zh": "第一步會使用常見的表單控制項。"
+    },
+    {
+      "start": 484.05,
+      "end": 491.31,
+      "en": "in this step, including, for example, inputs, text areas, radio buttons, checkboxes, date pickles,",
+      "zh": "包含輸入欄位、文字區域、單選按鈕、核取方塊和日期選擇器。"
+    },
+    {
+      "start": 491.31,
+      "end": 497.4,
+      "en": "tooltips and everything in general that you need to build a typical form using angular material.",
+      "zh": "我們也會介紹工具提示，以及一般表單常用的功能。"
+    }
+  ]
+}

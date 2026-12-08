@@ -1,0 +1,817 @@
+{
+  "courseId": "2195176",
+  "lectureId": "17950364",
+  "title": "Message Passing",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9adc88db05cc16ed5e05f3b36ceb107c72fb689c43d40a72bcb13007db270b09",
+  "cues": [
+    {
+      "start": 6.27,
+      "end": 12.96,
+      "en": "In this video we are going to talk about the script communication script communication are also known",
+      "zh": "這支影片要談指令碼之間的通訊，也稱為，"
+    },
+    {
+      "start": 12.96,
+      "end": 18.41,
+      "en": "as message passing is a communication between the background and the content script.",
+      "zh": "訊息傳遞，也就是背景指令碼與內容指令碼之間的通訊。"
+    },
+    {
+      "start": 18.42,
+      "end": 20.76,
+      "en": "Let's look at this diagram for a moment.",
+      "zh": "先看一下這張圖，"
+    },
+    {
+      "start": 20.76,
+      "end": 27.84,
+      "en": "We can see the content script background script and the extension content script runs in the context of the web page.",
+      "zh": "有內容指令碼、背景指令碼與擴充功能。內容指令碼在網頁情境中執行，"
+    },
+    {
+      "start": 27.84,
+      "end": 35.61,
+      "en": "So that means when you visit the Web page and it's the one which matches the filters it will get injected to the that page.",
+      "zh": "所以，造訪符合篩選條件的網頁時，就會注入該頁面，"
+    },
+    {
+      "start": 35.61,
+      "end": 41.32,
+      "en": "While the background script runs behind the scenes message passing works both ways.",
+      "zh": "背景指令碼則在幕後執行。訊息傳遞是雙向的，"
+    },
+    {
+      "start": 41.34,
+      "end": 47.31,
+      "en": "So it is possible to send the data from background script to content script and also other way around.",
+      "zh": "能從背景傳資料給內容指令碼，也能反過來。"
+    },
+    {
+      "start": 47.31,
+      "end": 49.11,
+      "en": "But why would we want to do that.",
+      "zh": "但為什麼需要這樣做？"
+    },
+    {
+      "start": 49.56,
+      "end": 57.17,
+      "en": "Well for example in background script as it's event driven you can react to certain events such as when the bookmark is created.",
+      "zh": "例如，背景指令碼是事件驅動，可以回應書籤建立之類的事件。"
+    },
+    {
+      "start": 57.54,
+      "end": 63.75,
+      "en": "So let's say when the bookmark is created the background script knows about it and it can send the data",
+      "zh": "假設建立了一個書籤，背景指令碼知道這件事，可以把資料，"
+    },
+    {
+      "start": 63.75,
+      "end": 73.56,
+      "en": "to the content script to for example visually show something in the the page or let the person know visually that the bookmark was created.",
+      "zh": "傳給內容指令碼，在頁面上顯示某些效果，或用視覺方式提醒書籤已建立。"
+    },
+    {
+      "start": 73.56,
+      "end": 77.85,
+      "en": "It also works the other way around for example using the content script.",
+      "zh": "反方向也一樣。例如，在內容指令碼中，"
+    },
+    {
+      "start": 77.85,
+      "end": 84.81,
+      "en": "When we are filling a form which is each existing one or the injected one or for example where we want",
+      "zh": "填寫原有或注入的表單，或想要，"
+    },
+    {
+      "start": 84.81,
+      "end": 90.08,
+      "en": "to download the file we can send the message the background script to perform the operation.",
+      "zh": "下載檔案時，可以傳訊息給背景指令碼，請它執行。"
+    },
+    {
+      "start": 90.09,
+      "end": 92.3,
+      "en": "There are two ways of communication.",
+      "zh": "通訊有兩種方式，"
+    },
+    {
+      "start": 92.31,
+      "end": 98.82,
+      "en": "One is called one time requests which follows the paradigm fire and forget and another one is long left.",
+      "zh": "一種叫一次性請求，採用 Fire and Forget 的模式；另一種是長期，"
+    },
+    {
+      "start": 98.82,
+      "end": 106.63,
+      "en": "Connections in this video we are going to look at one time requests now that we have the high level idea of how it works.",
+      "zh": "連線。這支影片看一次性請求。現在有了概覽，"
+    },
+    {
+      "start": 106.68,
+      "end": 109.13,
+      "en": "Let's go to the code and implement it.",
+      "zh": "就到程式碼實作。"
+    },
+    {
+      "start": 109.2,
+      "end": 110.18,
+      "en": "What we can do now.",
+      "zh": "現在可以怎麼做？"
+    },
+    {
+      "start": 110.18,
+      "end": 117.99000000000001,
+      "en": "We can have the manifest to Jason File and we can create a new background script and also in the content",
+      "zh": "在 manifest.json 中，可以新增背景指令碼，也能在 content，"
+    },
+    {
+      "start": 117.99000000000001,
+      "end": 127.16,
+      "en": "script we can add the new content script over here while we can go to content chairs and background JS and add the new code over there.",
+      "zh": "scripts 中加入新內容指令碼，或直接到 content.js 與 background.js，加入新程式碼。"
+    },
+    {
+      "start": 127.17,
+      "end": 132.09,
+      "en": "I think it's a better idea to keep things separate so it's also easier to maintain.",
+      "zh": "我認為，分開比較好，也比較容易維護，"
+    },
+    {
+      "start": 132.24,
+      "end": 140.14,
+      "en": "So let's create our new file in the source folder and let's call it the background messaging Dodgers",
+      "zh": "所以，在 src 資料夾建立新檔，叫 background-messaging.js，"
+    },
+    {
+      "start": 140.88,
+      "end": 147.4,
+      "en": "and let's create the same for the content script called content messaging that Jess.",
+      "zh": "再建立對應的 content-messaging.js。"
+    },
+    {
+      "start": 147.51,
+      "end": 153.15,
+      "en": "So now we have the background script for messaging and we also have the content script for the messaging.",
+      "zh": "這樣，就有專門處理訊息的背景與內容指令碼。"
+    },
+    {
+      "start": 153.15,
+      "end": 156.2,
+      "en": "So let's head to manifest file and register them.",
+      "zh": "到 manifest 檔，註冊它們，"
+    },
+    {
+      "start": 156.54,
+      "end": 161.43,
+      "en": "We can add them on the new line so it's more visible right under the background checks.",
+      "zh": "可以另起一行，比較清楚。就在 background.js 下面，"
+    },
+    {
+      "start": 161.55,
+      "end": 168.15,
+      "en": "We add the new one which is called background messaging Jess and the same goes for the content script",
+      "zh": "加入 background-messaging.js，內容指令碼也一樣，"
+    },
+    {
+      "start": 168.24,
+      "end": 173.89,
+      "en": "which is over here in Jess and we add the content the messaging.",
+      "zh": "在 js 陣列中，加入 content-messaging.js。"
+    },
+    {
+      "start": 173.97,
+      "end": 185.24,
+      "en": "So now we have registered the background messaging script content messaging script and now we are ready to program but just before we start we can go ahead and test it if it works.",
+      "zh": "現在，兩個訊息指令碼都註冊好了，可以開始寫程式。不過，先測試是否正常。"
+    },
+    {
+      "start": 185.27,
+      "end": 190.08,
+      "en": "So we can go to background script and add event listener for example when we move it up.",
+      "zh": "到背景指令碼，加入事件 listener，例如移動書籤時，"
+    },
+    {
+      "start": 190.11,
+      "end": 200.07,
+      "en": "We can just copy paste the code from the old background script which is for example this one but we are going to change it to not only create it but on the moved.",
+      "zh": "可以複製舊背景指令碼的程式，例如這段，但把 onCreated 改成 onMoved，"
+    },
+    {
+      "start": 200.94,
+      "end": 205.69,
+      "en": "So when we remove a bookmark we will print bookmark moved.",
+      "zh": "所以，移動書籤時，就輸出 Bookmark Moved。"
+    },
+    {
+      "start": 205.71,
+      "end": 211.86,
+      "en": "We will save it go to content the messaging and here for example we can on a window download we can",
+      "zh": "儲存，再到 content-messaging，在 window.onload 中，"
+    },
+    {
+      "start": 211.86,
+      "end": 220.13,
+      "en": "just alert that the content the messaging script was loaded just to test things out so we had back to extensions.",
+      "zh": "用 alert 顯示內容訊息指令碼已載入，先測試看看。回到擴充功能頁面，"
+    },
+    {
+      "start": 220.14,
+      "end": 226.1,
+      "en": "Don't forget to refresh Oh and we have error or we forgot the Dodgers extension in the manifest file.",
+      "zh": "記得重新載入。哎，出錯了，manifest 中忘了 .js 副檔名，"
+    },
+    {
+      "start": 226.11,
+      "end": 229.44,
+      "en": "So let's edit that dot J is safe.",
+      "zh": "把 .js 補上，再儲存，"
+    },
+    {
+      "start": 229.5,
+      "end": 232.82999999999998,
+      "en": "Go back refresh and now we should be able good to go.",
+      "zh": "回去重新載入，現在應該可以了。"
+    },
+    {
+      "start": 232.82999999999998,
+      "end": 239.28,
+      "en": "So now when we move a tap for example we move this Google behind we get a pop up over here and saying",
+      "zh": "移動這個項目，例如把 Google 移到後面，就會看到提示，"
+    },
+    {
+      "start": 239.28,
+      "end": 244.83,
+      "en": "we can see when we go to YouTube for example we refresh and we see the alert.",
+      "zh": "再到 YouTube，重新整理，也會看到 alert。"
+    },
+    {
+      "start": 244.83,
+      "end": 252.48,
+      "en": "So that means both our scripts pick new background script and the new content scripts are registered successfully and they work.",
+      "zh": "代表新的背景指令碼與內容指令碼，都成功註冊，而且正常運作。"
+    },
+    {
+      "start": 252.48,
+      "end": 256.49,
+      "en": "We are going to cover the both cases sending a message back.",
+      "zh": "我們會涵蓋兩種情況：把訊息傳回，"
+    },
+    {
+      "start": 256.5,
+      "end": 267.54,
+      "en": "Our extension or background script and also receiving it there and other way around sending a message from background script to content script and receiving it in the content script.",
+      "zh": "擴充功能或背景指令碼，並在那邊接收；還有反方向，從背景傳訊息到內容指令碼，再由它接收。"
+    },
+    {
+      "start": 267.54,
+      "end": 273.33,
+      "en": "We could have some form data which we want to send from content script to background script and perform",
+      "zh": "例如，內容指令碼裡有表單資料，想傳給背景指令碼，"
+    },
+    {
+      "start": 273.39,
+      "end": 280.95,
+      "en": "some action in our extension or validate them or we could perform some action in our extension where we press a button.",
+      "zh": "執行某些動作、驗證資料，或在擴充功能中按下按鈕後執行某件事。"
+    },
+    {
+      "start": 281.4,
+      "end": 289.95,
+      "en": "But in this case we are going to send the message exactly when the extension is loaded to just keep it simple and show you the flow of the data.",
+      "zh": "不過，這個例子為了簡單、展示資料流，會在載入時直接傳訊息。"
+    },
+    {
+      "start": 289.98,
+      "end": 292.87,
+      "en": "So let's start by writing window that on Load.",
+      "zh": "先寫 window.onload，"
+    },
+    {
+      "start": 292.95,
+      "end": 302.23,
+      "en": "So we want to run the function on load and we want to test the messaging so let's call a function you function called text message.",
+      "zh": "在載入時執行函式，為了測試訊息傳遞，呼叫一個叫 testMessage 的函式。"
+    },
+    {
+      "start": 302.25,
+      "end": 305.58,
+      "en": "This function doesn't exist and we have to create it over here.",
+      "zh": "它目前不存在，所以，在這裡建立。"
+    },
+    {
+      "start": 305.97,
+      "end": 316.5,
+      "en": "So in this function we are agreeing to send the message we send the message by calling chrome the runtime and this runtime has a send the message function.",
+      "zh": "函式中要傳訊息，透過 chrome.runtime，它有 sendMessage 函式，"
+    },
+    {
+      "start": 316.53,
+      "end": 318.9,
+      "en": "This function takes two arguments.",
+      "zh": "這個例子接受兩個引數。"
+    },
+    {
+      "start": 318.93,
+      "end": 325.27,
+      "en": "The first one is the message which is type any which means it can be object containing anything.",
+      "zh": "第一個是訊息，型別是 any，也就是可以放包含各種內容的物件，"
+    },
+    {
+      "start": 325.35,
+      "end": 327.33,
+      "en": "In this case we can parse an object.",
+      "zh": "這裡先傳一個物件，"
+    },
+    {
+      "start": 327.57,
+      "end": 330.17,
+      "en": "So this is our own custom property.",
+      "zh": "裡面是我們自訂的屬性，"
+    },
+    {
+      "start": 330.18,
+      "end": 332.18,
+      "en": "We can name it differently.",
+      "zh": "名稱可以不同，"
+    },
+    {
+      "start": 332.19,
+      "end": 334.56,
+      "en": "We can add multiple ones if we want to.",
+      "zh": "想要的話，也能加多個。"
+    },
+    {
+      "start": 334.56,
+      "end": 338.76,
+      "en": "But in this case we are just passing the payload property with a value.",
+      "zh": "但目前只傳一個 payload 屬性，值是，"
+    },
+    {
+      "start": 338.76,
+      "end": 340.14,
+      "en": "Hello from the content.",
+      "zh": "Hello from the content。"
+    },
+    {
+      "start": 340.35,
+      "end": 346.38,
+      "en": "So after we have set up sending the message we need to set a listener which will be listening for this",
+      "zh": "設定好傳送後，還需要一個 listener，監聽這個，"
+    },
+    {
+      "start": 346.38,
+      "end": 353.90999999999997,
+      "en": "event so that we do in the background script in the background script we access the chrome runtime and",
+      "zh": "事件。在背景指令碼中，存取 chrome.runtime，"
+    },
+    {
+      "start": 354.03,
+      "end": 361.71,
+      "en": "on the message where we add a listener this accepts a callback function in which we offer access to",
+      "zh": ".onMessage，再加上 listener，接受 callback 函式，裡面可取得，"
+    },
+    {
+      "start": 361.71,
+      "end": 367.44,
+      "en": "the message which we can call a request sender and also response.",
+      "zh": "message，這裡叫 request；還有 sender 與 response。"
+    },
+    {
+      "start": 367.44,
+      "end": 368.64,
+      "en": "So what this is.",
+      "zh": "這些是什麼？"
+    },
+    {
+      "start": 368.64,
+      "end": 370.45,
+      "en": "Well let's bring to Delancey.",
+      "zh": "先輸出看看，"
+    },
+    {
+      "start": 370.56,
+      "end": 377.65,
+      "en": "We will print out the request will print out the sender and it will also print out the response.",
+      "zh": "把 request、sender，以及 response，都印出來。"
+    },
+    {
+      "start": 377.67,
+      "end": 386.52,
+      "en": "Now let's save reload open the background script go to the website where the extension will activate refresh it.",
+      "zh": "儲存、重新載入、開啟背景指令碼，再到擴充功能會生效的網站，重新整理。"
+    },
+    {
+      "start": 386.52,
+      "end": 389.58,
+      "en": "And now what we should be able to see is three things.",
+      "zh": "現在應該能看到三個東西，"
+    },
+    {
+      "start": 389.58,
+      "end": 394.51,
+      "en": "So the first one we can see is the request which is the payload which we sent.",
+      "zh": "第一個是 request，也就是傳來的 payload。"
+    },
+    {
+      "start": 394.71,
+      "end": 399.12,
+      "en": "This is just an object with our own custom property which we call the payload.",
+      "zh": "它只是有自訂屬性的物件，這裡把屬性叫 payload，"
+    },
+    {
+      "start": 399.12,
+      "end": 400.45,
+      "en": "We could call it name.",
+      "zh": "也可以叫 name，"
+    },
+    {
+      "start": 400.56,
+      "end": 406.61,
+      "en": "We could add multiple properties or just some empty object and then each property has a value in this case.",
+      "zh": "可以加多個屬性，甚至傳空物件；每個屬性都有對應值。這裡，"
+    },
+    {
+      "start": 406.62,
+      "end": 409.36,
+      "en": "We have a payload with helos from content.",
+      "zh": "payload 的值是 Hello from content。"
+    },
+    {
+      "start": 409.44,
+      "end": 412.6,
+      "en": "We can also see the second parameter is the sender.",
+      "zh": "第二個參數，是 sender。"
+    },
+    {
+      "start": 412.74,
+      "end": 419.76,
+      "en": "In this case the sender consists of I.D. which is our station I.D. You are L from which it was activated",
+      "zh": "這裡的 sender 包含 ID，也就是擴充功能 ID、啟動訊息的 URL，"
+    },
+    {
+      "start": 420.21,
+      "end": 425.82,
+      "en": "and then some extra tap information such as fabric on your RL hide if it is incomplete or not.",
+      "zh": "以及額外的分頁資訊，例如 favicon URL、分頁 ID、是否載入完成，"
+    },
+    {
+      "start": 425.82,
+      "end": 426.6,
+      "en": "And so on.",
+      "zh": "等等。"
+    },
+    {
+      "start": 426.66,
+      "end": 429.57,
+      "en": "And last but not least is the response.",
+      "zh": "最後，是 response，"
+    },
+    {
+      "start": 429.57,
+      "end": 434.22,
+      "en": "This is the callback function and this is optional parameter which we can paste.",
+      "zh": "它是 callback 函式，也是可以提供的選用參數。"
+    },
+    {
+      "start": 434.22,
+      "end": 435.57,
+      "en": "So where does this reside.",
+      "zh": "那它在哪裡？"
+    },
+    {
+      "start": 435.75,
+      "end": 447.48,
+      "en": "Well if we go back and had to contact messaging this in the send the message is object which is the first parameter but we can pass second parameter which is a callback function.",
+      "zh": "回到 content-messaging，sendMessage 的第一個參數是物件，但也能傳第二個參數，就是 callback 函式。"
+    },
+    {
+      "start": 447.48,
+      "end": 454.95,
+      "en": "That means if we write a function for example which will just comes block two plus two then this function",
+      "zh": "例如，寫一個函式，用 console.log 計算 2 加 2，"
+    },
+    {
+      "start": 455.07,
+      "end": 463.09000000000003,
+      "en": "will be passed to the background message as the third parameter response and we can execute this response because that's a function.",
+      "zh": "講師在此說明，它會對應到背景訊息 listener 的第三個 response 參數，而 response 是函式，所以可以呼叫。"
+    },
+    {
+      "start": 463.11,
+      "end": 471.09000000000003,
+      "en": "So if we execute this to go back to YouTube open our our developer tools fact go to console and now",
+      "zh": "呼叫後，回到 YouTube，打開開發人員工具，再到主控台，"
+    },
+    {
+      "start": 471.09000000000003,
+      "end": 476.52,
+      "en": "refresh we can actually see that that function was executed and we got the results.",
+      "zh": "重新整理，就能看到函式執行，得到結果，"
+    },
+    {
+      "start": 476.52,
+      "end": 477.56,
+      "en": "Number four.",
+      "zh": "數字 4。"
+    },
+    {
+      "start": 477.6,
+      "end": 479.63,
+      "en": "So just to summarize what happened.",
+      "zh": "總結一下剛才發生的事，"
+    },
+    {
+      "start": 479.90999999999997,
+      "end": 481.5,
+      "en": "Let's start with the content script.",
+      "zh": "從內容指令碼開始，"
+    },
+    {
+      "start": 481.5,
+      "end": 484.02,
+      "en": "Here we are executing when the window is loaded.",
+      "zh": "視窗載入時，會執行，"
+    },
+    {
+      "start": 484.2,
+      "end": 493.98,
+      "en": "Our own custom function and in this function we are sending a message back to background script with the first parameter which is the payload itself.",
+      "zh": "我們自訂的函式，再由函式傳訊息給背景指令碼。第一個參數就是 payload 本身，"
+    },
+    {
+      "start": 493.98,
+      "end": 505.17,
+      "en": "And then the second parameter which is the callback function the callback function is optional but the background script will be available to execute it in the background script.",
+      "zh": "第二個則是 callback。Callback 可省略，但背景指令碼能透過回應呼叫它。背景指令碼中，"
+    },
+    {
+      "start": 505.17,
+      "end": 516.63,
+      "en": "We have set up a listener this listener is listening on the on message which will give us access to the request which will be our object with the payload tender which is information from the content and",
+      "zh": "設定了一個 listener，監聽 onMessage，讓我們取得 request，也就是帶 payload 的物件、sender，也就是內容端資訊，"
+    },
+    {
+      "start": 516.63,
+      "end": 519.69,
+      "en": "the callback function which we are then able to execute.",
+      "zh": "以及能呼叫的回應函式。"
+    },
+    {
+      "start": 519.69,
+      "end": 530.73,
+      "en": "So now we are able to send messages from content script to the background script and perform some action or save the data to the storage verify data before we store them or save them.",
+      "zh": "現在，可以從內容指令碼傳訊息給背景指令碼，執行動作，或在存入 storage 前驗證資料，"
+    },
+    {
+      "start": 530.82,
+      "end": 531.63,
+      "en": "And so on.",
+      "zh": "等等。"
+    },
+    {
+      "start": 531.63,
+      "end": 536.28,
+      "en": "And now let's look at the sending the message from a background script to the content script.",
+      "zh": "再來，看從背景指令碼傳訊息給內容指令碼。"
+    },
+    {
+      "start": 536.52,
+      "end": 543.38,
+      "en": "Well that is very very similar except we need to specify to which DAP we want to send it to.",
+      "zh": "非常相似，只是必須指定要傳到哪個分頁，"
+    },
+    {
+      "start": 543.39,
+      "end": 547.87,
+      "en": "So in this case let's say we want to send it to the current active stuff.",
+      "zh": "假設是目前作用中的分頁，"
+    },
+    {
+      "start": 547.95,
+      "end": 555.03,
+      "en": "Well we can query the current that which we have opened just by writing from the taps that query and",
+      "zh": "可以透過 chrome.tabs.query，查詢目前開啟的分頁，"
+    },
+    {
+      "start": 555.03,
+      "end": 564.81,
+      "en": "this function except some query parameters so we can write active through the current window through this will search for it.",
+      "zh": "這個函式接受查詢參數，例如 active: true、currentWindow: true，找出，"
+    },
+    {
+      "start": 564.81,
+      "end": 568.08,
+      "en": "In this case steps which satisfy this condition.",
+      "zh": "符合條件的分頁。"
+    },
+    {
+      "start": 568.08,
+      "end": 570.68,
+      "en": "So go get access to the taps.",
+      "zh": "接著就能取得 tabs，"
+    },
+    {
+      "start": 570.93,
+      "end": 582.04,
+      "en": "And now we will do very very similar thing as we are sending a message to the background script but over here we are going to access the taps and send the message to the current tap.",
+      "zh": "做的事和傳訊息到背景指令碼很相似，但這裡存取 tabs，傳給目前分頁。"
+    },
+    {
+      "start": 582.06,
+      "end": 587.02,
+      "en": "So that means we call the taps at 0 and it requires an I.D..",
+      "zh": "也就是取得 tabs[0]，並使用它的 id。"
+    },
+    {
+      "start": 587.07,
+      "end": 593.08,
+      "en": "And second we can override any payload we want so let's say the payload will be name and the string.",
+      "zh": "第二個參數，可以放任何 payload。假設用 name 屬性，字串值是，"
+    },
+    {
+      "start": 593.1,
+      "end": 602.66,
+      "en": "Thomas we save and we look at it again we are searching for all the taps which are following this condition that the tap is active.",
+      "zh": "Thomas。儲存，再看一次：搜尋所有符合條件的分頁，也就是 active，"
+    },
+    {
+      "start": 602.73,
+      "end": 608.32,
+      "en": "And the current window is through and then we are sending a message to that specific that we have the",
+      "zh": "而且 currentWindow 為 true，再傳訊息到指定分頁，使用，"
+    },
+    {
+      "start": 608.32,
+      "end": 617.59,
+      "en": "I.D. and the payload property name and value to us if we want we can also pass the callback function which is optional parameter in the content script.",
+      "zh": "它的 ID，以及 name: Thomas 的 payload。也可以傳入選用的 callback。內容指令碼中，"
+    },
+    {
+      "start": 617.59,
+      "end": 626.22,
+      "en": "We do exactly the same so we can copy paste this one pasted here but we are not passing any callbacks so we can remove this function.",
+      "zh": "做法完全相同，複製這段貼過來，但沒有要使用回應 callback，所以把那部分移除。"
+    },
+    {
+      "start": 626.26,
+      "end": 633.16,
+      "en": "Now the last step is because we need to access the depth with the permission in the manifest file.",
+      "zh": "最後，因為要存取 tabs，得在 manifest 中加入權限。"
+    },
+    {
+      "start": 633.22,
+      "end": 634.66,
+      "en": "So now how does this work.",
+      "zh": "現在，看看如何運作。"
+    },
+    {
+      "start": 635.02,
+      "end": 638.01,
+      "en": "Well the background scripts loads first.",
+      "zh": "背景指令碼先載入，"
+    },
+    {
+      "start": 638.02,
+      "end": 643.63,
+      "en": "So when we re first extension or open the background changed and the message was already sent.",
+      "zh": "重新載入擴充功能，或開啟背景頁時，訊息已經送出，"
+    },
+    {
+      "start": 643.87,
+      "end": 647.16,
+      "en": "But the thing is the content script was not initialized.",
+      "zh": "但內容指令碼尚未初始化，"
+    },
+    {
+      "start": 647.17,
+      "end": 650.02,
+      "en": "That's why we are not able to see the console logs here.",
+      "zh": "所以，這裡看不到 console.log。"
+    },
+    {
+      "start": 650.08,
+      "end": 657.43,
+      "en": "If we go to YouTube page open the dev tools refresh we can see in the console first communication from",
+      "zh": "到 YouTube，打開開發人員工具、重新整理，可以看到，"
+    },
+    {
+      "start": 657.43,
+      "end": 663.43,
+      "en": "content to background script work successfully but not from background to content script.",
+      "zh": "內容傳給背景的第一次通訊成功，但背景傳給內容卻沒有。"
+    },
+    {
+      "start": 663.43,
+      "end": 667.05,
+      "en": "And the reason again is that the background script was initialized first.",
+      "zh": "同樣地，原因是背景指令碼先初始化，"
+    },
+    {
+      "start": 667.06,
+      "end": 673.99,
+      "en": "That means in our case we have sent the message even before we have initialized in the script the listener.",
+      "zh": "在內容指令碼 listener 準備好之前，就已經送出訊息，"
+    },
+    {
+      "start": 674.02,
+      "end": 678.71,
+      "en": "So that's why we don't see the request and send it over here in the console.",
+      "zh": "所以，主控台沒有看到 request 與 sender。"
+    },
+    {
+      "start": 678.76,
+      "end": 686.5,
+      "en": "So it's a good idea to send the message on specific event instead of doing it immediately for example and bookmark is created.",
+      "zh": "因此，最好在特定事件發生時再傳，而不是立即執行，例如書籤建立時，"
+    },
+    {
+      "start": 686.5,
+      "end": 696.88,
+      "en": "We can send the message because then we are sure that the content scripts already run the listener is ready instead of running it immediately we can for example run it when we move a bookmark.",
+      "zh": "再送訊息，因為這時內容指令碼通常已執行、listener 已準備好。這裡改成移動書籤時觸發，"
+    },
+    {
+      "start": 696.88,
+      "end": 707.86,
+      "en": "So we go to Chrome bookmarks and on moved we had an event listener and a function where we actually execute this sending the message in querying that app.",
+      "zh": "到 chrome.bookmarks.onMoved，加上 listener 與函式，把查詢分頁、傳訊息的程式，"
+    },
+    {
+      "start": 708.01,
+      "end": 709.45,
+      "en": "We just move it inside.",
+      "zh": "移進去。"
+    },
+    {
+      "start": 709.57,
+      "end": 717.18,
+      "en": "This way the background script will get initialized but it's not sending any message until we get an event on the move.",
+      "zh": "這樣，背景指令碼會先初始化，但直到收到 onMoved 事件，才會傳訊息。"
+    },
+    {
+      "start": 717.34,
+      "end": 727.61,
+      "en": "This way we will be sure that the content script is already initialized so we can save refresh go to YouTube open the developer tools and refresh the page.",
+      "zh": "這樣安排，是為了等內容指令碼完成初始化。儲存、重新載入，到 YouTube，開開發人員工具，再重新整理。"
+    },
+    {
+      "start": 727.66,
+      "end": 734.47,
+      "en": "Now the background script was initialized refresh the extension the content script is already injected.",
+      "zh": "現在，背景已初始化，重新載入擴充功能，內容指令碼也已經注入，"
+    },
+    {
+      "start": 734.5,
+      "end": 744.52,
+      "en": "So the only thing left to move the bookmark and when we move it we can see that we actually received the message from the background script and the listener in the content script was listening for this",
+      "zh": "剩下只要移動書籤。移動後，就能看到確實收到背景指令碼的訊息，內容指令碼的 listener 監聽到，"
+    },
+    {
+      "start": 744.52,
+      "end": 751.19,
+      "en": "event and printed it out so we can see our payload and we can see the idea of the extension.",
+      "zh": "事件並印出，可以看到 payload 與擴充功能 ID。"
+    },
+    {
+      "start": 751.24,
+      "end": 761.26,
+      "en": "Also remember some security considerations especially from content script because it's injected into the page always assume that the script might be tampered with.",
+      "zh": "另外，記得安全考量，尤其內容指令碼注入網頁中，應假設它可能遭到竄改，"
+    },
+    {
+      "start": 761.26,
+      "end": 767.76,
+      "en": "So in your background script try to sanitize the output or verify the sender or similar it goes either",
+      "zh": "所以，背景指令碼要清理資料或驗證 sender 等。反過來也是一樣，"
+    },
+    {
+      "start": 767.77,
+      "end": 773.68,
+      "en": "way around when you are sending a message from background script to content script then always assume",
+      "zh": "從背景傳訊息給內容指令碼時，應假設，"
+    },
+    {
+      "start": 773.68,
+      "end": 780.93,
+      "en": "that this content of the payload may leak to the web page or it might be unsafe.",
+      "zh": "payload 可能洩漏到網頁，或內容不安全。"
+    },
+    {
+      "start": 781.15,
+      "end": 792.53,
+      "en": "So does the communication for the background and contents creep in and underway called also message passing and remember it's just about sending a message and setting up the listener.",
+      "zh": "這就是背景與內容指令碼之間的通訊，也叫訊息傳遞。記得，重點就是傳送訊息、設定 listener，"
+    },
+    {
+      "start": 792.67,
+      "end": 795.06,
+      "en": "That's how the communication works.",
+      "zh": "兩邊就是這樣溝通。"
+    }
+  ]
+}

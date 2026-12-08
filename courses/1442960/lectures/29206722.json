@@ -1,0 +1,571 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29206722",
+  "title": "Angular Material Data Table - Multi-Template Data Rows and Expandable Rows",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "19c2f34bb807fc8e5c78f886ac2b5c39e7c47fbb0920216923111f57f60ade09",
+  "cues": [
+    {
+      "start": 3.93,
+      "end": 5.97,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.17,
+      "end": 12.46,
+      "en": "India's new lesson, we're going to talk about one of the several advanced features of the angular material data table.",
+      "zh": "這一堂介紹 Angular Material 資料表格的其中一項進階功能。"
+    },
+    {
+      "start": 12.48,
+      "end": 17.7,
+      "en": "We're going to talk about multi template data roles, and you're going to see how to use this feature",
+      "zh": "我們會談多範本資料列，並示範如何使用這個功能，"
+    },
+    {
+      "start": 17.88,
+      "end": 26.16,
+      "en": "to implement an expendable and collapsible data table where each row can be expanded to show different",
+      "zh": "實作能展開與收合的資料表格；每一列都能展開顯示不同"
+    },
+    {
+      "start": 26.16,
+      "end": 30.24,
+      "en": "content, and we can then collapse that same rule again if needed.",
+      "zh": "內容，需要時也能再次收合。"
+    },
+    {
+      "start": 30.6,
+      "end": 32.46,
+      "en": "So let me give you here an example.",
+      "zh": "先舉個例子。"
+    },
+    {
+      "start": 32.64,
+      "end": 34.98,
+      "en": "This is the data table that we currently have.",
+      "zh": "這是目前的資料表格。"
+    },
+    {
+      "start": 35.19,
+      "end": 45.26,
+      "en": "Let's imagine that whenever we click in one of the data rows, we want to expand here a panel and show additional content related here to this table rule.",
+      "zh": "假設點擊某個資料列時，希望展開面板，顯示這一列相關的額外內容。"
+    },
+    {
+      "start": 45.45,
+      "end": 53.88,
+      "en": "If we look back on it again, we want to collapse our data rule so we can implement these very easily using multi template data rules.",
+      "zh": "再點一次就收合；使用多範本資料列，可以很容易實作。"
+    },
+    {
+      "start": 54.03,
+      "end": 56.25,
+      "en": "So what is exactly that feature?",
+      "zh": "這到底是什麼功能？"
+    },
+    {
+      "start": 56.4,
+      "end": 64.24,
+      "en": "As the name implies, Multi Template Data Rules allows us to define multiple templates for each of our data rules.",
+      "zh": "顧名思義，多範本資料列讓我們能替每一筆資料定義多個範本。"
+    },
+    {
+      "start": 64.29,
+      "end": 70.83,
+      "en": "So as we can see, we have here one template to display one of the lessons in our lesson list, but",
+      "zh": "目前有一個範本，用來顯示清單中的某個單元，但"
+    },
+    {
+      "start": 70.83,
+      "end": 77.01,
+      "en": "we could alternatively display the data in a different template at the same time as this one.",
+      "zh": "也可以同時使用另一個不同範本來顯示相同資料。"
+    },
+    {
+      "start": 77.25,
+      "end": 80.01,
+      "en": "Let's have a look at this powerful feature in action.",
+      "zh": "先看看這項強大功能的效果。"
+    },
+    {
+      "start": 80.01,
+      "end": 85.56,
+      "en": "And then so how can we use it to implement collapsible and expendable data rules?",
+      "zh": "再介紹如何用它實作可收合與展開的資料列。"
+    },
+    {
+      "start": 86.01,
+      "end": 96.18,
+      "en": "Going back here to our workspace, we're going to add here at the level of our estimate table element the following directive multi template data rules.",
+      "zh": "回到工作區，在 HTML table 元素加上 multiTemplateDataRows。"
+    },
+    {
+      "start": 96.39,
+      "end": 103.77000000000001,
+      "en": "So this allows us to define different ways of displaying the same row of data, in this case, a lesson.",
+      "zh": "如此就能用不同方式顯示同一筆資料，這裡也就是一個單元。"
+    },
+    {
+      "start": 103.89,
+      "end": 110.94,
+      "en": "So so far, we are displaying the data using this template here, using our list of columns.",
+      "zh": "目前資料使用這個範本，按照欄位清單顯示。"
+    },
+    {
+      "start": 110.97,
+      "end": 118.38,
+      "en": "So this is in the right here in our component containing the sequential number column, the description column and the duration column.",
+      "zh": "也就是元件裡的陣列，包含序號欄、描述欄與長度欄。"
+    },
+    {
+      "start": 118.65,
+      "end": 129.51,
+      "en": "But now, because our table supports multiple data templates, what we can do is we can define here and alternative way of representing the same data role.",
+      "zh": "表格支援多個資料範本後，就能再定義另一種呈現同一筆資料的方式。"
+    },
+    {
+      "start": 129.63,
+      "end": 137.97,
+      "en": "So let's take here the template for our data row, which is the tier HTML element, and let's go ahead and let's copy it.",
+      "zh": "先複製目前的資料列範本，也就是 tr HTML 元素。"
+    },
+    {
+      "start": 138.21,
+      "end": 146.01,
+      "en": "So instead of displaying here the same columns, let's display here a new list of columns.",
+      "zh": "不要顯示相同欄位，改成新的欄位清單。"
+    },
+    {
+      "start": 146.25,
+      "end": 153.36,
+      "en": "So we are going to make this a single column template that spans all three columns.",
+      "zh": "這次使用單一欄位的範本，跨越原本全部三欄。"
+    },
+    {
+      "start": 153.66,
+      "end": 160.62,
+      "en": "These new template is only going to have one colon, which is going to be called expanded detail.",
+      "zh": "新範本只有一欄，叫 expandedDetail。"
+    },
+    {
+      "start": 160.8,
+      "end": 168.81,
+      "en": "Notice that this column name that you see here is not part of the three columns of our other row template.",
+      "zh": "注意這個欄位名稱，不在另一個資料列範本的三個欄位中。"
+    },
+    {
+      "start": 168.84,
+      "end": 172.65,
+      "en": "This is a new column that we are going to define here separately.",
+      "zh": "它是另外定義的新欄位。"
+    },
+    {
+      "start": 172.65,
+      "end": 175.05,
+      "en": "That is not part of this template.",
+      "zh": "不屬於原本這個範本。"
+    },
+    {
+      "start": 175.32,
+      "end": 179.94,
+      "en": "Let's now define how we are going to display the expanded detailed colon.",
+      "zh": "現在定義 expandedDetail 欄位的顯示方式。"
+    },
+    {
+      "start": 180.09,
+      "end": 186.67,
+      "en": "So as we have done here for the other three columns, we are going to create a new energy containing",
+      "zh": "和其他三個欄位一樣，建立新的 ng-container。"
+    },
+    {
+      "start": 187.23,
+      "end": 192.81,
+      "en": "these energy container is going to have here the Matt Colon Death Directive applied to it.",
+      "zh": "在這個 ng-container 套用 matColumnDef 指令。"
+    },
+    {
+      "start": 192.99,
+      "end": 200.73,
+      "en": "And here we are, going to define the column that we want to define the template for, in this case, expanded detail.",
+      "zh": "指定要定義範本的欄位，這裡就是 expandedDetail。"
+    },
+    {
+      "start": 200.85,
+      "end": 206.46,
+      "en": "Now let's define how are we going to define the data cells here for this particular column?",
+      "zh": "接著定義這一欄的資料儲存格。"
+    },
+    {
+      "start": 206.49,
+      "end": 212.07,
+      "en": "We won't be needing the template for the header, so we only need to display here the data cell.",
+      "zh": "這次不需要表頭範本，只要資料儲存格。"
+    },
+    {
+      "start": 212.31,
+      "end": 214.71,
+      "en": "So let's use this as a starting point.",
+      "zh": "用這個範本作為起點。"
+    },
+    {
+      "start": 214.92000000000002,
+      "end": 225.98,
+      "en": "We add here the Material Cell Directive and the Matt Cell Death Structural Directive, just like we do here for our normal columns, part of our default template.",
+      "zh": "加上 mat-cell 和 matCellDef 結構型指令，和預設範本的一般欄位一樣。"
+    },
+    {
+      "start": 225.99,
+      "end": 235.32,
+      "en": "But now here in our alternative template, instead of displaying the license title again, we are going to display the property long description.",
+      "zh": "不過在這個替代範本中，不再顯示單元標題，而是顯示 longDescription 屬性。"
+    },
+    {
+      "start": 235.41,
+      "end": 239.04,
+      "en": "This is going to show a little bit more text about the lesson.",
+      "zh": "這會提供更多關於單元的文字。"
+    },
+    {
+      "start": 239.22,
+      "end": 246.18,
+      "en": "Let's now make sure that we specify here for our expanded detail how many columns we want to occupy.",
+      "zh": "接著指定 expandedDetail 要占用幾個欄位。"
+    },
+    {
+      "start": 246.33,
+      "end": 252.48,
+      "en": "And for that, just like in the plain estimated table we want to use here the call span attribute.",
+      "zh": "和一般 HTML 表格一樣，使用 colspan 屬性。"
+    },
+    {
+      "start": 252.48,
+      "end": 258.59,
+      "en": "And let's say that we are going to make this occupy the whole three columns of the table.",
+      "zh": "讓它占滿表格的全部三欄。"
+    },
+    {
+      "start": 258.6,
+      "end": 262.86,
+      "en": "And with this, we have finished the implementation of our expanded detail column.",
+      "zh": "這樣就完成 expandedDetail 欄位的實作。"
+    },
+    {
+      "start": 263.07,
+      "end": 269.76,
+      "en": "So now we have here and example of a table with two different sets of templates for each table row.",
+      "zh": "現在每筆資料都有兩組不同的資料列範本。"
+    },
+    {
+      "start": 269.88,
+      "end": 273.78,
+      "en": "If we display this table on the screen, here is what we are going to get.",
+      "zh": "把表格顯示到畫面上，會得到這樣的結果。"
+    },
+    {
+      "start": 273.96,
+      "end": 284.01,
+      "en": "We are going to get here a material table with the rows being displayed two times one under the form of a free column, the row with the sequential number.",
+      "zh": "每筆資料會顯示兩次，一次是三欄的資料列，包含序號、"
+    },
+    {
+      "start": 284.01,
+      "end": 291.39,
+      "en": "The description entered the race and and a second alternative display of the same data using only the long description.",
+      "zh": "描述與長度；另一次則以完整描述呈現同一筆資料。"
+    },
+    {
+      "start": 291.69,
+      "end": 298.35,
+      "en": "These little descriptions only have here a little bit of text, but this could take several paragraphs, for example.",
+      "zh": "這裡的完整描述文字不多，但也可以長達好幾個段落。"
+    },
+    {
+      "start": 298.47,
+      "end": 299.94,
+      "en": "Now what we want to do.",
+      "zh": "接下來我們要"
+    },
+    {
+      "start": 300.01,
+      "end": 308.22,
+      "en": "Is to use this functionality of displaying multiple templates per row and implement the collapsible data table functionality.",
+      "zh": "利用每筆資料能有多個範本的功能，實作可收合的資料表格。"
+    },
+    {
+      "start": 308.26,
+      "end": 316.75,
+      "en": "So we want these templates to be hidden by default and only if we click here on this row will this template be expanded.",
+      "zh": "希望這些範本預設隱藏，只有點擊這一列時才展開。"
+    },
+    {
+      "start": 316.75,
+      "end": 320.59,
+      "en": "If we click here again, the template is going to be collapsed.",
+      "zh": "再點一次，就將範本收合。"
+    },
+    {
+      "start": 320.86,
+      "end": 322.96,
+      "en": "Let's see how we're going to implement that.",
+      "zh": "來看看如何實作。"
+    },
+    {
+      "start": 323.02,
+      "end": 330.61,
+      "en": "So the first part of our collapsible table implementation is to make sure that this second template",
+      "zh": "首先，要確保第二個範本，也就是"
+    },
+    {
+      "start": 330.79,
+      "end": 335.87,
+      "en": "containing the long description is hidden by default to simplify our implementation.",
+      "zh": "完整描述，預設會隱藏；為了簡化實作，"
+    },
+    {
+      "start": 335.89,
+      "end": 340.18,
+      "en": "We are going to assume that only one of the lessons can be expanded at a time.",
+      "zh": "假設一次只能展開一個單元。"
+    },
+    {
+      "start": 340.39,
+      "end": 349.03,
+      "en": "So going back here to our core component, we're going to be adding here a new field that we're going to be calling the expanded lesson.",
+      "zh": "回到 Course 元件，新增一個叫 expandedLesson 的欄位。"
+    },
+    {
+      "start": 349.3,
+      "end": 351.62,
+      "en": "This is going to be of type lesson.",
+      "zh": "它的型別是 Lesson。"
+    },
+    {
+      "start": 351.82,
+      "end": 355.48,
+      "en": "And this is going to be set to null initially.",
+      "zh": "初始值設成 null。"
+    },
+    {
+      "start": 355.51,
+      "end": 362.17,
+      "en": "Now all we have to do is to populate this expanded lesson member variable with the lesson that the user clicks.",
+      "zh": "接著將使用者點擊的單元，填入 expandedLesson 成員變數。"
+    },
+    {
+      "start": 362.32,
+      "end": 368.29,
+      "en": "So let's go here to our initial template containing all our free columns.",
+      "zh": "先找到包含三個欄位的原始範本。"
+    },
+    {
+      "start": 368.47,
+      "end": 375.07,
+      "en": "So if you remember, it's this template here containing the display columns array with our free columns.",
+      "zh": "也就是使用 displayedColumns 陣列，顯示三欄的這個範本。"
+    },
+    {
+      "start": 375.31,
+      "end": 383.65,
+      "en": "Let's take this template, and let's add here a click handler when the click occurs here on any part",
+      "zh": "替它加上點擊處理函式，當使用者點擊這一列的任何"
+    },
+    {
+      "start": 383.65,
+      "end": 388.57,
+      "en": "of this row, we are going to be calling here in new method that we're going to be calling on toggle lesson.",
+      "zh": "位置時，就呼叫新的 onToggleLesson 方法。"
+    },
+    {
+      "start": 388.81,
+      "end": 394.9,
+      "en": "And we're going to pass it here, the lesson variable here from our material role definition.",
+      "zh": "並傳入 matRowDef 裡的 lesson 變數。"
+    },
+    {
+      "start": 395.14,
+      "end": 398.5,
+      "en": "So this is going to be called with the lesson that was just click.",
+      "zh": "因此會把剛被點擊的單元傳給這個方法。"
+    },
+    {
+      "start": 398.74,
+      "end": 402.73,
+      "en": "Let's now implement on toggle lesson here in our component.",
+      "zh": "接著在元件裡實作 onToggleLesson。"
+    },
+    {
+      "start": 403,
+      "end": 405.1,
+      "en": "Let's add it, for example, here.",
+      "zh": "例如加在這裡。"
+    },
+    {
+      "start": 405.4,
+      "end": 410.59000000000003,
+      "en": "So this method is going to take as input parameter lesson parameter.",
+      "zh": "這個方法接受一個 lesson 參數。"
+    },
+    {
+      "start": 410.89,
+      "end": 422.29,
+      "en": "The first thing that we need to check here is to see if this lesson that was just clicked is equal to the expanded lesson that we have defined as a member variable.",
+      "zh": "首先檢查，剛被點擊的 lesson 是否等於 expandedLesson 成員變數。"
+    },
+    {
+      "start": 422.47,
+      "end": 429.58,
+      "en": "So if that is the case, then it means that the user is trying to collapse a lesson that is already expended.",
+      "zh": "如果相同，表示使用者想收合目前已展開的單元。"
+    },
+    {
+      "start": 429.91,
+      "end": 433.39,
+      "en": "So let's go ahead and let's set expended lesson to null.",
+      "zh": "所以將 expandedLesson 設成 null。"
+    },
+    {
+      "start": 433.66,
+      "end": 441.97,
+      "en": "Otherwise, if the user is clicking in any a lesson that has not yet been expended, then in that case we need to expand it.",
+      "zh": "否則，如果點擊的單元尚未展開，就要展開它。"
+    },
+    {
+      "start": 442.27,
+      "end": 447.7,
+      "en": "So we are going to set the expanded lesson member variable to the lesson input parameter.",
+      "zh": "將 expandedLesson 成員變數設成傳入的 lesson。"
+    },
+    {
+      "start": 447.94,
+      "end": 452.75,
+      "en": "So now, thanks to these member variable, we know exactly which lesson is explained.",
+      "zh": "有了這個成員變數，就能確切知道目前展開的是哪個單元。"
+    },
+    {
+      "start": 452.75,
+      "end": 459.1,
+      "en": "They learned that we're going to be using that information to decide if we want to show the expanded detail.",
+      "zh": "接著會用這項資訊決定是否顯示 expandedDetail。"
+    },
+    {
+      "start": 459.31,
+      "end": 471.04,
+      "en": "The way that we're going to be doing this is we're going to go here to our road template and we are going to be adding here a new asset class in case that the detail is collapsed.",
+      "zh": "到資料列範本，當詳細內容應收合時，加上一個 CSS 類別。"
+    },
+    {
+      "start": 471.25,
+      "end": 474.31,
+      "en": "So we are going to call this asset class collapse.",
+      "zh": "所以這個 CSS 類別叫 collapsed-detail。"
+    },
+    {
+      "start": 474.58,
+      "end": 479.17,
+      "en": "Detail this C asset class is going to be added to this element.",
+      "zh": "這個 CSS 類別會加到這個元素，"
+    },
+    {
+      "start": 479.38,
+      "end": 487.09,
+      "en": "If the lesson that is part here of this table template is different than the expended lesson.",
+      "zh": "範本中的 lesson 不等於 expandedLesson 時，加到這個元素。"
+    },
+    {
+      "start": 487.36,
+      "end": 498.55,
+      "en": "So if the lesson is not the expended lesson, then in that case, these C asset classes are going to get added here to this table row and these collapsed details.",
+      "zh": "也就是說，如果不是目前展開的單元，就替資料列加入這個 CSS 類別；collapsed-detail"
+    },
+    {
+      "start": 498.55,
+      "end": 501.67,
+      "en": "The asset class is going to hide that the tell row.",
+      "zh": "會將詳細內容列隱藏。"
+    },
+    {
+      "start": 501.82,
+      "end": 507.22,
+      "en": "Let's quickly implement the CIUSSS class here in our course component courses.",
+      "zh": "快速在 Course 元件的 CSS 裡實作這個類別。"
+    },
+    {
+      "start": 507.43,
+      "end": 509.29,
+      "en": "Let's add it here, for example.",
+      "zh": "例如加在這裡。"
+    },
+    {
+      "start": 509.56,
+      "end": 511.08,
+      "en": "So this is going to be very simple.",
+      "zh": "內容很簡單。"
+    },
+    {
+      "start": 511.09,
+      "end": 517.78,
+      "en": "We are going to be setting the display property to men in case that our detail is collapsed.",
+      "zh": "詳細內容收合時，將 display 設成 none。"
+    },
+    {
+      "start": 518.17,
+      "end": 524.2,
+      "en": "So that is going to be the case for every lesson in the list, except if the lesson is expended.",
+      "zh": "除了目前展開的單元，其餘清單中的單元都會符合這個條件。"
+    },
+    {
+      "start": 524.41,
+      "end": 529.45,
+      "en": "And with these, we have finished implementing our data table with expendable data rules.",
+      "zh": "這樣就完成可展開資料列的表格。"
+    },
+    {
+      "start": 529.63,
+      "end": 531.21,
+      "en": "Let's have a look at these in action.",
+      "zh": "來看看效果。"
+    },
+    {
+      "start": 531.22,
+      "end": 538.36,
+      "en": "We are going to switch here the larger window, as we can see by default, all the details are collapsed for all the rows.",
+      "zh": "切換到較大視窗，可以看到所有資料列的詳細內容預設都是收合的。"
+    },
+    {
+      "start": 538.54,
+      "end": 544.72,
+      "en": "But if we now click here on rule number one, we're going to see that the detail gets expanded as expected.",
+      "zh": "點擊第一列，詳細內容就如預期展開。"
+    },
+    {
+      "start": 544.93,
+      "end": 548.44,
+      "en": "If we click again on the same rule, the detail gets collapsed.",
+      "zh": "再點同一列，詳細內容就會收合。"
+    },
+    {
+      "start": 548.68,
+      "end": 558.61,
+      "en": "And if we click here on multiple of our rows, we are going to see that the detail gets expensive and the rest of the table gets collapse as expected.",
+      "zh": "接著點擊其他列，會展開該列的詳細內容，其他列則如預期收合。"
+    },
+    {
+      "start": 558.85,
+      "end": 564.47,
+      "en": "Next, we're going to continue to cover some more advanced use cases of the angular material data table.",
+      "zh": "接下來繼續介紹 Angular Material 資料表格的進階情境。"
+    },
+    {
+      "start": 564.49,
+      "end": 569.56,
+      "en": "We're going to talk about sticky columns and headers, and we're going to talk about data selection.",
+      "zh": "我們會談固定欄與表頭，以及資料選取。"
+    }
+  ]
+}

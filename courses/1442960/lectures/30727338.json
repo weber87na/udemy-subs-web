@@ -1,0 +1,769 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30727338",
+  "title": "Angular Material Virtual Scrolling",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "399345bdb406fbe459c0c2745ddb37a72667321e69da2976d485a550ff3c2c25",
+  "cues": [
+    {
+      "start": 3.81,
+      "end": 10.56,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to talk about virtual scrawling in angular material.",
+      "zh": "各位好，歡迎回來；這一堂談 Angular Material 的虛擬捲動。"
+    },
+    {
+      "start": 10.71,
+      "end": 16.86,
+      "en": "The first thing that we need to do is to understand exactly what the virtual scrolling is and when should we use it.",
+      "zh": "首先要理解，什麼是虛擬捲動，以及何時應該使用。"
+    },
+    {
+      "start": 17.16,
+      "end": 21.72,
+      "en": "The best way to understand virtual scrolling is to see a situation where we need it.",
+      "zh": "最好的理解方式，就是看看需要它的情境。"
+    },
+    {
+      "start": 22.05,
+      "end": 27.63,
+      "en": "It's usually needed when we want to scroll through a large list of dom elements.",
+      "zh": "通常是需要捲動很長的 DOM 元素清單時。"
+    },
+    {
+      "start": 27.81,
+      "end": 39.51,
+      "en": "So imagine that you have a list on the screen with thousands or even hundreds of thousands of data elements that you want to scroll through that can cause performance problems to the browser, and virtual scrolling",
+      "zh": "想像畫面上有數千、甚至數十萬筆資料要捲動，這可能造成瀏覽器效能問題，而虛擬捲動"
+    },
+    {
+      "start": 39.51,
+      "end": 40.92,
+      "en": "helps to solve that.",
+      "zh": "能幫忙解決。"
+    },
+    {
+      "start": 41.25,
+      "end": 48.18,
+      "en": "Let me give you a quick example here in the playground of our course, we have here a screen called virtual scrolling.",
+      "zh": "快速舉例，課程範例環境裡有 Virtual Scrolling 畫面。"
+    },
+    {
+      "start": 48.27,
+      "end": 50,
+      "en": "This is just a sandbox.",
+      "zh": "這只是測試環境，"
+    },
+    {
+      "start": 50.01,
+      "end": 57.18,
+      "en": "It's just a playground where we're going to be demonstrating our virtual scrolling capabilities in angular material.",
+      "zh": "用來示範 Angular Material 的虛擬捲動功能。"
+    },
+    {
+      "start": 57.27,
+      "end": 59.55,
+      "en": "Now let's have a look at the component.",
+      "zh": "看看這個元件。"
+    },
+    {
+      "start": 59.76,
+      "end": 65.43,
+      "en": "The component simply creates here an array with a number of items.",
+      "zh": "它只建立包含一定項目數的陣列。"
+    },
+    {
+      "start": 65.67,
+      "end": 77.07,
+      "en": "So here in your example, we are creating an array with a hundred items and we are just creating strings that Adam Lambert, according to the index of the array.",
+      "zh": "這個範例先建立 100 個項目，內容是依陣列索引編號的字串。"
+    },
+    {
+      "start": 77.19,
+      "end": 83.03999999999999,
+      "en": "So a very simple items element containing an array with a hundred elements.",
+      "zh": "就是一個包含 100 個元素的簡單 items 陣列。"
+    },
+    {
+      "start": 83.07,
+      "end": 85.92,
+      "en": "Let's have a look and let's display these on the screen.",
+      "zh": "接著把它顯示到畫面上。"
+    },
+    {
+      "start": 86.1,
+      "end": 96.32,
+      "en": "Let's make it inside the scrolling container, and let's progressively increase here the size of the array until we hit performance problems in our browser.",
+      "zh": "放在捲動容器裡，並逐步增加陣列大小，直到瀏覽器出現效能問題。"
+    },
+    {
+      "start": 96.33,
+      "end": 102.9,
+      "en": "In order to see here this playground component in action, the vertical scrolling component in our application,",
+      "zh": "要在應用程式看到 VirtualScrolling 示範元件，"
+    },
+    {
+      "start": 103.11,
+      "end": 108.6,
+      "en": "where we need to add here a small menu entry in our side menu.",
+      "zh": "先在側邊選單加入一個項目。"
+    },
+    {
+      "start": 108.81,
+      "end": 112.8,
+      "en": "OK, so now back here to our virtual scrolling component.",
+      "zh": "接著回到 VirtualScrolling 元件。"
+    },
+    {
+      "start": 112.95,
+      "end": 119.88,
+      "en": "In order to see the problem that virtual scrolling is solving, we need to display the data on the screen and that's what we are doing here.",
+      "zh": "為了看到虛擬捲動解決的問題，先把資料顯示到畫面。"
+    },
+    {
+      "start": 119.97,
+      "end": 122.25,
+      "en": "So as you can see, it's a very simple component.",
+      "zh": "可以看到，這是很簡單的元件。"
+    },
+    {
+      "start": 122.43,
+      "end": 131.49,
+      "en": "We are simply looping through our list of items using the standard engine for DirecTV, and we are printing out these to the screen.",
+      "zh": "只透過標準 ngFor 走訪項目清單，再顯示到畫面。"
+    },
+    {
+      "start": 131.64,
+      "end": 133.02,
+      "en": "These contain that here.",
+      "zh": "顯示元素的這個容器，"
+    },
+    {
+      "start": 133.02,
+      "end": 138.96,
+      "en": "Where we are printing out the elements is a scrolling container, so it has a limited height.",
+      "zh": "是高度有限的捲動容器。"
+    },
+    {
+      "start": 139.2,
+      "end": 147.9,
+      "en": "And if the number of items exceeds the height of the container, then scrolling is going to be needed in order to see all the elements.",
+      "zh": "如果項目超過容器高度，就必須捲動才能看到全部。"
+    },
+    {
+      "start": 148.2,
+      "end": 150.34,
+      "en": "Let's now start our simple application.",
+      "zh": "現在啟動簡單應用程式。"
+    },
+    {
+      "start": 150.36,
+      "end": 154.56,
+      "en": "Let's switch gears to a larger window, and let's have a look at this initial example.",
+      "zh": "切換到較大視窗，看看初始範例。"
+    },
+    {
+      "start": 154.68,
+      "end": 162.27,
+      "en": "So here we are not using virtual scrolling and we have a hundred elements scroll through, as we can see here.",
+      "zh": "這裡沒有使用虛擬捲動，只有 100 個元素可以捲動。"
+    },
+    {
+      "start": 162.3,
+      "end": 163.95,
+      "en": "No performance issues.",
+      "zh": "目前沒有任何效能問題。"
+    },
+    {
+      "start": 164.19,
+      "end": 170.57999999999998,
+      "en": "The scrolling happens without any problem, and this is because they're not yet a lot of elements in the DOM.",
+      "zh": "捲動正常，因為 DOM 元素還不多。"
+    },
+    {
+      "start": 170.82,
+      "end": 181.89,
+      "en": "If we expect here the DML of our page, we are going to notice that all the elements here are present inside the Dom, even if they are not visible.",
+      "zh": "檢查頁面 DOM，會發現所有元素都在裡面，即使看不見也一樣。"
+    },
+    {
+      "start": 182.04,
+      "end": 185.82,
+      "en": "So for example, here this is the list item 83.",
+      "zh": "例如這裡是第 83 個項目。"
+    },
+    {
+      "start": 186.09,
+      "end": 191.94,
+      "en": "And if I scroll up, I'm going to reach here the border of our scrolling container.",
+      "zh": "往上捲動，會到達捲動容器的邊界。"
+    },
+    {
+      "start": 192.12,
+      "end": 202.12,
+      "en": "And if I go here to the other elements before the Element 81, they are all still present in the DOM, but they are human.",
+      "zh": "第 81 個項目之前的其他元素，也都還在 DOM 裡，只是隱藏了。"
+    },
+    {
+      "start": 202.23,
+      "end": 202.92000000000002,
+      "en": "Look at it.",
+      "zh": "看看這裡。"
+    },
+    {
+      "start": 202.93,
+      "end": 212.79,
+      "en": "There are tens of them here present in the DOM, and they're spending memory and they are making our application potentially slower.",
+      "zh": "有幾十個元素存在 DOM 中，占用記憶體，可能讓應用程式變慢。"
+    },
+    {
+      "start": 212.91,
+      "end": 215.97,
+      "en": "Right now, we don't notice any side effect.",
+      "zh": "目前沒有感受到影響，"
+    },
+    {
+      "start": 216.15,
+      "end": 220.32,
+      "en": "Simply because of 100 elements is not a lot of elements at all.",
+      "zh": "只是因為 100 個元素根本不多。"
+    },
+    {
+      "start": 220.65,
+      "end": 227.46,
+      "en": "But imagine that you are trying to build some sort of spreadsheet component, for example, that has",
+      "zh": "但假設你正在製作某種試算表元件，"
+    },
+    {
+      "start": 227.46,
+      "end": 233.45,
+      "en": "to display thousands of data entries, even maybe hundreds of thousands.",
+      "zh": "必須顯示數千，甚至數十萬筆資料。"
+    },
+    {
+      "start": 233.52,
+      "end": 245.31,
+      "en": "What would happen if we would take this approach, loading everything into memory and then trying to build dom elements for everything and only showing a few ones in save the scrolling container?",
+      "zh": "如果把全部資料載入記憶體，為每一筆建立 DOM 元素，卻只在容器中顯示少數幾個，會發生什麼？"
+    },
+    {
+      "start": 245.46,
+      "end": 248.91,
+      "en": "We can simulate that here using our component.",
+      "zh": "可以透過這個元件模擬。"
+    },
+    {
+      "start": 249.09,
+      "end": 256.32,
+      "en": "Let's switch here to our virtual scrolling component and let's, for example, use a thousand elements instead.",
+      "zh": "回到 VirtualScrolling 元件，改成 1000 個元素。"
+    },
+    {
+      "start": 256.5,
+      "end": 264,
+      "en": "If we try these out here in our demo container, we are going to see that we can still scroll through this list without any problem.",
+      "zh": "在示範容器裡測試，仍然可以正常捲動。"
+    },
+    {
+      "start": 264.27,
+      "end": 271.35,
+      "en": "A thousand is not a lot yet, but let's say that we increase these, for example, to 20000 elements.",
+      "zh": "1000 個還不多，不過再增加到 20000 個元素。"
+    },
+    {
+      "start": 271.62,
+      "end": 272.67,
+      "en": "That's a bit more.",
+      "zh": "這就多一些了。"
+    },
+    {
+      "start": 272.7,
+      "end": 275.15999999999997,
+      "en": "Let's see how our screen behaves.",
+      "zh": "看看畫面表現。"
+    },
+    {
+      "start": 275.28,
+      "end": 284.13,
+      "en": "We are going to reload with our server, switch here to a larger window, and we're going to see that we're going to have to wait for a while for our component to load with.",
+      "zh": "重新載入伺服器，切換到較大視窗，會發現元件需要等一段時間才能載入。"
+    },
+    {
+      "start": 284.22,
+      "end": 289.71,
+      "en": "And this is because all the elements are still being rendered to the DOM.",
+      "zh": "因為所有元素都還在繪製到 DOM 裡。"
+    },
+    {
+      "start": 289.95,
+      "end": 299.94,
+      "en": "So as we can see, after several seconds, the rendering process is not finished yet, and I'm going to wait for this to finish before continuing the lesson.",
+      "zh": "過了幾秒仍未完成，我會等它完成再繼續。"
+    },
+    {
+      "start": 300.37,
+      "end": 301.49,
+      "en": "Well, there it is.",
+      "zh": "好了，"
+    },
+    {
+      "start": 301.51,
+      "end": 302.23,
+      "en": "It stopped.",
+      "zh": "終於停止。"
+    },
+    {
+      "start": 302.47,
+      "end": 307.78,
+      "en": "It took maybe 10, 15 seconds to render all these dumb elements.",
+      "zh": "繪製全部 DOM 元素，可能花了 10 到 15 秒。"
+    },
+    {
+      "start": 307.96,
+      "end": 311.59,
+      "en": "And as we can see, if we scroll down, everything is here.",
+      "zh": "往下捲動，所有內容都在。"
+    },
+    {
+      "start": 311.77,
+      "end": 316.06,
+      "en": "But as we can see, this is tremendously wasteful.",
+      "zh": "但可以看出，這非常浪費。"
+    },
+    {
+      "start": 316.18,
+      "end": 325.93,
+      "en": "All of these dumb elements that are not visible by the user are still present here in the dome, consuming memory and slowing down the start of the screen.",
+      "zh": "使用者看不見的 DOM 元素仍然存在，占用記憶體，拖慢畫面啟動。"
+    },
+    {
+      "start": 326.14,
+      "end": 337.99,
+      "en": "Now you might think that the performance issue is being caused by the presence of too much data, but 20000 strings is really not a lot, and that can be generated very fast.",
+      "zh": "你可能認為是資料太多造成效能問題，但 20000 個字串其實不多，很快就能產生。"
+    },
+    {
+      "start": 337.99,
+      "end": 341.59000000000003,
+      "en": "So that's not what's making the application take so long.",
+      "zh": "所以不是資料量導致應用程式花這麼久。"
+    },
+    {
+      "start": 341.83,
+      "end": 349.75,
+      "en": "What is delaying the application is the number of dumb elements that we are adding to our page in order to help solve this issue.",
+      "zh": "真正拖慢的是加入頁面的 DOM 元素數量；要解決這個問題，"
+    },
+    {
+      "start": 349.78,
+      "end": 353.8,
+      "en": "We're going to be using virtual scrolling with virtual scrolling.",
+      "zh": "就使用虛擬捲動。"
+    },
+    {
+      "start": 353.98,
+      "end": 356.62,
+      "en": "We are going to be rendering to the screen here.",
+      "zh": "虛擬捲動只會在畫面繪製"
+    },
+    {
+      "start": 356.65,
+      "end": 363.5,
+      "en": "Only the elements that are visible in the scrolling container and the other dumb elements that are outside",
+      "zh": "捲動容器中可見的元素，其他位於"
+    },
+    {
+      "start": 363.5,
+      "end": 369.4,
+      "en": "of the visible range of our scrolling container will not be rendered to the DOM.",
+      "zh": "可見範圍外的元素，就不會建立到 DOM。"
+    },
+    {
+      "start": 369.64,
+      "end": 376.77,
+      "en": "So we will detect here the scrolling event and we're going to adjust the content of the scrolling container",
+      "zh": "我們會偵測捲動事件，並依捲動位置調整容器"
+    },
+    {
+      "start": 376.78,
+      "end": 382.92,
+      "en": "depending on the scrolling position, without creating any unnecessary dumb elements.",
+      "zh": "內容，不建立不必要的 DOM 元素。"
+    },
+    {
+      "start": 382.93,
+      "end": 389.26,
+      "en": "And we're going to see that the 20000 strings are going to be handled by our page without any problem.",
+      "zh": "等一下會看到，頁面能順利處理 20000 個字串。"
+    },
+    {
+      "start": 389.38,
+      "end": 392.77,
+      "en": "So let's see how we're going to do this with angular material.",
+      "zh": "看看如何透過 Angular Material 實作。"
+    },
+    {
+      "start": 392.8,
+      "end": 395.26,
+      "en": "We're going to switch here to our template.",
+      "zh": "切換到範本。"
+    },
+    {
+      "start": 395.53,
+      "end": 403.27,
+      "en": "And now instead of using the energy for directive, we are going to be using angular material, virtual scrolling.",
+      "zh": "不再使用 ngFor，改用 Angular Material 虛擬捲動。"
+    },
+    {
+      "start": 403.63,
+      "end": 408.67,
+      "en": "So the first thing that we're going to do is we're going to remove here the use of energy for.",
+      "zh": "首先移除 ngFor。"
+    },
+    {
+      "start": 408.7,
+      "end": 412.72,
+      "en": "So we have here an empty list inside the empty list.",
+      "zh": "現在清單是空的，在裡面"
+    },
+    {
+      "start": 412.84000000000003,
+      "end": 417.82,
+      "en": "We're going to be creating here a virtual scrolling viewport.",
+      "zh": "建立 cdk-virtual-scroll-viewport。"
+    },
+    {
+      "start": 418,
+      "end": 426.01,
+      "en": "So this is the container element that is going to contain our list of elements to which we want to apply virtual scrolling.",
+      "zh": "這是容器元素，包含要套用虛擬捲動的項目清單。"
+    },
+    {
+      "start": 426.16,
+      "end": 436.03,
+      "en": "We need to take here this first class that defines the size of the scrolling container, and we need to apply it here to the viewport.",
+      "zh": "將定義捲動容器尺寸的 CSS 類別，移到 viewport。"
+    },
+    {
+      "start": 436.12,
+      "end": 438.13,
+      "en": "Otherwise, this will not work.",
+      "zh": "否則無法運作。"
+    },
+    {
+      "start": 438.28,
+      "end": 443.92,
+      "en": "If you have a look at this first class, as you can see, it simply sets the height and the width of",
+      "zh": "看看這個 CSS 類別，它只是設定容器的高度與"
+    },
+    {
+      "start": 443.92,
+      "end": 453.31,
+      "en": "the container, and also it activates scrolling by default, just so that it's easy to demonstrate fractal scrolling in this component.",
+      "zh": "寬度，並預設啟用捲動，方便在元件中示範虛擬捲動。"
+    },
+    {
+      "start": 453.52,
+      "end": 463.33,
+      "en": "Now, here at the level of these viewport, we need to define the height of each element, and we can do so by using here the item size property.",
+      "zh": "接著在 viewport 定義每個元素的高度，使用 itemSize 屬性。"
+    },
+    {
+      "start": 463.45,
+      "end": 468.79,
+      "en": "And in our case, I know that the height of each element is about 48 pixels.",
+      "zh": "這裡每個元素大約是 48px 高。"
+    },
+    {
+      "start": 469.09000000000003,
+      "end": 476.44,
+      "en": "Now that we have our vertical scrolling viewport in place, all we have to do is to look for the items and display them.",
+      "zh": "有了虛擬捲動檢視區，只要走訪項目並顯示它們。"
+    },
+    {
+      "start": 476.59000000000003,
+      "end": 484.21,
+      "en": "But instead of using energy for, we are going to be using a special detective called CDK Virtual four.",
+      "zh": "不過不使用 ngFor，而是特殊的 cdkVirtualFor 指令。"
+    },
+    {
+      "start": 484.33,
+      "end": 490.33,
+      "en": "So this has the same public API as Energy four, so it works in the exact same way.",
+      "zh": "它和 ngFor 有相同的公開 API，使用方式完全相同。"
+    },
+    {
+      "start": 490.6,
+      "end": 498.91,
+      "en": "But instead of creating all the DOM elements in the list that we are looping through, it will apply tools crawling to them.",
+      "zh": "但不會建立清單中的所有 DOM 元素，而是套用虛擬捲動。"
+    },
+    {
+      "start": 499.03,
+      "end": 502.15,
+      "en": "So let's loop here through our list.",
+      "zh": "接著走訪清單。"
+    },
+    {
+      "start": 502.36,
+      "end": 508.18,
+      "en": "We had a looping here for the items array, and let's go ahead and let's display the item.",
+      "zh": "走訪 items 陣列，再顯示 item。"
+    },
+    {
+      "start": 508.3,
+      "end": 511.48,
+      "en": "And just one quick fix here before we continue.",
+      "zh": "繼續之前，先快速修正一下。"
+    },
+    {
+      "start": 511.48,
+      "end": 515.35,
+      "en": "So it's not mat item, it's mat least item.",
+      "zh": "這裡不是 mat-item，而是 mat-list-item。"
+    },
+    {
+      "start": 515.5,
+      "end": 519.73,
+      "en": "And with this, we are now ready to try out our virtual scrolling solution.",
+      "zh": "這樣就能測試虛擬捲動方案。"
+    },
+    {
+      "start": 519.88,
+      "end": 531.49,
+      "en": "So let's go ahead and let's reload here our page to check on the initialization time so we can see it only takes a second or so and our screen is initialized.",
+      "zh": "重新整理頁面，檢查初始化時間，可以看到大約只需一秒，畫面就好了。"
+    },
+    {
+      "start": 531.49,
+      "end": 535.78,
+      "en": "So this proves that it was not the amount of data that was causing the delay.",
+      "zh": "這證明造成延遲的不是資料量，"
+    },
+    {
+      "start": 535.87,
+      "end": 538.03,
+      "en": "It was the rendering of the elements.",
+      "zh": "而是元素的繪製。"
+    },
+    {
+      "start": 538.18,
+      "end": 546.55,
+      "en": "We still have here a list that we can scroll through perfectly, and if we scroll down to the end of the least, we can see here the last element.",
+      "zh": "清單仍能正常捲動，捲到底也能看到最後一個元素。"
+    },
+    {
+      "start": 546.79,
+      "end": 556.12,
+      "en": "But if we inspect here the Dom, we are going to see that here at the beginning of the list, we only have 10 elements or so.",
+      "zh": "但檢查 DOM，就會看到清單開頭只有十個左右的元素。"
+    },
+    {
+      "start": 556.33,
+      "end": 559.49,
+      "en": "So let's scroll up here to the beginning of the list.",
+      "zh": "先捲回清單最前面。"
+    },
+    {
+      "start": 559.51,
+      "end": 563.41,
+      "en": "Let's focus here on the first element, as we can see here.",
+      "zh": "聚焦到第一個元素，可以在這裡看到。"
+    },
+    {
+      "start": 563.62,
+      "end": 570.07,
+      "en": "And if we now scroll down, we are going to see that we only have a few of these elements in our list.",
+      "zh": "往下查看，清單裡只有少數幾個這種元素。"
+    },
+    {
+      "start": 570.31,
+      "end": 577.99,
+      "en": "If we now scroll down and we select here the first element of the list and we expect the zone, we are",
+      "zh": "往下捲動並選取清單第一個元素，再檢查 DOM，"
+    },
+    {
+      "start": 577.99,
+      "end": 582.48,
+      "en": "going to see that this is indeed here present at the DOM.",
+      "zh": "會發現它確實存在。"
+    },
+    {
+      "start": 582.49,
+      "end": 589.27,
+      "en": "But if we scroll here through the list here, our materials list and we count the number of items,",
+      "zh": "但計算 Material 清單裡的項目數，"
+    },
+    {
+      "start": 589.27,
+      "end": 599.59,
+      "en": "we are going to see that we don't have here 20000 items we only have here then items or so that are ready to be displayed in the DOM.",
+      "zh": "不會有 20000 個，而是只有十個左右，準備顯示到 DOM。"
+    },
+    {
+      "start": 599.89,
+      "end": 607.63,
+      "en": "And in response to the scrolling event, these items are going to be updated here by our virtual scrolling directive.",
+      "zh": "虛擬捲動指令會回應捲動事件，更新這些項目。"
+    },
+    {
+      "start": 607.75,
+      "end": 610.57,
+      "en": "Notice what happens when I scroll through the list.",
+      "zh": "注意捲動清單時發生的事。"
+    },
+    {
+      "start": 610.75,
+      "end": 620.68,
+      "en": "We are constantly updating here the content of the list item, according to the scrolling position, to further demonstrate the capabilities of virtual scrolling.",
+      "zh": "清單項目的內容會持續依捲動位置更新；為了進一步示範，"
+    },
+    {
+      "start": 620.71,
+      "end": 625.3,
+      "en": "Let's go ahead and let's try this out with a lot more data elements.",
+      "zh": "再用更多資料測試。"
+    },
+    {
+      "start": 625.39,
+      "end": 632.2,
+      "en": "So instead of 2000, let's say that we have here 100000 elements to our array.",
+      "zh": "這裡口述從 2000 筆改成陣列中的 100000 筆。"
+    },
+    {
+      "start": 632.35,
+      "end": 635.05,
+      "en": "Let's switch back here to our 11 year window.",
+      "zh": "切回較大的視窗。"
+    },
+    {
+      "start": 635.08,
+      "end": 642.85,
+      "en": "We're going to go ahead and we're going to refresh the application and notice that the initialization of the data is almost instantaneous.",
+      "zh": "重新整理應用程式，注意資料幾乎瞬間初始化完成。"
+    },
+    {
+      "start": 643.3,
+      "end": 647.11,
+      "en": "So as we can see, the amount of data is really not the problem.",
+      "zh": "所以資料量真的不是問題。"
+    },
+    {
+      "start": 647.11,
+      "end": 654.88,
+      "en": "In terms of performance, we managed here to do vertical scrolling through 100000 elements without any problem.",
+      "zh": "這裡能順利地在 100000 個元素之間進行虛擬捲動。"
+    },
+    {
+      "start": 655.12,
+      "end": 664.3,
+      "en": "What was really limiting the performance of our page was the number of dumb elements on the page, and vertical scrolling helps to address that.",
+      "zh": "真正限制頁面效能的是 DOM 元素數量，而虛擬捲動能協助處理。"
+    },
+    {
+      "start": 664.6,
+      "end": 668.62,
+      "en": "Let's now explore a little bit more how virtual scrolling works.",
+      "zh": "再深入看看虛擬捲動的運作方式。"
+    },
+    {
+      "start": 668.83,
+      "end": 674.95,
+      "en": "So here, going back to the template of our demo component, we have mentioned earlier in this lesson",
+      "zh": "回到示範元件範本，前面曾提到，"
+    },
+    {
+      "start": 674.95,
+      "end": 682,
+      "en": "that the Sediqi Virtual for the directive has the same public API as N.G. four.",
+      "zh": "cdkVirtualFor 與 ngFor 有相同的公開 API。"
+    },
+    {
+      "start": 682.15,
+      "end": 687.82,
+      "en": "So everything that you are used to use with energy for, you can also use here.",
+      "zh": "所以平常搭配 ngFor 使用的功能，這裡也能使用。"
+    },
+    {
+      "start": 687.97,
+      "end": 694.24,
+      "en": "For example, you can get access here to the index of your item if you need to.",
+      "zh": "例如需要時，可以取得項目索引。"
+    },
+    {
+      "start": 694.39,
+      "end": 701.83,
+      "en": "You can do so by specifying here in New Variable that we are going to assign the index values.",
+      "zh": "指定新變數，將 index 的值賦給它。"
+    },
+    {
+      "start": 701.83,
+      "end": 709.21,
+      "en": "So index is a variable field in Byte Sidiqi virtual form that we are making available here in our template",
+      "zh": "index 是由 cdkVirtualFor 填入的變數，我們讓它能在範本中使用。"
+    },
+    {
+      "start": 709.39,
+      "end": 716.65,
+      "en": "in a similar way as we can access here the index a variable, we can access other typical variables of energy for.",
+      "zh": "同樣也能存取 ngFor 其他常見變數。"
+    },
+    {
+      "start": 716.83,
+      "end": 724.19,
+      "en": "So I'm going to add here all of them, all of these are accessible here via CDK Virtual four.",
+      "zh": "我把它們都加進來，全部都能透過 cdkVirtualFor 取得。"
+    },
+    {
+      "start": 724.21,
+      "end": 726.4,
+      "en": "We have the count variable.",
+      "zh": "這裡有 count 變數。"
+    },
+    {
+      "start": 726.61,
+      "end": 730.99,
+      "en": "So this is like index, but it's one based instead of zero based.",
+      "zh": "講師將它描述為類似 index，但從 1 開始，而不是從 0 開始。"
+    },
+    {
+      "start": 731.17,
+      "end": 737.11,
+      "en": "We have here a Wooleen flag that indicates us if this is the first element of the items array.",
+      "zh": "也有布林旗標，表示是否為 items 陣列的第一個元素。"
+    },
+    {
+      "start": 737.29,
+      "end": 748.48,
+      "en": "We have a last flag and we even have even an old flag that are very useful for styling with alternative backgrounds even and odd lines of our table.",
+      "zh": "還有 last，以及 even、odd，方便讓表格偶數列和奇數列使用交替背景。"
+    },
+    {
+      "start": 748.51,
+      "end": 752.98,
+      "en": "As we can see these their active works exactly like energy for us.",
+      "zh": "可以看到，這個指令的用法與 ngFor 相同。"
+    },
+    {
+      "start": 752.98,
+      "end": 762.57,
+      "en": "So it makes it super convenient to use it in scenarios where we are looping through a lot of data and we don't want to cause performance problems in our page.",
+      "zh": "因此走訪大量資料，又不希望造成頁面效能問題時，非常方便。"
+    },
+    {
+      "start": 762.58,
+      "end": 767.05,
+      "en": "And with this, we have finished our coverage on angular material of virtual scrolling.",
+      "zh": "到這裡，就完成 Angular Material 虛擬捲動的介紹。"
+    },
+    {
+      "start": 767.08,
+      "end": 775.48,
+      "en": "Next, we're going to cover another advanced feature of angular material, which is how to create a custom theme for our application.",
+      "zh": "下一堂要介紹另一個進階功能：替應用程式建立自訂主題。"
+    }
+  ]
+}

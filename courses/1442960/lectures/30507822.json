@@ -1,0 +1,1183 @@
+{
+  "courseId": "1442960",
+  "lectureId": "30507822",
+  "title": "Angular Material Flat Trees",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ef6ae1a0090a8f82340296be37411136c81243d66f195781aef7c803e93444a4",
+  "cues": [
+    {
+      "start": 3.78,
+      "end": 14.43,
+      "en": "Hello, everyone, and welcome back in this new listen, we are going to present to you a complete step by step example of how to implement an angular material flat tree.",
+      "zh": "各位好，歡迎回來；這一堂會提供完整的逐步範例，實作 Angular Material 平面樹。"
+    },
+    {
+      "start": 14.64,
+      "end": 20.67,
+      "en": "So in our previous section, in this course, we have talked about a nested tree that we have here on the screen.",
+      "zh": "前面已經介紹過畫面上的巢狀樹。"
+    },
+    {
+      "start": 21,
+      "end": 26.46,
+      "en": "The nested tree and the flat tree are going to look exactly the same on the screen.",
+      "zh": "巢狀樹與平面樹在畫面上的外觀完全相同。"
+    },
+    {
+      "start": 26.7,
+      "end": 33.66,
+      "en": "So the two mechanisms are just two different ways of creating a visual browser while tree.",
+      "zh": "它們只是兩種不同的方式，用來在瀏覽器中建立視覺上的樹。"
+    },
+    {
+      "start": 33.84,
+      "end": 38.85,
+      "en": "So what is the difference, then, between the two types of trees if they look exactly the same?",
+      "zh": "既然外觀相同，差別在哪裡？"
+    },
+    {
+      "start": 39,
+      "end": 45.45,
+      "en": "Well, the nested tree lake, the name indicates, has its nodes nested inside each other in the thumb.",
+      "zh": "顧名思義，巢狀樹的節點會在 DOM 中互相包含。"
+    },
+    {
+      "start": 45.6,
+      "end": 55.74,
+      "en": "So if I open here another node with several levels of nesting, we're going to see that, for example, these nodes here corresponds to this material tree node component.",
+      "zh": "打開另一個具有多層巢狀結構的節點，會看到例如這個節點對應 mat-tree-node。"
+    },
+    {
+      "start": 56.01,
+      "end": 65.46,
+      "en": "This is inside another node that is the material nested node that corresponds here to these level introduction to angular material, which contains two leaf nodes.",
+      "zh": "它包含在另一個 mat-nested-tree-node 裡，對應 Introduction to Angular Material，包含兩個葉節點。"
+    },
+    {
+      "start": 65.61,
+      "end": 73.08,
+      "en": "And these nodes on its turn is nested inside these top level nodes angular material in depth.",
+      "zh": "而這個節點又巢狀放在最上層的 Angular Material In Depth 節點裡。"
+    },
+    {
+      "start": 73.32,
+      "end": 80.3,
+      "en": "So we have here and node nested inside the node nested inside another node we have here, and we're",
+      "zh": "所以是節點裡包含節點，再包含另一個節點，"
+    },
+    {
+      "start": 80.31,
+      "end": 85.86,
+      "en": "adding Dom tree like structure where the nodes show up inside of each other.",
+      "zh": "呈現 DOM 樹的結構，節點彼此巢狀。"
+    },
+    {
+      "start": 85.95,
+      "end": 90.9,
+      "en": "This is the most natural way to think about the tree and to build a tree.",
+      "zh": "這是理解與建立樹最自然的方式。"
+    },
+    {
+      "start": 91.05,
+      "end": 96.53999999999999,
+      "en": "But there are some use cases where this way of building the tree might not be convenient.",
+      "zh": "但某些使用情境可能不方便。"
+    },
+    {
+      "start": 96.9,
+      "end": 105.96000000000001,
+      "en": "For example, if your tree needs to support infinite or virtual scrolling, nesting the nodes might not be a good approach in most cases.",
+      "zh": "例如樹需要支援無限捲動或虛擬捲動時，多數情況下巢狀節點可能不是好方法。"
+    },
+    {
+      "start": 106.41,
+      "end": 114.88,
+      "en": "Also, it might be hard for you to transform your data that you have available and turn it into a nice, nested structure.",
+      "zh": "另外，也可能很難將現有資料轉換成漂亮的巢狀結構。"
+    },
+    {
+      "start": 114.9,
+      "end": 119.85,
+      "en": "Sometimes it's not that easy to pass the data and transform it into a tree.",
+      "zh": "有時解析資料並轉成樹並不容易。"
+    },
+    {
+      "start": 120.09,
+      "end": 124.77,
+      "en": "Also, sometimes it's a little bit harder to style nested trees properly.",
+      "zh": "巢狀樹的樣式有時也比較難設定。"
+    },
+    {
+      "start": 124.92,
+      "end": 131.58,
+      "en": "So if by some reason you start with a nested tree, which should be your default and you run into any",
+      "zh": "因此，原則上先使用巢狀樹，但如果遇到"
+    },
+    {
+      "start": 131.58,
+      "end": 138.21,
+      "en": "issues displaying the data or creating the data or styling the tree, or you run into issues implementing",
+      "zh": "資料顯示、資料建立或樣式上的問題，或者實作"
+    },
+    {
+      "start": 138.32999999999998,
+      "end": 144.72,
+      "en": "features like infinite scrolling, you run into performance issues because you have too many nested elements.",
+      "zh": "無限捲動等功能有困難，甚至因巢狀元素太多而發生效能問題，"
+    },
+    {
+      "start": 145.05,
+      "end": 149.49,
+      "en": "Then in that case, you want to try to use a flat tree instead.",
+      "zh": "就可以嘗試改用平面樹。"
+    },
+    {
+      "start": 149.61,
+      "end": 157.07999999999998,
+      "en": "But if not in most cases, unless the tree is gone, the work fine and it's a little bit easier to implement, as we will see.",
+      "zh": "否則，多數情況巢狀樹就能正常運作，而且實作也稍微簡單。"
+    },
+    {
+      "start": 157.26,
+      "end": 159.93,
+      "en": "So how do we implement a flat tree?",
+      "zh": "那麼如何實作平面樹？"
+    },
+    {
+      "start": 160.17000000000002,
+      "end": 160.95,
+      "en": "A flat tree?",
+      "zh": "平面樹，"
+    },
+    {
+      "start": 160.95,
+      "end": 165.57,
+      "en": "Going back here to our component is very similar to a nested tree.",
+      "zh": "回到元件來看，其實和巢狀樹很相似。"
+    },
+    {
+      "start": 165.81,
+      "end": 167.67000000000002,
+      "en": "Let's start with the tree template.",
+      "zh": "先從樹的範本開始。"
+    },
+    {
+      "start": 167.91,
+      "end": 171.02,
+      "en": "So here we have our nested tree below it.",
+      "zh": "這裡是巢狀樹，在下方"
+    },
+    {
+      "start": 171.04,
+      "end": 177.24,
+      "en": "We are going to be adding here a second tree in our example component, which is going to be our flat tree.",
+      "zh": "替範例元件加入第二棵樹，也就是平面樹。"
+    },
+    {
+      "start": 177.42000000000002,
+      "end": 180.96,
+      "en": "The flat tree also uses the mat tree component.",
+      "zh": "平面樹同樣使用 mat-tree 元件。"
+    },
+    {
+      "start": 181.2,
+      "end": 183.66,
+      "en": "Let's quickly added some styling.",
+      "zh": "快速加上一些樣式。"
+    },
+    {
+      "start": 183.69,
+      "end": 191.22,
+      "en": "Let's have here, for example, drop shadow using the standard angular material elevation class.",
+      "zh": "例如使用標準 Material elevation 類別加上陰影。"
+    },
+    {
+      "start": 191.49,
+      "end": 194.82,
+      "en": "And let's set up here a couple of properties.",
+      "zh": "接著設定幾個屬性。"
+    },
+    {
+      "start": 195.09,
+      "end": 206.74,
+      "en": "So just like in the case of our nested tree, we are going to have a data source that we need to pass to our flat tree and we also need to pass it at tree control.",
+      "zh": "和巢狀樹一樣，需要傳入資料來源，也需要 treeControl。"
+    },
+    {
+      "start": 206.76,
+      "end": 212.61,
+      "en": "So let's have here an input for that property before setting up the nodes of the flat tree.",
+      "zh": "先加入對應的輸入屬性；設定節點之前，"
+    },
+    {
+      "start": 212.64,
+      "end": 215.76,
+      "en": "Let's go ahead, and let's set these two properties here.",
+      "zh": "先建立這兩個屬性。"
+    },
+    {
+      "start": 215.97,
+      "end": 220.29,
+      "en": "So let's remember that these are the properties for the nested tree.",
+      "zh": "記得這裡是巢狀樹的屬性。"
+    },
+    {
+      "start": 220.47,
+      "end": 226.14,
+      "en": "And here below it, we are going to be adding all the properties for the flat tree, by the way.",
+      "zh": "下面則加入平面樹的所有屬性；順帶一提，"
+    },
+    {
+      "start": 226.17000000000002,
+      "end": 231.81,
+      "en": "Going back here to our last screen, I've even mentioned how the flat tree works.",
+      "zh": "回到剛才的畫面，我還沒有說明平面樹的原理。"
+    },
+    {
+      "start": 232.05,
+      "end": 242.76,
+      "en": "So instead of having the nodes nested inside each other in the flat tree, old nodes are siblings of each other, so the air at the same level in the dome your heirarchy.",
+      "zh": "平面樹不會讓節點互相巢狀，而是全部為同層的兄弟節點，位於 DOM 階層的相同層級。"
+    },
+    {
+      "start": 242.88,
+      "end": 250.62,
+      "en": "So, for example, these node here is at the same level of these nodes, and it's at the same level of these nodes in the dome tree.",
+      "zh": "例如這個節點，在 DOM 樹中和這個、這個節點都處於同一層。"
+    },
+    {
+      "start": 250.89,
+      "end": 261.57,
+      "en": "We are going to achieve the visual effects of displaying playing as a tree by simply inventing each of the nodes with some special logic that will depend on the node itself.",
+      "zh": "我們會透過依節點而定的特殊縮排邏輯，製造樹狀的視覺效果。"
+    },
+    {
+      "start": 261.78,
+      "end": 265.66,
+      "en": "Each node will have a property called the node level.",
+      "zh": "每個節點會有一個表示層級的屬性。"
+    },
+    {
+      "start": 265.68,
+      "end": 269.58,
+      "en": "So, for example, this top level node might have a level of zero.",
+      "zh": "例如最上層節點的 level 為 0。"
+    },
+    {
+      "start": 269.7,
+      "end": 273.45,
+      "en": "These intermediate nodes here might have a level of one.",
+      "zh": "中間節點的 level 可以是 1。"
+    },
+    {
+      "start": 273.6,
+      "end": 277.35,
+      "en": "And these leaf nodes here might have a level of two.",
+      "zh": "葉節點的 level 則可以是 2。"
+    },
+    {
+      "start": 277.38,
+      "end": 288.09000000000003,
+      "en": "For example, this property, the level is going to determine the amount of inventing that we are going to be applying to each node in order to be able to create the flat tree.",
+      "zh": "level 屬性會決定每個節點的縮排量；要建立平面樹，"
+    },
+    {
+      "start": 288.33,
+      "end": 292.08,
+      "en": "We need to take these nested data that we're going to pass to it.",
+      "zh": "必須將傳入的巢狀資料處理一下。"
+    },
+    {
+      "start": 292.09000000000003,
+      "end": 298.15,
+      "en": "So we have here nested course nodes, tree data structure that we have here.",
+      "zh": "這裡有 CourseNode 組成的巢狀樹狀資料結構。"
+    },
+    {
+      "start": 298.17,
+      "end": 299.63,
+      "en": "So this is our test.",
+      "zh": "也就是這份測試"
+    },
+    {
+      "start": 299.64,
+      "end": 299.85,
+      "en": "They.",
+      "zh": "資料，"
+    },
+    {
+      "start": 299.99,
+      "end": 309.56,
+      "en": "A structure that we are passing to our trees, we have here several nodes nested inside each other, we have here several levels of nesting.",
+      "zh": "我們將它傳給樹狀元件，其中節點互相巢狀，有好幾層。"
+    },
+    {
+      "start": 309.77,
+      "end": 316.91,
+      "en": "So what we need to do is we need to flatten this into a structure where there are no nested level.",
+      "zh": "需要將它攤平成沒有巢狀層級的結構。"
+    },
+    {
+      "start": 316.92,
+      "end": 321.02,
+      "en": "So there will be only one level, the top level of the tree.",
+      "zh": "只會剩下單一層，也就是樹的最上層。"
+    },
+    {
+      "start": 321.17,
+      "end": 326.84,
+      "en": "And in order to flatten this tree, we need to define here the format of the flattened node.",
+      "zh": "為了攤平這棵樹，必須定義攤平節點的格式。"
+    },
+    {
+      "start": 326.96,
+      "end": 333.40999999999997,
+      "en": "So let's define here a new interface and knew that the type that we are going to call the course Flett node.",
+      "zh": "新增一個介面與資料型別，叫 CourseFlatNode。"
+    },
+    {
+      "start": 333.5,
+      "end": 338.14,
+      "en": "So our nested data was made of nested elements of the course.",
+      "zh": "原本巢狀資料由 CourseNode 的巢狀元素組成。"
+    },
+    {
+      "start": 338.15,
+      "end": 348.05,
+      "en": "Now we have here, of course, no with name and children ending say that we have over course, nodes that can also have children themselves, etc..",
+      "zh": "CourseNode 有 name 和 children，裡面又有其他能包含 children 的 CourseNode。"
+    },
+    {
+      "start": 348.23,
+      "end": 357.23,
+      "en": "Here now we are going to have a flat node instead that also has a name property like the Nest, of course node.",
+      "zh": "現在改用平面節點，同樣有 name 屬性。"
+    },
+    {
+      "start": 357.47,
+      "end": 360.31,
+      "en": "But we will have here a couple of extra properties.",
+      "zh": "但還會多幾個屬性。"
+    },
+    {
+      "start": 360.32,
+      "end": 370.85,
+      "en": "So the first property is going to be the expendable Boolean flag and this flag is going to be true or false, depending on if we can expand the node or not.",
+      "zh": "第一個是 expandable 布林旗標，依節點是否能展開而為 true 或 false。"
+    },
+    {
+      "start": 371.09,
+      "end": 377.75,
+      "en": "So it's going to be false for leaf nodes and it's going to be true for nested nodes.",
+      "zh": "葉節點為 false，包含子節點的節點則為 true。"
+    },
+    {
+      "start": 377.99,
+      "end": 384.68,
+      "en": "Now we also need to add here the very important level property that we talked about.",
+      "zh": "也需要加入剛才談到、非常重要的 level 屬性。"
+    },
+    {
+      "start": 384.95,
+      "end": 393.23,
+      "en": "So the level is going to help the flat tree determine what level of inventing we need to give to the node in order to display it on the screen.",
+      "zh": "level 會協助平面樹決定顯示節點時，需要多少縮排。"
+    },
+    {
+      "start": 393.35,
+      "end": 401.9,
+      "en": "So now using here the course flat node data structure, we are going to be able to define here our flat tree control.",
+      "zh": "現在可以使用 CourseFlatNode 結構，定義平面樹控制器。"
+    },
+    {
+      "start": 401.93,
+      "end": 405.71,
+      "en": "Remember, the tree needs here, a data source and a control.",
+      "zh": "記得樹需要資料來源和控制器。"
+    },
+    {
+      "start": 405.72,
+      "end": 408.47,
+      "en": "So let's start here with the control.",
+      "zh": "先從控制器開始。"
+    },
+    {
+      "start": 408.71,
+      "end": 413.09000000000003,
+      "en": "Let's define here in new property, we are going to call it flat tree control.",
+      "zh": "新增 flatTreeControl 屬性。"
+    },
+    {
+      "start": 413.24,
+      "end": 419.42,
+      "en": "And this is going to have the type also named flat tree control from the angular key.",
+      "zh": "型別使用 Angular CDK 的 FlatTreeControl。"
+    },
+    {
+      "start": 419.48,
+      "end": 421.87,
+      "en": "This is going to take here a couple of arguments.",
+      "zh": "它需要幾個引數。"
+    },
+    {
+      "start": 421.88,
+      "end": 423.72,
+      "en": "We'll talk about them in a second.",
+      "zh": "稍後說明。"
+    },
+    {
+      "start": 423.74,
+      "end": 431.72,
+      "en": "Right now, we need to parse in here the generic parameter, which is the type of the data that we are passing to the flat tree.",
+      "zh": "目前先提供泛型參數，也就是傳給平面樹的資料型別。"
+    },
+    {
+      "start": 431.72,
+      "end": 435.51,
+      "en": "And in this case, this is going to be of type course, flat node.",
+      "zh": "這裡是 CourseFlatNode。"
+    },
+    {
+      "start": 435.53,
+      "end": 445.55,
+      "en": "So these new interface that we have just defined with the flattened data to the flat tree control, we need to pass in here a couple of functions.",
+      "zh": "也就是剛定義、用來表示攤平資料的介面；還需要傳入幾個函式。"
+    },
+    {
+      "start": 445.79,
+      "end": 450.56,
+      "en": "So the first function is responsible for extracting the level of the node.",
+      "zh": "第一個函式負責取得節點層級。"
+    },
+    {
+      "start": 450.62,
+      "end": 452.3,
+      "en": "The control needs to know this.",
+      "zh": "控制器需要知道這項資訊。"
+    },
+    {
+      "start": 452.48,
+      "end": 456.77,
+      "en": "So we are going to pass in this function that returns the level of the node.",
+      "zh": "因此傳入一個回傳 node.level 的函式。"
+    },
+    {
+      "start": 457.04,
+      "end": 463.36,
+      "en": "And the second function needs to return the information about if the node is expendable or not.",
+      "zh": "第二個函式則回傳節點是否能展開。"
+    },
+    {
+      "start": 463.37,
+      "end": 470.37,
+      "en": "And we can grab that here from the expendable property of the flat node with the Flett tree control in place.",
+      "zh": "從平面節點的 expandable 屬性取得；有了 FlatTreeControl 之後，"
+    },
+    {
+      "start": 470.39,
+      "end": 479.84000000000003,
+      "en": "Let's not talk about how we are going to flatten the data, so we are going to receive from our back in a structure like this with an array, of course, nodes.",
+      "zh": "接著談資料攤平。假設後端回傳這種 CourseNode 陣列，"
+    },
+    {
+      "start": 479.84000000000003,
+      "end": 484.64,
+      "en": "And we have here a nested data structure with the nodes nested inside each other.",
+      "zh": "它是節點彼此巢狀的結構。"
+    },
+    {
+      "start": 484.82,
+      "end": 494.33,
+      "en": "But what we need to pass to the data source of our flat tree is going to be an array of flat nodes without any nesting.",
+      "zh": "但平面樹需要的是沒有巢狀結構的平面節點陣列。"
+    },
+    {
+      "start": 494.45,
+      "end": 503.66,
+      "en": "So how do we transform this data that we have received from our back end to this flat structure that we need to pass to our flat tree?",
+      "zh": "如何把後端資料轉成要傳給平面樹的平面結構？"
+    },
+    {
+      "start": 503.84,
+      "end": 514.94,
+      "en": "For that, we are going to need what is known as a tree flat to nurture our tree flat, and there is a special angular material class that is going to be responsible for flattening the data.",
+      "zh": "需要所謂的樹狀資料攤平器，也就是負責攤平資料的 Angular Material 特殊類別。"
+    },
+    {
+      "start": 515,
+      "end": 523.97,
+      "en": "We can instantiate it by using the class mud tree flat in there, the tree flat, and there is going to take in its constructor several input parameters.",
+      "zh": "使用 MatTreeFlattener 建立，建構函式需要幾個輸入參數。"
+    },
+    {
+      "start": 524.15,
+      "end": 532.25,
+      "en": "So the first is going to be a function that we need to declare that the X is input and node of type course node.",
+      "zh": "第一個是必須定義的函式，接受 CourseNode。"
+    },
+    {
+      "start": 532.27,
+      "end": 533.72,
+      "en": "So this is a nested node.",
+      "zh": "這是一個巢狀節點。"
+    },
+    {
+      "start": 533.72,
+      "end": 541.5,
+      "en": "It might have different nodes nested inside it, and it also takes as input the node level.",
+      "zh": "它裡面可能有其他節點，也會接收節點的 level。"
+    },
+    {
+      "start": 541.52,
+      "end": 544.19,
+      "en": "So this is the level of then of the node.",
+      "zh": "也就是節點的巢狀層級。"
+    },
+    {
+      "start": 544.37,
+      "end": 549.05,
+      "en": "And this is going to output here as a result, at course flat node.",
+      "zh": "最後輸出 CourseFlatNode。"
+    },
+    {
+      "start": 549.26,
+      "end": 552.59,
+      "en": "So this is the function that is going to be doing the flattening for us.",
+      "zh": "這個函式會替我們完成節點的攤平轉換。"
+    },
+    {
+      "start": 552.77,
+      "end": 557.39,
+      "en": "Let's go ahead and let's implement it so we can take here our input.",
+      "zh": "接著實作，取得輸入節點。"
+    },
+    {
+      "start": 557.66,
+      "end": 560.03,
+      "en": "We can fill in the name of the node.",
+      "zh": "先填入節點名稱。"
+    },
+    {
+      "start": 560.18,
+      "end": 564.05,
+      "en": "Let's just grab here the node name property.",
+      "zh": "直接取得 node.name。"
+    },
+    {
+      "start": 564.32,
+      "end": 568.44,
+      "en": "We now need to fill in if the node is expendable or not.",
+      "zh": "再填入節點是否可展開。"
+    },
+    {
+      "start": 568.64,
+      "end": 578.48,
+      "en": "And we can see that by accessing here the node children property and seeing if it has a length property larger than zero.",
+      "zh": "檢查 node.children 的長度是否大於 0。"
+    },
+    {
+      "start": 578.69,
+      "end": 581.9,
+      "en": "If that's the case, then this node should be expendable.",
+      "zh": "如果是，就代表節點應可展開。"
+    },
+    {
+      "start": 581.99,
+      "end": 587.63,
+      "en": "And next, we need to fill in here to the level that we can grab here directly from our input argument.",
+      "zh": "接著填入 level，直接從輸入引數取得。"
+    },
+    {
+      "start": 587.93,
+      "end": 595.79,
+      "en": "We need to also pass to the flat in some similar functions to this ones so we can go ahead and we can copy them.",
+      "zh": "也需要把和前面類似的函式傳給攤平器，可以直接複製。"
+    },
+    {
+      "start": 596.06,
+      "end": 598.38,
+      "en": "Let's add them here below the function.",
+      "zh": "把它們加在轉換函式下方。"
+    },
+    {
+      "start": 598.58,
+      "end": 599.78,
+      "en": "So we have a function to a.",
+      "zh": "一個函式用來"
+    },
+    {
+      "start": 600.27,
+      "end": 604.31,
+      "en": "The level from a note to extract the expendable flag from a.",
+      "zh": "取得節點層級，另一個取得 expandable 旗標。"
+    },
+    {
+      "start": 605.07,
+      "end": 612.66,
+      "en": "And now we need here one final function to extract the children from a given nest ignored.",
+      "zh": "最後再提供一個函式，從巢狀節點取得 children。"
+    },
+    {
+      "start": 612.81,
+      "end": 619.5,
+      "en": "And now, with the flat in the wrong place, we are ready to find the data source of our flat tree.",
+      "zh": "攤平器設定好後，就能定義平面樹的資料來源。"
+    },
+    {
+      "start": 619.77,
+      "end": 622.53,
+      "en": "We are going to call it flat data source.",
+      "zh": "命名為 flatDataSource。"
+    },
+    {
+      "start": 622.92,
+      "end": 628.47,
+      "en": "And let's go ahead and let's instantiate this is of type Matt Tree flat data source.",
+      "zh": "建立 MatTreeFlatDataSource 型別的實例。"
+    },
+    {
+      "start": 628.62,
+      "end": 630.96,
+      "en": "And we need to parse in here two arguments.",
+      "zh": "需要傳入兩個引數。"
+    },
+    {
+      "start": 631.2,
+      "end": 638.91,
+      "en": "So one is the flat tree control, and the other is a reference to the three flattened there that we have just creative.",
+      "zh": "一個是 flatTreeControl，另一個是剛建立的 treeFlattener 參考。"
+    },
+    {
+      "start": 638.91,
+      "end": 644.61,
+      "en": "And with this, we now have here our data source that we can plug in here to our flat tree.",
+      "zh": "如此就有了能接到平面樹的資料來源。"
+    },
+    {
+      "start": 645,
+      "end": 648.24,
+      "en": "Let's add this here in the data source property.",
+      "zh": "把它加到 dataSource 屬性。"
+    },
+    {
+      "start": 648.45,
+      "end": 652.44,
+      "en": "And here we are going to be adding the flat tree control.",
+      "zh": "這裡則傳入 flatTreeControl。"
+    },
+    {
+      "start": 652.68,
+      "end": 658.77,
+      "en": "And now all we have to do is to define here in save our metric component a couple of templates.",
+      "zh": "接著只要在 mat-tree 裡定義幾個範本。"
+    },
+    {
+      "start": 658.95,
+      "end": 664.32,
+      "en": "One template for displaying nested nodes that have nodes inside them.",
+      "zh": "一個用來顯示包含子節點的節點。"
+    },
+    {
+      "start": 664.56,
+      "end": 668.97,
+      "en": "And we also need a template for displaying leaf nodes.",
+      "zh": "另一個顯示葉節點。"
+    },
+    {
+      "start": 669.18,
+      "end": 673.77,
+      "en": "So this is very similar to what we did here on the material nested tree.",
+      "zh": "和巢狀樹的處理方式很相似。"
+    },
+    {
+      "start": 674.01,
+      "end": 679.5,
+      "en": "We need a template for the leaf nodes and a template for the nested nodes.",
+      "zh": "需要葉節點範本，以及包含子節點的節點範本。"
+    },
+    {
+      "start": 679.71,
+      "end": 684.41,
+      "en": "Let's start with the simplest template, which is the template for the leaf nodes.",
+      "zh": "先從最簡單的葉節點範本開始。"
+    },
+    {
+      "start": 684.42,
+      "end": 692.25,
+      "en": "So I'm going to take this HTML here and I'm going to apply it here on the flat tree.",
+      "zh": "取用這段 HTML，放到平面樹。"
+    },
+    {
+      "start": 692.49,
+      "end": 699.99,
+      "en": "So our leaf element in the flat tree is going to be very similar to the leaf element in the nested tree.",
+      "zh": "平面樹的葉節點，和巢狀樹的葉節點很相似。"
+    },
+    {
+      "start": 700.14,
+      "end": 703.05,
+      "en": "We also need to use matched tree node.",
+      "zh": "同樣使用 mat-tree-node。"
+    },
+    {
+      "start": 703.26,
+      "end": 707.27,
+      "en": "We also need to use this structural detective, Matt Green def.",
+      "zh": "也同樣需要 matTreeNodeDef 結構型指令。"
+    },
+    {
+      "start": 707.52,
+      "end": 718.17,
+      "en": "And with these, these grants access here to the flat and knows we can access here the name property of the flat, the node in order to display the node name here on the screen.",
+      "zh": "這樣就能取得攤平後的節點，透過 name 屬性顯示名稱。"
+    },
+    {
+      "start": 718.26,
+      "end": 728.94,
+      "en": "But here, instead of using the Matt Tree no toggle directive, we we're going to be using here a different directive, which is the Matt Tree node paving.",
+      "zh": "但這裡不用 matTreeNodeToggle，而改用 matTreeNodePadding。"
+    },
+    {
+      "start": 728.97,
+      "end": 735.54,
+      "en": "So this is the directive that is going to be responsible for applying the right amount of by adding to the leaf node.",
+      "zh": "這個指令負責替葉節點套用正確的內距。"
+    },
+    {
+      "start": 735.72,
+      "end": 738.9,
+      "en": "So now we have here a template for our leaf nodes.",
+      "zh": "如此就有了葉節點範本。"
+    },
+    {
+      "start": 739.08,
+      "end": 745.14,
+      "en": "Let's go ahead and let's define here another template for our top level and intermediate nodes.",
+      "zh": "接著定義最上層與中間節點的另一個範本。"
+    },
+    {
+      "start": 745.32,
+      "end": 750.06,
+      "en": "So we are going to using here the Material Tree Node Directive again.",
+      "zh": "同樣使用 mat-tree-node 指令。"
+    },
+    {
+      "start": 750.07,
+      "end": 753.18,
+      "en": "So notice that we are not using here nested tree.",
+      "zh": "注意這裡不是使用 mat-nested-tree-node，"
+    },
+    {
+      "start": 753.18,
+      "end": 757.62,
+      "en": "No, we are using again the Material Tree Node Directive.",
+      "zh": "而是再次使用 mat-tree-node。"
+    },
+    {
+      "start": 757.83,
+      "end": 764.88,
+      "en": "Let's apply here this structural directive Matvey Node Dave, so that we have access to the node inside our template.",
+      "zh": "套用 matTreeNodeDef 結構型指令，讓範本可以取得 node。"
+    },
+    {
+      "start": 764.97,
+      "end": 769.62,
+      "en": "And just like we applied here to the leaf node, we need this directive here.",
+      "zh": "和葉節點一樣，需要"
+    },
+    {
+      "start": 769.83,
+      "end": 775.44,
+      "en": "But your three nodes by adding in order to apply the writing station to our template.",
+      "zh": "matTreeNodePadding，替範本加入正確縮排。"
+    },
+    {
+      "start": 775.56,
+      "end": 778.71,
+      "en": "So here we can see that we have two templates.",
+      "zh": "現在有兩個範本。"
+    },
+    {
+      "start": 778.71,
+      "end": 781.44,
+      "en": "So how will the tree know which one to choose?",
+      "zh": "樹狀元件要怎麼知道該選哪一個？"
+    },
+    {
+      "start": 781.59,
+      "end": 790.17,
+      "en": "Just like in the case of the nested tree, we are going to be applying here at when function here at",
+      "zh": "和巢狀樹一樣，在這個節點"
+    },
+    {
+      "start": 790.17,
+      "end": 796.92,
+      "en": "the level of this node, and this function is going to determine which template should be chosen.",
+      "zh": "設定 when 函式，決定使用哪個範本。"
+    },
+    {
+      "start": 797.1,
+      "end": 804.15,
+      "en": "So if this function returns true, then this is the template that is going to be chosen to display this flat null.",
+      "zh": "函式回傳 true，就使用這個範本顯示該平面節點。"
+    },
+    {
+      "start": 804.39,
+      "end": 808.59,
+      "en": "There can be many templates inside here a material tree, not just two.",
+      "zh": "Material 樹狀元件裡可以有很多個範本，不只兩個。"
+    },
+    {
+      "start": 808.75,
+      "end": 813.39,
+      "en": "So only one of those when functions can return true for a given node.",
+      "zh": "因此對同一個節點，只能有一個 when 函式回傳 true。"
+    },
+    {
+      "start": 813.42,
+      "end": 823,
+      "en": "If none of the functions are returns true, then we are going to be using these as the default and this is identified as the default because it doesn't have a win clause.",
+      "zh": "如果全部都沒有回傳 true，就使用沒有 when 子句的預設範本。"
+    },
+    {
+      "start": 823.05,
+      "end": 825.39,
+      "en": "So then let's go ahead and let's right here.",
+      "zh": "接著實作"
+    },
+    {
+      "start": 825.54,
+      "end": 835.75,
+      "en": "These when function this function is going to be called has flat scaled and this is going to be a member variable here of our class.",
+      "zh": "when 函式，叫 hasFlatChild，是類別的成員。"
+    },
+    {
+      "start": 835.77,
+      "end": 838.33,
+      "en": "So let's go ahead and let's write it here.",
+      "zh": "現在來寫。"
+    },
+    {
+      "start": 838.35,
+      "end": 843.51,
+      "en": "We are going to write it right next to the has nested shell function.",
+      "zh": "把它放在 hasNestedChild 旁邊。"
+    },
+    {
+      "start": 843.72,
+      "end": 847.86,
+      "en": "Again, we're going to receive here the index of the node.",
+      "zh": "一樣會收到節點索引。"
+    },
+    {
+      "start": 848.25,
+      "end": 853.08,
+      "en": "And the second argument that we receive here is the course flat null.",
+      "zh": "第二個引數則是 CourseFlatNode。"
+    },
+    {
+      "start": 853.38,
+      "end": 862.08,
+      "en": "So at this point, the data has already been flattened and we just need to determine if this flatten node should have children or not.",
+      "zh": "這時資料已經攤平，只要判斷平面節點是否應有子節點。"
+    },
+    {
+      "start": 862.17,
+      "end": 867.69,
+      "en": "And we can do that very easily by accessing here the node expendable property.",
+      "zh": "直接存取 node.expandable 就能判斷。"
+    },
+    {
+      "start": 867.99,
+      "end": 878.67,
+      "en": "So if the node is expendable, we are going to consider that it has children and we are going to be using this template here to display the node and not the leaf node template.",
+      "zh": "如果可展開，就當作有子節點，使用這個範本，而不是葉節點範本。"
+    },
+    {
+      "start": 879.09,
+      "end": 883.35,
+      "en": "So now all we have to do is to set up here the content of this template.",
+      "zh": "接下來只要設定範本內容。"
+    },
+    {
+      "start": 883.47,
+      "end": 891.63,
+      "en": "And if you go back here to our larger window, we're going to see that this type of nodes here should have the name of the node.",
+      "zh": "回到較大視窗，可以看到這類節點需要顯示名稱。"
+    },
+    {
+      "start": 891.63,
+      "end": 898.47,
+      "en": "And we also need this icon here, this collapsible and expendable icon that allow us to expand the node.",
+      "zh": "也需要收合與展開圖示，讓我們能展開節點。"
+    },
+    {
+      "start": 898.62,
+      "end": 899.45,
+      "en": "So let's go ahead and.",
+      "zh": "接著"
+    },
+    {
+      "start": 899.53,
+      "end": 907.24,
+      "en": "Let's add these two elements, because these are going to be very similar to the ones that we have added here in our nested tree.",
+      "zh": "加入這兩個元素；因為和巢狀樹中的元素非常相似，"
+    },
+    {
+      "start": 907.45,
+      "end": 911.68,
+      "en": "I'm just going to paste them in and we're going to quickly reveal them together.",
+      "zh": "我直接貼上，再快速一起檢查。"
+    },
+    {
+      "start": 911.83,
+      "end": 914.83,
+      "en": "So what we have here, just a couple of things.",
+      "zh": "這裡只有幾項內容。"
+    },
+    {
+      "start": 915.01,
+      "end": 921.34,
+      "en": "We have the node name and before it, we have a button that these the expendable button, it's going",
+      "zh": "包含節點名稱，以及放在名稱前的展開按鈕，它會"
+    },
+    {
+      "start": 921.34,
+      "end": 927.09,
+      "en": "to display two material icons depending on the state of our null.",
+      "zh": "依照節點狀態，顯示兩種 Material 圖示。"
+    },
+    {
+      "start": 927.1,
+      "end": 934.22,
+      "en": "If the node is expanded or if no, this collapsed, that is going to determine which material akin to show to the user.",
+      "zh": "節點是展開還是收合，會決定該顯示哪個圖示。"
+    },
+    {
+      "start": 934.24,
+      "end": 937.76,
+      "en": "And we these our flat tree example is almost ready.",
+      "zh": "這樣平面樹範例幾乎完成了。"
+    },
+    {
+      "start": 937.78,
+      "end": 945.73,
+      "en": "All we have to do is to go here to our component and we need to pass here some data to our data source that currently has no data.",
+      "zh": "只要回到元件，替目前仍是空的資料來源傳入資料。"
+    },
+    {
+      "start": 945.91,
+      "end": 948.45,
+      "en": "We can do so here on N.G. on init.",
+      "zh": "可以在 ngOnInit 處理。"
+    },
+    {
+      "start": 948.61,
+      "end": 951.04,
+      "en": "Let's access the flat data source.",
+      "zh": "存取 flatDataSource。"
+    },
+    {
+      "start": 951.31,
+      "end": 957.55,
+      "en": "Let's grab here the data property and let's pass it the nested tree data that is not flattened yet.",
+      "zh": "取得 data 屬性，傳入尚未攤平的巢狀樹資料。"
+    },
+    {
+      "start": 957.88,
+      "end": 964.69,
+      "en": "So we pass in here and flatten data the flat and there is going to take care of flattening the data.",
+      "zh": "也就是傳入未攤平資料，讓攤平器負責處理。"
+    },
+    {
+      "start": 964.93,
+      "end": 974.26,
+      "en": "And here our templates are going to be displaying the different types of flat nodes with the right indentation to make it look like they are nested.",
+      "zh": "範本則顯示不同類型的平面節點，並用正確縮排，讓它們看起來具有巢狀結構。"
+    },
+    {
+      "start": 974.41,
+      "end": 978.46,
+      "en": "And we these our flat three demonstration is almost completed.",
+      "zh": "平面樹示範幾乎完成。"
+    },
+    {
+      "start": 978.64,
+      "end": 984.13,
+      "en": "All we have to do now is to add here a little bit of extra filing here to the leaf node.",
+      "zh": "只差替葉節點增加一點內距。"
+    },
+    {
+      "start": 984.4,
+      "end": 988.81,
+      "en": "We can do so very easily by applying here a div container.",
+      "zh": "加上一個容器 div 就能做到。"
+    },
+    {
+      "start": 989.05,
+      "end": 992.44,
+      "en": "And let's add here CIUSSS glass.",
+      "zh": "再加入 CSS 類別。"
+    },
+    {
+      "start": 992.71,
+      "end": 993.79,
+      "en": "It's called leaf.",
+      "zh": "它叫 leaf-node。"
+    },
+    {
+      "start": 993.79,
+      "end": 994.24,
+      "en": "No.",
+      "zh": "也就是這個葉節點類別。"
+    },
+    {
+      "start": 994.27,
+      "end": 998.23,
+      "en": "And let's move here the node name here inside it.",
+      "zh": "把節點名稱移到裡面。"
+    },
+    {
+      "start": 998.44,
+      "end": 1005.19,
+      "en": "So if you check here the leaf node class, this is just adding here a level with of extra padding to the leaf node.",
+      "zh": "檢查 leaf-node 類別，它只是替葉節點增加一點內距。"
+    },
+    {
+      "start": 1005.55,
+      "end": 1010.32,
+      "en": "And with this in place, our flat tree is ready to be tested out.",
+      "zh": "有了這個設定，就能測試平面樹。"
+    },
+    {
+      "start": 1010.59,
+      "end": 1018.15,
+      "en": "Let's have a look of it here in a larger window, as we can see, the flat tree looks exactly the same as the next tree.",
+      "zh": "切換到較大視窗，可以看到平面樹和巢狀樹外觀完全相同。"
+    },
+    {
+      "start": 1018.27,
+      "end": 1022.62,
+      "en": "If I open it, everything is working in exactly the same way.",
+      "zh": "展開後，運作方式也完全一樣。"
+    },
+    {
+      "start": 1022.98,
+      "end": 1027.99,
+      "en": "Let's go ahead and let's collapse these nested trees so that we can see the flat tree better.",
+      "zh": "先把巢狀樹收合，方便看清楚平面樹。"
+    },
+    {
+      "start": 1028.26,
+      "end": 1034.77,
+      "en": "So as we can see, we have here all the exact same nodes and we have here the correct indentation.",
+      "zh": "可以看到完全相同的節點，也有正確縮排。"
+    },
+    {
+      "start": 1034.92,
+      "end": 1036.81,
+      "en": "So this looks like a tree.",
+      "zh": "所以視覺上是一棵樹。"
+    },
+    {
+      "start": 1037.05,
+      "end": 1045.18,
+      "en": "But if we inspect the dome, we are going to see that in the case of the flat tree, all the nodes are at the same level.",
+      "zh": "但檢查 DOM，就會發現平面樹的所有節點都在同一層。"
+    },
+    {
+      "start": 1045.3,
+      "end": 1051.39,
+      "en": "So as we can see, these nodes are here all at the exact same level in the dome.",
+      "zh": "可以看到這些節點在 DOM 中完全同層。"
+    },
+    {
+      "start": 1051.51,
+      "end": 1056.43,
+      "en": "So we have here the Material Tree and say that we have each of the nodes.",
+      "zh": "mat-tree 裡直接包含每個節點。"
+    },
+    {
+      "start": 1056.7,
+      "end": 1060.51,
+      "en": "These are sibling nodes, they are not nested inside each other.",
+      "zh": "它們是兄弟節點，沒有互相巢狀包含。"
+    },
+    {
+      "start": 1060.81,
+      "end": 1065.16,
+      "en": "And the difference between leaf nodes and collapsible nodes.",
+      "zh": "葉節點與可收合節點的差異，"
+    },
+    {
+      "start": 1065.43,
+      "end": 1070.19,
+      "en": "It's just the piling that is getting applied to the left of the node.",
+      "zh": "只是左側套用的內距。"
+    },
+    {
+      "start": 1070.2,
+      "end": 1073.32,
+      "en": "So it's the piling that creates the Indian station.",
+      "zh": "內距產生了縮排。"
+    },
+    {
+      "start": 1073.59,
+      "end": 1081.45,
+      "en": "As we can see, going back here to our workspace, the flat tree is a little bit more complex than the nested tree.",
+      "zh": "回到工作區，可以看到平面樹比巢狀樹稍微複雜。"
+    },
+    {
+      "start": 1081.66,
+      "end": 1083.54,
+      "en": "It involves an extra step in.",
+      "zh": "它多了一個步驟。"
+    },
+    {
+      "start": 1083.55,
+      "end": 1090.06,
+      "en": "This involves creating here the flat panel that is going to transform the nested beta into flattened data.",
+      "zh": "必須建立攤平器，將巢狀資料轉成平面資料。"
+    },
+    {
+      "start": 1090.21,
+      "end": 1097.17,
+      "en": "So we really should only use the flat tree if we really need to for very specific circumstances.",
+      "zh": "所以只有在確實需要的特定情境下，才應使用平面樹。"
+    },
+    {
+      "start": 1097.44,
+      "end": 1103.95,
+      "en": "For example, if we are trying to implement certain types of infinite or virtual scrolling, or if we",
+      "zh": "例如實作某些無限捲動或虛擬捲動，或者"
+    },
+    {
+      "start": 1103.95,
+      "end": 1112.2,
+      "en": "were running into performance issues due to an excess of nested node elements, all in those situations, we should resort to the flat tree.",
+      "zh": "巢狀節點過多而遇到效能問題時，再採用平面樹。"
+    },
+    {
+      "start": 1112.47,
+      "end": 1120.66,
+      "en": "Other than that, unless the tree is a good default to stacked, and with these we have concluded our section on material trees.",
+      "zh": "其他情況，巢狀樹是很好的預設起點；這樣就完成 Material 樹狀元件的介紹。"
+    },
+    {
+      "start": 1120.66,
+      "end": 1122.82,
+      "en": "We have presented the two types of trees.",
+      "zh": "我們已經介紹兩種類型的樹。"
+    },
+    {
+      "start": 1122.97,
+      "end": 1127.68,
+      "en": "So let's not continue exploring the many advanced features of angular material.",
+      "zh": "接著繼續探索 Angular Material 其他豐富的進階功能。"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322372",
+  "title": "Asynchronous Emission - More Next Notifications",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "70e3e3d30fd1c67c91ed63d0a4e9bcf5c04cb9411634f6db7e9544bef2407562",
+  "cues": [
+    {
+      "start": 1.64,
+      "end": 3.59,
+      "en": "Let's emit two more values.",
+      "zh": "再發出兩個值。"
+    },
+    {
+      "start": 3.83,
+      "end": 13.58,
+      "en": "We'll do it in a way that the first two values will be emitted immediately after subscribing and the third value will be emitted two seconds after that.",
+      "zh": "前兩個會在訂閱後立即發出，第三個則在兩秒後發出。"
+    },
+    {
+      "start": 16.82,
+      "end": 22.7,
+      "en": "In this exercise, we'll make our Observable emit two more values on top of what we had so far.",
+      "zh": "這個練習在既有內容上，讓 Observable 多發出兩個值。"
+    },
+    {
+      "start": 23.45,
+      "end": 34.97,
+      "en": "We'll leave the first value 'Alice' as it was, and the task here is to emit the value 'Ben' immediately after 'Alice', and then, emit value Charlie with a two second delay.",
+      "zh": "保留 Alice 不變，任務是在 Alice 後立即發出 Ben，再延遲兩秒發出 Charlie。"
+    },
+    {
+      "start": 35.96,
+      "end": 38.68,
+      "en": "You can pause here and try to do this on your own.",
+      "zh": "可以先暫停，自己試試。"
+    },
+    {
+      "start": 41.52,
+      "end": 42.42,
+      "en": "How did it go?",
+      "zh": "做得如何？"
+    },
+    {
+      "start": 43.14,
+      "end": 44.67,
+      "en": "Let's now do this together.",
+      "zh": "現在一起做。"
+    },
+    {
+      "start": 45.42,
+      "end": 53.62,
+      "en": "Let's emit the next notification with value 'Ben' immediately after 'Alice'.",
+      "zh": "在 Alice 後，立即發出值為 Ben 的 next 通知。"
+    },
+    {
+      "start": 54.18,
+      "end": 62.76,
+      "en": "Now let's emit the value 'Charlie' after two seconds. To do so, let's use 'setTimeout' and use the",
+      "zh": "接著兩秒後發出 Charlie。使用 setTimeout，並透過"
+    },
+    {
+      "start": 62.76,
+      "end": 71.64,
+      "en": "subscriber object and call the next method with value 'Charlie' and provide a two second delay.",
+      "zh": "subscriber 物件呼叫 next，值傳入 Charlie，延遲設為兩秒。"
+    },
+    {
+      "start": 72.69,
+      "end": 79.23,
+      "en": "Before we run this code, let's see what new things can we experience in this example. We'll see",
+      "zh": "執行前，看看這個例子能觀察到什麼新事情。"
+    },
+    {
+      "start": 79.23,
+      "end": 91.02,
+      "en": "the order of handling of the notifications and when each value reaches the Observer. This is especially interesting for the delayed value 'Charlie'. When will it reach the Observer?",
+      "zh": "我們會看到通知的處理順序，以及每個值何時抵達 Observer。延遲的 Charlie 特別值得觀察，它何時會抵達？"
+    },
+    {
+      "start": 92.46000000000001,
+      "end": 94.11,
+      "en": "Let's run the code to find out.",
+      "zh": "執行程式找答案。"
+    },
+    {
+      "start": 99.22999999999999,
+      "end": 104.9,
+      "en": "As we can see, all of the values that were emitted directly after subscribing, which is 'Alice' and",
+      "zh": "訂閱後立即發出的所有值，也就是 Alice 與"
+    },
+    {
+      "start": 104.9,
+      "end": 116.74000000000001,
+      "en": "'Ben' were passed to the Observer instantly, in other words synchronously, which is before the console log place over here was run. Moving further,",
+      "zh": "Ben，都立即傳給 Observer，換句話說是同步傳送，發生在這裡的 console.log 執行前。繼續看，"
+    },
+    {
+      "start": 116.75,
+      "end": 119.66,
+      "en": "we can see this console log.",
+      "zh": "接著會看到這個 console.log。"
+    },
+    {
+      "start": 120.79,
+      "end": 124.34,
+      "en": "So we are out of the subscribe method's execution already.",
+      "zh": "因此，我們已離開 subscribe 方法的執行。"
+    },
+    {
+      "start": 125.02,
+      "end": 135.94,
+      "en": "And after two seconds, the next notification with the value 'Charlie' was emitted, so our next notification handler was called",
+      "zh": "兩秒後，值為 Charlie 的 next 通知發出，於是呼叫 next 通知處理函式，"
+    },
+    {
+      "start": 136.21,
+      "end": 138.94,
+      "en": "and it console logged the value 'Charlie' over here.",
+      "zh": "並在這裡記錄 Charlie。"
+    },
+    {
+      "start": 139.39,
+      "end": 144.49,
+      "en": "So we can say that the delayed value 'Charlie' was handled asynchronously.",
+      "zh": "所以，延遲的 Charlie 是非同步處理的。"
+    },
+    {
+      "start": 145.7,
+      "end": 154.32,
+      "en": "The thing to remember from this exercise is that the Observable can emit notifications in both, synchronous and asynchronous way.",
+      "zh": "這個練習要記住的是，Observable 能以同步與非同步兩種方式發出通知。"
+    },
+    {
+      "start": 154.85,
+      "end": 158.75,
+      "en": "Let's now move on and try emitting some other notification types.",
+      "zh": "接著繼續，試著發出其他通知類型。"
+    }
+  ]
+}

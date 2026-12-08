@@ -1,0 +1,229 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10786004",
+  "title": "What is RxJs? What Problem Does it Solve?",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "744da461ba60c3cb186a89c486994448160495a5753c207543c3f1c9bcea706c",
+  "cues": [
+    {
+      "start": 3.94,
+      "end": 6.17,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.19,
+      "end": 14.02,
+      "en": "In the last lesson, we have introduced the notion of stream of values, which is one of the core concepts of Rxjs.",
+      "zh": "上一堂課介紹了數值串流的概念，這是 RxJS 的核心概念之一。"
+    },
+    {
+      "start": 14.02,
+      "end": 16.91,
+      "en": "And we gave several examples of streams.",
+      "zh": "我們也舉了幾個串流的例子。"
+    },
+    {
+      "start": 16.93,
+      "end": 22.93,
+      "en": "In this lesson, we are going to introduce the Rxjs library by understanding its core use case.",
+      "zh": "這堂課會透過理解 RxJS 的核心使用情境，介紹這個函式庫。"
+    },
+    {
+      "start": 22.93,
+      "end": 24.34,
+      "en": "What is a Rxjs?",
+      "zh": "RxJS 是什麼？"
+    },
+    {
+      "start": 24.37,
+      "end": 26.75,
+      "en": "When should we use it and why?",
+      "zh": "何時應該使用它，為什麼？"
+    },
+    {
+      "start": 26.77,
+      "end": 29.35,
+      "en": "What benefits does it give us?",
+      "zh": "它能帶來什麼好處？"
+    },
+    {
+      "start": 29.38,
+      "end": 38.71,
+      "en": "Let's understand that by starting where we left off in the last lesson where we had here an example with three separate streams.",
+      "zh": "我們接續上一堂課的內容，從那個包含三個獨立串流的範例開始理解。"
+    },
+    {
+      "start": 38.71,
+      "end": 43.15,
+      "en": "Well, one typical thing that we want to do is to combine these streams together.",
+      "zh": "我們通常會想把這些串流組合起來。"
+    },
+    {
+      "start": 43.15,
+      "end": 54.82,
+      "en": "We would probably want to do something like after the user clicks on a certain part of the screen, we might want to wait for three seconds and only then start emitting the interval.",
+      "zh": "例如，使用者點擊畫面某個位置後，我們可能想等待三秒，然後才開始讓 interval 發出值。"
+    },
+    {
+      "start": 54.82,
+      "end": 60.98,
+      "en": "So if we would want to combine the streams in that way, we would have to do something like this.",
+      "zh": "如果想用這種方式組合串流，就必須寫成類似這樣。"
+    },
+    {
+      "start": 60.98,
+      "end": 68.69,
+      "en": "We would have to take this setTimeout wait for the click, then trigger here a set timeout and wait",
+      "zh": "我們得使用這個 setTimeout，先等待點擊，然後觸發 setTimeout，等待"
+    },
+    {
+      "start": 68.69,
+      "end": 73.28,
+      "en": "for three seconds and only then start the interval.",
+      "zh": "三秒，之後才啟動 interval。"
+    },
+    {
+      "start": 73.28,
+      "end": 82.16,
+      "en": "So we would have to completely nest these three callbacks together, creating what is known sometimes as callback hell.",
+      "zh": "因此，必須把這三個回呼完全巢狀嵌套在一起，形成有時所謂的「回呼地獄」。"
+    },
+    {
+      "start": 82.16,
+      "end": 86.48,
+      "en": "Let's have a look to see if indeed this behaves as one would expect.",
+      "zh": "我們來看看它是否確實如預期運作。"
+    },
+    {
+      "start": 86.48,
+      "end": 92.12,
+      "en": "So if we open here the console, we are going to see that no value gets emitted and this is normal.",
+      "zh": "開啟主控台，會看到沒有任何值被發出，這是正常的。"
+    },
+    {
+      "start": 92.12,
+      "end": 100.75999999999999,
+      "en": "Now if we click here somewhere on the application, we are going to see that three seconds after we are going to see here that the values are getting emitted.",
+      "zh": "現在，如果點擊應用程式中的某個位置，就會看到三秒後開始發出值。"
+    },
+    {
+      "start": 100.75999999999999,
+      "end": 104.81,
+      "en": "And we can see here even that the values are being emitted twice.",
+      "zh": "甚至可以看到這些值被發出了兩次。"
+    },
+    {
+      "start": 104.81,
+      "end": 108.35,
+      "en": "And that's because I clicked here on a mouse twice.",
+      "zh": "那是因為我點了兩次滑鼠。"
+    },
+    {
+      "start": 108.35,
+      "end": 112.67,
+      "en": "So I triggered two of these streams at the same time.",
+      "zh": "所以同時觸發了兩個這樣的串流。"
+    },
+    {
+      "start": 112.67,
+      "end": 119.3,
+      "en": "So as you can see, our typical JavaScript front end program is really a program that intends to combine",
+      "zh": "如你所見，一般的 JavaScript 前端程式，其實就是想把"
+    },
+    {
+      "start": 119.3,
+      "end": 128.06,
+      "en": "multiple types of streams, streams caused by user interaction, by backend requests, by timeouts intervals,",
+      "zh": "多種串流組合起來，包括使用者互動、後端請求、timeout、interval 產生的串流。"
+    },
+    {
+      "start": 128.06,
+      "end": 134.36,
+      "en": "all of those asynchronous events we want to combine together in order to produce a final result.",
+      "zh": "我們希望組合所有這些非同步事件，產生最後的結果。"
+    },
+    {
+      "start": 134.36,
+      "end": 138.2,
+      "en": "So all these streams have natively defined at the level of the browser.",
+      "zh": "這些串流在瀏覽器原生層級都有定義的"
+    },
+    {
+      "start": 138.2,
+      "end": 147.62,
+      "en": "This callback API that as we can see, is not very convenient if we are combining multiple of these streams of values together.",
+      "zh": "回呼 API。如你所見，組合多個數值串流時，這種 API 並不方便。"
+    },
+    {
+      "start": 147.62,
+      "end": 154.13,
+      "en": "So we are going to see a better way of combining streams other than using here the native callbacks.",
+      "zh": "所以我們要來看看比使用原生回呼更好的串流組合方式。"
+    },
+    {
+      "start": 154.13,
+      "end": 157.01,
+      "en": "We are going to introduce the Rxjs library.",
+      "zh": "接著介紹 RxJS 函式庫。"
+    },
+    {
+      "start": 157.19,
+      "end": 167.71,
+      "en": "Rxjs stands for Reactive Extensions for JavaScript and it's a library that makes it very simple to combine streams of values together in a maintainable way.",
+      "zh": "RxJS 是 Reactive Extensions for JavaScript 的縮寫，這個函式庫讓我們能以易於維護的方式，輕鬆組合數值串流。"
+    },
+    {
+      "start": 167.72,
+      "end": 174.35,
+      "en": "It's an extension to standard JavaScript because the plain JavaScript version that we have in our browsers",
+      "zh": "它是標準 JavaScript 的擴充，因為瀏覽器裡的一般 JavaScript"
+    },
+    {
+      "start": 174.38,
+      "end": 180.59,
+      "en": "only has this callback interface that really does not scale well in complexity.",
+      "zh": "只有這種回呼介面，複雜度增加時就很難應付。"
+    },
+    {
+      "start": 180.59,
+      "end": 189.31,
+      "en": "We start having here lot of nested code and our program starts to become more and more hard to read and reason about.",
+      "zh": "程式開始出現大量巢狀程式碼，越來越難閱讀，也越來越難推敲。"
+    },
+    {
+      "start": 189.31,
+      "end": 192.25,
+      "en": "Now that we understand well, what is rxjs?",
+      "zh": "現在我們已經理解什麼是 RxJS，"
+    },
+    {
+      "start": 192.28,
+      "end": 194.86,
+      "en": "What concrete problem does it solve?",
+      "zh": "以及它具體解決什麼問題。"
+    },
+    {
+      "start": 194.86,
+      "end": 202.69,
+      "en": "And now that we understand well the basic notion of stream of values, let's now start diving deeper into Rxjs.",
+      "zh": "也理解數值串流的基本概念，接著就來更深入認識 RxJS。"
+    },
+    {
+      "start": 202.72,
+      "end": 208.48,
+      "en": "We are going to introduce the library and we're going to cover its key notion, the observable.",
+      "zh": "我們會介紹這個函式庫，並講解它最關鍵的概念：Observable。"
+    },
+    {
+      "start": 208.48,
+      "end": 211.39,
+      "en": "This is coming right up in the next lesson.",
+      "zh": "下一堂課馬上開始。"
+    }
+  ]
+}

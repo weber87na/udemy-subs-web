@@ -1,0 +1,361 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28719594",
+  "title": "Angular Material Date Picker",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a072d4c3553c32986b1734cfdf455a48573fff430a19ef92060298bf10c5cc2f",
+  "cues": [
+    {
+      "start": 3.81,
+      "end": 5.88,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.12,
+      "end": 12.99,
+      "en": "In this new lesson, we're going to talk about one of the most powerful components of angular material, which is the date picker.",
+      "zh": "這一堂介紹 Angular Material 最強大的元件之一：日期選擇器。"
+    },
+    {
+      "start": 13.32,
+      "end": 22.29,
+      "en": "We're going to be using the date picker to select the date here in the released at field of our reactive form that we have here on this simple component.",
+      "zh": "我們會使用日期選擇器，編輯這個簡單元件中回應式表單的 releasedAt 欄位。"
+    },
+    {
+      "start": 22.5,
+      "end": 24.69,
+      "en": "We have the form filled, already defined.",
+      "zh": "表單欄位已經定義好了。"
+    },
+    {
+      "start": 24.69,
+      "end": 30.18,
+      "en": "This is the required field, with the default value being today's date.",
+      "zh": "它是必填欄位，預設值是今天。"
+    },
+    {
+      "start": 30.54,
+      "end": 36,
+      "en": "Let's then switch to the template of this form and let's have here our new form filled.",
+      "zh": "切換到表單範本，加入新的表單欄位。"
+    },
+    {
+      "start": 36.24,
+      "end": 41.04,
+      "en": "For that, we're going to create here a new material form field directive.",
+      "zh": "先加入 mat-form-field 指令。"
+    },
+    {
+      "start": 41.31,
+      "end": 45.78,
+      "en": "And let's give it here, for example, the outline appearance.",
+      "zh": "例如使用 outline 外觀。"
+    },
+    {
+      "start": 46.14,
+      "end": 49.98,
+      "en": "This is going to make the speaker stand out in the form a little bit more.",
+      "zh": "讓日期選擇器在表單中更醒目。"
+    },
+    {
+      "start": 50.04,
+      "end": 54.72,
+      "en": "Now, the date picker is usually made out of two different parts.",
+      "zh": "日期選擇器通常由兩部分組成。"
+    },
+    {
+      "start": 54.87,
+      "end": 62.52,
+      "en": "One is a plain input field like we have added here in our first form field, where the user can input",
+      "zh": "一部分是一般輸入欄位，像先前加入的第一個欄位，使用者可以"
+    },
+    {
+      "start": 62.52,
+      "end": 67.9,
+      "en": "the data manually by typing it using the keyboard next to this input.",
+      "zh": "用鍵盤手動輸入日期；在輸入欄位旁邊，"
+    },
+    {
+      "start": 67.92,
+      "end": 70.92,
+      "en": "We're going to have the date picker itself.",
+      "zh": "則有日期選擇器本身。"
+    },
+    {
+      "start": 71.07,
+      "end": 78.84,
+      "en": "This is where the user can select the date from a calendar popup that the user can use to navigate through months and years.",
+      "zh": "使用者可以從彈出的日曆選擇日期，並瀏覽不同月份和年份。"
+    },
+    {
+      "start": 79.08,
+      "end": 85.08,
+      "en": "So let's start with the first part of our form field, which is going to be the plain A.T.M. input.",
+      "zh": "先建立表單欄位的第一部分，也就是一般的 HTML input。"
+    },
+    {
+      "start": 85.28999999999999,
+      "end": 95.64,
+      "en": "Again, if we want to turn this into an angular material input with the floating place holder and all the other features, we need to adhere to the Mat Input Directive.",
+      "zh": "再提醒一次，若要有浮動提示等 Angular Material 輸入欄位功能，就必須加上 matInput 指令。"
+    },
+    {
+      "start": 95.64,
+      "end": 102.03,
+      "en": "Otherwise these will not work, then we want to link this input to a form control.",
+      "zh": "否則不會生效；接著將輸入欄位連到表單控制項。"
+    },
+    {
+      "start": 102.09,
+      "end": 111.12,
+      "en": "So for that, as usual, we're going to be using here the Form Control Name Directive, and we want to link this to the released at form field.",
+      "zh": "一樣使用 formControlName，將它連到 releasedAt 表單欄位。"
+    },
+    {
+      "start": 111.3,
+      "end": 115.32,
+      "en": "Let's also quickly add here a placeholder for this field.",
+      "zh": "也替欄位加入提示文字。"
+    },
+    {
+      "start": 115.59,
+      "end": 118.68,
+      "en": "Let's say that this is the release date field.",
+      "zh": "這裡寫 Release date。"
+    },
+    {
+      "start": 118.97999999999999,
+      "end": 124.53,
+      "en": "So now we have added here an input that the user can use to type in the data manually.",
+      "zh": "這樣就有一個能手動輸入日期的欄位。"
+    },
+    {
+      "start": 124.62,
+      "end": 130.77,
+      "en": "At the end of this input field, we want to have a little calendar icon that the user can use to click",
+      "zh": "我們希望在欄位尾端放一個小日曆圖示，讓使用者點擊"
+    },
+    {
+      "start": 130.77,
+      "end": 136.86,
+      "en": "and open a calendar from which the user can select a date before adding the icon.",
+      "zh": "並開啟日曆選擇日期；不過，加入圖示之前，"
+    },
+    {
+      "start": 136.89,
+      "end": 141.32999999999998,
+      "en": "Let's have here the popup that the user is going to open to choose the date.",
+      "zh": "先建立用來選日期的彈出面板。"
+    },
+    {
+      "start": 141.63,
+      "end": 146.64,
+      "en": "The popup is under the form of the mat date picker calendar.",
+      "zh": "這個面板就是 mat-datepicker 日曆。"
+    },
+    {
+      "start": 146.88,
+      "end": 152.28,
+      "en": "So this is the overlay element containing the dates that the user is going to select from.",
+      "zh": "它是一個浮動面板元素，包含使用者可以選擇的日期。"
+    },
+    {
+      "start": 152.52,
+      "end": 160.17000000000002,
+      "en": "Now all we have to do is to link this overlay element, which is by default close to this input field.",
+      "zh": "接著將預設關閉的面板連到輸入欄位。"
+    },
+    {
+      "start": 160.41,
+      "end": 166.11,
+      "en": "The way that this will work is that when the user clicks here in these input field, or whenever the",
+      "zh": "運作方式是，使用者點擊這個輸入欄位，或"
+    },
+    {
+      "start": 166.11,
+      "end": 177.99,
+      "en": "user clicks on the open calendar icon, then this overlay element that is currently hidden is going to be displayed to the user below the input field or next to it.",
+      "zh": "點擊開啟日曆的圖示時，就會將目前隱藏的面板顯示在欄位下方或旁邊。"
+    },
+    {
+      "start": 178.02,
+      "end": 183.32,
+      "en": "We can configure the positioning of the date Typekit to link these two elements together.",
+      "zh": "日期選擇器的位置可以設定；要將這兩個元素連在一起，"
+    },
+    {
+      "start": 183.33,
+      "end": 187.74,
+      "en": "The first thing that we need to do is to give here a template name to the date be.",
+      "zh": "首先必須替日期選擇器建立範本參考名稱。"
+    },
+    {
+      "start": 188.28,
+      "end": 196.07999999999998,
+      "en": "So let's call this the released at bigger and now all we have to do is to add here at the end of the",
+      "zh": "這裡叫 releasedAtPicker，接著要在"
+    },
+    {
+      "start": 196.07999999999998,
+      "end": 203.19,
+      "en": "input field, the icon that is going to open the calendar so we can add that icon by using the month",
+      "zh": "輸入欄位尾端加入能開啟日曆的圖示，可以使用"
+    },
+    {
+      "start": 203.31,
+      "end": 212.22,
+      "en": "date picker toggle directive that the picker toggle is going to be the component that is going to link these two elements together.",
+      "zh": "mat-datepicker-toggle 指令；這個切換元件會把兩個元素連起來。"
+    },
+    {
+      "start": 212.57999999999998,
+      "end": 219.26,
+      "en": "First, let's configure the positioning of the toggle, so we want to put this at the end of the input field.",
+      "zh": "先設定切換圖示的位置，放在輸入欄位尾端。"
+    },
+    {
+      "start": 219.27,
+      "end": 225.12,
+      "en": "So as we have seen in an earlier lesson, we can do so by using here the Material Suffix Directive.",
+      "zh": "如前面介紹的，可以使用 matSuffix 指令。"
+    },
+    {
+      "start": 225.39,
+      "end": 230.07,
+      "en": "This is going to place this toggle button at the end of this input field.",
+      "zh": "它會將切換按鈕放在輸入欄位尾端。"
+    },
+    {
+      "start": 230.46,
+      "end": 241.08,
+      "en": "And now we need to tell to the date picker toggle which overlay it should control, and we're going to do that using the four attribute to it.",
+      "zh": "接著透過 for 屬性，告訴日期選擇器切換元件應該控制哪個面板。"
+    },
+    {
+      "start": 241.08,
+      "end": 249,
+      "en": "We need to pass a template reference to an overlay and in our case, is going to be released at peak date picker.",
+      "zh": "傳入面板的範本參考，這裡就是 releasedAtPicker。"
+    },
+    {
+      "start": 249.42,
+      "end": 254.75,
+      "en": "So now we have linked our we could toggle to the overly.",
+      "zh": "現在切換元件已經連到面板了。"
+    },
+    {
+      "start": 255.03,
+      "end": 264.75,
+      "en": "So now all we have to do is to link our input also to the same overlay, and we can do so by applying here the directive.",
+      "zh": "接下來也把輸入欄位連到同一個面板，使用"
+    },
+    {
+      "start": 265.03,
+      "end": 270.75,
+      "en": "But the picture here, we need to pass in a reference to the picker model.",
+      "zh": "matDatepicker 指令，並傳入日期選擇器的參考。"
+    },
+    {
+      "start": 270.75,
+      "end": 272.76,
+      "en": "So we have here the template reference.",
+      "zh": "這裡已經有範本參考，"
+    },
+    {
+      "start": 272.76,
+      "end": 276.04,
+      "en": "Let's pass it here to our they'd be directive.",
+      "zh": "把它傳給 matDatepicker 指令。"
+    },
+    {
+      "start": 276.06,
+      "end": 280.77,
+      "en": "And with this, we have finished the initial implementation of our date picker.",
+      "zh": "如此就完成日期選擇器的初步實作。"
+    },
+    {
+      "start": 280.98,
+      "end": 282.81,
+      "en": "Everything is linked together.",
+      "zh": "各部分都已經連在一起。"
+    },
+    {
+      "start": 282.81,
+      "end": 289.71,
+      "en": "These two elements are configured to control this particular date picker overlay now before trying these out.",
+      "zh": "這兩個元素都設定為控制同一個日期選擇器面板；測試之前，"
+    },
+    {
+      "start": 289.74,
+      "end": 292.83,
+      "en": "Let's quickly switch back here to our component.",
+      "zh": "先快速回到元件。"
+    },
+    {
+      "start": 293.07,
+      "end": 295.54,
+      "en": "Let's change slightly the initialization date.",
+      "zh": "稍微修改初始日期。"
+    },
+    {
+      "start": 295.56,
+      "end": 298.56,
+      "en": "Let's set this to some value in the past.",
+      "zh": "將它設成過去的某個日期。"
+    },
+    {
+      "start": 298.8,
+      "end": 299.83,
+      "en": "For example, these.",
+      "zh": "例如這個值。"
+    },
+    {
+      "start": 299.95,
+      "end": 309.28,
+      "en": "Wait here, if we now try these out, we're going to see that our picture is already working correctly so we can see here the initial value that we have defined.",
+      "zh": "測試時，可以看到日期選擇器已經正常運作，並顯示設定好的初始值。"
+    },
+    {
+      "start": 309.55,
+      "end": 318.49,
+      "en": "We can edit the data manually and if we click here on this overlay, here is the typical date picture we can navigate from month to month.",
+      "zh": "可以手動編輯日期，點擊面板後也能看到一般的日期選擇器，逐月瀏覽。"
+    },
+    {
+      "start": 318.61,
+      "end": 324.49,
+      "en": "We can navigate here directly to a given year, and from there we can select a given day.",
+      "zh": "也可以直接前往某一年，再選擇某一天。"
+    },
+    {
+      "start": 324.58,
+      "end": 331.81,
+      "en": "Once we select the day, the overlay closes and the date is selected here as expected, a very useful",
+      "zh": "選取日期後，面板會關閉，日期也會如預期更新；另外有個實用"
+    },
+    {
+      "start": 331.81,
+      "end": 338.23,
+      "en": "feature that you might need in your application is the ability to highlight some of the elements here",
+      "zh": "功能可能會用在應用程式中，就是醒目標示日曆裡的某些元素。"
+    },
+    {
+      "start": 338.40999999999997,
+      "end": 348.67,
+      "en": "in our calendar, for example, to highlight certain months, such as, for example, having a certain event on that month that could be useful for a calendar application.",
+      "zh": "例如標示某些月份，指出該月份有事件；這對行事曆應用程式很有用。"
+    },
+    {
+      "start": 348.85,
+      "end": 356.23,
+      "en": "So in our next lesson, we are going to see how to implement this feature of highlighting certain dates in our calendar.",
+      "zh": "所以下一堂會介紹如何在日曆中醒目標示特定日期。"
+    }
+  ]
+}

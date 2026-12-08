@@ -1,0 +1,835 @@
+{
+  "courseId": "2195176",
+  "lectureId": "25110356",
+  "title": "Typescript integration",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d535200decda6a700bdb2d10e539ce51b3234e98f89dd94558a94407b035a996",
+  "cues": [
+    {
+      "start": 2.02,
+      "end": 9,
+      "en": "In this video, we are going to take a look on how we can implement the typescript into our chrome extension,",
+      "zh": "這支影片，要看如何把 TypeScript 整合進 Chrome 擴充功能。"
+    },
+    {
+      "start": 9.13,
+      "end": 18.78,
+      "en": "if you don't know, then typescript is a superset of JavaScript, which gives us access to very good tools such as static, checking out the completion.",
+      "zh": "如果不知道，TypeScript 是 JavaScript 的超集，提供很好用的工具，例如靜態檢查、自動完成，"
+    },
+    {
+      "start": 18.79,
+      "end": 22.7,
+      "en": "And basically we can check errors even when we are just writing a code.",
+      "zh": "基本上，寫程式時，就能檢查出錯誤，"
+    },
+    {
+      "start": 22.72,
+      "end": 24.16,
+      "en": "It's very handy to have it.",
+      "zh": "非常方便。"
+    },
+    {
+      "start": 24.19,
+      "end": 26.21,
+      "en": "That's why I'm going to show you how we can do it.",
+      "zh": "所以，我要示範怎麼做。"
+    },
+    {
+      "start": 26.29,
+      "end": 31.56,
+      "en": "So far we have been writing the script inside the JavaScript and we don't have the typescript yet.",
+      "zh": "目前，我們都在 JavaScript 檔寫指令碼，還沒有 TypeScript。"
+    },
+    {
+      "start": 31.57,
+      "end": 37.66,
+      "en": "So the first thing to do is we need to install the typescript as a developer dependency.",
+      "zh": "第一步，把 TypeScript 安裝為開發相依套件，"
+    },
+    {
+      "start": 37.66,
+      "end": 46.18,
+      "en": "So we've tried TypeScript Dash, Dash, save the day and this will install the typescript for us as a developer dependency.",
+      "zh": "安裝 typescript，使用 --save-dev，讓它成為 developer dependency。"
+    },
+    {
+      "start": 46.33,
+      "end": 53.62,
+      "en": "Now, if we go and take a look in the packages and fail, we can see the typescript has been added as a developer dependency here.",
+      "zh": "到 package.json，可以看到 TypeScript 已加入 devDependencies，"
+    },
+    {
+      "start": 53.83,
+      "end": 55.99,
+      "en": "This means we have to type script installed.",
+      "zh": "代表已經安裝完成。"
+    },
+    {
+      "start": 56.11,
+      "end": 67.5,
+      "en": "So the next step, what we need to do is to create a new file, but outside of our source file, because it will not be part of the extension code, which will be uploading to the marketplace.",
+      "zh": "下一步，建立新檔案，但放在 src 外面，因為它不是要上傳商店的擴充功能程式碼，"
+    },
+    {
+      "start": 67.51,
+      "end": 72.28,
+      "en": "So it will be outside of the source file and this file will be called the config.",
+      "zh": "所以，放在 src 外，檔名是 tsconfig，"
+    },
+    {
+      "start": 72.78999999999999,
+      "end": 79.52,
+      "en": "Jassam, this is configured, Jason is a configuration file and it's like a rules for typescript so it knows what to do.",
+      "zh": ".json。Tsconfig.json 是設定檔，像是 TypeScript 的規則，告訴它要做什麼。"
+    },
+    {
+      "start": 79.66,
+      "end": 81.81,
+      "en": "So in here, we will define some rules.",
+      "zh": "在這裡定義一些規則。"
+    },
+    {
+      "start": 81.82,
+      "end": 83.74,
+      "en": "So the first of all is the property.",
+      "zh": "首先，是這個屬性，"
+    },
+    {
+      "start": 83.74,
+      "end": 89.7,
+      "en": "And as we can see, we are already getting some of the completion is called compiler options in here.",
+      "zh": "可以看到，已經有自動完成，叫 compilerOptions，"
+    },
+    {
+      "start": 89.71000000000001,
+      "end": 93.75999999999999,
+      "en": "We are going to specify where and how the typescript will be compiled.",
+      "zh": "在這裡指定 TypeScript 如何編譯，以及編譯到哪裡。"
+    },
+    {
+      "start": 94.24000000000001,
+      "end": 104.72999999999999,
+      "en": "So we need to specify here the output directory, which we can call just this, which means when we compile the typescript files, then it will be outputted over here.",
+      "zh": "先指定 outDir，這裡叫 dist，表示編譯 TypeScript 後，輸出到這裡。"
+    },
+    {
+      "start": 104.74000000000001,
+      "end": 109.24000000000001,
+      "en": "So a new directory will be created and we will see the code inside.",
+      "zh": "它會建立新目錄，裡面能看到程式碼。"
+    },
+    {
+      "start": 109.42,
+      "end": 112.78,
+      "en": "The next step is to add a property called Algiers.",
+      "zh": "再加上 allowJs 屬性，"
+    },
+    {
+      "start": 112.9,
+      "end": 119.28999999999999,
+      "en": "And so the through and the third is the target, which means to what, the JavaScript we want to compile",
+      "zh": "設為 true。第三個是 target，表示要把 TypeScript 編譯成哪個，"
+    },
+    {
+      "start": 119.28999999999999,
+      "end": 130.36,
+      "en": "the typescript I will just put here S5, but we can see if we hit control space that there are multiple XML script three five six, 2015, 16 and so on.",
+      "zh": "JavaScript 版本。我先選 ES5，但按 Ctrl+Space，可以看到還有 ECMAScript 3、5、6、2015、2016 等。"
+    },
+    {
+      "start": 130.54,
+      "end": 135.8,
+      "en": "But just to stay safe, I will choose it is five after the compiler options have been defined.",
+      "zh": "為了保守，先選 ES5。Compiler Options 設好後，"
+    },
+    {
+      "start": 135.97,
+      "end": 146.06,
+      "en": "The next step we are going outside and specify appropriate to include, which is an array and you want to specify where the typescript files basically are in what folder.",
+      "zh": "在外面再指定 include，值是陣列，表示 TypeScript 檔案在哪些資料夾。"
+    },
+    {
+      "start": 146.14,
+      "end": 152.62,
+      "en": "So in our case it's actually the source folder, which is this one in here we will have all JavaScript",
+      "zh": "這裡是 src 資料夾，在裡面會有所有 JavaScript，"
+    },
+    {
+      "start": 152.62,
+      "end": 163.06,
+      "en": "files, maybe folders inside folders not necessarily just on the first surface level, but we can have JavaScript file inside another folder and nested folders as well.",
+      "zh": "檔案，也可能有巢狀資料夾，不一定只有第一層，還可能在另一層，甚至更多層中。"
+    },
+    {
+      "start": 163.24,
+      "end": 173.62,
+      "en": "That's why we are going to use a symbol like this that we want the typescript check, also the nested folders we save and we are basically done with the typescript configuration.",
+      "zh": "所以，使用這樣的模式，讓 TypeScript 也檢查巢狀資料夾。儲存後，設定基本上就完成了。"
+    },
+    {
+      "start": 173.8,
+      "end": 179.34,
+      "en": "Now, the next step is actually to convert the JavaScript to the typescript files.",
+      "zh": "下一步，真正把 JavaScript 檔改成 TypeScript。"
+    },
+    {
+      "start": 179.35,
+      "end": 188.27,
+      "en": "So how we can do it is basically just click on the file Hidari name and basically just change the JSA to this.",
+      "zh": "做法是重新命名，把 .js 改成 .ts，"
+    },
+    {
+      "start": 188.32,
+      "end": 197.8,
+      "en": "So this way we are saying that this is typescript file, so I will do it for all the rest, the background, script, the content and all others.",
+      "zh": "這樣，就表示是 TypeScript 檔。我會把其他背景、內容等指令碼，也都改掉。"
+    },
+    {
+      "start": 197.82999999999998,
+      "end": 201.91,
+      "en": "As you can see, I'm also getting different colors because it's not that easy.",
+      "zh": "可以看到，顏色也變了，因為事情沒那麼簡單，"
+    },
+    {
+      "start": 201.91,
+      "end": 204.72,
+      "en": "Just changing the jazz to D extension.",
+      "zh": "不是只把 .js 改成 .ts，"
+    },
+    {
+      "start": 204.75,
+      "end": 208.32999999999998,
+      "en": "We have to go inside and see if we are getting any errors.",
+      "zh": "還得進去看看有沒有錯誤。"
+    },
+    {
+      "start": 208.32999999999998,
+      "end": 211.48,
+      "en": "So inside the background, yes, we are not getting any errors.",
+      "zh": "background 檔中沒有錯誤，"
+    },
+    {
+      "start": 211.48,
+      "end": 222.46,
+      "en": "We can go to the next one in the background messaging typescript file, we can see that we have error on line four and it's saying that the response, the function which we are passing from the messaging,",
+      "zh": "下一個 background-messaging.ts，第四行出錯，說這個回應函式，"
+    },
+    {
+      "start": 222.46,
+      "end": 224.11,
+      "en": "it's taking an argument.",
+      "zh": "需要一個引數。"
+    },
+    {
+      "start": 224.11,
+      "end": 227.5,
+      "en": "So this response is actually coming from content messaging script.",
+      "zh": "這個 response，其實對應到 content-messaging，"
+    },
+    {
+      "start": 227.5,
+      "end": 233.41,
+      "en": "So if we go inside, then it is the second parameter function which can have an argument.",
+      "zh": "裡面的第二個參數函式，它可以接收引數。"
+    },
+    {
+      "start": 233.41,
+      "end": 239.29,
+      "en": "So if you look at the method signature, then we can see that the response callback takes also the parameter.",
+      "zh": "查看方法簽章，可以看到 response callback 也接受參數，"
+    },
+    {
+      "start": 239.38,
+      "end": 241.24,
+      "en": "So we can put the parameter here.",
+      "zh": "所以，可以在這裡加上參數，"
+    },
+    {
+      "start": 241.36,
+      "end": 246.91,
+      "en": "We can call it just response and we don't have to necessarily use it, but we could just keep it here.",
+      "zh": "就叫 response。不一定要用它，但先保留，"
+    },
+    {
+      "start": 246.91,
+      "end": 250.24,
+      "en": "So we know that the response is available here.",
+      "zh": "讓我們知道這裡有回應可用。"
+    },
+    {
+      "start": 250.42,
+      "end": 256.33,
+      "en": "Now, we can go back to background messaging and in here we have to pass some argument.",
+      "zh": "再回 background-messaging，這裡也必須傳一個引數，"
+    },
+    {
+      "start": 256.33,
+      "end": 258.31,
+      "en": "But we know we are not using that argument.",
+      "zh": "但我們知道，目前沒有使用，"
+    },
+    {
+      "start": 258.31,
+      "end": 261.04,
+      "en": "So we can just pass empty string, for example.",
+      "zh": "所以，例如傳空字串即可。"
+    },
+    {
+      "start": 261.16,
+      "end": 267.4,
+      "en": "But in case we would have inside the content script, if we have been using that argument, for example,",
+      "zh": "如果內容指令碼中真的有使用這個引數，"
+    },
+    {
+      "start": 267.4,
+      "end": 273.47,
+      "en": "we can just construct a response like this, then the argument which is here would be the one here.",
+      "zh": "就可以像這樣處理回應，這邊的引數就會對應那邊，"
+    },
+    {
+      "start": 273.49,
+      "end": 277.6,
+      "en": "So in this case would be empty string, but we could just go look, hello world.",
+      "zh": "現在是空字串，但也可以寫 Hello World，"
+    },
+    {
+      "start": 278.08,
+      "end": 285.28,
+      "en": "And then this argument or basically this function would be executed with this argument.",
+      "zh": "函式就會使用這個引數執行，"
+    },
+    {
+      "start": 285.4,
+      "end": 289.81,
+      "en": "And then this argument basically, as you can see, would be just Conesa looked.",
+      "zh": "如你所見，最後會把引數用 console.log 印出來。"
+    },
+    {
+      "start": 289.9,
+      "end": 291.90999999999997,
+      "en": "I think I would just keep it here so we know.",
+      "zh": "我先保留這樣，方便理解。"
+    },
+    {
+      "start": 292.06,
+      "end": 294.4,
+      "en": "So basically we are done with background messaging.",
+      "zh": "background-messaging 基本上完成，"
+    },
+    {
+      "start": 294.4,
+      "end": 295.45,
+      "en": "We have no more errors.",
+      "zh": "沒有其他錯誤。"
+    },
+    {
+      "start": 295.45,
+      "end": 298.39,
+      "en": "We can continue to content inside the content.",
+      "zh": "接著進到 content。"
+    },
+    {
+      "start": 298.39,
+      "end": 301.51,
+      "en": "If we scroll down, we can actually see that we do.",
+      "zh": "往下捲，可以看到，"
+    },
+    {
+      "start": 301.53,
+      "end": 309.65,
+      "en": "We have some errors here, for example, on Keat Element by Idy, and it says that property checked does not exist on type HDMI element.",
+      "zh": "這裡有錯誤，例如 getElementById，顯示 HTMLElement 型別沒有 checked 屬性。"
+    },
+    {
+      "start": 310.23,
+      "end": 315.38,
+      "en": "So the thing is that this actually returns by default estimate element.",
+      "zh": "因為它預設回傳 HTMLElement，"
+    },
+    {
+      "start": 315.54,
+      "end": 325.33,
+      "en": "But we know that in reality we are actually targeting the input element and we know that the input element does have the checked property.",
+      "zh": "但我們知道，實際選到的是 input，而且 input 有 checked 屬性。"
+    },
+    {
+      "start": 325.35,
+      "end": 327.7,
+      "en": "So we have two options how we can go about it.",
+      "zh": "有兩種做法，"
+    },
+    {
+      "start": 327.72,
+      "end": 331.44,
+      "en": "We can typecast it actually to implement.",
+      "zh": "可以把它斷言為 input 型別，"
+    },
+    {
+      "start": 331.5,
+      "end": 334.83,
+      "en": "So we wrap this inside parentheses and right.",
+      "zh": "用括號包起來，再寫，"
+    },
+    {
+      "start": 334.83,
+      "end": 338.40999999999997,
+      "en": "S HDMI input element.",
+      "zh": "as HTMLInputElement，"
+    },
+    {
+      "start": 338.43,
+      "end": 340.74,
+      "en": "And now this way, the error is gone.",
+      "zh": "這樣，錯誤就消失了。"
+    },
+    {
+      "start": 340.92,
+      "end": 342.23,
+      "en": "What else we can do?",
+      "zh": "還能怎麼做？"
+    },
+    {
+      "start": 342.36,
+      "end": 346.53,
+      "en": "We can actually take this outside and we can store it in the property.",
+      "zh": "可以把它抽出來，存到變數，"
+    },
+    {
+      "start": 346.53,
+      "end": 353.64,
+      "en": "We can call concerting checkbook's and we can say that this will be the HDMI input element and then",
+      "zh": "叫 settingCheckbox，指定型別是 HTMLInputElement，"
+    },
+    {
+      "start": 353.64,
+      "end": 359.01,
+      "en": "we can just call it variable setting check box and say checked is equal to is a label.",
+      "zh": "接著，就能使用 settingCheckbox.checked，設為 isEnabled。"
+    },
+    {
+      "start": 359.13,
+      "end": 364.84,
+      "en": "But because now we are using TypeScript and for example, we are typecasting this value to actual input",
+      "zh": "因為現在用了 TypeScript，例如把這個值斷言成 input，"
+    },
+    {
+      "start": 365.07,
+      "end": 371.94,
+      "en": "and then we can actually even see what other properties are available and we get always this cool type checking.",
+      "zh": "就能看到其他可用屬性，也會一直有這種型別檢查，"
+    },
+    {
+      "start": 371.95,
+      "end": 378.93,
+      "en": "So in case you missed something or just write something which does not exist, then you see immediately while you are writing the code.",
+      "zh": "如果漏了什麼，或寫不存在的屬性，打字時立刻就能發現。"
+    },
+    {
+      "start": 379.12,
+      "end": 381.17,
+      "en": "So let's reverse this back to check.",
+      "zh": "把它改回 checked。"
+    },
+    {
+      "start": 381.24,
+      "end": 391.49,
+      "en": "So we fixed this typescript error and if someone somewhere down the line would be programming and would try to change something on the something checkbox, then he would be restricted by the type.",
+      "zh": "這個 TypeScript 錯誤修好了。之後其他人寫程式，想改 settingCheckbox 時，也會受到型別限制。"
+    },
+    {
+      "start": 391.5,
+      "end": 393.15,
+      "en": "So let's continue to the next one.",
+      "zh": "繼續下一個。"
+    },
+    {
+      "start": 393.3,
+      "end": 395.22,
+      "en": "As we can see, we have the same error here.",
+      "zh": "可以看到，這裡有相同錯誤，"
+    },
+    {
+      "start": 395.31,
+      "end": 398.69,
+      "en": "So in this case, we can extract this a new variable.",
+      "zh": "同樣，抽出一個新變數，"
+    },
+    {
+      "start": 398.85,
+      "end": 400.11,
+      "en": "So think checkbook.",
+      "zh": "叫 settingCheckbox，"
+    },
+    {
+      "start": 400.11,
+      "end": 403.01,
+      "en": "This will be equal to exactly the same as before the boat.",
+      "zh": "使用與剛才相同的做法，"
+    },
+    {
+      "start": 403.14,
+      "end": 405.42,
+      "en": "And now we can just use this over here.",
+      "zh": "再把這裡換成它，"
+    },
+    {
+      "start": 405.54,
+      "end": 407.99,
+      "en": "So it will look something like this and we are done.",
+      "zh": "像這樣，就完成了。"
+    },
+    {
+      "start": 408.18,
+      "end": 417.23,
+      "en": "We can continue and we can see here we have one last error which says if we hover over that property style does not exist on type of element.",
+      "zh": "繼續，最後還有一個錯誤，游標移上去，會看到 Element 型別沒有 style 屬性。"
+    },
+    {
+      "start": 417.39,
+      "end": 428.7,
+      "en": "So what we know is that in the previous lecture where I was actually using this one or a few lectures behind that, we are actually targeting a buddy, which is a legitimate element, and we are changing",
+      "zh": "我們知道，前幾堂使用它時，實際選到的是頁面主體，一個 HTMLElement，並且要改，"
+    },
+    {
+      "start": 428.7,
+      "end": 434.4,
+      "en": "the style to background color black so we can take this to a new variable just so it looks better.",
+      "zh": "style.backgroundColor 為 black。先抽成新變數，看起來更清楚，"
+    },
+    {
+      "start": 434.4,
+      "end": 442.02,
+      "en": "We can call it the website buddy, and we can typecast it as the HTML element, not input element, just HDMI element.",
+      "zh": "叫 websiteBody，斷言為 HTMLElement，這次不是 HTMLInputElement，只是 HTMLElement。"
+    },
+    {
+      "start": 442.02,
+      "end": 447.21,
+      "en": "And now we can just say we're outside the body, the style, and we are changing the background colour.",
+      "zh": "接著就能用 websiteBody.style，修改背景顏色。"
+    },
+    {
+      "start": 447.33,
+      "end": 453,
+      "en": "And moreover, again, we can see what all other attributes we can access and we are done with the content script.",
+      "zh": "而且，同樣能看到其他可存取的屬性。內容指令碼完成了。"
+    },
+    {
+      "start": 453,
+      "end": 455.24,
+      "en": "So we have one more file to fix.",
+      "zh": "還有一個檔案要修，"
+    },
+    {
+      "start": 455.3,
+      "end": 456.93,
+      "en": "Let's talk about content messaging.",
+      "zh": "也就是 content-messaging。"
+    },
+    {
+      "start": 456.93,
+      "end": 462.69,
+      "en": "And again, we can see here the callback functions requires a parameter so we can pass empty string.",
+      "zh": "同樣，這裡的 callback 函式需要參數，可以傳空字串，"
+    },
+    {
+      "start": 462.75,
+      "end": 471.45,
+      "en": "But this callback which is being executed, is actually the one from background messaging and it's the one here inside the send the message.",
+      "zh": "它對應的是 background-messaging 中，sendMessage 裡的那個 callback，"
+    },
+    {
+      "start": 471.45,
+      "end": 475.17,
+      "en": "So it's this function which can have the parameter here.",
+      "zh": "也就是這個可以接收參數的函式，"
+    },
+    {
+      "start": 475.17,
+      "end": 479.1,
+      "en": "And this parameter is the parameter which we are passing here.",
+      "zh": "參數會來自這裡傳入的值。"
+    },
+    {
+      "start": 479.19,
+      "end": 483.17,
+      "en": "But in the demo which I was using, we did not need any parameter.",
+      "zh": "但示範中，我沒有使用參數。"
+    },
+    {
+      "start": 483.27,
+      "end": 487.11,
+      "en": "And so now we are done basically we converting our files to typescript.",
+      "zh": "基本上，現在已把所有檔案轉成 TypeScript。"
+    },
+    {
+      "start": 487.14,
+      "end": 489.81,
+      "en": "But let me show you one more thing, which we can also do now.",
+      "zh": "不過，再展示一個現在能做的事，"
+    },
+    {
+      "start": 489.81,
+      "end": 491.66,
+      "en": "We can actually define a functions.",
+      "zh": "我們可以定義函式，"
+    },
+    {
+      "start": 491.7,
+      "end": 497.4,
+      "en": "Let's call this one get a name and let's say we require some property.",
+      "zh": "叫 getName，假設需要一個參數，"
+    },
+    {
+      "start": 497.46,
+      "end": 500.88,
+      "en": "Let's go into the and this will be a number.",
+      "zh": "叫 id，型別是 number，"
+    },
+    {
+      "start": 501,
+      "end": 503.31,
+      "en": "So we're not able to do this before.",
+      "zh": "以前不能這樣指定。"
+    },
+    {
+      "start": 503.43,
+      "end": 508.74,
+      "en": "And now we can see that this idea, when we try to use it in a context, then it's a number.",
+      "zh": "現在，可以看到，在函式中使用 id 時，它是 number，"
+    },
+    {
+      "start": 508.77,
+      "end": 512.58,
+      "en": "So we would not be able to use functions which we use on the string.",
+      "zh": "所以，不能呼叫那些字串才有的方法。"
+    },
+    {
+      "start": 512.73,
+      "end": 516.37,
+      "en": "So let's say we just return this idea just like this.",
+      "zh": "假設直接回傳 id，"
+    },
+    {
+      "start": 516.39,
+      "end": 525.18,
+      "en": "So now when we hover over it, we can see that this function code name is taking one parameter ID number and returning that number basically.",
+      "zh": "游標移上去，就會看到 getName 接受一個 number 型別的 id，並回傳這個 number。"
+    },
+    {
+      "start": 525.21,
+      "end": 533.61,
+      "en": "So if we try to use this function somewhere, for example, here, get the name, then we can see if we try to pass a string, then we are already getting error.",
+      "zh": "如果在其他地方使用 getName，試著傳入字串，立刻就會出錯，"
+    },
+    {
+      "start": 533.76,
+      "end": 536.9,
+      "en": "So if I try to pass atomos, then it doesn't work.",
+      "zh": "例如傳入 Thomas，就不行。"
+    },
+    {
+      "start": 537.03,
+      "end": 547.05,
+      "en": "Instead, what I can do, I can change this to string, for example, and now it works so I can change these two names so we have a better variable naming and this works.",
+      "zh": "可以把參數型別改成 string，現在就能用了。名稱也改成 name，讓命名更合理。"
+    },
+    {
+      "start": 547.06,
+      "end": 550.3,
+      "en": "And again, if I will try to pass something else, then this doesn't work.",
+      "zh": "同樣地，如果傳入其他不符的東西，還是會出錯。"
+    },
+    {
+      "start": 550.44,
+      "end": 553.53,
+      "en": "So the typescript helps a lot when you are programming.",
+      "zh": "所以，TypeScript 對寫程式很有幫助。"
+    },
+    {
+      "start": 553.71,
+      "end": 558.12,
+      "en": "So I encourage you, if you don't know about TypeScript, then look at that because it's very, very powerful.",
+      "zh": "如果不熟悉，建議了解一下，它非常強大。"
+    },
+    {
+      "start": 558.27,
+      "end": 561,
+      "en": "But the point of this video was to show you how we can integrate it.",
+      "zh": "不過，這支影片重點是示範如何把它整合，"
+    },
+    {
+      "start": 561.01,
+      "end": 562.08,
+      "en": "So chrome extension.",
+      "zh": "到 Chrome 擴充功能。"
+    },
+    {
+      "start": 562.2,
+      "end": 570.99,
+      "en": "And now the last point, because when you're uploading to Chrome Marketplace, when you're publishing your extension, you are not able to upload typescript files.",
+      "zh": "最後一點，發佈擴充功能到 Chrome 商店時，不能直接上傳 TypeScript 檔，"
+    },
+    {
+      "start": 570.99,
+      "end": 579.93,
+      "en": "So we actually have to convert these to JavaScript files and we can do this by going to package to chasten and inside the scripts will create the new script.",
+      "zh": "所以，要轉成 JavaScript。到 package.json 的 scripts，建立新指令，"
+    },
+    {
+      "start": 579.93,
+      "end": 581.58,
+      "en": "We can call it built.",
+      "zh": "叫 build，"
+    },
+    {
+      "start": 581.7,
+      "end": 584.31,
+      "en": "And in here we write the AC.",
+      "zh": "裡面寫 tsc。"
+    },
+    {
+      "start": 584.52,
+      "end": 590.81,
+      "en": "DC basically stands for TypeScript Compile and it compiles all your files from typescript to JavaScript.",
+      "zh": "Tsc 代表 TypeScript 編譯器，會把 TypeScript 檔案編譯成 JavaScript。"
+    },
+    {
+      "start": 590.82,
+      "end": 596.07,
+      "en": "So when we run here, NPM Run and then we've read the name of our script.",
+      "zh": "執行 npm run，後面接指令名稱，"
+    },
+    {
+      "start": 596.08,
+      "end": 601.14,
+      "en": "So in this case it's built, then what this will do is basically, as we specify in this conflict.",
+      "zh": "這裡是 build。按照 tsconfig 中的設定，"
+    },
+    {
+      "start": 601.38,
+      "end": 608.16,
+      "en": "All this will output all JavaScript, all typescript files, which we have here inside this folder.",
+      "zh": "它會把這個資料夾裡的 TypeScript 檔，全部輸出成 JavaScript。"
+    },
+    {
+      "start": 608.19,
+      "end": 617.54,
+      "en": "So when I ran the script watch over here I run it now takes a few seconds and then we can see actually the disk folder here and inside we actually have the JavaScript files.",
+      "zh": "執行時，注意這裡，等幾秒，就會出現 dist 資料夾，裡面是 JavaScript 檔。"
+    },
+    {
+      "start": 617.55,
+      "end": 621.81,
+      "en": "So if you look inside, for example, by Crown script, we can see not much changed.",
+      "zh": "例如看看背景指令碼，變化不大，"
+    },
+    {
+      "start": 621.99,
+      "end": 628.93,
+      "en": "But if we go to content script and scroll down, we can actually see that, first of all, const is change to far right.",
+      "zh": "但內容指令碼往下看，會看到 const 變成 var，"
+    },
+    {
+      "start": 629.04,
+      "end": 635.31,
+      "en": "We have the setting checkbox, but actually the the type HDMI input element is not here anymore.",
+      "zh": "還有 settingCheckbox，但 HTMLInputElement 型別已經不在了，"
+    },
+    {
+      "start": 635.43,
+      "end": 637.81,
+      "en": "So it's removed and compiled into JavaScript.",
+      "zh": "因為編譯成 JavaScript 時，型別被移除了。"
+    },
+    {
+      "start": 637.92,
+      "end": 649.14,
+      "en": "So basically, if you would like to Bishop Extension, you would put everything from the source code folder, delete the typescript files and replace them with your JavaScript files in your final zip file.",
+      "zh": "所以，正式發佈時，把 src 的內容放進最後的 ZIP，刪除其中 TypeScript 檔，再換成編譯後的 JavaScript，"
+    },
+    {
+      "start": 649.14,
+      "end": 650.97,
+      "en": "Not here, but in your file zip file.",
+      "zh": "不是在這個原始目錄刪除，而是在最後的 ZIP 中處理。"
+    },
+    {
+      "start": 651.15,
+      "end": 655.58,
+      "en": "But I will also show you how to integrate that fatback so we can automate this process.",
+      "zh": "不過，之後會示範整合 Webpack，把這個流程自動化，"
+    },
+    {
+      "start": 655.58,
+      "end": 661.8,
+      "en": "So we will get everything, all the files inside of this plus these converted to JavaScript files.",
+      "zh": "取得其他檔案，加上轉成 JavaScript 的這些檔案。"
+    },
+    {
+      "start": 661.83,
+      "end": 670.29,
+      "en": "One more thing which I'm going to do is I will just go to get ignore and also ignore the this folder because we don't want to upload this to GitHub just like this.",
+      "zh": "還有一件事，到 .gitignore，把 dist 也忽略，因為不希望直接把它上傳 GitHub。"
+    },
+    {
+      "start": 670.29,
+      "end": 671.04,
+      "en": "I save it.",
+      "zh": "儲存，"
+    },
+    {
+      "start": 671.04,
+      "end": 673.07,
+      "en": "And then the disk folder is also ignored.",
+      "zh": "dist 資料夾也就被忽略了。"
+    },
+    {
+      "start": 673.2,
+      "end": 674.28,
+      "en": "So let's recap.",
+      "zh": "總結一下。"
+    },
+    {
+      "start": 674.28,
+      "end": 684.9,
+      "en": "We edit in the package, chasten we installed typescript developer dependency, then we have created this configuration file where we configure the typescript where to output it.",
+      "zh": "我們在 package.json 中，安裝 TypeScript 開發相依套件，再建立設定檔，指定編譯輸出位置，"
+    },
+    {
+      "start": 684.9,
+      "end": 687.51,
+      "en": "You know what folder is looking for typescript files.",
+      "zh": "以及到哪個資料夾尋找 TypeScript 檔。"
+    },
+    {
+      "start": 687.66,
+      "end": 695.52,
+      "en": "Then we have converted the extensions from JS to DS and I had to go file by file and check for any errors if we had.",
+      "zh": "接著把副檔名從 .js 改成 .ts，逐檔檢查並修正錯誤。"
+    },
+    {
+      "start": 695.52,
+      "end": 706.41,
+      "en": "And then we created a script inside the package, adjacent file called Build, which compiles our typescript files and put them inside this folder as a JavaScript files.",
+      "zh": "再在 package.json 建立 build 指令，編譯 TypeScript，輸出為 dist 中的 JavaScript。"
+    },
+    {
+      "start": 706.44,
+      "end": 707.13,
+      "en": "And that's it.",
+      "zh": "就是這樣，"
+    },
+    {
+      "start": 707.13,
+      "end": 710.22,
+      "en": "That's how we integrate your typescript to your project.",
+      "zh": "這就是把 TypeScript 整合到專案的方法。"
+    }
+  ]
+}

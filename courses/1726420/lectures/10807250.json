@@ -1,0 +1,463 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10807250",
+  "title": "The RxJs concatMap Operator - In-Depth Explanation and Practical Example",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9ff33afc684563ae99434a4a5acf4021702062a4418fb80d24372f163f2d527e",
+  "cues": [
+    {
+      "start": 3.85,
+      "end": 6.37,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.43,
+      "end": 11.11,
+      "en": "In this lesson, we are going to give a practical example of observable concatenation.",
+      "zh": "這堂課會提供 Observable 串接的實際範例。"
+    },
+    {
+      "start": 11.11,
+      "end": 16.75,
+      "en": "We are going to learn why concatenation is ideally suited for safe operations.",
+      "zh": "我們會學習為什麼串接特別適合儲存操作。"
+    },
+    {
+      "start": 16.75,
+      "end": 27.36,
+      "en": "We want to make sure that our safe operations happen in the same order as the values are emitted, and this implementation here does not provide that logic.",
+      "zh": "我們希望確保儲存操作的順序，與值發出的順序相同，但目前的實作沒有提供這個邏輯。"
+    },
+    {
+      "start": 27.37,
+      "end": 34.78,
+      "en": "We are indeed taking the value of our first observable, which is the valid form changes observable",
+      "zh": "我們確實取出了第一個 Observable，也就是有效表單變更 Observable 的值，"
+    },
+    {
+      "start": 34.78,
+      "end": 39.82,
+      "en": "and we are converting it here to a second safe course observable.",
+      "zh": "並把它轉成第二個 saveCourse Observable。"
+    },
+    {
+      "start": 39.82,
+      "end": 44.17,
+      "en": "But we are not waiting for the previous safe to complete.",
+      "zh": "但沒有等待前一次儲存完成。"
+    },
+    {
+      "start": 44.17,
+      "end": 46.54,
+      "en": "Let's then see how can we implement that.",
+      "zh": "接著看看如何實作。"
+    },
+    {
+      "start": 46.54,
+      "end": 53.08,
+      "en": "The first thing that we are going to do is we are going to take this part of the code that creates a",
+      "zh": "首先，把這段建立"
+    },
+    {
+      "start": 53.08,
+      "end": 58.9,
+      "en": "new observable and we are going to extract this here to a new method called safe course.",
+      "zh": "新 Observable 的程式碼，抽成名為 saveCourse 的新方法。"
+    },
+    {
+      "start": 58.9,
+      "end": 66.5,
+      "en": "This method is going to take one argument which are the form changes and it's going to get us back an observable.",
+      "zh": "這個方法接受一個引數，也就是表單變更，並傳回 Observable。"
+    },
+    {
+      "start": 66.5,
+      "end": 72.53,
+      "en": "This observable represents the Http call that is doing a put to the back end.",
+      "zh": "這個 Observable 代表對後端發出 PUT 的 HTTP 呼叫。"
+    },
+    {
+      "start": 72.56,
+      "end": 78.71000000000001,
+      "en": "We are now going to use this function here to create this second observable.",
+      "zh": "現在用這個函式來建立第二個 Observable。"
+    },
+    {
+      "start": 78.71000000000001,
+      "end": 82.22,
+      "en": "This will allow us to understand better what is going on here.",
+      "zh": "這會讓我們更容易理解目前的行為。"
+    },
+    {
+      "start": 82.22,
+      "end": 88.25,
+      "en": "If we look further at the simplified logic that we have here, we can see that what we really want to",
+      "zh": "進一步看這裡簡化後的邏輯，可以發現，這種情況下真正想"
+    },
+    {
+      "start": 88.25,
+      "end": 96.28999999999999,
+      "en": "do in this situation is to take the values of the source observable and for each value to create a new safe observable.",
+      "zh": "做的是取出來源 Observable 的值，並針對每個值建立新的儲存 Observable。"
+    },
+    {
+      "start": 96.28999999999999,
+      "end": 108.22999999999999,
+      "en": "And then what we want to do is we want to concatenate all those derived observables together in order to make sure that the safe operations are done in the right order.",
+      "zh": "接著將所有衍生的 Observable 串接起來，確保儲存操作依正確順序執行。"
+    },
+    {
+      "start": 108.22999999999999,
+      "end": 115.13,
+      "en": "So what we have here is a mixture between a mapping operation where we are taking the output of one",
+      "zh": "因此，這裡結合了映射操作，也就是取得某個"
+    },
+    {
+      "start": 115.13,
+      "end": 122.18,
+      "en": "observable value changes and we are creating from it a second observable and of the concatenation logic.",
+      "zh": "Observable，也就是 valueChanges 的輸出，並用它建立第二個 Observable，以及串接邏輯。"
+    },
+    {
+      "start": 122.18,
+      "end": 129.2,
+      "en": "So this mixture of transforming one observable into another and concatenating the result together is",
+      "zh": "這種將值轉成另一個 Observable，再串接結果的組合，"
+    },
+    {
+      "start": 129.2,
+      "end": 139.49,
+      "en": "best implemented using the Rxjs Concatmap Operator Let's have a look here at the marble diagram to understand how this operator works.",
+      "zh": "最適合用 RxJS 的 concatMap 運算子實作。我們來看看彈珠圖，理解它如何運作。"
+    },
+    {
+      "start": 139.49,
+      "end": 148.67000000000002,
+      "en": "So as usual, what we have here is the source observable that is emitting here a series of values one, three, five, etcetera.",
+      "zh": "一如往常，這裡是來源 Observable，會發出 1、3、5 等一連串的值。"
+    },
+    {
+      "start": 148.67000000000002,
+      "end": 151.22,
+      "en": "We then have here a mapping function.",
+      "zh": "接著這裡有映射函式。"
+    },
+    {
+      "start": 151.22,
+      "end": 158.03,
+      "en": "What the mapping function does is it takes an input value and then it produces an observable.",
+      "zh": "映射函式會接受輸入值，並產生 Observable。"
+    },
+    {
+      "start": 158.03,
+      "end": 165.71,
+      "en": "This observable will emit three times the input value multiplied by ten and then it will complete.",
+      "zh": "這個 Observable 會將輸入值乘以 10，發出三次，然後完成。"
+    },
+    {
+      "start": 165.71,
+      "end": 170.15,
+      "en": "So it's a function that transforms a value into an observable.",
+      "zh": "因此，這是把值轉成 Observable 的函式。"
+    },
+    {
+      "start": 170.15,
+      "end": 173.15,
+      "en": "So here is how Concatmap works.",
+      "zh": "concatMap 的運作方式如下。"
+    },
+    {
+      "start": 173.15,
+      "end": 180.56,
+      "en": "We are going to listen to the values of the first observable until it completes and for each value of",
+      "zh": "我們監聽第一個 Observable 的值，直到它完成，而且針對來源"
+    },
+    {
+      "start": 180.56,
+      "end": 185.72,
+      "en": "the source observable, we are going to create a second derived observable.",
+      "zh": "Observable 的每個值，建立第二個衍生的 Observable。"
+    },
+    {
+      "start": 185.72,
+      "end": 194.18,
+      "en": "So in our case the values of the first observable are going to be valid form values that are getting emitted over time.",
+      "zh": "在我們的情境中，第一個 Observable 的值，是隨時間發出的有效表單值。"
+    },
+    {
+      "start": 194.18,
+      "end": 202.4,
+      "en": "Our derived observable that in this case is being derived here from the value one is our save operation here.",
+      "zh": "這裡從值 1 衍生出的 Observable，就相當於我們的儲存操作。"
+    },
+    {
+      "start": 202.4,
+      "end": 206.66,
+      "en": "This derived observable is emitting here multiple values.",
+      "zh": "這個衍生的 Observable 會發出多個值。"
+    },
+    {
+      "start": 206.66,
+      "end": 211.34,
+      "en": "So it takes this value and multiplies it by ten and emits it three times.",
+      "zh": "它把這個值乘以 10，並發出三次。"
+    },
+    {
+      "start": 211.34,
+      "end": 220.85,
+      "en": "But in the case of our save operation, we are simply going to do an Http put call to the back end and we are going to complete the observable immediately.",
+      "zh": "不過，在儲存操作的情境中，我們只是向後端發出 HTTP PUT 呼叫，然後就讓 Observable 完成。"
+    },
+    {
+      "start": 220.85,
+      "end": 222.44,
+      "en": "But the idea is the same.",
+      "zh": "但概念是一樣的。"
+    },
+    {
+      "start": 222.44,
+      "end": 227.6,
+      "en": "We took one value and we converted it into an observable.",
+      "zh": "我們取得一個值，並把它轉成 Observable。"
+    },
+    {
+      "start": 227.6,
+      "end": 236.18,
+      "en": "Now, as long as this observable is emitting values, those will be emitted here in the output of concatmap.",
+      "zh": "只要這個 Observable 還在發出值，這些值就會出現在 concatMap 的輸出中。"
+    },
+    {
+      "start": 236.21,
+      "end": 240.02,
+      "en": "Only when this initial observable is completed.",
+      "zh": "只有等這個最初的 Observable 完成，"
+    },
+    {
+      "start": 240.02,
+      "end": 245.69,
+      "en": "Only in that case we are going to be creating a second observable.",
+      "zh": "才會建立第二個 Observable。"
+    },
+    {
+      "start": 245.69,
+      "end": 255.14,
+      "en": "So once this observable completes, we are going to take the next value of the source observable and we are going to create a second observable.",
+      "zh": "因此，這個 Observable 完成後，就取出來源 Observable 的下一個值，建立第二個 Observable。"
+    },
+    {
+      "start": 255.14,
+      "end": 256.46,
+      "en": "So here we have it.",
+      "zh": "也就是這裡。"
+    },
+    {
+      "start": 256.46,
+      "end": 259.19,
+      "en": "This is the output of the second observable.",
+      "zh": "這是第二個 Observable 的輸出。"
+    },
+    {
+      "start": 259.19,
+      "end": 265.52,
+      "en": "We took the value three, multiplied it by ten and emitted it three times and then we completed it.",
+      "zh": "我們取得值 3，乘以 10，發出三次，然後讓它完成。"
+    },
+    {
+      "start": 265.52,
+      "end": 275.27,
+      "en": "So we have here the three values 30 after the second observable completes, then we are going to take this value that we have here.",
+      "zh": "因此，這裡有三個 30。第二個 Observable 完成後，接著會取得這裡的值，"
+    },
+    {
+      "start": 275.27,
+      "end": 282.08,
+      "en": "The third value that was emitted by the source observable and we are going to derive our final observable.",
+      "zh": "也就是來源 Observable 發出的第三個值，並衍生最後一個 Observable。"
+    },
+    {
+      "start": 282.08,
+      "end": 292.88,
+      "en": "We are going to emit here three values of 50 and then the source observable completes and the output concatmap observable also completes.",
+      "zh": "我們會發出三個 50，之後來源 Observable 完成，輸出的 concatMap Observable 也會完成。"
+    },
+    {
+      "start": 292.88,
+      "end": 296.51,
+      "en": "So as we can see, this is the operation that we are looking for.",
+      "zh": "可以看到，這就是我們想要的操作。"
+    },
+    {
+      "start": 296.51,
+      "end": 300.62,
+      "en": "We want to take the form values, turn them into Http requests.",
+      "zh": "我們想取得表單值，將它們轉成 HTTP 請求，"
+    },
+    {
+      "start": 300.81,
+      "end": 308.82,
+      "en": "And wait for the first Http request to complete before creating the second Http request.",
+      "zh": "並等第一個 HTTP 請求完成，再建立第二個 HTTP 請求。"
+    },
+    {
+      "start": 308.85,
+      "end": 312.13,
+      "en": "Let's try this out to see if this works as expected.",
+      "zh": "來試試看，確認是否符合預期。"
+    },
+    {
+      "start": 312.15,
+      "end": 319.95,
+      "en": "We are going to switch back here to our program and we are going to refactor this into using the Concatmap operator.",
+      "zh": "切回程式，重構成使用 concatMap 運算子。"
+    },
+    {
+      "start": 319.95,
+      "end": 327.42,
+      "en": "We are going to apply here concatmap and we are going to take here as the argument of the mapping function.",
+      "zh": "在這裡套用 concatMap，並以"
+    },
+    {
+      "start": 327.42,
+      "end": 329.82,
+      "en": "The form value changes.",
+      "zh": "表單值的變更作為映射函式的引數。"
+    },
+    {
+      "start": 329.85,
+      "end": 335.28,
+      "en": "The output of this mapping function is going to be an observable.",
+      "zh": "這個映射函式的輸出會是 Observable。"
+    },
+    {
+      "start": 335.28,
+      "end": 342.09000000000003,
+      "en": "So we are going to call here our save course function that produces here our observable.",
+      "zh": "因此，呼叫 saveCourse 函式，產生這個 Observable。"
+    },
+    {
+      "start": 342.09000000000003,
+      "end": 345.57,
+      "en": "With this we have completed here our refactoring.",
+      "zh": "這樣就完成重構了。"
+    },
+    {
+      "start": 345.57,
+      "end": 354.48,
+      "en": "We no longer need here the subscription to the second observable because this is being done here automatically via Concatmap.",
+      "zh": "這裡不再需要對第二個 Observable 進行訂閱，因為 concatMap 會自動處理。"
+    },
+    {
+      "start": 354.48,
+      "end": 360.27,
+      "en": "Concatmap is taking the values from value changes, creating new observables.",
+      "zh": "concatMap 會取得 valueChanges 發出的值，建立新的 Observable，"
+    },
+    {
+      "start": 360.27,
+      "end": 364.88,
+      "en": "Subscribe ING to them and concatenating them together.",
+      "zh": "訂閱它們，並將它們依序串接。"
+    },
+    {
+      "start": 364.89,
+      "end": 369.12,
+      "en": "Let's now try this out to see if this logic is working As expected.",
+      "zh": "現在試試看，確認邏輯是否符合預期。"
+    },
+    {
+      "start": 369.12,
+      "end": 375.09,
+      "en": "We are going to also go ahead and remove here this success handler from the call.",
+      "zh": "我們也把這裡呼叫"
+    },
+    {
+      "start": 375.12,
+      "end": 380.7,
+      "en": "To subscribe, let's switch to a larger window and do here a couple of modifications.",
+      "zh": "subscribe 時的成功處理函式移除。切到較大的視窗，做幾個修改。"
+    },
+    {
+      "start": 380.7,
+      "end": 387.54,
+      "en": "We are going to modify here the title of the course, the category, and we are going to modify also the date.",
+      "zh": "修改課程標題、分類，以及日期。"
+    },
+    {
+      "start": 387.54,
+      "end": 392.85,
+      "en": "So as you can see, each save operation takes about two seconds in the back end.",
+      "zh": "如你所見，每次儲存在後端大約需要兩秒。"
+    },
+    {
+      "start": 392.85,
+      "end": 397.56,
+      "en": "This is because our backend introduces a small delay on the save.",
+      "zh": "這是因為後端在儲存時加入了短暫延遲。"
+    },
+    {
+      "start": 397.59000000000003,
+      "end": 406.11,
+      "en": "As we can see, the second save is only going to be triggered after the first save request is completed.",
+      "zh": "可以看到，只有在第一次儲存請求完成之後，才會觸發第二次儲存。"
+    },
+    {
+      "start": 406.11,
+      "end": 413.7,
+      "en": "So this means that our Save operations are happening in sequence exactly as we were trying to implement.",
+      "zh": "因此，儲存操作確實按照我們想要的方式依序發生。"
+    },
+    {
+      "start": 413.7,
+      "end": 422.17,
+      "en": "Even in the case when we are emitting a lot of values, we are going to see that the operations still happen in sequence.",
+      "zh": "即使發出了很多值，操作仍然會依序執行。"
+    },
+    {
+      "start": 422.17,
+      "end": 430.84,
+      "en": "Let's type here a new title and we are going to see that each time that we hit key up that is going to trigger a new save request.",
+      "zh": "我們輸入新標題，就會看到每次按鍵放開，都會觸發新的儲存請求。"
+    },
+    {
+      "start": 430.84,
+      "end": 437.29,
+      "en": "And we can see here on the waterfall diagram that everything is happening sequentially as expected.",
+      "zh": "瀑布圖也顯示，所有操作都如預期依序發生。"
+    },
+    {
+      "start": 437.29,
+      "end": 441.31,
+      "en": "Notice that here we have a lot of requests as we were typing.",
+      "zh": "注意，輸入過程中產生了許多請求。"
+    },
+    {
+      "start": 441.31,
+      "end": 447.4,
+      "en": "We are going to learn a new operator later in the course that is going to allow us to reduce the number of requests.",
+      "zh": "課程稍後會學到一個新運算子，讓我們減少請求數量。"
+    },
+    {
+      "start": 447.4,
+      "end": 450.31,
+      "en": "It's going to be the debounce time operator.",
+      "zh": "也就是 debounceTime 運算子。"
+    },
+    {
+      "start": 450.31,
+      "end": 461.2,
+      "en": "Now, the question is, what if our operations, instead of having to be made in sequence, we want instead to perform them in parallel as fast as possible?",
+      "zh": "現在的問題是，如果不需要依序執行操作，而是想盡快平行執行呢？"
+    },
+    {
+      "start": 461.2,
+      "end": 467.77,
+      "en": "Let's see that this is going to introduce a new observable combination strategy called merge.",
+      "zh": "接著來看看，這會帶出另一種稱為 merge 的 Observable 組合策略。"
+    }
+  ]
+}

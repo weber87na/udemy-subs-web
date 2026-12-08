@@ -1,0 +1,757 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322514",
+  "title": "forkJoin - Handle multiple HTTP calls",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7d9264d8c1f30ea65151f4cca47270fe44ccddcb28f31785416d235ee5fb8b10",
+  "cues": [
+    {
+      "start": 1.54,
+      "end": 7.81,
+      "en": "Now we'll talk about the 'forkJoin' creation function. It works a little bit differently than the previous",
+      "zh": "現在談 forkJoin 建立函式。它和先前幾個有些不同，"
+    },
+    {
+      "start": 7.81,
+      "end": 15.87,
+      "en": "ones, as it accepts other Observables as the source, as the input. You can pass an array of Observables to it.",
+      "zh": "因為接受其他 Observable 作為來源、輸入，可以傳入 Observable 陣列。"
+    },
+    {
+      "start": 16.63,
+      "end": 23.14,
+      "en": "Once you subscribe to it, underneath, it will create Subscriptions to all provided input Observables.",
+      "zh": "訂閱它後，底層會訂閱所有提供的輸入 Observable。"
+    },
+    {
+      "start": 23.77,
+      "end": 26.86,
+      "en": "Then, it will wait for all these Observables to complete.",
+      "zh": "接著等待它們全部完成。"
+    },
+    {
+      "start": 27.16,
+      "end": 31.92,
+      "en": "And once this happens, it will emit a set of the latest values from all of them.",
+      "zh": "一旦完成，就發出由各個來源最新值組成的集合。"
+    },
+    {
+      "start": 32.92,
+      "end": 41.96,
+      "en": "This can be useful if you'd like to call multiple HTTP endpoints at the same time and wait for all of them to respond before taking further action.",
+      "zh": "如果想同時呼叫多個 HTTP 端點，等全部回應後再採取行動，就很有用。"
+    },
+    {
+      "start": 42.85,
+      "end": 44.29,
+      "en": "Let's see this in a diagram.",
+      "zh": "用圖看看。"
+    },
+    {
+      "start": 45.32,
+      "end": 53.18,
+      "en": "In this example, let's say that we have two Observables named A and B, which call some HTTP endpoints",
+      "zh": "假設有兩個 Observable，稱為 A 與 B，訂閱時會呼叫 HTTP 端點，"
+    },
+    {
+      "start": 53.18,
+      "end": 58.43,
+      "en": "when we subscribe to them - just as it happened in our 'ajax' example in the previous part of the course.",
+      "zh": "就像先前 ajax 的例子。"
+    },
+    {
+      "start": 59.48,
+      "end": 68.12,
+      "en": "We'd like to subscribe to both at the same time to start the HTTP requests and take some action after we receive the response from both.",
+      "zh": "我們想同時訂閱以啟動請求，等兩者都有回應再採取行動。"
+    },
+    {
+      "start": 69.56,
+      "end": 73.3,
+      "en": "We can achieve this easily using the 'forkJoin' creation function.",
+      "zh": "使用 forkJoin 就能輕鬆做到。"
+    },
+    {
+      "start": 74.03,
+      "end": 81.39,
+      "en": "So, let's create a new Observable using the 'forkJoin' function and pass the Observables A and B as the input.",
+      "zh": "因此，用 forkJoin 建立新 Observable，將 A 與 B 作為輸入。"
+    },
+    {
+      "start": 82.31,
+      "end": 85.43,
+      "en": "Now let's subscribe to this 'forkJoin' Observable.",
+      "zh": "接著訂閱 forkJoin Observable。"
+    },
+    {
+      "start": 86,
+      "end": 91.34,
+      "en": "And this timeline will represent the emissions which will be received by our Subscription to the 'forkJoin'",
+      "zh": "這條時間軸代表我們訂閱 forkJoin"
+    },
+    {
+      "start": 91.34,
+      "end": 100.88,
+      "en": "Observable. And the forkJoin's logic will now subscribe to all input Observables, namely the A and B Observables.",
+      "zh": "Observable 後收到的通知。forkJoin 的邏輯現在會訂閱所有輸入，也就是 A 與 B。"
+    },
+    {
+      "start": 101.6,
+      "end": 110.42,
+      "en": "This means that we'll now have two HTTP requests in progress - one for each internal Subscription made by the forkJoin's logic.",
+      "zh": "表示現在有兩個進行中的 HTTP 請求，分別來自 forkJoin 內部建立的兩個訂閱。"
+    },
+    {
+      "start": 110.96000000000001,
+      "end": 117.22,
+      "en": "So, let's now wait for some response. And the first to arrive is the response for the second request.",
+      "zh": "等待回應，最先抵達的是第二個請求。"
+    },
+    {
+      "start": 117.22999999999999,
+      "end": 121.94,
+      "en": "So, the Subscription B will get the response and a complete notification.",
+      "zh": "所以，訂閱 B 收到回應與 complete。"
+    },
+    {
+      "start": 122.83,
+      "end": 128.88,
+      "en": "At this point, the forkJoin's logic won't emit anything as the first request is still in progress.",
+      "zh": "此時 forkJoin 不發出任何值，因為第一個請求仍在進行。"
+    },
+    {
+      "start": 129.28,
+      "end": 138.88,
+      "en": "Let's wait for the other request to finish. And we can see that it responded, so the response value was emitted together with the complete notification.",
+      "zh": "等待另一個請求完成，可以看到它也回應，發出了回應值與 complete。"
+    },
+    {
+      "start": 139.84,
+      "end": 145.41,
+      "en": "At this point, all of the inner Subscriptions created by the forkJoin's logic have completed.",
+      "zh": "此時，forkJoin 建立的所有內部訂閱都完成了。"
+    },
+    {
+      "start": 145.75,
+      "end": 152.14,
+      "en": "So the forkJoin's logic is now sure that the values are final. As it has the final values, the forkJoin's",
+      "zh": "所以 forkJoin 確定這些值已是最終結果，有了最終值，"
+    },
+    {
+      "start": 152.14,
+      "end": 158.41,
+      "en": "logic will emit an array with these values and complete as it's finished its job.",
+      "zh": "就發出包含這些值的陣列，再完成，因為工作已結束。"
+    },
+    {
+      "start": 159.87,
+      "end": 168.87,
+      "en": "Let's see the 'forkJoin' creation function in action and implement a similar scenario using real HTTP requests in the coding section.",
+      "zh": "接著實作，使用真實 HTTP 請求測試 forkJoin 與類似情境。"
+    },
+    {
+      "start": 172.32999999999998,
+      "end": 178.93,
+      "en": "In this coding section, we'll use the 'forkJoin' function with real HTTP requests made using the 'ajax'",
+      "zh": "這個實作使用 forkJoin，搭配先前用過的 ajax"
+    },
+    {
+      "start": 178.93,
+      "end": 185.74,
+      "en": "creation function, which we've used previously. We'll also use the Random Data API, which we've also",
+      "zh": "建立函式發出真實 HTTP 請求，也使用先前介紹的 Random Data API。"
+    },
+    {
+      "start": 185.74,
+      "end": 194.95,
+      "en": "used previously in this course. We'll make our code fetch some random name, city and food. Each through",
+      "zh": "程式會取得隨機姓名、城市與食物，每項都透過"
+    },
+    {
+      "start": 194.95,
+      "end": 197.29,
+      "en": "a separate call to a different endpoint.",
+      "zh": "獨立呼叫不同端點取得。"
+    },
+    {
+      "start": 198.1,
+      "end": 204.34,
+      "en": "After we get all of the responses, we'll console log the responses in a way that it says, for example,",
+      "zh": "收到所有回應後，將它們組成例如這樣的句子，記錄到主控台："
+    },
+    {
+      "start": 205.09,
+      "end": 212.92000000000002,
+      "en": "\"Mike is from New Delhi and likes to eat pasta.\", for example.",
+      "zh": "「Mike 來自新德里，喜歡吃義大利麵。」"
+    },
+    {
+      "start": 213.89,
+      "end": 218.27,
+      "en": "OK, so let's begin. First, let's define our sources.",
+      "zh": "開始，先定義來源。"
+    },
+    {
+      "start": 218.66,
+      "end": 229.13,
+      "en": "I'll start with the first source, which I'll name 'randomName$' and assign an Observable created using the 'ajax' creation function.",
+      "zh": "第一個來源稱為 randomName$，指定 ajax 建立的 Observable。"
+    },
+    {
+      "start": 230.32,
+      "end": 242.8,
+      "en": "And we'll use the url 'https://random-data-api.com/api/name/random_",
+      "zh": "使用網址 https://random-data-api.com/api/name/random_"
+    },
+    {
+      "start": 243.21,
+      "end": 244.6,
+      "en": "name'.",
+      "zh": "name，"
+    },
+    {
+      "start": 246.32,
+      "end": 248.34,
+      "en": "To fetch random names.",
+      "zh": "取得隨機姓名。"
+    },
+    {
+      "start": 249.17,
+      "end": 258.86,
+      "en": "OK, the next source will be 'randomNation$', and we'll also use the 'ajax' creation function here. And let's",
+      "zh": "下一個來源是 randomNation$，同樣使用 ajax，也"
+    },
+    {
+      "start": 258.86,
+      "end": 260.78,
+      "en": "also copy the URL,",
+      "zh": "複製網址，"
+    },
+    {
+      "start": 263.3,
+      "end": 274.67,
+      "en": "and change it to 'nation', 'random nation', like so. And we'll also add the third source: 'randomFood$'.",
+      "zh": "改成 nation、random_nation，像這樣。再加入第三個來源 randomFood$。"
+    },
+    {
+      "start": 275.87,
+      "end": 280.18,
+      "en": "And this Observable will also be created using the 'ajax' function.",
+      "zh": "它也使用 ajax 建立。"
+    },
+    {
+      "start": 280.58,
+      "end": 281.15,
+      "en": "So...",
+      "zh": "所以……"
+    },
+    {
+      "start": 282.34000000000003,
+      "end": 289.87,
+      "en": "...this one, this source will use the 'food', 'random food' endpoint.",
+      "zh": "這個來源使用 food、random_food 端點。"
+    },
+    {
+      "start": 290.8,
+      "end": 295.48,
+      "en": "OK, we've defined our three sources. Let's subscribe to each one of them.",
+      "zh": "三個來源已定義，現在逐一訂閱。"
+    },
+    {
+      "start": 295.51,
+      "end": 306.31,
+      "en": "So first, let's subscribe to our 'randomName$' Observable, and for the Ajax response, we'd like to",
+      "zh": "首先訂閱 randomName$，收到 AJAX 回應時，"
+    },
+    {
+      "start": 306.49,
+      "end": 309.31,
+      "en": "console log this Ajax response.",
+      "zh": "將它記錄到主控台。"
+    },
+    {
+      "start": 310.78,
+      "end": 317.26,
+      "en": "OK, let's copy this two more times and make Subscriptions to the remaining Observables, which",
+      "zh": "再複製兩次，訂閱另外兩個 Observable，"
+    },
+    {
+      "start": 317.26,
+      "end": 328.75,
+      "en": "are 'randomNation$' and 'randomFood$'. OK, at this point our app should make three HTTP calls and receive",
+      "zh": "也就是 randomNation$ 與 randomFood$。此時應用程式應發出三個 HTTP 呼叫，收到"
+    },
+    {
+      "start": 328.87,
+      "end": 330.46,
+      "en": "three responses.",
+      "zh": "三個回應。"
+    },
+    {
+      "start": 330.64,
+      "end": 332.26,
+      "en": "Let's see what we'll get.",
+      "zh": "看看收到什麼。"
+    },
+    {
+      "start": 332.48,
+      "end": 333.94,
+      "en": "I'll save the code now.",
+      "zh": "現在儲存。"
+    },
+    {
+      "start": 336.06,
+      "end": 339.07,
+      "en": "And we can see that we received three responses.",
+      "zh": "可以看到三個回應。"
+    },
+    {
+      "start": 339.6,
+      "end": 344.5,
+      "en": "Now let's try to find the pieces of the responses which we're interested in.",
+      "zh": "接著找出回應中感興趣的部分。"
+    },
+    {
+      "start": 344.52,
+      "end": 348.55,
+      "en": "We're looking for some first name, a city and a dish.",
+      "zh": "我們要的是名字、城市與一道菜。"
+    },
+    {
+      "start": 349.14,
+      "end": 355.56,
+      "en": "First, let's try to get the first name from the random name endpoint's response.",
+      "zh": "先從隨機姓名端點的回應取得名字。"
+    },
+    {
+      "start": 361.78,
+      "end": 370.27,
+      "en": "OK, it looks like this is the random name response and we can see we have this 'first_name' property",
+      "zh": "這看起來是隨機姓名回應，可以看到 first_name 屬性，"
+    },
+    {
+      "start": 370.27,
+      "end": 375.85,
+      "en": "over here. So, let's adjust our console log to print only that.",
+      "zh": "就在這裡。調整 console.log，只印出它。"
+    },
+    {
+      "start": 381.53,
+      "end": 384.61,
+      "en": "OK, now let's find a random city.",
+      "zh": "接著找隨機城市。"
+    },
+    {
+      "start": 387.8,
+      "end": 395.21,
+      "en": "And we can see that we can use the 'capital' property from the random nation's response, so let's also adjust the",
+      "zh": "可以使用隨機國家回應的 capital 屬性，所以也調整"
+    },
+    {
+      "start": 396.95,
+      "end": 400.07,
+      "en": "console log to print just that.",
+      "zh": "記錄，只印出這個值。"
+    },
+    {
+      "start": 401.42,
+      "end": 404.42,
+      "en": "And finally, let's find the name of the dish.",
+      "zh": "最後，找菜名。"
+    },
+    {
+      "start": 409.69,
+      "end": 416.89,
+      "en": "And we can see the 'dish' property over here, so I'll also add this to the console log.",
+      "zh": "這裡有 dish 屬性，也加入記錄。"
+    },
+    {
+      "start": 418.14,
+      "end": 424.68,
+      "en": "OK, let's now see if we mapped everything properly. I'll clear the console and save.",
+      "zh": "看看是否全部對應正確，清除主控台並儲存。"
+    },
+    {
+      "start": 426.52,
+      "end": 434.47,
+      "en": "And we can see that we have successfully received the name, city and the name of a dish from an external API.",
+      "zh": "成功從外部 API 收到名字、城市與菜名。"
+    },
+    {
+      "start": 435.37,
+      "end": 437.41,
+      "en": "Now let's go back to our main goal.",
+      "zh": "回到主要目標。"
+    },
+    {
+      "start": 437.65,
+      "end": 442.67,
+      "en": "We'd like to somehow take all of these values and put them together into one sentence.",
+      "zh": "我們想取出所有值，組成一個句子。"
+    },
+    {
+      "start": 443.29,
+      "end": 448.92,
+      "en": "The important thing here is that the order in which the responses come is unpredictable.",
+      "zh": "重點是，回應抵達的順序無法預測。"
+    },
+    {
+      "start": 449.44,
+      "end": 453.25,
+      "en": "If I would run our code multiple times,",
+      "zh": "如果多次執行，"
+    },
+    {
+      "start": 459.12,
+      "end": 465.96,
+      "en": "we can see the order sometimes is different. Sometimes we get the food as last, sometimes in the middle.",
+      "zh": "有時順序不同，食物有時最後，有時在中間。"
+    },
+    {
+      "start": 466.32,
+      "end": 469.71,
+      "en": "So we need to take care of two important things.",
+      "zh": "因此，要處理兩件重要的事。"
+    },
+    {
+      "start": 469.95,
+      "end": 479.90999999999997,
+      "en": "One is to have all the responses available together in one place and to console log the sentence as soon as all the responses are ready.",
+      "zh": "一是讓所有回應集中可用，另一個是所有回應就緒時，立即記錄句子。"
+    },
+    {
+      "start": 480.94,
+      "end": 486.64,
+      "en": "Both of these things are solved by Observable created using the 'forkJoin' creation function.",
+      "zh": "用 forkJoin 建立的 Observable，能解決這兩件事。"
+    },
+    {
+      "start": 486.82,
+      "end": 488.2,
+      "en": "So let's use it then.",
+      "zh": "所以來使用它。"
+    },
+    {
+      "start": 489.49,
+      "end": 491.68,
+      "en": "We need to import it from 'rxjs'.",
+      "zh": "從 rxjs 匯入。"
+    },
+    {
+      "start": 492.63,
+      "end": 504.45,
+      "en": "Now, the 'forkJoin' function accepts an array of Observables, so let's pass all of our sources: 'randomName$', 'randomNation$'",
+      "zh": "forkJoin 接受 Observable 陣列，傳入所有來源：randomName$、randomNation$，"
+    },
+    {
+      "start": 506.32,
+      "end": 509.23,
+      "en": "and 'randomFood$' Observable.",
+      "zh": "以及 randomFood$。"
+    },
+    {
+      "start": 510.27,
+      "end": 513.28,
+      "en": "OK, we have our 'forkJoin' Observable created.",
+      "zh": "現在已建立 forkJoin Observable。"
+    },
+    {
+      "start": 513.3,
+      "end": 514.79,
+      "en": "Now let's subscribe to it.",
+      "zh": "接著訂閱。"
+    },
+    {
+      "start": 518.22,
+      "end": 523.89,
+      "en": "Now, when we subscribe to an Observable created using the 'forkJoin' function, it will underneath",
+      "zh": "訂閱 forkJoin 建立的 Observable 時，它會在底層"
+    },
+    {
+      "start": 523.89,
+      "end": 530.25,
+      "en": "subscribe to all of the sources we've provided. So, it will do something similar to what we did above, over here.",
+      "zh": "訂閱所有提供的來源，類似上面各自訂閱的做法。"
+    },
+    {
+      "start": 531.17,
+      "end": 539.9,
+      "en": "On top of that, it will wait for all these Subscriptions to complete and then emit the latest values provided by each input Observable.",
+      "zh": "此外，還會等待全部訂閱完成，再發出每個輸入提供的最新值。"
+    },
+    {
+      "start": 541.11,
+      "end": 548.73,
+      "en": "Applying that to our example, it will make three HTTP calls, emit an array with all the responses in",
+      "zh": "套到例子中，就是發出三個 HTTP 呼叫，等它們全部回應後，以"
+    },
+    {
+      "start": 548.73,
+      "end": 559.98,
+      "en": "the correct order, once all of the HTTP calls respond. So, the value we'll get here is an array of Ajax responses.",
+      "zh": "正確順序發出回應陣列。因此，這裡取得的是 AJAX 回應陣列。"
+    },
+    {
+      "start": 561.55,
+      "end": 566.62,
+      "en": "So, let's console log these Ajax responses.",
+      "zh": "把這些 AJAX 回應記錄到主控台。"
+    },
+    {
+      "start": 568.01,
+      "end": 577.79,
+      "en": "And, now let's see how this works. I'll comment out our old code and save to run the new code.",
+      "zh": "看看效果，註解舊程式，儲存以執行新程式。"
+    },
+    {
+      "start": 579.65,
+      "end": 586.91,
+      "en": "We can see that we've now received a single next emission with all the responses together. Also, we",
+      "zh": "現在收到一次 next，裡面同時包含所有回應，而且"
+    },
+    {
+      "start": 586.91,
+      "end": 596.39,
+      "en": "can see that the responses are in the correct order. Namely, the random name is first, and then the",
+      "zh": "可以看到順序正確：隨機姓名在前，接著是"
+    },
+    {
+      "start": 596.39,
+      "end": 600.65,
+      "en": "nation, and food is last.",
+      "zh": "國家，最後是食物。"
+    },
+    {
+      "start": 602.04,
+      "end": 610.17,
+      "en": "Let's now organize our code a bit better. First, let's use one JavaScript trick. We can use so-called",
+      "zh": "接著整理程式碼，先用 JavaScript 技巧，也就是"
+    },
+    {
+      "start": 610.17,
+      "end": 615.27,
+      "en": "destructuring of the array and give names to the following items in array.",
+      "zh": "陣列解構，為各個項目命名。"
+    },
+    {
+      "start": 615.45,
+      "end": 625.14,
+      "en": "So, the first Ajax response will be called 'nameAjax', second 'nationAjax', and the third 'foodAjax'.",
+      "zh": "第一個 AJAX 回應稱為 nameAjax，第二個 nationAjax，第三個 foodAjax。"
+    },
+    {
+      "start": 626.28,
+      "end": 633.18,
+      "en": "Now, let's adjust our console log to print it the way we wanted in the beginning. So let's use the",
+      "zh": "再調整記錄，依照最初想要的方式輸出，使用"
+    },
+    {
+      "start": 633.18,
+      "end": 640.63,
+      "en": "template string here by using the backticks, so that we can include the variables inside of the text.",
+      "zh": "反引號建立樣板字串，才能在文字內插入變數。"
+    },
+    {
+      "start": 641.16,
+      "end": 643.77,
+      "en": "That's also a regular JavaScript feature.",
+      "zh": "這也是一般 JavaScript 功能。"
+    },
+    {
+      "start": 644.61,
+      "end": 647.22,
+      "en": "OK, let's start with the first name.",
+      "zh": "先從名字開始。"
+    },
+    {
+      "start": 647.43,
+      "end": 658.46,
+      "en": "If you're not familiar with the template strings, inside of the backticks you can use a dollar sign together with curly braces and put the JavaScript expression inside.",
+      "zh": "如果不熟悉樣板字串，在反引號內可以用錢字號加大括號，裡面放 JavaScript 運算式。"
+    },
+    {
+      "start": 658.47,
+      "end": 667.62,
+      "en": "So we'll put the 'nameAjax.response.first_name', just as we did above to get the first name from the",
+      "zh": "這裡放 nameAjax.response.first_name，就像上面從"
+    },
+    {
+      "start": 667.62,
+      "end": 669,
+      "en": "random name endpoint.",
+      "zh": "隨機姓名端點取得名字。"
+    },
+    {
+      "start": 669.63,
+      "end": 680.37,
+      "en": "And after closing the curly brace, we'll add 'is from' and add another placeholder, this time for the 'nation Ajax.response.",
+      "zh": "關閉大括號後，加入「is from」，再加一個插值，這次是 nationAjax.response."
+    },
+    {
+      "start": 681.31,
+      "end": 682.15,
+      "en": "capital'.",
+      "zh": "capital。"
+    },
+    {
+      "start": 683.77,
+      "end": 694.45,
+      "en": "And as the last part, we'll add the 'and likes to eat' and the placeholder for the 'foodAjax.response.",
+      "zh": "最後加入「and likes to eat」，以及 foodAjax.response."
+    },
+    {
+      "start": 694.78,
+      "end": 697.26,
+      "en": ".dish' and the full stop at the end.",
+      "zh": "dish 的插值，末尾加句點。"
+    },
+    {
+      "start": 698.29,
+      "end": 703.06,
+      "en": "Now it looks like ready, so I'll clear the console and save.",
+      "zh": "看起來好了，清除主控台並儲存。"
+    },
+    {
+      "start": 704.89,
+      "end": 712.71,
+      "en": "And it works! We can see that 'Candida is from Santiago and likes to eat French Toast'. Awesome!",
+      "zh": "成功！可以看到「Candida 來自聖地牙哥，喜歡吃法式吐司」。很棒！"
+    },
+    {
+      "start": 713.29,
+      "end": 720.55,
+      "en": "So in this example, we've learned how can we use 'forkJoin' to call multiple HTTP endpoints at the same",
+      "zh": "這個例子學到，如何用 forkJoin 同時呼叫多個 HTTP"
+    },
+    {
+      "start": 720.55,
+      "end": 728.39,
+      "en": "time, and then wait for all of them to respond, before taking some action using all of the data from those responses.",
+      "zh": "端點，等全部回應後，再使用所有資料採取行動。"
+    },
+    {
+      "start": 729.11,
+      "end": 732.82,
+      "en": "Let's now have a look at more 'forkJoin' scenarios.",
+      "zh": "接著看更多 forkJoin 情境。"
+    },
+    {
+      "start": 736.19,
+      "end": 741.65,
+      "en": "We've seen how would the 'forkJoin' work with the Observables using HTTP requests.",
+      "zh": "已看過它如何搭配使用 HTTP 請求的 Observable。"
+    },
+    {
+      "start": 742.46,
+      "end": 749.32,
+      "en": "Let's now have a look at a scenario in which the input Observables would have a more complicated course of the Subscriptions.",
+      "zh": "現在看看輸入 Observable 的訂閱歷程較複雜的情境。"
+    },
+    {
+      "start": 749.54,
+      "end": 761.15,
+      "en": "Let's have a look at the diagram. As previously, we have two Observables A and B. And we've also created a new Observable using the 'forkJoin' function and subscribed to it. And the forkJoin's logic",
+      "zh": "看圖，和先前一樣有 A、B，也用 forkJoin 建立新 Observable 並訂閱。forkJoin 的邏輯"
+    },
+    {
+      "start": 761.15,
+      "end": 765.92,
+      "en": "subscribed to the provided input Observables A and B, as previously.",
+      "zh": "也像先前一樣訂閱輸入 A 與 B。"
+    },
+    {
+      "start": 767,
+      "end": 773.98,
+      "en": "Now let's have a few notifications emitted for each Subscription and see what would be emitted by the forkJoin's logic.",
+      "zh": "接著讓每個訂閱發出幾個通知，看看 forkJoin 會發出什麼。"
+    },
+    {
+      "start": 774.89,
+      "end": 777.8,
+      "en": "First, let's say the Observable A emits something.",
+      "zh": "先假設 A 發出一個值。"
+    },
+    {
+      "start": 778.71,
+      "end": 787.17,
+      "en": "Nothing will be emitted at this point by forkJoin as we still have two inner Subscriptions running. The 'forkJoin' will just remember 'A' as the latest value",
+      "zh": "此時 forkJoin 不發出任何值，因為還有兩個內部訂閱在執行，只會記住 A，作為"
+    },
+    {
+      "start": 787.17,
+      "end": 792.82,
+      "en": "emitted by the first Observable. Then let's say the Observable B emits the value '1'.",
+      "zh": "第一個 Observable 最近發出的值。接著假設 B 發出 1。"
+    },
+    {
+      "start": 793.52,
+      "end": 800.82,
+      "en": "Again, nothing completed so far, so the forkJoin's logic will just store it as the latest value emitted by the second Observable.",
+      "zh": "目前還沒有完成，所以 forkJoin 只會把它存為第二個 Observable 的最新值。"
+    },
+    {
+      "start": 801.57,
+      "end": 803.73,
+      "en": "And it would keep on going like this.",
+      "zh": "會持續如此。"
+    },
+    {
+      "start": 804.63,
+      "end": 808.74,
+      "en": "And at this point, the second Subscription has been completed",
+      "zh": "此時，第二個訂閱完成，"
+    },
+    {
+      "start": 810.12,
+      "end": 821.63,
+      "en": "as the Observable B emitted a complete notification. At this moment, the forkJoin's logic still won't emit anything as it still has one more active Subscription which hadn't completed.",
+      "zh": "因為 B 發出 complete。forkJoin 仍不發出值，因為還有一個有效訂閱尚未完成。"
+    },
+    {
+      "start": 822.72,
+      "end": 826.5,
+      "en": "Now let's say the first Observable emits one more value.",
+      "zh": "假設第一個 Observable 再發出一個值，"
+    },
+    {
+      "start": 827.38,
+      "end": 833.57,
+      "en": "It will just update the latest known value for this input Observable in the forkJoin's logic memory.",
+      "zh": "只會更新 forkJoin 記憶體中，這個輸入最近的已知值。"
+    },
+    {
+      "start": 834.37,
+      "end": 842.14,
+      "en": "And finally, if the first Observable would complete, the forkJoin's logic can emit something. At this point,",
+      "zh": "最後，如果第一個 Observable 完成，forkJoin 就能發出值。這時，"
+    },
+    {
+      "start": 842.44,
+      "end": 848.44,
+      "en": "it will emit the last values emitted by the source Observables and complete.",
+      "zh": "會發出各個來源最後的值，然後完成。"
+    },
+    {
+      "start": 849.3,
+      "end": 855.66,
+      "en": "As we can see 'forkJoin' waits for all of the input Observables to complete before emitting anything. Prior",
+      "zh": "可見，forkJoin 會等待所有輸入完成，才發出任何值。在那"
+    },
+    {
+      "start": 855.66,
+      "end": 863.22,
+      "en": "to that, it just keeps updating the latest known values for each inner Subscription in its memory, without emitting anything.",
+      "zh": "之前，只會在記憶體中持續更新各個內部訂閱最近的已知值，不發出內容。"
+    },
+    {
+      "start": 864.21,
+      "end": 869.07,
+      "en": "Let's now have a look at one more interesting scenario in which an error would happen.",
+      "zh": "接著看另一個有趣情境：發生錯誤。"
+    }
+  ]
+}

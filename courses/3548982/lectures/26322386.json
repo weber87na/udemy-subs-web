@@ -1,0 +1,229 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322386",
+  "title": "Teardown - Complete Notification",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0755e94279c7596fbfd46984d3db508268091d2014e53eb113c2a8094578d270",
+  "cues": [
+    {
+      "start": 1.44,
+      "end": 7.53,
+      "en": "In this exercise we'll emit the complete notification directly after emitting the third value.",
+      "zh": "這個練習要在發出第三個值後，立刻發出 complete 通知。"
+    },
+    {
+      "start": 10.76,
+      "end": 17.72,
+      "en": "The objective of this exercise is to emit a complete notification immediately after the value 'Charlie',",
+      "zh": "目標是在 Charlie 後立即發出 complete，"
+    },
+    {
+      "start": 17.87,
+      "end": 24.13,
+      "en": "and to extend our Observer to handle the complete notification and console log something when it happens.",
+      "zh": "並擴充 Observer 處理 complete，發生時記錄一些內容。"
+    },
+    {
+      "start": 25.32,
+      "end": 27.62,
+      "en": "You can pause now and have a go yourself.",
+      "zh": "可以暫停，自己試試。"
+    },
+    {
+      "start": 31.28,
+      "end": 32.01,
+      "en": "Did it work?",
+      "zh": "成功了嗎？"
+    },
+    {
+      "start": 32.48,
+      "end": 33.74,
+      "en": "Let's do it together now.",
+      "zh": "現在一起做。"
+    },
+    {
+      "start": 34.46,
+      "end": 39.35,
+      "en": "We'll start with emitting the complete notification",
+      "zh": "先發出 complete 通知，"
+    },
+    {
+      "start": 41.17,
+      "end": 51.64,
+      "en": "over here. So our Observable will emit the value 'Charlie', and then immediately complete. We won't",
+      "zh": "放在這裡。Observable 發出 Charlie，接著立即完成。我們不會"
+    },
+    {
+      "start": 51.7,
+      "end": 61.28,
+      "en": "pass any arguments to our complete method as the complete notification doesn't accept any as it can't carry additional information with it.",
+      "zh": "傳任何引數給 complete，因為 complete 通知不能攜帶額外資訊，也不接受引數。"
+    },
+    {
+      "start": 62.63,
+      "end": 64.94,
+      "en": "Now, if we would run the code...",
+      "zh": "現在如果執行……"
+    },
+    {
+      "start": 68.46000000000001,
+      "end": 77.85,
+      "en": "...nothing would change as we didn't provide a handler for the complete notification, so let's do so. As we would like to provide the handler for the complete notifications,",
+      "zh": "不會有差異，因為還沒提供 complete 處理函式，接著來加入。既然要處理 complete，"
+    },
+    {
+      "start": 78.24,
+      "end": 82.78999999999999,
+      "en": "we are not able to use this shorthand version of the Observer anymore.",
+      "zh": "就不能再用這種 Observer 簡寫。"
+    },
+    {
+      "start": 82.8,
+      "end": 89.7,
+      "en": "We need to convert it to an Observer object, like so.",
+      "zh": "必須轉成 Observer 物件，像這樣。"
+    },
+    {
+      "start": 90.09,
+      "end": 99.18,
+      "en": "And let's add a complete notification handler, which would just console log 'Completed'.",
+      "zh": "加入 complete 通知處理函式，只記錄「Completed」。"
+    },
+    {
+      "start": 99.49000000000001,
+      "end": 100.64,
+      "en": "Completed...",
+      "zh": "Completed……"
+    },
+    {
+      "start": 100.71000000000001,
+      "end": 101.13,
+      "en": "OK.",
+      "zh": "好了。"
+    },
+    {
+      "start": 102.07,
+      "end": 105.46000000000001,
+      "en": "So now if we would run the code once more.",
+      "zh": "現在再執行一次，"
+    },
+    {
+      "start": 111.25999999999999,
+      "end": 115.58,
+      "en": "We can see that we have successfully emitted and handled the complete notification.",
+      "zh": "就能看到成功發出並處理 complete 通知。"
+    },
+    {
+      "start": 116.47999999999999,
+      "end": 125,
+      "en": "As our Observable is now able to end the Subscription, we are able to have a look at another topic in action here - the Teardown logic.",
+      "zh": "Observable 現在能結束訂閱，因此能觀察另一個主題：Teardown 邏輯。"
+    },
+    {
+      "start": 125.69,
+      "end": 131.15,
+      "en": "When I was talking about the Subscription's lifecycle, I've mentioned that when the Subscription ends,",
+      "zh": "介紹訂閱生命週期時提過，訂閱結束時，"
+    },
+    {
+      "start": 131.37,
+      "end": 140.93,
+      "en": "the Teardown logic is run, which allows the Observable to clean up after itself. And emitting the complete notification closes the Subscription,",
+      "zh": "會執行 Teardown，讓 Observable 清理自己。發出 complete 會關閉訂閱，"
+    },
+    {
+      "start": 140.93,
+      "end": 144.24,
+      "en": "so the Teardown logic should be run in our example as well.",
+      "zh": "因此，這個例子也應執行 Teardown。"
+    },
+    {
+      "start": 144.26,
+      "end": 148.9,
+      "en": "So, let's add a console log to the Teardown logic so we can see when it's executed.",
+      "zh": "在 Teardown 邏輯加入 console.log，看看何時執行。"
+    },
+    {
+      "start": 149.63,
+      "end": 155.81,
+      "en": "Where can we put this logic? Inside of the callback that we provide to our Observable.",
+      "zh": "邏輯放哪裡？在傳給 Observable 的回呼內，"
+    },
+    {
+      "start": 156.07999999999998,
+      "end": 163.14,
+      "en": "We can return a function and this function will be run during the Teardown phase of the Subscription.",
+      "zh": "可以傳回函式，這個函式會在訂閱的清理階段執行。"
+    },
+    {
+      "start": 163.16,
+      "end": 171.78,
+      "en": "So let's put a console log over here and run our code once more.",
+      "zh": "把 console.log 放在這裡，再執行一次。"
+    },
+    {
+      "start": 175.25,
+      "end": 186.65,
+      "en": "We can see that after the Observable emitted the complete notification, which caused our Subscription to end, the Teardown logic was run. And the Teardown logic can be used by the Observable to",
+      "zh": "可以看到，Observable 發出 complete，讓訂閱結束後，接著執行 Teardown。Observable 能透過它"
+    },
+    {
+      "start": 186.65,
+      "end": 197.75,
+      "en": "clean up after itself to prevent memory leaks or to provide cancellation logic, for example. If we would have an Observable which would call the server using an HTTP request, we could",
+      "zh": "清理自己，避免記憶體洩漏，或提供取消邏輯。例如，如果 Observable 透過 HTTP 呼叫伺服器，就能"
+    },
+    {
+      "start": 197.75,
+      "end": 200.96,
+      "en": "abort that HTTP request in the Teardown logic.",
+      "zh": "在 Teardown 中中止 HTTP 請求。"
+    },
+    {
+      "start": 201.26,
+      "end": 207.68,
+      "en": "So if the user would unsubscribe before the request finishes, the HTTP call would be aborted.",
+      "zh": "因此，如果使用者在請求結束前取消訂閱，HTTP 呼叫就會被中止。"
+    },
+    {
+      "start": 208.85,
+      "end": 213.66,
+      "en": "So the Teardown logic is the place to provide the behavior for the clean up and cancellation.",
+      "zh": "Teardown 就是提供清理與取消行為的位置。"
+    },
+    {
+      "start": 213.72,
+      "end": 216.38,
+      "en": "This is an important advantage of the Observables.",
+      "zh": "這是 Observable 的重要優點。"
+    },
+    {
+      "start": 216.71,
+      "end": 222.23,
+      "en": "They provide a way to cancel ongoing processes that were initialized by the Observable.",
+      "zh": "它提供方法，取消由 Observable 啟動且仍在進行的程序。"
+    },
+    {
+      "start": 223.17000000000002,
+      "end": 230.49,
+      "en": "Concluding, in this exercise we've practiced emitting and handling the complete notifications.",
+      "zh": "總結這個練習，我們練習了發出與處理 complete 通知。"
+    },
+    {
+      "start": 230.82,
+      "end": 237.12,
+      "en": "We also saw when the Teardown logic is run and learned that we can use it to provide clean up or cancellation",
+      "zh": "也看到 Teardown 何時執行，能用來提供清理或取消"
+    },
+    {
+      "start": 237.12,
+      "end": 243.21,
+      "en": "logic. Let's now try to use the last notification type, which is the error notification.",
+      "zh": "邏輯。接著試最後一種通知，也就是 error。"
+    }
+  ]
+}

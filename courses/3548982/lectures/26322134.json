@@ -1,0 +1,133 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322134",
+  "title": "Course Plan",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "98830a70ae424279cc3933c477fe5078d4ba27a6c89c744a3b697d2bafac73f2",
+  "cues": [
+    {
+      "start": 1.41,
+      "end": 8.91,
+      "en": "In RxJS, it's very important to understand the basics well. So we'll start by covering those and we'll",
+      "zh": "學習 RxJS，充分理解基礎非常重要。因此，我們會從基礎開始，"
+    },
+    {
+      "start": 8.91,
+      "end": 15.6,
+      "en": "take it slow, step by step, so you can understand each concept, each feature well before moving on.",
+      "zh": "放慢速度、逐步介紹，確保每個概念和功能都理解後，再往下進行。"
+    },
+    {
+      "start": 16.49,
+      "end": 19.01,
+      "en": "What exactly will you learn in this course?",
+      "zh": "這門課究竟會學到什麼？"
+    },
+    {
+      "start": 19.82,
+      "end": 25.28,
+      "en": "First, we'll talk about the Observable itself, which is the core type of RxJS.",
+      "zh": "首先，討論 RxJS 的核心型別 Observable 本身。"
+    },
+    {
+      "start": 25.85,
+      "end": 31.67,
+      "en": "We'll have a look at the concepts of streams and reactive programming which are used by the Observables.",
+      "zh": "看看 Observable 使用的串流與響應式程式設計概念。"
+    },
+    {
+      "start": 32.52,
+      "end": 44.22,
+      "en": "Then I'll show you what the Observables are and how can we use them. Together with Subscriptions and Observers, they make three most important topics you need to know to start going.",
+      "zh": "接著示範 Observable 是什麼、如何使用。它與 Subscription、Observer，是開始學習時最重要的三個主題。"
+    },
+    {
+      "start": 45.16,
+      "end": 53.19,
+      "en": "We've already scratched the surface of these topics in the Quick Start section, but of course, there are many aspects that are still unclear.",
+      "zh": "快速入門已經稍微接觸過這些主題，但當然還有許多不清楚的地方。"
+    },
+    {
+      "start": 53.32,
+      "end": 55.98,
+      "en": "So we'll go into much more detail soon.",
+      "zh": "因此，很快就會進入更多細節。"
+    },
+    {
+      "start": 57.14,
+      "end": 65.84,
+      "en": "Then I'll show you how to easily create new Observables by using Creation Functions. We'll create Observables",
+      "zh": "接著示範如何用建立函式輕鬆建立新的 Observable。我們會從"
+    },
+    {
+      "start": 65.84,
+      "end": 70,
+      "en": "from arrays, Promises, DOM events, timers, intervals.",
+      "zh": "陣列、Promise、DOM 事件、計時器與 interval 建立 Observable。"
+    },
+    {
+      "start": 70.28,
+      "end": 77.42,
+      "en": "We'll have Observables making HTTP requests or combining multiple Observables together.",
+      "zh": "也會讓 Observable 發出 HTTP 請求，或組合多個 Observable。"
+    },
+    {
+      "start": 78.42,
+      "end": 85.1,
+      "en": "After we get familiar with these topics, we'll talk about probably the most powerful tools in our RxJS,",
+      "zh": "熟悉這些主題後，會介紹 RxJS 可能最強大的工具，"
+    },
+    {
+      "start": 85.74,
+      "end": 93.27000000000001,
+      "en": "namely, the Pipeable Operators, which allows us to transform the emitted values in countless ways.",
+      "zh": "也就是可透過 pipe 串接的運算子，讓我們用無數種方式轉換發出的值。"
+    },
+    {
+      "start": 93.36,
+      "end": 96.18,
+      "en": "You can map or filter the emitted values.",
+      "zh": "可以映射或篩選發出的值。"
+    },
+    {
+      "start": 96.39,
+      "end": 105.21000000000001,
+      "en": "You can provide some fallback in case of an error or even map, redirect in a way, an Observable stream to another Observable.",
+      "zh": "也能在錯誤時提供備援，甚至透過映射，將 Observable 串流導向另一個 Observable。"
+    },
+    {
+      "start": 105.96000000000001,
+      "end": 108.75,
+      "en": "And lastly, we'll talk about Subjects.",
+      "zh": "最後會談 Subject。"
+    },
+    {
+      "start": 109.35,
+      "end": 118.78,
+      "en": "The Subjects are an extension of Observables and they can be used to emit events or other values to multiple places in our code.",
+      "zh": "Subject 是 Observable 的擴充，可以把事件或其他值發送到程式中的多個位置。"
+    },
+    {
+      "start": 119.4,
+      "end": 121.55,
+      "en": "This is called multicasting.",
+      "zh": "這稱為多播。"
+    },
+    {
+      "start": 121.92,
+      "end": 131.13,
+      "en": "So by using the Subjects, you will be able to send/multicast event-like values to multiple Observers using a single line of code.",
+      "zh": "因此，使用 Subject，只要一行程式碼，就能把類似事件的值多播給多個 Observer。"
+    },
+    {
+      "start": 132.04,
+      "end": 141.34,
+      "en": "After you finish this course, you'll understand the mechanics of the Observables and you will have a great set of tools to start your RxJS journey.",
+      "zh": "完成課程後，你會理解 Observable 的運作機制，並具備一組很棒的工具，開始 RxJS 的學習旅程。"
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "courseId": "2195176",
+  "lectureId": "18020781",
+  "title": "Cross-origin requests (XHR)",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5788e09d07c36f55e9cb2b84233dc6874171edab0c9869ee40de5ed020b2b3d2",
+  "cues": [
+    {
+      "start": 6.38,
+      "end": 14.87,
+      "en": "In this video, we are going to learn about Cross Origin HTTP requests or in short, x h are the reasons for using the cross.",
+      "zh": "這支影片要介紹跨來源 HTTP 請求，講師這裡簡稱 XHR。使用跨，"
+    },
+    {
+      "start": 14.87,
+      "end": 16.73,
+      "en": "Origin requests could be multiple.",
+      "zh": "來源請求的原因，有很多種，"
+    },
+    {
+      "start": 16.73,
+      "end": 20.96,
+      "en": "One can be that you have a remote server which you want to communicate with.",
+      "zh": "例如，需要與遠端伺服器通訊，"
+    },
+    {
+      "start": 20.96,
+      "end": 29.06,
+      "en": "For example, you want to perform some authentication of the user or you just host a simple server which you want to handle the requests.",
+      "zh": "進行使用者身分驗證，或有個簡單伺服器，要處理請求。"
+    },
+    {
+      "start": 29.06,
+      "end": 34.79,
+      "en": "Another reason could be you want to communicate with third party API, for example, to request some",
+      "zh": "另一個原因，是想與第三方 API 通訊，取得，"
+    },
+    {
+      "start": 34.79,
+      "end": 43.82,
+      "en": "data such as weather, user location or anything you can imagine because Chrome extension is by default restricted with the same origin policy.",
+      "zh": "天氣、使用者位置，或任何你想得到的資料。Chrome 擴充功能預設受同源政策限制，"
+    },
+    {
+      "start": 43.82,
+      "end": 54.2,
+      "en": "You have to perform cross origin requests If you want to communicate with the remote server, the communication to the server can be done either via the background script or content script.",
+      "zh": "要與遠端伺服器通訊，就需要跨來源請求。講師這裡介紹，可從背景或內容指令碼進行，"
+    },
+    {
+      "start": 54.2,
+      "end": 65.36,
+      "en": "Remember that the background script is run immediately when your extension is installed, so you could either perform the request when the extension is installed or to react on any other Chrome event such",
+      "zh": "記得，擴充功能安裝時，背景指令碼會立即執行，所以能在安裝時發出請求，或回應其他 Chrome 事件，例如，"
+    },
+    {
+      "start": 65.36,
+      "end": 68.28999999999999,
+      "en": "as adding bookmark, closing a tap, and so on.",
+      "zh": "加入書籤、關閉分頁等。"
+    },
+    {
+      "start": 68.3,
+      "end": 71.57,
+      "en": "On the other hand, you can also file requests from the content script.",
+      "zh": "另一方面，也能從內容指令碼發出請求，"
+    },
+    {
+      "start": 71.57,
+      "end": 76.94,
+      "en": "Just make sure that the content script is already injected before you file a request.",
+      "zh": "只要確保發送前，內容指令碼已經注入。"
+    },
+    {
+      "start": 76.94,
+      "end": 83.33,
+      "en": "In this example will be making a request from the content script, but it's exactly the same from the background script.",
+      "zh": "這個例子從內容指令碼發送，講師表示，背景指令碼的做法相同。"
+    },
+    {
+      "start": 83.33,
+      "end": 90.35,
+      "en": "Let's go to the code and the first thing to do is we are going to create a new JavaScript file for just this HTTP request.",
+      "zh": "到程式碼，先為這個 HTTP 請求，建立新的 JavaScript 檔。"
+    },
+    {
+      "start": 90.35,
+      "end": 94.67,
+      "en": "It will be a content script and we are going to call it content requests.",
+      "zh": "它會是內容指令碼，叫 content-requests，"
+    },
+    {
+      "start": 94.67,
+      "end": 99.8,
+      "en": "We will create it under the source folder after the file is created.",
+      "zh": "在 src 資料夾下建立。完成後，"
+    },
+    {
+      "start": 99.8,
+      "end": 106.00999999999999,
+      "en": "We have to add it to the script in the manifest JSON file under the content script just right here.",
+      "zh": "必須到 manifest.json 的 content_scripts，把這個指令碼加進來，"
+    },
+    {
+      "start": 106.00999999999999,
+      "end": 113.9,
+      "en": "We can separate them at the new line so they are more visible than the requests after the script is registered.",
+      "zh": "可以另起一行，比較清楚，也就是 content-requests。註冊後，"
+    },
+    {
+      "start": 113.9,
+      "end": 121.82,
+      "en": "First thing to do when you are creating a HTTP request with Cross Origin is to give a permission to your API.",
+      "zh": "建立跨來源 HTTP 請求的第一件事，是取得存取 API 的權限。"
+    },
+    {
+      "start": 121.88,
+      "end": 128.18,
+      "en": "In this case, we will be making a call to GitHub API, which is free and just to demonstrate the example.",
+      "zh": "這裡會呼叫 GitHub API，它免費，適合示範，"
+    },
+    {
+      "start": 128.18,
+      "end": 132.08,
+      "en": "So we have to add it to the permissions just like this.",
+      "zh": "所以，像這樣加入權限，"
+    },
+    {
+      "start": 132.08,
+      "end": 135.17,
+      "en": "We can just add them to the new line so it's more visible.",
+      "zh": "也可以另起一行，容易看清楚。"
+    },
+    {
+      "start": 135.71,
+      "end": 138.98,
+      "en": "Permissions have also changed in manifest version three.",
+      "zh": "Manifest V3 的權限設定也有變，"
+    },
+    {
+      "start": 138.98,
+      "end": 142.7,
+      "en": "Now they only specify the browser permissions.",
+      "zh": "permissions 現在只列瀏覽器權限，"
+    },
+    {
+      "start": 142.7,
+      "end": 151.19,
+      "en": "So if we have any links such as in this example API dot GitHub dot com, we have to move it to new property, which is called host permission.",
+      "zh": "像這個例子的 api.github.com 等網址，要移到新屬性 host_permissions，"
+    },
+    {
+      "start": 151.19,
+      "end": 161.96,
+      "en": "So in the permissions we will have browser specific permissions, and in host permissions we'll be specifying any APIs or links which we want to call.",
+      "zh": "因此，permissions 放瀏覽器特定權限，host_permissions 放想呼叫的 API 或網址。"
+    },
+    {
+      "start": 162.05,
+      "end": 168.68,
+      "en": "Also, make sure that you are calling the correct protocol, either HTTP or HTTPS if you want to.",
+      "zh": "也要確定使用正確協定，是 HTTP，還是 HTTPS。如果需要，"
+    },
+    {
+      "start": 168.71,
+      "end": 173.69,
+      "en": "You can also use wildcards here if you want extension to have permission just to users.",
+      "zh": "也能使用萬用字元。例如只想取得 users，"
+    },
+    {
+      "start": 173.69,
+      "end": 174.17000000000002,
+      "en": "End point.",
+      "zh": "端點的權限，"
+    },
+    {
+      "start": 174.17000000000002,
+      "end": 182.27,
+      "en": "For example, you can make this permission which makes API dot github dot com slash user slash anything to be available.",
+      "zh": "就用這個模式，讓 api.github.com/users/ 下的路徑可用。"
+    },
+    {
+      "start": 182.27,
+      "end": 188.27,
+      "en": "If you want all the endpoints you can just put star here or by the shorthand you can just use forward slash.",
+      "zh": "想要所有端點，就在這裡用星號，或照講師這裡說的斜線簡寫。"
+    },
+    {
+      "start": 188.27,
+      "end": 194.6,
+      "en": "So this is the similar pattern here which we used also in the matches, which was the glob pattern.",
+      "zh": "這和 matches 使用的模式類似，講師同樣稱為 glob 模式。"
+    },
+    {
+      "start": 194.6,
+      "end": 201.41,
+      "en": "After we have told the extension that we will require access to this API, we can start programming in the content requests file.",
+      "zh": "告訴擴充功能需要存取這個 API 後，就能在 content-requests 檔案寫程式。"
+    },
+    {
+      "start": 201.53,
+      "end": 205.43,
+      "en": "In this example, we'll be making a request to GitHub API.",
+      "zh": "這裡要請求 GitHub API，"
+    },
+    {
+      "start": 205.46,
+      "end": 212.99,
+      "en": "We are going to perform the request from a content script, which means the request will be available when the content script is injected.",
+      "zh": "從內容指令碼執行，表示內容指令碼注入後，就能發出請求，"
+    },
+    {
+      "start": 212.99,
+      "end": 217.19,
+      "en": "We will also make a request immediately after the content script is injected.",
+      "zh": "而且這次會立刻發送。"
+    },
+    {
+      "start": 217.19,
+      "end": 222.26,
+      "en": "You could also perform a request when the button is pressed or to react to certain event.",
+      "zh": "你也能等按鈕被按，或回應特定事件時再發送。"
+    },
+    {
+      "start": 222.26,
+      "end": 227.18,
+      "en": "The first thing to do is to create an object which will be responsible for referring the requests.",
+      "zh": "首先，建立一個負責發送請求的物件，"
+    },
+    {
+      "start": 227.18,
+      "end": 234.35,
+      "en": "In this case, we can call object request center, which will be equal to new XML HTTP request.",
+      "zh": "這裡叫 requestSender，設為 new XMLHttpRequest。"
+    },
+    {
+      "start": 234.35,
+      "end": 244.76,
+      "en": "From this object we will be firing the requests and we will be also handling state changes or responses The next step before we actually define the request and send it.",
+      "zh": "我們會透過它發送請求，也處理狀態變更與回應。在實際定義、發送請求之前，"
+    },
+    {
+      "start": 244.76,
+      "end": 248.75,
+      "en": "We have to set up the state change handler or the response handler.",
+      "zh": "得先設定狀態變更處理常式，也就是回應處理常式，"
+    },
+    {
+      "start": 248.75,
+      "end": 256.85,
+      "en": "We do that by specifying it on already state change and we can assign it function called API handler.",
+      "zh": "指定 onreadystatechange，再把它設為名叫 apiHandler 的函式。"
+    },
+    {
+      "start": 256.85,
+      "end": 259.7,
+      "en": "This function doesn't exist, so we have to define it.",
+      "zh": "這個函式還不存在，所以得定義，"
+    },
+    {
+      "start": 259.7,
+      "end": 263.33,
+      "en": "And in here we'll have an access to response data.",
+      "zh": "在這裡，就能存取回應資料。"
+    },
+    {
+      "start": 263.33,
+      "end": 266.12,
+      "en": "In this function, we'll have access to the response.",
+      "zh": "函式中能取得 response，"
+    },
+    {
+      "start": 266.12,
+      "end": 272.42,
+      "en": "But what we have to do, first of all, is to check something called Ready State on the request center.",
+      "zh": "但首先，得檢查 requestSender 的 readyState。"
+    },
+    {
+      "start": 272.54,
+      "end": 279.08,
+      "en": "Currently, these are the states in which the request center can be either unsend opened loading or",
+      "zh": "這些是物件可能的狀態，例如 UNSENT、OPENED、LOADING，或，"
+    },
+    {
+      "start": 279.08,
+      "end": 287.93,
+      "en": "it's done with the request because we are assigning the function on already state change which is executed every time the state is changed.",
+      "zh": "請求完成的 DONE。因為函式掛在 onreadystatechange，每次狀態改變，"
+    },
+    {
+      "start": 287.93,
+      "end": 290.6,
+      "en": "That means our function will be executed as well.",
+      "zh": "它都會執行，"
+    },
+    {
+      "start": 290.6,
+      "end": 297.26,
+      "en": "We have to check in the function for the state which we are looking for, which in our case would be for meaning.",
+      "zh": "因此，必須在函式裡，檢查想處理的狀態，這裡就是 4，表示，"
+    },
+    {
+      "start": 297.26,
+      "end": 300.47,
+      "en": "We are done with the operation making the request.",
+      "zh": "請求操作已完成。"
+    },
+    {
+      "start": 300.47,
+      "end": 305.93,
+      "en": "So if the request center is in a red state for which means that.",
+      "zh": "所以，如果 requestSender.readyState 等於 4，代表，"
+    },
+    {
+      "start": 306.01,
+      "end": 307.57,
+      "en": "It's done with the request.",
+      "zh": "請求完成了。"
+    },
+    {
+      "start": 307.57,
+      "end": 318.34,
+      "en": "And at the same time we can also check for the status if it was successful or not, which is just by checking the status is equal to 200.",
+      "zh": "同時，也能檢查是否成功，也就是 status 是否等於 200。"
+    },
+    {
+      "start": 318.46,
+      "end": 329.72,
+      "en": "Then we are sure that the request is completed successfully and we are in real state done and we can perform our operation, which in this case we can just console.log the response and see what is it.",
+      "zh": "這樣，就知道請求成功完成，readyState 是 DONE，能執行需要的操作；這裡先用 console.log 輸出回應。"
+    },
+    {
+      "start": 329.74,
+      "end": 333.72,
+      "en": "So in our case, we should see the response from the GitHub API.",
+      "zh": "在這個例子，應該會看到 GitHub API 的回應。"
+    },
+    {
+      "start": 333.73,
+      "end": 339.76,
+      "en": "And even though the state would be changing during the performing of request, we are going to only",
+      "zh": "請求執行時，狀態雖然不斷變化，但我們只會，"
+    },
+    {
+      "start": 339.76,
+      "end": 345.76,
+      "en": "print the data when the request is finished and the status code is 200, which means successful.",
+      "zh": "在請求完成，而且狀態碼是 200，也就是成功時，印出資料。"
+    },
+    {
+      "start": 346.21,
+      "end": 353.29,
+      "en": "After we have set up our state handler, which we called API handler, then we can perform the actual request.",
+      "zh": "設定好狀態處理常式 apiHandler 後，就能執行真正的請求。"
+    },
+    {
+      "start": 353.29,
+      "end": 360.28,
+      "en": "We do it by initializing the request with a method called open, which takes as a first argument the",
+      "zh": "透過 open 方法初始化請求，第一個引數，"
+    },
+    {
+      "start": 360.28,
+      "end": 366.43,
+      "en": "method type which can be get post, delete and so on, which in our case would be get.",
+      "zh": "是方法類型，例如 GET、POST、DELETE 等，這裡用 GET。"
+    },
+    {
+      "start": 366.55,
+      "end": 372.16,
+      "en": "The second parameter is specifying our endpoint URL or the URL which we are planning to call.",
+      "zh": "第二個參數，指定端點 URL，也就是要呼叫的網址，"
+    },
+    {
+      "start": 372.16,
+      "end": 376.9,
+      "en": "So in this case it's the GitHub API and we will be searching for beta.",
+      "zh": "這裡是 GitHub API，我們要查詢 beta。"
+    },
+    {
+      "start": 376.9,
+      "end": 382.93,
+      "en": "The last parameter is parameter saying whether the request should be async and this is usually set to true.",
+      "zh": "最後一個參數，指定是否非同步，通常設為 true。"
+    },
+    {
+      "start": 382.96,
+      "end": 392.95,
+      "en": "The last thing that to do is basically just perform the operation of sending the request and we performing it by calling the request center and executing the send.",
+      "zh": "最後，真正送出請求，就是在 requestSender 呼叫 send。"
+    },
+    {
+      "start": 392.98,
+      "end": 399.79,
+      "en": "Now the last thing to do is to refresh the extension, go to the page where our content script is executing,",
+      "zh": "再重新載入擴充功能，到內容指令碼會執行的網頁，"
+    },
+    {
+      "start": 399.79,
+      "end": 408.01,
+      "en": "refresh it, open the developer tools, go to console and see that we are actually printing the response",
+      "zh": "重新整理，開啟開發人員工具，到主控台，就能看到輸出的回應，"
+    },
+    {
+      "start": 408.01,
+      "end": 419.11,
+      "en": "which consists of the event where if we want to access the response, the actual response of the data from GitHub API, we need to go to the target and to the response.",
+      "zh": "其實包含 event。如果要取得 GitHub API 真正回傳的資料，得取 target.response，"
+    },
+    {
+      "start": 419.11,
+      "end": 431.08,
+      "en": "So that means if we go back to the code type here, target dot response, go back and refresh, then we are able to see the actual data from the GitHub API, which is it returning.",
+      "zh": "因此，回到程式碼，在這裡加上 target.response，再回去重新整理，就能看到 GitHub API 的實際資料。"
+    },
+    {
+      "start": 431.08,
+      "end": 436,
+      "en": "In this case, we can just parse it as JSON and work with it in any way we want.",
+      "zh": "這裡可以把它解析為 JSON，再依需求使用。"
+    },
+    {
+      "start": 436,
+      "end": 445.27,
+      "en": "So in this case we are firing the request when the content script is injected, but we can also perform this operation when the button is clicked.",
+      "zh": "這次是內容指令碼注入時發出請求，但也能改成按鈕被按時，"
+    },
+    {
+      "start": 445.27,
+      "end": 449.5,
+      "en": "Then we can also initialize and send or whenever we see the fit.",
+      "zh": "才初始化、送出，或在任何適當時機執行。"
+    },
+    {
+      "start": 449.53,
+      "end": 456.76,
+      "en": "Just remember the API handler or the state change handler which we implemented is shared for all the requests.",
+      "zh": "記得，這裡實作的 apiHandler，也就是狀態變更處理常式，是共用的，"
+    },
+    {
+      "start": 456.76,
+      "end": 462.94,
+      "en": "So if you would perform somewhere down the line another request, then it would go through the same",
+      "zh": "因此，後面如果再用這個物件發出另一個請求，也會經過相同的，"
+    },
+    {
+      "start": 462.94,
+      "end": 472.3,
+      "en": "API handler and also make sure when you are firing the second request that the previous is done, because if it is not, then it will just get overwritten.",
+      "zh": "apiHandler。也要確保第二個請求發送時，前一個已完成，否則會被覆寫。"
+    },
+    {
+      "start": 472.3,
+      "end": 482.35,
+      "en": "As you can see in this example, I'm accessing the beta and Thomas and if we look at the console output, well, we can see only Thomas is printed out.",
+      "zh": "這個例子，我同時查 beta 與 Thomas，但主控台只印出 Thomas，"
+    },
+    {
+      "start": 482.35,
+      "end": 488.23,
+      "en": "That's why because the first request didn't manage to finish and it got quickly overwritten by the second",
+      "zh": "原因是，第一個請求還沒完成，就很快被第二個，"
+    },
+    {
+      "start": 488.23,
+      "end": 496.96,
+      "en": "request because you can have only one request at the time in case you want to fire them in a series, you need to set this to false.",
+      "zh": "請求覆寫。這個物件一次只能處理一個請求。如果想依序發送，這裡要設為 false，"
+    },
+    {
+      "start": 496.96,
+      "end": 502.33,
+      "en": "In this way it would fire the first request, wait for it to finish, and then fire a second one.",
+      "zh": "就會先發第一個、等它結束，再發第二個。"
+    },
+    {
+      "start": 502.33,
+      "end": 511.48,
+      "en": "And then we can see in the console we have the Thomas and we have the beta as well and beta first following the Thomas, because that's the flow we have defined here.",
+      "zh": "主控台就會看到 Thomas 與 beta，而且 beta 在前、Thomas 在後，因為這就是程式安排的順序。"
+    },
+    {
+      "start": 511.48,
+      "end": 518.14,
+      "en": "So when you are making async calls, make sure you are either doing just one or the previous one is completed.",
+      "zh": "所以，非同步呼叫時，要確定只發一個，或前一個已完成。"
+    },
+    {
+      "start": 518.32,
+      "end": 520.24,
+      "en": "So let's summarize what we have done.",
+      "zh": "總結我們做的事。"
+    },
+    {
+      "start": 520.24,
+      "end": 527.53,
+      "en": "We have created an XML HTTP request object where we define the state change handler, which we call API handler.",
+      "zh": "建立 XMLHttpRequest 物件，再指定狀態變更處理常式，叫 apiHandler。"
+    },
+    {
+      "start": 527.53,
+      "end": 535.03,
+      "en": "This handler is shared for any requests we are making and it's handling the response we are checking",
+      "zh": "這個 handler 會共用於透過該物件發出的請求，處理回應。我們檢查，"
+    },
+    {
+      "start": 535.03,
+      "end": 543.28,
+      "en": "for ready state for, which is done state and we are also checking for the status 200, which is okay state for HTTP responses.",
+      "zh": "readyState 是否為 4，也就是 DONE，並檢查 HTTP status 是否為 200，也就是 OK。"
+    },
+    {
+      "start": 543.28,
+      "end": 546.94,
+      "en": "After that we have defined our request and send it.",
+      "zh": "接著，定義請求，再送出。"
+    },
+    {
+      "start": 546.94,
+      "end": 550.63,
+      "en": "Remember, extension by default follows the same origin policy.",
+      "zh": "記得，擴充功能預設遵守同源政策，"
+    },
+    {
+      "start": 550.63,
+      "end": 559.39,
+      "en": "So if you want to make requests to third party API or your own remote server, you have to define it in the manifest file under the permissions.",
+      "zh": "要請求第三方 API，或自己的遠端伺服器，就得在 manifest 的權限設定中指定，"
+    },
+    {
+      "start": 559.39,
+      "end": 562.66,
+      "en": "Then you are able to perform cross origin requests.",
+      "zh": "之後才能發出跨來源請求。"
+    }
+  ]
+}

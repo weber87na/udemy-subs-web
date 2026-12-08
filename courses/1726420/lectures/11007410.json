@@ -1,0 +1,391 @@
+{
+  "courseId": "1726420",
+  "lectureId": "11007410",
+  "title": "Forcing the Completion of Long Running Observables - First and Take Operators",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fdc33a16e0817bf3156423036bc316d48e33c050c4ad06da7965c977c184dcb6",
+  "cues": [
+    {
+      "start": 4.06,
+      "end": 6.47,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.49,
+      "end": 14.95,
+      "en": "In this lesson, we are going to show how to force completion of long running observables, such as, for example, the stored courses observable.",
+      "zh": "這堂課要示範如何讓長時間執行的 Observable 強制完成，例如 Store 的 courses Observable。"
+    },
+    {
+      "start": 14.95,
+      "end": 19.45,
+      "en": "We are going to be learning about the first and the take operators.",
+      "zh": "我們會學習 first 與 take 運算子。"
+    },
+    {
+      "start": 19.45,
+      "end": 25.66,
+      "en": "Let's give a concrete example that is going to help us to understand when these operators become useful.",
+      "zh": "先舉個具體例子，幫助理解這些運算子何時有用。"
+    },
+    {
+      "start": 25.66,
+      "end": 32.05,
+      "en": "As we have discussed in the previous lesson, these observable here that we have available via the store,",
+      "zh": "如上一堂課所說，透過 Store 提供的這個 Observable，"
+    },
+    {
+      "start": 32.08,
+      "end": 38.32,
+      "en": "the courses observable, it does emit here a course array as its value.",
+      "zh": "也就是 courses Observable，會發出課程陣列作為值。"
+    },
+    {
+      "start": 38.32,
+      "end": 43.93,
+      "en": "And one of the main features of this observable is that it will never complete.",
+      "zh": "它的一個主要特性，就是永遠不會完成。"
+    },
+    {
+      "start": 43.96,
+      "end": 52.18,
+      "en": "It will continuously emit over time new versions of the courses array as we added each course, and",
+      "zh": "編輯各門課程時，它會持續隨時間發出新版課程陣列，"
+    },
+    {
+      "start": 52.18,
+      "end": 58.42,
+      "en": "the same will happen to any observable that is directly derived here from the courses observable.",
+      "zh": "直接從 courses Observable 衍生的任何 Observable 也一樣。"
+    },
+    {
+      "start": 58.42,
+      "end": 67.61,
+      "en": "For example, this observable here, the course observable is obtained by taking the courses array observable",
+      "zh": "例如，這裡的 course Observable，是取得課程陣列 Observable，"
+    },
+    {
+      "start": 67.61,
+      "end": 71.81,
+      "en": "and applying a filter to it, trying to find the course with a given ID.",
+      "zh": "再套用篩選，尋找指定 ID 的課程而來。"
+    },
+    {
+      "start": 72.08,
+      "end": 78.01,
+      "en": "This derived observable here the course observable will also never complete.",
+      "zh": "這個衍生的 course Observable 也永遠不會完成。"
+    },
+    {
+      "start": 78.02,
+      "end": 80.6,
+      "en": "Let's see a potential consequence for that.",
+      "zh": "看看這可能造成什麼影響。"
+    },
+    {
+      "start": 80.6,
+      "end": 90.5,
+      "en": "Let's say that, for example, we were trying to combine these observable here with another observable using the Rxjs Forkjoin operator.",
+      "zh": "假設我們想透過 RxJS 的 forkJoin，將它與另一個 Observable 組合。"
+    },
+    {
+      "start": 90.5,
+      "end": 101.72,
+      "en": "Let's say that we are trying to combine the course observable with, for example, a call to load lessons that is going to return us an observable of lesson array.",
+      "zh": "例如，將 course Observable 與 loadLessons 呼叫組合，後者會傳回課堂陣列的 Observable。"
+    },
+    {
+      "start": 101.75,
+      "end": 110.03,
+      "en": "Let's see what happens if we subscribe to this observable and try to output the result of the forkjoin to the console.",
+      "zh": "看看訂閱這個 Observable，並嘗試將 forkJoin 結果輸出到主控台，會發生什麼事。"
+    },
+    {
+      "start": 110.03,
+      "end": 117.08,
+      "en": "If we try this version of the program, we are going to see that we don't get anything here in the console.",
+      "zh": "測試這個版本，會看到主控台沒有任何結果。"
+    },
+    {
+      "start": 117.08,
+      "end": 123.32,
+      "en": "So when the application finishes refreshing, we don't have here the output of this forkjoin.",
+      "zh": "應用程式重新整理完成後，仍沒有 forkJoin 的輸出。"
+    },
+    {
+      "start": 123.32,
+      "end": 134.15,
+      "en": "And this is because the Forkjoin operator waits for the completion of each of the four observables before producing the combined joint result.",
+      "zh": "這是因為 forkJoin 會先等待各個輸入 Observable 都完成，才產生組合結果。"
+    },
+    {
+      "start": 134.18,
+      "end": 135.98,
+      "en": "This is just an example.",
+      "zh": "這只是一個例子。"
+    },
+    {
+      "start": 135.98,
+      "end": 144.86,
+      "en": "There are many other situations where we would prefer to have our course observable to complete after emitting the first value.",
+      "zh": "還有許多情境，會希望 course Observable 在發出第一個值後就完成。"
+    },
+    {
+      "start": 144.89,
+      "end": 156.71,
+      "en": "If you find yourself in this situation where you would like to by some reason, try to force the completion of an existing observable, you can do so using the Rxjs first operator.",
+      "zh": "如果因某種原因想強制既有 Observable 完成，可以使用 RxJS 的 first 運算子。"
+    },
+    {
+      "start": 156.71,
+      "end": 159.11,
+      "en": "Let's have a look at its marble diagram.",
+      "zh": "看看它的彈珠圖。"
+    },
+    {
+      "start": 159.11,
+      "end": 166.25,
+      "en": "So here in the input we have a stream of values emitting the values A, B, C and D If we take this",
+      "zh": "這裡的輸入串流會發出 A、B、C、D。如果取得這個"
+    },
+    {
+      "start": 166.25,
+      "end": 173.45,
+      "en": "stream and we apply the Rxjs first operator, what we're going to get as a result is a derived stream",
+      "zh": "串流，套用 RxJS 的 first 運算子，結果會是衍生串流，"
+    },
+    {
+      "start": 173.45,
+      "end": 181.22,
+      "en": "that emits only the first value of the source stream and then it immediately completes.",
+      "zh": "只發出來源的第一個值，然後立即完成。"
+    },
+    {
+      "start": 181.22,
+      "end": 184.07,
+      "en": "So that is exactly what we are looking for here.",
+      "zh": "這正是我們想要的。"
+    },
+    {
+      "start": 184.07,
+      "end": 192.62,
+      "en": "In order to make this forkjoin work, let's then go back to our program and force here the completion of the course observable.",
+      "zh": "為了讓 forkJoin 正常運作，回到程式，強制 course Observable 完成。"
+    },
+    {
+      "start": 192.62,
+      "end": 200.3,
+      "en": "We are going to apply pipe here and we are going to apply here the Rxjs first operator.",
+      "zh": "套用 pipe，並加入 RxJS 的 first 運算子。"
+    },
+    {
+      "start": 200.3,
+      "end": 205.85,
+      "en": "So this is going to wait for the emission of the first value which will contain the course and then",
+      "zh": "它會等待第一個值發出，其中包含課程，然後"
+    },
+    {
+      "start": 205.85,
+      "end": 215.9,
+      "en": "this is going to complete the course observable Before trying this out, let's quickly first fix here a small issue in the implementation of select course by ID.",
+      "zh": "讓 course Observable 完成。測試之前，先快速修正 selectCourseById 實作的一個小問題。"
+    },
+    {
+      "start": 216.11,
+      "end": 221.03,
+      "en": "Notice that here we are initializing our courses observable with an empty array.",
+      "zh": "注意，courses Observable 是用空陣列初始化。"
+    },
+    {
+      "start": 221.03,
+      "end": 230,
+      "en": "So the first time that this select course by the selector function gets called this find method is going to return undefined.",
+      "zh": "因此，第一次呼叫 selectCourseById 選取函式時，find 方法會傳回 undefined。"
+    },
+    {
+      "start": 230,
+      "end": 240.98,
+      "en": "So we will have here a value first of undefined emitted by the returning observable and then only then we will have the course with this given ID.",
+      "zh": "所以，傳回的 Observable 一開始會先發出 undefined，之後才發出這個指定 ID 的課程。"
+    },
+    {
+      "start": 240.98,
+      "end": 248,
+      "en": "So we want to filter out this initial undefined ID by applying here the Rxjs filter.",
+      "zh": "我們希望透過 RxJS 的 filter"
+    },
+    {
+      "start": 248,
+      "end": 249.05,
+      "en": "Operator.",
+      "zh": "運算子，濾除最初的 undefined 值。"
+    },
+    {
+      "start": 249.17,
+      "end": 252.89,
+      "en": "Let's filter here the value of the course.",
+      "zh": "在這裡篩選課程值。"
+    },
+    {
+      "start": 252.89,
+      "end": 256.64,
+      "en": "Let's make sure that this value is correctly defined.",
+      "zh": "確保這個值確實已定義。"
+    },
+    {
+      "start": 256.64,
+      "end": 262.25,
+      "en": "So if we transform the course value to a boolean, we should have here the value.",
+      "zh": "如果把課程值轉成布林值，應該得到"
+    },
+    {
+      "start": 262.28,
+      "end": 263.03,
+      "en": "True.",
+      "zh": "true。"
+    },
+    {
+      "start": 263.06,
+      "end": 273.26,
+      "en": "This is going to filter out the undefined results that we will get initially due to the store being initially empty and not containing any courses.",
+      "zh": "這會濾除 Store 一開始為空、沒有課程時產生的 undefined 結果。"
+    },
+    {
+      "start": 273.26,
+      "end": 277.61,
+      "en": "With this in place, we are now ready to try this new version of the code.",
+      "zh": "這樣就準備好測試新版程式碼了。"
+    },
+    {
+      "start": 277.61,
+      "end": 282.77,
+      "en": "Let's then see if Forkjoin this time around will work as expected.",
+      "zh": "來看看 forkJoin 這次是否如預期運作。"
+    },
+    {
+      "start": 282.77,
+      "end": 289.25,
+      "en": "So if we reload the application, we are going to see that this time we do get here in the console.",
+      "zh": "重新載入應用程式，可以看到這次主控台確實有"
+    },
+    {
+      "start": 289.25,
+      "end": 293.6,
+      "en": "The result of calling Forkjoin in these two observables.",
+      "zh": "對這兩個 Observable 呼叫 forkJoin 的結果。"
+    },
+    {
+      "start": 293.6,
+      "end": 295.76,
+      "en": "Before we didn't get anything.",
+      "zh": "先前什麼都沒收到。"
+    },
+    {
+      "start": 295.76,
+      "end": 300.7,
+      "en": "Now we do get here the expected result and this is because we have for.",
+      "zh": "現在取得了預期結果，因為我們已經強制"
+    },
+    {
+      "start": 300.97,
+      "end": 306.64,
+      "en": "The completion of the course observable by applying here the first operator.",
+      "zh": "course Observable 完成，方式就是套用 first。"
+    },
+    {
+      "start": 306.67,
+      "end": 313.48,
+      "en": "There could also be other situations where for some reason you want to force the completion of an observable,",
+      "zh": "有些情況也可能想強制 Observable 完成，"
+    },
+    {
+      "start": 313.48,
+      "end": 321.94,
+      "en": "not after the first value gets emitted, but let's say after the second or third or fourth value gets emitted.",
+      "zh": "但不是在第一個值後，而是在第二個、第三個或第四個值發出後。"
+    },
+    {
+      "start": 321.94,
+      "end": 330.76,
+      "en": "So if that's the case, if you want to limit the number of values emitted by a given observable, you can do so using the Rxjs take.",
+      "zh": "如果想限制 Observable 發出的值數量，就可以用 RxJS 的 take"
+    },
+    {
+      "start": 330.76,
+      "end": 331.57,
+      "en": "Operator.",
+      "zh": "運算子。"
+    },
+    {
+      "start": 331.57,
+      "end": 334.33,
+      "en": "Let's have a look at the marble diagram of the take.",
+      "zh": "看看 take"
+    },
+    {
+      "start": 334.33,
+      "end": 341.35,
+      "en": "Operator So we have here a source observable that is emitting here the values A, B, C, and D, and",
+      "zh": "運算子的彈珠圖。來源 Observable 發出 A、B、C、D，"
+    },
+    {
+      "start": 341.35,
+      "end": 349.39,
+      "en": "here we have a derived observable that was calculated by applying take two to the original observable.",
+      "zh": "而這裡的衍生 Observable，是對原始 Observable 套用 take(2) 的結果。"
+    },
+    {
+      "start": 349.39,
+      "end": 356.29,
+      "en": "So as expected, what happens is that this derived observable is going to emit only the first two values",
+      "zh": "如同預期，衍生 Observable 只會發出前兩個值，"
+    },
+    {
+      "start": 356.29,
+      "end": 363.59,
+      "en": "and then once the second value gets emitted, the observable will also get immediately completed.",
+      "zh": "第二個值發出後，Observable 就立即完成。"
+    },
+    {
+      "start": 363.59,
+      "end": 366.44,
+      "en": "Let's then see the take operator in action.",
+      "zh": "看看 take 的實際運作。"
+    },
+    {
+      "start": 366.44,
+      "end": 375.38,
+      "en": "If we switch back here to our program, we can refactor this to obtain the same result that we got here by using the take operator.",
+      "zh": "切回程式，可以改用 take，得到和這裡相同的結果。"
+    },
+    {
+      "start": 375.38,
+      "end": 381.2,
+      "en": "Instead, we are going to say that we only want to take the first value.",
+      "zh": "設定只取得第一個值。"
+    },
+    {
+      "start": 381.2,
+      "end": 388.31,
+      "en": "If we now try this out, we are going to see that we still get here in the console our forkjoin output.",
+      "zh": "現在測試，主控台仍然可以收到 forkJoin 的輸出。"
+    },
+    {
+      "start": 388.31,
+      "end": 389.84,
+      "en": "So here it is.",
+      "zh": "就是這裡。"
+    },
+    {
+      "start": 389.84,
+      "end": 395.6,
+      "en": "This is still working as expected and this is equivalent to applying the first operator.",
+      "zh": "它仍如預期運作，在這個情境等同於套用 first。"
+    }
+  ]
+}

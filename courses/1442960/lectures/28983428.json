@@ -1,0 +1,205 @@
+{
+  "courseId": "1442960",
+  "lectureId": "28983428",
+  "title": "How To Style The Columns of an Angular Material Data Table",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c7071ca3360a8b129c6a683f012866696fd240639e8afd8facc1d5afa838edc7",
+  "cues": [
+    {
+      "start": 3.87,
+      "end": 9.6,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to talk about how to properly style",
+      "zh": "各位好，歡迎回來；這一堂介紹如何正確設定"
+    },
+    {
+      "start": 9.6,
+      "end": 16.09,
+      "en": "angular material data tables, so we have here an example table with a few different columns.",
+      "zh": "Angular Material 資料表格的樣式。這裡有包含幾個欄位的範例表格。"
+    },
+    {
+      "start": 16.11,
+      "end": 18.81,
+      "en": "So let's have a look at this table at runtime.",
+      "zh": "先看看執行中的表格。"
+    },
+    {
+      "start": 18.82,
+      "end": 22.72,
+      "en": "We can see here that we have the three columns displayed to the user.",
+      "zh": "可以看到向使用者顯示的三個欄位。"
+    },
+    {
+      "start": 22.74,
+      "end": 28.35,
+      "en": "And if you notice, you can also see that we have a plate here or maybe some styling to the table,",
+      "zh": "仔細看，也能發現已經替表格套用了樣式，"
+    },
+    {
+      "start": 28.35,
+      "end": 37.38,
+      "en": "such as, for example, we have here at right border here on the sequential number field we have here the duration which is in italic.",
+      "zh": "例如序號欄的右邊框，以及以斜體顯示的長度欄。"
+    },
+    {
+      "start": 37.59,
+      "end": 46.56,
+      "en": "We can see that whenever we hover over one of the table lines that the whole width line is going to be highlighted here via some cases.",
+      "zh": "滑鼠移到某一列上時，整列也會透過 CSS 醒目顯示。"
+    },
+    {
+      "start": 46.68,
+      "end": 51.42,
+      "en": "So let's understand how these styling is getting applied here to the table.",
+      "zh": "來了解這些樣式如何套用。"
+    },
+    {
+      "start": 51.51,
+      "end": 57.93,
+      "en": "So if we open here, this particular table cell using the dev tools, we are going to notice that the",
+      "zh": "使用開發人員工具檢查這個儲存格，就會發現，"
+    },
+    {
+      "start": 57.93,
+      "end": 66.42,
+      "en": "angular material data table component has applied here to this particular cell that is highlighted here in green.",
+      "zh": "Angular Material 資料表格已經替綠色標示的這個儲存格，"
+    },
+    {
+      "start": 66.54,
+      "end": 71.73,
+      "en": "This style that you see here, Matt called Dash Sequence Number.",
+      "zh": "加上 mat-column-seqNo 這個類別。"
+    },
+    {
+      "start": 71.82,
+      "end": 78.69,
+      "en": "So this style is going to be applied to all the cells here of the sequential number field.",
+      "zh": "這個類別會套用到序號欄的所有儲存格。"
+    },
+    {
+      "start": 78.9,
+      "end": 88.32,
+      "en": "So if I highlight here this other cell of road number three, we can see that this also has here the matte colon sequence on them.",
+      "zh": "例如標示第三列的另一個儲存格，也會看到 mat-column-seqNo。"
+    },
+    {
+      "start": 88.32,
+      "end": 92.5,
+      "en": "But this is a class that is automatically added to each table cell.",
+      "zh": "這是自動加到各個儲存格的類別。"
+    },
+    {
+      "start": 92.58,
+      "end": 101.34,
+      "en": "And here, if we highlight here a cell here of the description colon, you can see here the matte column, that description.",
+      "zh": "檢查 description 欄的儲存格，也能看到 mat-column-description。"
+    },
+    {
+      "start": 101.46000000000001,
+      "end": 112.62,
+      "en": "So the material data table is going to automatically add all this CSI styles to each of the cells and also to each of the headers so that we can easily style our table.",
+      "zh": "Material 資料表格會自動替各個儲存格和表頭加上這些 CSS 類別，方便設定樣式。"
+    },
+    {
+      "start": 112.68,
+      "end": 114.69,
+      "en": "Let's have a look at how we edit here.",
+      "zh": "來看看如何加入這些"
+    },
+    {
+      "start": 114.69,
+      "end": 118.32,
+      "en": "This tells starting here with the sequential number column.",
+      "zh": "樣式，先從序號欄開始。"
+    },
+    {
+      "start": 118.53,
+      "end": 129.84,
+      "en": "So if we check here our course component, we can see here at the bottom below all the styles that we use just to give a good layout here to our screen.",
+      "zh": "打開 Course 元件，往下看，前面是用來安排畫面版面的樣式。"
+    },
+    {
+      "start": 129.84,
+      "end": 141.12,
+      "en": "We can see here at the bottom that we are simply using the matte column sick no CIUSSS Glass and the Matt Colon description class in order to style our colons appropriately.",
+      "zh": "最下面則直接使用 mat-column-seqNo 和 mat-column-description 等 CSS 類別，設定欄位樣式。"
+    },
+    {
+      "start": 141.15,
+      "end": 147.24,
+      "en": "So this is how we have set here that the recent column two italic, this is how we have formatted our",
+      "zh": "這就是將長度欄設成斜體的方式，也是設定"
+    },
+    {
+      "start": 147.24,
+      "end": 154.23,
+      "en": "description, and this is how we gave the sequential number field a blackboard that if you are curious",
+      "zh": "描述欄格式和替序號欄加上黑色邊框的方法；如果你想知道"
+    },
+    {
+      "start": 154.23,
+      "end": 163.68,
+      "en": "to know how we highlighted that one of the table rolls when we hover over it, that has been implemented here under the lessons table thesis style.",
+      "zh": "滑鼠移到資料列時如何醒目顯示，則是在 lessons-table 的 CSS 樣式裡實作。"
+    },
+    {
+      "start": 163.92000000000002,
+      "end": 173.07,
+      "en": "So I have added here a nested style inside it that targets table rows that are being hoovered and I have applied it here.",
+      "zh": "裡面加入巢狀樣式，選取滑鼠停留的表格列，並設定"
+    },
+    {
+      "start": 173.07,
+      "end": 179.1,
+      "en": "The pointer cursor and I have applied here a different background with different color.",
+      "zh": "pointer 游標，以及不同顏色的背景。"
+    },
+    {
+      "start": 179.31,
+      "end": 188.61,
+      "en": "So this type of thesis glasses that we apply here nested inside a CIUSSS class are going to be compiled by the SASKO pilot.",
+      "zh": "這種寫在 CSS 類別裡的巢狀樣式，會由 Sass 編譯器編譯。"
+    },
+    {
+      "start": 188.61,
+      "end": 195.69,
+      "en": "And at runtime, this is going to look like the following style lessons table roll over.",
+      "zh": "執行時就相當於 lessons-table 下的表格列 hover 選擇器。"
+    },
+    {
+      "start": 195.87,
+      "end": 205.37,
+      "en": "So these nested style here is going to be compiled by the SAS compiler to this particular style that is going to be targeting our over table rules.",
+      "zh": "Sass 編譯器會將巢狀樣式編譯為這個樣式，用來選取滑鼠停留的表格列。"
+    },
+    {
+      "start": 205.38,
+      "end": 210.6,
+      "en": "And this, in a nutshell, is how we can easily style data tables using angular.",
+      "zh": "以上就是使用 Angular 輕鬆設定資料表格樣式的方法。"
+    },
+    {
+      "start": 210.75,
+      "end": 218.64,
+      "en": "We now know the basics of the angular material data table, so in the next few lessons, we are going to dive a lot deeper into the data table.",
+      "zh": "現在已經知道 Angular Material 資料表格的基本用法，接下來幾堂會更深入介紹。"
+    },
+    {
+      "start": 218.85,
+      "end": 226.05,
+      "en": "We're going to show you how to display data loaded from the back end display a loading indicator to the user at pagination sorting.",
+      "zh": "我們會示範顯示後端載入的資料、載入指示器，並加入分頁和排序。"
+    },
+    {
+      "start": 226.05,
+      "end": 230.76,
+      "en": "And we are also going to be covering all sorts of advanced data table use cases.",
+      "zh": "也會涵蓋各種進階資料表格使用情境。"
+    }
+  ]
+}

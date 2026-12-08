@@ -1,0 +1,451 @@
+{
+  "courseId": "2195176",
+  "lectureId": "13521784",
+  "title": "Background Scripts",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "25941f8fd27a1b83a17a1da4915b0143b29a0006675b16f531c05c6832b06359",
+  "cues": [
+    {
+      "start": 7.24,
+      "end": 7.95,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 7.96,
+      "end": 12.97,
+      "en": "Let's talk about one of the fundamentals of Google Chrome extensions, the background scripts.",
+      "zh": "來談 Chrome 擴充功能的一項基礎：背景指令碼。"
+    },
+    {
+      "start": 13.21,
+      "end": 15.73,
+      "en": "The extensions are based on the events.",
+      "zh": "擴充功能以事件為基礎，"
+    },
+    {
+      "start": 15.73,
+      "end": 23.83,
+      "en": "The events are browser triggers, such as closing the tab, opening a tab, navigating to a new tab or clicking anywhere in the window.",
+      "zh": "事件由瀏覽器觸發，例如關閉分頁、開啟分頁、導覽到新分頁，或在視窗中按一下。"
+    },
+    {
+      "start": 23.86,
+      "end": 29.86,
+      "en": "Extensions are monitoring these events in their background script and acting appropriately.",
+      "zh": "擴充功能透過背景指令碼監聽事件，並作出適當反應。"
+    },
+    {
+      "start": 29.86,
+      "end": 37.09,
+      "en": "The important thing to note is that the background script is loaded only when it is needed and unloaded when it goes idle.",
+      "zh": "重點是，背景指令碼只在需要時載入，閒置時卸載。"
+    },
+    {
+      "start": 37.09,
+      "end": 41.71,
+      "en": "So the first thing to do is to we have to register the background script in the manifest file.",
+      "zh": "首先，得在 manifest 檔註冊背景指令碼，"
+    },
+    {
+      "start": 41.71,
+      "end": 45.94,
+      "en": "We do that by specifying the background property.",
+      "zh": "做法是指定 background 屬性，"
+    },
+    {
+      "start": 47.58,
+      "end": 52.32,
+      "en": "With two more keys the scripts which points to our background script.",
+      "zh": "再加上兩個索引鍵。scripts 指向我們的背景指令碼，"
+    },
+    {
+      "start": 53.6,
+      "end": 56.74,
+      "en": "This takes an array of any background scripts we have.",
+      "zh": "值是背景指令碼的陣列。"
+    },
+    {
+      "start": 56.75,
+      "end": 61.01,
+      "en": "If we are using more than one, we just we just separate them with the coma.",
+      "zh": "如果有多個，就用逗號分隔，"
+    },
+    {
+      "start": 61.16,
+      "end": 63.89,
+      "en": "For this purpose, we will just have one background script.",
+      "zh": "這裡只會用一個。"
+    },
+    {
+      "start": 64.65,
+      "end": 68.03,
+      "en": "And let's call it just background dogs.",
+      "zh": "先叫它 background.js。"
+    },
+    {
+      "start": 68.52,
+      "end": 74.03999999999999,
+      "en": "The second field is the persistent, which by default should be false.",
+      "zh": "第二個欄位是 persistent，預設應該是 false。"
+    },
+    {
+      "start": 74.67,
+      "end": 83.55,
+      "en": "There is only one occasion which we could set it to true, and that is when the background script is actively communicating with the Chrome Web request API.",
+      "zh": "只有一種情況，可以設為 true，就是背景指令碼正主動與 Chrome WebRequest API 通訊。"
+    },
+    {
+      "start": 83.67,
+      "end": 86.09,
+      "en": "But other than that, always just set it to false.",
+      "zh": "除此之外，永遠設為 false，"
+    },
+    {
+      "start": 86.1,
+      "end": 87.15,
+      "en": "That's a good rule.",
+      "zh": "這是個好規則。"
+    },
+    {
+      "start": 87.57,
+      "end": 94.67,
+      "en": "Now, in manifest version three, the background scripts have been replaced with background service worker.",
+      "zh": "現在，Manifest V3 中，背景指令碼已由背景 Service Worker 取代，"
+    },
+    {
+      "start": 94.68,
+      "end": 99.53999999999999,
+      "en": "So what change is here is how we register these in the manifest file.",
+      "zh": "所以，變更的是在 manifest 檔中的註冊方式。"
+    },
+    {
+      "start": 99.72,
+      "end": 107.37,
+      "en": "What we have to do is that we change these background scripts into background service worker instead.",
+      "zh": "我們必須把 background.scripts，改成 background.service_worker。"
+    },
+    {
+      "start": 107.37,
+      "end": 116.55,
+      "en": "So in case throughout the course I will have more or multiple background scripts, you can just keep them in a single file called Background JS.",
+      "zh": "因此，課程中如果出現多個背景指令碼，你可以把它們整合到同一個 background.js，"
+    },
+    {
+      "start": 116.55,
+      "end": 120.91,
+      "en": "So do everything there and this file will be registered to the service worker.",
+      "zh": "全部寫在那裡，再把這個檔案註冊為 Service Worker。"
+    },
+    {
+      "start": 120.93,
+      "end": 122.04,
+      "en": "Let's continue.",
+      "zh": "繼續。"
+    },
+    {
+      "start": 122.34,
+      "end": 128.61,
+      "en": "Now we go and create the background script background checks.",
+      "zh": "建立背景指令碼 background.js。"
+    },
+    {
+      "start": 130.48,
+      "end": 135.79,
+      "en": "And over here in the background script, we can just set up a new one, which is the chrome.",
+      "zh": "在背景指令碼中，可以透過 chrome，設定新的功能。"
+    },
+    {
+      "start": 135.94,
+      "end": 141.94,
+      "en": "We are using the Chrome API, and if you install the types then you will have access to the IntelliSense.",
+      "zh": "我們使用 Chrome API。如果安裝了型別定義，就有 IntelliSense。"
+    },
+    {
+      "start": 142.6,
+      "end": 149.53,
+      "en": "In this game we just access the Chrome runtime and on installed we can just demonstrate how how that works.",
+      "zh": "這個例子，透過 chrome.runtime.onInstalled，示範它如何運作，"
+    },
+    {
+      "start": 150.74,
+      "end": 158.75,
+      "en": "And we add a listener which will be executed when the extension is installed, and we can just console.log",
+      "zh": "加入 listener，在擴充功能安裝時執行。我們先用 console.log，"
+    },
+    {
+      "start": 159.35,
+      "end": 163.64,
+      "en": "a message such as, for example, installed.",
+      "zh": "輸出訊息，例如 Installed。"
+    },
+    {
+      "start": 165.85,
+      "end": 166.82999999999998,
+      "en": "Let's set everything.",
+      "zh": "把東西都設好。"
+    },
+    {
+      "start": 166.84,
+      "end": 172.27,
+      "en": "Don't forget to save the background file, background script and also the manifestation file.",
+      "zh": "記得儲存背景指令碼，以及 manifest 檔。"
+    },
+    {
+      "start": 173.2,
+      "end": 179.68,
+      "en": "Now, if we reload the extension just by hitting this reload button, it will get updated with the newest",
+      "zh": "現在，按重新載入按鈕，重新載入擴充功能，就會使用最新，"
+    },
+    {
+      "start": 179.68,
+      "end": 186.79,
+      "en": "files with refresh, and we can also inspect the background script just by clicking the background page.",
+      "zh": "檔案。也可以點 Background Page，檢查背景指令碼。"
+    },
+    {
+      "start": 188.11,
+      "end": 194.53,
+      "en": "And we can see we have the script loaded and in case we have some console.log things, we can see it here.",
+      "zh": "可以看到指令碼已載入，如果有 console.log，也會顯示在這裡。"
+    },
+    {
+      "start": 194.53,
+      "end": 199.42000000000002,
+      "en": "As we can see when the script is installed, it will automatically console.log the installed.",
+      "zh": "如你所見，擴充功能安裝時，會自動輸出 Installed。"
+    },
+    {
+      "start": 200.02,
+      "end": 204.25,
+      "en": "So this was simple demonstration of how the background script works.",
+      "zh": "這是背景指令碼運作方式的簡單示範。"
+    },
+    {
+      "start": 204.34,
+      "end": 208.32999999999998,
+      "en": "So as we can see, we have running extension with our first background script.",
+      "zh": "現在，已有一個會執行背景指令碼的擴充功能。"
+    },
+    {
+      "start": 208.51,
+      "end": 216.76,
+      "en": "The background scripts are usually used, for example, when we want to install a context menu when the extension is installed.",
+      "zh": "背景指令碼常見用途，例如安裝擴充功能時，建立右鍵選單。"
+    },
+    {
+      "start": 216.79,
+      "end": 221.01,
+      "en": "The next thing what we can do is to create a.",
+      "zh": "下一件能做的事，是建立一個，"
+    },
+    {
+      "start": 222.18,
+      "end": 224.82,
+      "en": "Listener when the bookmark is created.",
+      "zh": "書籤建立時觸發的 listener。"
+    },
+    {
+      "start": 224.82,
+      "end": 229.13,
+      "en": "We do that just by accessing bookmarks through the Chrome API.",
+      "zh": "透過 Chrome API 存取 bookmarks，"
+    },
+    {
+      "start": 229.14,
+      "end": 233.28,
+      "en": "So chrome bookmarks not only created.",
+      "zh": "也就是 chrome.bookmarks.onCreated，"
+    },
+    {
+      "start": 234.64,
+      "end": 235.78,
+      "en": "Dot a listener.",
+      "zh": "再呼叫 .addListener。"
+    },
+    {
+      "start": 235.93,
+      "end": 245.44,
+      "en": "And for example, in this case we can just let the user know that he created a bookmark and that it was saved so we can just alert bookmark.",
+      "zh": "例如，讓使用者知道書籤已建立、已儲存，可以用 alert 顯示 Bookmark，"
+    },
+    {
+      "start": 247.02,
+      "end": 247.83,
+      "en": "Saved.",
+      "zh": "Saved。"
+    },
+    {
+      "start": 249.62,
+      "end": 250.64,
+      "en": "Let's save it.",
+      "zh": "儲存。"
+    },
+    {
+      "start": 250.67,
+      "end": 254.37,
+      "en": "Let's reload the extension and oops, you see, we got an error.",
+      "zh": "重新載入擴充功能，哎呀，出錯了。"
+    },
+    {
+      "start": 254.39,
+      "end": 265.15,
+      "en": "In case you got any errors while developing, you can just see them by simply clicking the errors button and it which it will show you even on which line the error occurred and what is the error.",
+      "zh": "開發時有錯誤，可以按 Errors 按鈕查看，它會顯示出錯的行，以及錯誤內容。"
+    },
+    {
+      "start": 265.16,
+      "end": 269.18,
+      "en": "So we we can see it says cannot read properly created undefined.",
+      "zh": "我們看到，錯誤是無法讀取 undefined 的 onCreated 屬性。"
+    },
+    {
+      "start": 269.72,
+      "end": 274.19,
+      "en": "The reason for that is that because we need to add permissions to access the bookmarks.",
+      "zh": "原因是，需要加入存取 bookmarks 的權限。"
+    },
+    {
+      "start": 274.96,
+      "end": 286.33,
+      "en": "We do that by going to manifest file specifying a property called permissions, which takes an array of permission and giving it access to access the bookmarks of the user.",
+      "zh": "到 manifest 檔，指定 permissions 屬性，值是權限陣列，加入 bookmarks，讓它能存取使用者書籤。"
+    },
+    {
+      "start": 286.9,
+      "end": 294.88,
+      "en": "We save it, refresh, we clear all the errors, reverse the bookmark, and now we don't have any errors, as we can see.",
+      "zh": "儲存、重新整理，清除所有錯誤，再重新整理，就可以看到沒有錯誤了。"
+    },
+    {
+      "start": 296.32,
+      "end": 303.64,
+      "en": "Now, if you try to create a bookmark, let's say we go to Google dot com and you want to bookmark this page.",
+      "zh": "現在試著建立書籤。例如到 google.com，把這個頁面加入書籤，"
+    },
+    {
+      "start": 303.94,
+      "end": 307.62,
+      "en": "We do that by just going to three dots bookmarks.",
+      "zh": "點選三點選單、Bookmarks，"
+    },
+    {
+      "start": 307.63,
+      "end": 308.86,
+      "en": "Bookmark this page.",
+      "zh": "再選 Bookmark This Page。"
+    },
+    {
+      "start": 309.95,
+      "end": 314.12,
+      "en": "And we can see a pop up actually occurred, which was bookmarks saved.",
+      "zh": "可以看到，確實出現一個提示，顯示 Bookmark Saved。"
+    },
+    {
+      "start": 314.69,
+      "end": 318.44,
+      "en": "And the bookmark was indeed saved in the manifest file.",
+      "zh": "書籤也確實儲存了。至於 manifest 檔，"
+    },
+    {
+      "start": 318.44,
+      "end": 324.26,
+      "en": "In the permissions, we specify all the permissions our extension will require from the user.",
+      "zh": "permissions 裡，要指定擴充功能向使用者要求的所有權限。"
+    },
+    {
+      "start": 324.71,
+      "end": 326.93,
+      "en": "These can be found on the Google page.",
+      "zh": "可用權限能在 Google 的文件頁面找到，"
+    },
+    {
+      "start": 326.93,
+      "end": 333.86,
+      "en": "But also we need to keep in mind to only require the permissions which are extensions really need.",
+      "zh": "不過，記得只要求擴充功能真正需要的權限。"
+    },
+    {
+      "start": 334.01,
+      "end": 334.31,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 334.31,
+      "end": 341,
+      "en": "So now we can see our program has permission to access the bookmarks and on the runtime when the extension",
+      "zh": "目前，程式已有存取書籤的權限。在 runtime 中，擴充功能，"
+    },
+    {
+      "start": 341,
+      "end": 347.72,
+      "en": "is installed, we console.log installed and when the bookmark is created, we just alert that the bookmark was saved.",
+      "zh": "安裝時會 console.log Installed，建立書籤時，則 alert 提醒書籤已儲存。"
+    },
+    {
+      "start": 347.72,
+      "end": 348.35,
+      "en": "Indeed.",
+      "zh": "確實如此。"
+    },
+    {
+      "start": 349.13,
+      "end": 353.99,
+      "en": "Background scripts are used to register the listeners and wait for a specific event to happen.",
+      "zh": "背景指令碼用來註冊 listener，等待特定事件發生，"
+    },
+    {
+      "start": 353.99,
+      "end": 357.47,
+      "en": "When the event occurs, you react appropriately.",
+      "zh": "事件發生後，再作適當反應。"
+    },
+    {
+      "start": 357.5,
+      "end": 369.08,
+      "en": "Also, note that a lot of these Chrome APIs, they are, most of them only available through the background scripts because background script is the one which is responsible for reacting to the events which occurs",
+      "zh": "另外，很多 Chrome API，依講師這裡的說明，多半只可由背景指令碼使用，因為它負責回應，"
+    },
+    {
+      "start": 369.08,
+      "end": 375.62,
+      "en": "over time, such as own installed on created, bookmarks, on created, and all these interesting things.",
+      "zh": "各種事件，例如 onInstalled、bookmarks.onCreated 等。"
+    },
+    {
+      "start": 375.77,
+      "end": 380.48,
+      "en": "So you can see by just tapping the chrome to which properties or namespaces you have access to.",
+      "zh": "所以，只要輸入 chrome，就可以看到能存取哪些屬性或命名空間。"
+    },
+    {
+      "start": 380.48,
+      "end": 384.92,
+      "en": "And there is a lot of them, there is cookies, devtools, page actions.",
+      "zh": "有很多，例如 cookies、devtools、page actions，"
+    },
+    {
+      "start": 384.92,
+      "end": 390.43,
+      "en": "So there is many, many of them and you can just access the ones which you are required to.",
+      "zh": "種類非常多，依需求使用即可。"
+    },
+    {
+      "start": 390.44,
+      "end": 394.37,
+      "en": "But the background script does not really do much without the content script.",
+      "zh": "不過，沒有內容指令碼，背景指令碼就不太有事可做。"
+    },
+    {
+      "start": 394.37,
+      "end": 397.58,
+      "en": "So let's move on to the next part, which is the content script.",
+      "zh": "因此，下一部分來看內容指令碼。"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10998986",
+  "title": "BehaviorSubject In Detail - When to Use it and Why?",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cf1cc4b6d42d38146efe155e1331f5b7e7db41a0e05861a3ff75e8ee3fd51a32",
+  "cues": [
+    {
+      "start": 3.85,
+      "end": 6.19,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.19,
+      "end": 10.21,
+      "en": "In this lesson, we are going to be introducing a new type of subject.",
+      "zh": "這堂課要介紹新的 Subject 類型。"
+    },
+    {
+      "start": 10.21,
+      "end": 16.75,
+      "en": "We are going to cover behavior subjects in the last lesson we have introduced here the notion of subject.",
+      "zh": "我們會講 BehaviorSubject。上一堂課介紹了 Subject 的概念。"
+    },
+    {
+      "start": 16.75,
+      "end": 22.57,
+      "en": "And we saw how the subject is really a mix between an observer and an observable.",
+      "zh": "也看到 Subject 其實結合了 Observer 與 Observable。"
+    },
+    {
+      "start": 22.57,
+      "end": 27.73,
+      "en": "As we have discussed, we should only use a subject to create our own observable.",
+      "zh": "如先前討論的，只有在建立自己的 Observable 時，"
+    },
+    {
+      "start": 27.73,
+      "end": 36.46,
+      "en": "If some of the available observable creation methods that are provides us such as the from method is",
+      "zh": "現有的 Observable 建立方法，例如 from，"
+    },
+    {
+      "start": 36.46,
+      "end": 39.85,
+      "en": "not a convenient solution for creating a given stream.",
+      "zh": "不適合建立某個串流，才應使用 Subject。"
+    },
+    {
+      "start": 39.85,
+      "end": 47.47,
+      "en": "However, in the rare occasions where we will be needing a subject we will probably not be using here the default plane subject.",
+      "zh": "不過，在少數需要 Subject 的情況，我們可能不會使用預設的一般 Subject。"
+    },
+    {
+      "start": 47.5,
+      "end": 58.17,
+      "en": "We will most likely instead be using behavior subject, which is very similar to the plane subject, but it also supports late subscriptions.",
+      "zh": "更可能使用 BehaviorSubject，它和一般 Subject 很相似，但也支援較晚的訂閱。"
+    },
+    {
+      "start": 58.18,
+      "end": 61.1,
+      "en": "Let's give an example of a late subscription.",
+      "zh": "來舉個晚訂閱的例子。"
+    },
+    {
+      "start": 61.1,
+      "end": 70.4,
+      "en": "So we are defining here a subject and we are deriving from it an observable just like before we are doing here an initial early subscription.",
+      "zh": "我們和先前一樣，定義 Subject，再從它衍生 Observable，先做一次較早的訂閱。"
+    },
+    {
+      "start": 70.4,
+      "end": 74.06,
+      "en": "The subscription comes along before any value gets emitted.",
+      "zh": "這次訂閱發生在任何值發出之前。"
+    },
+    {
+      "start": 74.06,
+      "end": 78.65,
+      "en": "So let's identify here this initial subscription in the log.",
+      "zh": "我們在記錄中標示這次初始訂閱。"
+    },
+    {
+      "start": 78.65,
+      "end": 87.17,
+      "en": "We are going to add here to our logging message that this is the early subscription and we are going to add here the emitted value.",
+      "zh": "記錄訊息加入 early subscription，後面再加上發出的值。"
+    },
+    {
+      "start": 87.2,
+      "end": 90.23,
+      "en": "Now this subject emitted three values.",
+      "zh": "接著，Subject 發出三個值。"
+    },
+    {
+      "start": 90.23,
+      "end": 101.47999999999999,
+      "en": "And let's say that for the moment we are not completing the subject Now our program is still running and the subject is potentially emitting more values at this point.",
+      "zh": "假設目前先不讓 Subject 完成，程式仍繼續執行，而 Subject 也可能繼續發出其他值。"
+    },
+    {
+      "start": 101.47999999999999,
+      "end": 107.6,
+      "en": "We are going to make a second late subscription a few seconds after the first subscription.",
+      "zh": "我們在第一次訂閱幾秒後，建立第二個、較晚的訂閱。"
+    },
+    {
+      "start": 107.6,
+      "end": 117.68,
+      "en": "So in order to do that, we are going to use here set timeout and we are going to wait for, let's say, three seconds to pass before performing the second subscription.",
+      "zh": "為此使用 setTimeout，例如等待三秒再做第二次訂閱。"
+    },
+    {
+      "start": 117.68,
+      "end": 128.12,
+      "en": "In order to do the second subscription, we are going to copy this line here and we are going to change here the logging message to late subscription.",
+      "zh": "複製這一行來訂閱，並將記錄訊息改成 late subscription。"
+    },
+    {
+      "start": 128.12,
+      "end": 135.32,
+      "en": "So we have here two subscriptions, each receiving here the same values that are being passed to the subject.",
+      "zh": "因此，這裡有兩個訂閱，各自接收 Subject 發出的相同值。"
+    },
+    {
+      "start": 135.32,
+      "end": 138.05,
+      "en": "Let's then see how this program behaves.",
+      "zh": "看看這個程式的行為。"
+    },
+    {
+      "start": 138.05,
+      "end": 142.91,
+      "en": "So let's remember we are emitting the values, but we are not completing the observable.",
+      "zh": "記得，我們會發出值，但不讓 Observable 完成。"
+    },
+    {
+      "start": 142.91,
+      "end": 150.82999999999998,
+      "en": "If we have a look here at the console, we are going to see that our early subscription, just like before, did receive the values here.",
+      "zh": "查看主控台，就會看到較早的訂閱和先前一樣，收到"
+    },
+    {
+      "start": 150.82999999999998,
+      "end": 151.88,
+      "en": "One, two, three.",
+      "zh": "1、2、3。"
+    },
+    {
+      "start": 151.88,
+      "end": 160.64,
+      "en": "But this late subscription here that happened three seconds after the values have been emitted did not receive anything.",
+      "zh": "但這個在值發出三秒後才發生的晚訂閱，什麼都沒收到。"
+    },
+    {
+      "start": 160.64,
+      "end": 165.47,
+      "en": "So the default behavior of this plane subject is the following.",
+      "zh": "因此，一般 Subject 的預設行為如下。"
+    },
+    {
+      "start": 165.47,
+      "end": 172.91,
+      "en": "We are going to subscribe to the subject and we will receive new values that are made after the subscription,",
+      "zh": "訂閱 Subject 後，會收到訂閱之後發出的新值，"
+    },
+    {
+      "start": 172.91,
+      "end": 177.82999999999998,
+      "en": "but we will not get access to the previously emitted values.",
+      "zh": "但不會取得先前已經發出的值。"
+    },
+    {
+      "start": 177.82999999999998,
+      "end": 182.18,
+      "en": "This subject here, by default, has no memory.",
+      "zh": "這種 Subject 預設沒有記憶能力。"
+    },
+    {
+      "start": 182.18,
+      "end": 192.2,
+      "en": "Now notice that if after the second subscription we do emit a new value, then that value is going to be caught by both subscribers.",
+      "zh": "注意，如果第二次訂閱之後再發出新值，兩個訂閱者都會收到。"
+    },
+    {
+      "start": 192.2,
+      "end": 200.93,
+      "en": "So if we now emit here the value four, we are going to see that we still have here the early subscription receiving values one, two, three.",
+      "zh": "因此，若現在發出 4，較早的訂閱仍然已經收過 1、2、3，"
+    },
+    {
+      "start": 200.93,
+      "end": 207.2,
+      "en": "But then we will have both the early and the late subscriber receiving the value.",
+      "zh": "而接著，較早與較晚的訂閱者都會收到"
+    },
+    {
+      "start": 207.2,
+      "end": 207.86,
+      "en": "Four.",
+      "zh": "4。"
+    },
+    {
+      "start": 207.89,
+      "end": 213.26,
+      "en": "This is because the value four was emitted after both subscriptions took place.",
+      "zh": "因為 4 是在兩次訂閱都發生後才發出的。"
+    },
+    {
+      "start": 213.26,
+      "end": 222.68,
+      "en": "The problem is that when we are writing asynchronous programs, we very often want our late subscribers to receive something from the observable.",
+      "zh": "問題是，撰寫非同步程式時，常常希望較晚訂閱者也能從 Observable 收到一些資料。"
+    },
+    {
+      "start": 222.71,
+      "end": 229.04,
+      "en": "Typically, we want our late subscribers to receive the latest value emitted by the observable.",
+      "zh": "通常，希望較晚的訂閱者能收到 Observable 最近發出的值。"
+    },
+    {
+      "start": 229.04,
+      "end": 237.71,
+      "en": "Let's say, for example, that the observable corresponds to an Http request, and we have here a late subscriber to that Http request.",
+      "zh": "例如，Observable 對應某個 HTTP 請求，而有人較晚才訂閱這個請求。"
+    },
+    {
+      "start": 237.74,
+      "end": 247.43,
+      "en": "Even though the subscription happened after the request has been completed and we got the response from the backend, we would still want to receive that value.",
+      "zh": "即使訂閱發生時，請求已完成，也已取得後端回應，我們仍希望收到那個值。"
+    },
+    {
+      "start": 247.46,
+      "end": 256.28,
+      "en": "We want to be able to write our program in a way that our logic still works independently of the timing of each subscription.",
+      "zh": "我們希望程式邏輯能正常運作，不受每次訂閱時間點的影響。"
+    },
+    {
+      "start": 256.28,
+      "end": 262.64,
+      "en": "So in order to support that, we have a different type of subject, which is called the behavior subject.",
+      "zh": "為了支援這種需求，就有另一種 Subject，稱為 BehaviorSubject。"
+    },
+    {
+      "start": 262.64,
+      "end": 270.08,
+      "en": "The goal of behavior subject is to always provide something to subscribers, even if the subscription happens late.",
+      "zh": "BehaviorSubject 的目標，是即使訂閱較晚，也總是提供值給訂閱者。"
+    },
+    {
+      "start": 270.11,
+      "end": 276.47,
+      "en": "We still want to get the latest value emitted by the observable before the subscription.",
+      "zh": "我們仍希望收到訂閱之前，Observable 最近發出的值。"
+    },
+    {
+      "start": 276.47,
+      "end": 283.34000000000003,
+      "en": "So because the goal is to always provide a value to subscribers, we also need to pass in here an initial value.",
+      "zh": "因為目標是永遠提供值，所以也需要傳入初始值。"
+    },
+    {
+      "start": 283.34000000000003,
+      "end": 285.89,
+      "en": "Let's pass in here the value zero.",
+      "zh": "這裡傳入 0。"
+    },
+    {
+      "start": 285.92,
+      "end": 295.76,
+      "en": "This is the value that is going to be given to this subscriber here because the subscriber performed the subscription before the first value got emitted.",
+      "zh": "這就是會提供給這個訂閱者的值，因為它在第一個值發出之前就已訂閱。"
+    },
+    {
+      "start": 295.76,
+      "end": 300.29,
+      "en": "So we still want to pass in here something to this very early.",
+      "zh": "因此，我們仍希望給這個非常早的"
+    },
+    {
+      "start": 300.55,
+      "end": 303.64,
+      "en": "Driver and we will receive here the value zero.",
+      "zh": "訂閱者一個值，所以它會收到 0。"
+    },
+    {
+      "start": 303.67,
+      "end": 308.92,
+      "en": "Then we will also receive here the value one, two, three for our early subscriber.",
+      "zh": "接著，較早的訂閱者也會收到 1、2、3。"
+    },
+    {
+      "start": 308.92,
+      "end": 311.41,
+      "en": "So that is already one difference.",
+      "zh": "這已經是一個差異。"
+    },
+    {
+      "start": 311.41,
+      "end": 315.85,
+      "en": "We don't have to wait for the first value to be emitted to receive something.",
+      "zh": "不必等第一個值發出，才能收到資料。"
+    },
+    {
+      "start": 315.85,
+      "end": 317.67,
+      "en": "We have here a default value.",
+      "zh": "我們有預設值。"
+    },
+    {
+      "start": 317.68,
+      "end": 323.23,
+      "en": "Another difference is that in the case of late subscriptions, we will get something here.",
+      "zh": "另一個差異是，晚訂閱時也會取得一個值。"
+    },
+    {
+      "start": 323.23,
+      "end": 328.89,
+      "en": "So before, because the subscription was late, we did not receive here any value.",
+      "zh": "先前因為訂閱較晚，所以沒有收到任何值。"
+    },
+    {
+      "start": 328.9,
+      "end": 338.32,
+      "en": "Now, with behavior subject, we are going to be receiving here the value three, which is the last value emitted before the subscription.",
+      "zh": "現在使用 BehaviorSubject，就會收到 3，也就是訂閱前最近發出的值。"
+    },
+    {
+      "start": 338.32,
+      "end": 341.86,
+      "en": "Let's then see the behavior of behavior subject.",
+      "zh": "我們來看 BehaviorSubject 的行為。"
+    },
+    {
+      "start": 341.86,
+      "end": 351.49,
+      "en": "We can see here that in the console the early subscriber is already getting here the value zero because the subscription happened very early in the process.",
+      "zh": "主控台裡，較早的訂閱者已收到 0，因為訂閱發生得很早。"
+    },
+    {
+      "start": 351.49,
+      "end": 354.90999999999997,
+      "en": "The early subscriber also got here, the values one, two, three.",
+      "zh": "較早的訂閱者也收到了 1、2、3。"
+    },
+    {
+      "start": 354.90999999999997,
+      "end": 363.41,
+      "en": "But then our late subscriber, unlike the case of the default subject, also got here some value the value free.",
+      "zh": "不過，較晚的訂閱者這次也收到一個值，也就是 3，與預設 Subject 不同。"
+    },
+    {
+      "start": 363.44,
+      "end": 371.78,
+      "en": "Notice that if our behavior subject keeps emitting values here after the second subscription, then",
+      "zh": "注意，如果第二次訂閱後，BehaviorSubject 繼續發出值，"
+    },
+    {
+      "start": 371.81,
+      "end": 377.96,
+      "en": "both subscribers will still keep receiving here the new values just like before.",
+      "zh": "兩個訂閱者仍會像先前一樣，持續收到新值。"
+    },
+    {
+      "start": 377.96,
+      "end": 381.92,
+      "en": "Now let's learn how behavior subject handles completion.",
+      "zh": "接著看看 BehaviorSubject 如何處理完成。"
+    },
+    {
+      "start": 381.92,
+      "end": 393.02,
+      "en": "So if the completion happens here before the second subscription takes place, then this late subscriber here will not receive any value.",
+      "zh": "如果在第二次訂閱之前就完成，這個較晚的訂閱者就不會收到任何值。"
+    },
+    {
+      "start": 393.02,
+      "end": 399.77,
+      "en": "So as you can see, only the early subscriber received here the values zero one, two and three, and",
+      "zh": "如你所見，只有較早的訂閱者收到 0、1、2、3，"
+    },
+    {
+      "start": 399.77,
+      "end": 408.53,
+      "en": "our subject then completed completion means that late subscribers will no longer receive the last emitted value.",
+      "zh": "然後 Subject 就完成了。完成表示，較晚訂閱者不會再收到最後發出的值。"
+    },
+    {
+      "start": 408.53,
+      "end": 415.79,
+      "en": "So this logic that the behavior subject has of remembering the last emitted value will only be effective",
+      "zh": "因此，BehaviorSubject 記住最近一次發出值的邏輯，只有在"
+    },
+    {
+      "start": 415.82,
+      "end": 421.04,
+      "en": "as long as the observable is running and it will not work after completion.",
+      "zh": "Observable 仍在運作時才有效，完成之後就不再適用。"
+    },
+    {
+      "start": 421.07,
+      "end": 421.78,
+      "en": "Behave here.",
+      "zh": "Behavior"
+    },
+    {
+      "start": 421.78,
+      "end": 428.83,
+      "en": "Subject is probably the most commonly used type of subject and it's the one that we will be using to implement our store.",
+      "zh": "Subject 可能是最常使用的 Subject 類型，我們也會用它來實作 Store。"
+    },
+    {
+      "start": 428.83,
+      "end": 434.23,
+      "en": "Before doing that, let's cover a couple more varieties of subjects that you might come across.",
+      "zh": "開始之前，先介紹幾個你可能碰到的其他 Subject 類型。"
+    },
+    {
+      "start": 434.23,
+      "end": 437.71,
+      "en": "It's the async subject and the replace subject.",
+      "zh": "也就是 AsyncSubject 與 ReplaySubject。"
+    }
+  ]
+}

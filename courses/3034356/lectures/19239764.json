@@ -1,0 +1,595 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19239764",
+  "title": "captain america",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "466ee2e1c9891b4109b9accd38e45415323b5232430ee99e5b24fe1612a11a40",
+  "cues": [
+    {
+      "start": 0.65,
+      "end": 1.82,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.82,
+      "end": 3.93,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 4.1,
+      "end": 8.09,
+      "en": "In this lesson we're going to create Captain America's shield logo.",
+      "zh": "這一堂製作美國隊長的盾牌標誌。"
+    },
+    {
+      "start": 8.09,
+      "end": 10.51,
+      "en": "You can see here we have an outer red circle.",
+      "zh": "可以看到最外面是紅色圓形。"
+    },
+    {
+      "start": 10.61,
+      "end": 12.83,
+      "en": "Then inside it we have a wide circle.",
+      "zh": "裡面是白色圓形。"
+    },
+    {
+      "start": 12.83,
+      "end": 17.41,
+      "en": "Then another red circle then a blue one which contains a star shape.",
+      "zh": "再裡面是紅色，然後是含有星形的藍色圓形。"
+    },
+    {
+      "start": 17.51,
+      "end": 19.61,
+      "en": "So let's see how we can create that.",
+      "zh": "看看如何製作。"
+    },
+    {
+      "start": 19.72,
+      "end": 27.78,
+      "en": "I will start here in my age T and now by adding a div and giving it a class of c 3 4 circle 3.",
+      "zh": "先在 HTML 加入 div，類別設為 c3，代表第三個圓形。"
+    },
+    {
+      "start": 27.78,
+      "end": 32.54,
+      "en": "So this will be the outer red circle that will contain all the other circles inside it.",
+      "zh": "它會是最外層的紅色圓形，其他圓形都放在裡面。"
+    },
+    {
+      "start": 32.73,
+      "end": 39.37,
+      "en": "Then inside of that I will create another div and give it a class of c 2.",
+      "zh": "再在裡面加入 div，類別設為 c2。"
+    },
+    {
+      "start": 39.4,
+      "end": 48.34,
+      "en": "This will be the white circle that's inside the red one then another div and give it a class of C 1",
+      "zh": "它是紅色裡面的白色圓形；接著再加入 div，類別設為 c1，"
+    },
+    {
+      "start": 48.67,
+      "end": 58.26,
+      "en": "and this will be the red circle inside the white one then inside that I will add another div with the class of center.",
+      "zh": "作為白色裡面的紅色圓形，再於裡面加入類別為 center 的 div。"
+    },
+    {
+      "start": 58.26,
+      "end": 63.06,
+      "en": "This will be the smallest blue circle that sits in the center and has the star shape inside it.",
+      "zh": "這是最小、位於中央的藍色圓形，星形會放在裡面。"
+    },
+    {
+      "start": 63.84,
+      "end": 67.09,
+      "en": "And in order to create the star shape we will use three divs.",
+      "zh": "我們會使用三個 div 製作星形。"
+    },
+    {
+      "start": 67.11,
+      "end": 68.4,
+      "en": "So I will add the first one",
+      "zh": "先加入第一個，"
+    },
+    {
+      "start": 71.48,
+      "end": 85.16,
+      "en": "given a class of Arrow and top then I will copy that div paste it again two times and I will change",
+      "zh": "類別設為 arrow 和 top，再複製貼上兩次，"
+    },
+    {
+      "start": 85.16,
+      "end": 94.13,
+      "en": "the top class to left then to write so all of the three classes that will create the star shape have",
+      "zh": "分別將 top 改成 left 和 right；三個製作星形的元素，"
+    },
+    {
+      "start": 94.13,
+      "end": 102.2,
+      "en": "a similar class of arrow for general styles then they have different classes for positioning which are top left and right.",
+      "zh": "都有 arrow 共用類別來設定一般樣式，再使用 top、left、right 不同類別定位。"
+    },
+    {
+      "start": 102.2,
+      "end": 102.93,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 103.16,
+      "end": 106.72999999999999,
+      "en": "Now let's go to our C Ss and start creating our logo.",
+      "zh": "接著到 CSS 開始製作標誌。"
+    },
+    {
+      "start": 106.72999999999999,
+      "end": 119.28999999999999,
+      "en": "I will target the div with the class of c 3 which is the outer red circle and I will add width 260 pixels.",
+      "zh": "選取最外層紅色圓形 c3，加入 width: 260px。"
+    },
+    {
+      "start": 119.46000000000001,
+      "end": 125.88,
+      "en": "Two hundred and sixty pixels as well because the a circle so the width and height must be identical",
+      "zh": "height 也是 260px，因為要形成圓形，寬高必須相同。"
+    },
+    {
+      "start": 126.58,
+      "end": 138.65,
+      "en": "then the background color our red color and border radius 50 percent.",
+      "zh": "再設定紅色背景，以及 border-radius: 50%。"
+    },
+    {
+      "start": 138.68,
+      "end": 143.48,
+      "en": "So now you can see we just have a red circle that's sitting in the center of our browser page.",
+      "zh": "現在可以看到，瀏覽器頁面中央有一個紅色圓形。"
+    },
+    {
+      "start": 143.54,
+      "end": 146.06,
+      "en": "This is the outer circle of the logo.",
+      "zh": "這就是標誌最外層。"
+    },
+    {
+      "start": 146.06,
+      "end": 150.86,
+      "en": "Let's continue working on the circle that's inside it which has the class of c 2.",
+      "zh": "接著製作裡面的圓形，也就是 c2。"
+    },
+    {
+      "start": 150.92000000000002,
+      "end": 153.68,
+      "en": "I will go to my C Ss and target this circle",
+      "zh": "到 CSS 選取它，"
+    },
+    {
+      "start": 156.53,
+      "end": 158.75,
+      "en": "and I will add width.",
+      "zh": "加入 width，"
+    },
+    {
+      "start": 158.74,
+      "end": 163.63,
+      "en": "Two hundred and ten pixels.",
+      "zh": "設為 210px。"
+    },
+    {
+      "start": 163.74,
+      "end": 176.73,
+      "en": "Two hundred and ten pixels background color white and border radius 50 percent",
+      "zh": "height 也設為 210px，背景白色，border-radius: 50%。"
+    },
+    {
+      "start": 180.82,
+      "end": 187.74,
+      "en": "and now you can see the white circle is sitting inside the red one but it's in the top left corner not in the center.",
+      "zh": "現在白色圓形在紅色圓形裡面，但位於左上角，而非中央。"
+    },
+    {
+      "start": 187.74,
+      "end": 194.64,
+      "en": "In order to center it we can use several methods like positioning it properly or we can just use flex box.",
+      "zh": "有好幾種置中方式，例如正確設定位置，或使用 Flexbox。"
+    },
+    {
+      "start": 194.67,
+      "end": 196.82999999999998,
+      "en": "I will go with Flex box.",
+      "zh": "我選擇 Flexbox。"
+    },
+    {
+      "start": 197.04,
+      "end": 203.84,
+      "en": "I will go back to its container meaning the outer red circle that has the class of c 3 and I will add",
+      "zh": "回到容器，也就是 c3 這個外層紅色圓形，加入"
+    },
+    {
+      "start": 203.85,
+      "end": 216.18,
+      "en": "display flex justify content center to center it horizontally and align items center to center it vertically",
+      "zh": "display: flex、justify-content: center 做水平置中，以及 align-items: center 做垂直置中。"
+    },
+    {
+      "start": 218.16,
+      "end": 222.75,
+      "en": "and now you can see the white circle is properly centered inside the red one.",
+      "zh": "現在白色圓形已正確置中於紅色圓形。"
+    },
+    {
+      "start": 222.76,
+      "end": 228.55,
+      "en": "All right let's work on the inner red circle that's inside the white one I will just copy all of that",
+      "zh": "接著做白色裡面的紅色圓形；複製這些內容，"
+    },
+    {
+      "start": 231.07999999999998,
+      "end": 241.29,
+      "en": "paste it again and change C2 to see one then I will change with two one hundred and fifty pixels and",
+      "zh": "再貼上，把 c2 改成 c1，將 width 改為 150px，"
+    },
+    {
+      "start": 241.29,
+      "end": 250.18,
+      "en": "height to one hundred and fifty pixels as well I will also change the background color to our red color instead of white",
+      "zh": "height 也改成 150px，背景由白色改為紅色。"
+    },
+    {
+      "start": 254.23,
+      "end": 258.31,
+      "en": "and now we have the red circle and it's sitting on the top left corner too.",
+      "zh": "現在有了紅色圓形，但也在左上角。"
+    },
+    {
+      "start": 258.31,
+      "end": 266.82,
+      "en": "So in order to center it we will go to its container which is the white circle that has the class of C 2 and we use flex box to center it.",
+      "zh": "要置中，就到它的容器，也就是 c2 白色圓形，使用 Flexbox。"
+    },
+    {
+      "start": 266.86,
+      "end": 271.18,
+      "en": "So I will just copy these three lines of code and paste them here",
+      "zh": "複製這三行程式碼，貼到這裡。"
+    },
+    {
+      "start": 274.11,
+      "end": 276.93,
+      "en": "and now the red circle is centered properly.",
+      "zh": "紅色圓形就正確置中了。"
+    },
+    {
+      "start": 276.93,
+      "end": 277.63,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 277.71,
+      "end": 283.47,
+      "en": "Now let's work on the blue circle that sits inside the smaller red circle and has the star shape inside it.",
+      "zh": "接著做較小紅色圓形裡的藍色圓形，它裡面會有星形。"
+    },
+    {
+      "start": 283.47,
+      "end": 286.65,
+      "en": "Remember this blue circle has a class of center.",
+      "zh": "記得藍色圓形的類別是 center。"
+    },
+    {
+      "start": 286.74,
+      "end": 288.24,
+      "en": "So I will target this div",
+      "zh": "選取這個 div，"
+    },
+    {
+      "start": 291.07,
+      "end": 305.36,
+      "en": "and add width one hundred pixels one hundred pixels background color our blue color and border radius",
+      "zh": "加入 width: 100px、height: 100px，藍色背景，以及 border-radius:"
+    },
+    {
+      "start": 307.09,
+      "end": 307.84,
+      "en": "50 percent",
+      "zh": "50%。"
+    },
+    {
+      "start": 311.38,
+      "end": 316.75,
+      "en": "and of course in order to center it we will go up here inside its container and we will paste those",
+      "zh": "當然，要置中，一樣到它的容器，貼上先前"
+    },
+    {
+      "start": 316.75,
+      "end": 323.92,
+      "en": "three lines of flex box from earlier that are responsible for centering All right.",
+      "zh": "負責置中的三行 Flexbox 程式碼，好。"
+    },
+    {
+      "start": 324.06,
+      "end": 325.89,
+      "en": "Now the logo is almost finished.",
+      "zh": "現在標誌幾乎完成。"
+    },
+    {
+      "start": 325.95,
+      "end": 330.17,
+      "en": "We just need to create the star shape so let's learn how to do that.",
+      "zh": "只剩星形，來看看怎麼做。"
+    },
+    {
+      "start": 330.18,
+      "end": 339.27,
+      "en": "I will go to the blue circle that has the class of center and I will just add position relative then",
+      "zh": "到 center 這個藍色圓形，先加入 position: relative，再"
+    },
+    {
+      "start": 339.33,
+      "end": 344.81,
+      "en": "I will target the div with the class of Eero.",
+      "zh": "選取 arrow 這個 div。"
+    },
+    {
+      "start": 344.87,
+      "end": 351.74,
+      "en": "Now remember all three of the divs inside this div with the class of center have this arrow class.",
+      "zh": "記得 center 裡的三個 div，都有 arrow 類別。"
+    },
+    {
+      "start": 351.74,
+      "end": 356.36,
+      "en": "So the styling we will add here will be applied to all three divs.",
+      "zh": "所以這裡的樣式會套用到三個 div。"
+    },
+    {
+      "start": 356.37,
+      "end": 374.47,
+      "en": "All right I will start by adding position absolute then border top 35 pixels solid white then border",
+      "zh": "先加入 position: absolute，再加入 border-top: 35px solid white，接著 border-"
+    },
+    {
+      "start": 374.47,
+      "end": 389.16,
+      "en": "left 48 pixels solid green then border right 48 pixels solid",
+      "zh": "left: 48px solid green，以及 border-right: 48px solid，"
+    },
+    {
+      "start": 393.32,
+      "end": 401.94,
+      "en": "and border bottom 48 pixels solid Brown",
+      "zh": "還有 border-bottom: 48px solid brown。"
+    },
+    {
+      "start": 404.68,
+      "end": 415.05,
+      "en": "and finally I will set the width and height of those three divs to zero so I will add width zero and",
+      "zh": "最後將三個 div 的寬高設為 0，也就是 width: 0，"
+    },
+    {
+      "start": 415.05,
+      "end": 418.26,
+      "en": "height zero.",
+      "zh": "height: 0。"
+    },
+    {
+      "start": 418.33,
+      "end": 424.83,
+      "en": "I want to let you know that what this will do is it will give us four triangles that are the borders we added here.",
+      "zh": "這會得到四個三角形，就是剛加入的邊框。"
+    },
+    {
+      "start": 424.87,
+      "end": 426.28,
+      "en": "We did this in previous lessons",
+      "zh": "先前幾堂也做過。"
+    },
+    {
+      "start": 429.41,
+      "end": 439.49,
+      "en": "so here you can see we have four triangles that make up the borders so the border top is white and the border bottom is brown and so on and so forth.",
+      "zh": "現在可以看到四個邊框三角形，上邊框是白色，下邊框是棕色，依此類推。"
+    },
+    {
+      "start": 439.49,
+      "end": 448.99,
+      "en": "Notice that the border top is slightly smaller than the other borders as it has a width of 35 pixels while the others have a with the 48 pixels.",
+      "zh": "注意，上邊框是 35px，比其他 48px 的邊框稍小。"
+    },
+    {
+      "start": 449,
+      "end": 450.99,
+      "en": "This will make our star look good.",
+      "zh": "這能讓星形看起來更好。"
+    },
+    {
+      "start": 451.1,
+      "end": 459.4,
+      "en": "And of course we're seeing only one of the divs because they're stacked on top of each other due to the fact that we set their position property to absolute.",
+      "zh": "目前只看得到其中一個 div，因為 position 設成 absolute，讓它們彼此重疊。"
+    },
+    {
+      "start": 459.59000000000003,
+      "end": 465.77,
+      "en": "That will make all of them sit in the top left corner of their container and wait for us to position them where we want.",
+      "zh": "它們都位於容器左上角，等待我們定位到需要的位置。"
+    },
+    {
+      "start": 465.77,
+      "end": 468.01,
+      "en": "That's why they're stacked on top of each other.",
+      "zh": "所以才會疊在一起。"
+    },
+    {
+      "start": 468.08,
+      "end": 477.76,
+      "en": "So just to show you if I go back here and remove this position absolute code you can see they now sit",
+      "zh": "示範一下，回去移除 position: absolute，就會看到它們"
+    },
+    {
+      "start": 477.76,
+      "end": 482.53,
+      "en": "one above another because they're divs and divs are block elements.",
+      "zh": "上下排列，因為 div 是區塊元素。"
+    },
+    {
+      "start": 482.53,
+      "end": 488.1,
+      "en": "So let's add position absolute again all right.",
+      "zh": "接著加回 position: absolute，好。"
+    },
+    {
+      "start": 488.13,
+      "end": 493.31,
+      "en": "Now in order to create our star shape we will only need the top border.",
+      "zh": "要製作星形，只需要上邊框。"
+    },
+    {
+      "start": 493.32,
+      "end": 509.73,
+      "en": "We won't need any of these other three borders so I will change all of their colors to trans parent.",
+      "zh": "其他三邊都不需要，所以把它們的顏色都改為 transparent。"
+    },
+    {
+      "start": 509.92,
+      "end": 515.59,
+      "en": "OK so now you can see all three of the other borders are transparent and they disappeared.",
+      "zh": "現在其他三邊都是透明的，看起來消失了。"
+    },
+    {
+      "start": 515.59,
+      "end": 518.51,
+      "en": "They're there but they just have no color anymore.",
+      "zh": "它們仍存在，只是沒有顏色。"
+    },
+    {
+      "start": 518.53,
+      "end": 519.23,
+      "en": "Cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 519.25,
+      "end": 528.1,
+      "en": "Now in order to create the star shape we will just need to play around with these three top borders and position them differently to get our star shape.",
+      "zh": "接著只要調整這三個上邊框的位置，就能形成星形。"
+    },
+    {
+      "start": 528.34,
+      "end": 542.35,
+      "en": "So I will target the first one which has a class of top and I will add top 35 pixels and left two pixels.",
+      "zh": "先選取 top，加入 top: 35px、left: 2px。"
+    },
+    {
+      "start": 542.37,
+      "end": 546.01,
+      "en": "So now you can see it moved to the bottom and a little to the left.",
+      "zh": "可以看到它往下移；這裡口述也提到稍微往左。"
+    },
+    {
+      "start": 546.09,
+      "end": 548.02,
+      "en": "So it appears underneath our arrows.",
+      "zh": "所以出現在其他箭頭下面。"
+    },
+    {
+      "start": 548.52,
+      "end": 560.86,
+      "en": "OK now let's target the second arrow that has a class of left I will add top 16 pixels and left minus",
+      "zh": "接著選取 left 這個第二個箭頭，加入 top: 16px、left: -"
+    },
+    {
+      "start": 560.86,
+      "end": 565.33,
+      "en": "24 pixels.",
+      "zh": "24px。"
+    },
+    {
+      "start": 565.36,
+      "end": 567.95,
+      "en": "So now it's been moved to the bottom and to the left.",
+      "zh": "現在它已經向下和向左移。"
+    },
+    {
+      "start": 568.51,
+      "end": 569.68,
+      "en": "Let's try something.",
+      "zh": "來試試看。"
+    },
+    {
+      "start": 569.68,
+      "end": 578.15,
+      "en": "Let's go and inspect it and try to rotate it a little.",
+      "zh": "用檢查工具查看，並稍微旋轉。"
+    },
+    {
+      "start": 578.15,
+      "end": 579.08,
+      "en": "Here it is.",
+      "zh": "就在這裡。"
+    },
+    {
+      "start": 579.08,
+      "end": 583.45,
+      "en": "I will add transform rotate",
+      "zh": "加入 transform: rotate，"
+    },
+    {
+      "start": 586.12,
+      "end": 593.62,
+      "en": "and I will start to rotate it as I do that you can see it's getting closer to the top arrow and together they're forming the star shape.",
+      "zh": "開始旋轉，可以看到它逐漸接近上方箭頭，兩者一起形成星形。"
+    },
+    {
+      "start": 593.71,
+      "end": 598.48,
+      "en": "I think 72 degrees is a good value so I will copy that line of code",
+      "zh": "我覺得 72 度很適合，複製這行程式碼，"
+    },
+    {
+      "start": 601.43,
+      "end": 604.61,
+      "en": "and paste it inside the div that has the class of left",
+      "zh": "貼到 left 這個 div 裡。"
+    },
+    {
+      "start": 608.27,
+      "end": 608.88,
+      "en": "cool.",
+      "zh": "很好。"
+    },
+    {
+      "start": 608.9,
+      "end": 617.79,
+      "en": "Now all that's left is the right arrow so I will target it add top 16 pixels",
+      "zh": "最後只剩右側箭頭，選取它，加入 top: 16px，"
+    },
+    {
+      "start": 621.44,
+      "end": 622.67,
+      "en": "24 pixels",
+      "zh": "另一個定位值為 24px。"
+    },
+    {
+      "start": 625.46,
+      "end": 637.68,
+      "en": "and transform rotate minus 72 degrees this time and now you can see we have the star shape it's sitting",
+      "zh": "這次使用 transform: rotate(-72deg)，現在就得到星形，位於"
+    },
+    {
+      "start": 637.68,
+      "end": 642.33,
+      "en": "inside the blue circle and our logo is finally finished and looking awesome.",
+      "zh": "藍色圓形裡；標誌終於完成，看起來很棒。"
+    }
+  ]
+}

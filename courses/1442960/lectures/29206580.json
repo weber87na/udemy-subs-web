@@ -1,0 +1,703 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29206580",
+  "title": "Angular Material Data Table - Sorting Data",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8a4582208c51b76e7664056b14c24941b3c9f8e053a31f5cd5b65bca10b8afa5",
+  "cues": [
+    {
+      "start": 3.84,
+      "end": 5.97,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "各位好，歡迎回來。"
+    },
+    {
+      "start": 6.25,
+      "end": 16.47,
+      "en": "India's new lesson, we're going to show you how to take an existing angular material data table, such as this one that we have here and we're going to add the sorting capabilities.",
+      "zh": "這一堂示範如何替現有的 Angular Material 資料表格加入排序功能。"
+    },
+    {
+      "start": 16.77,
+      "end": 19.2,
+      "en": "So the table has here several columns.",
+      "zh": "這個表格有幾個欄位。"
+    },
+    {
+      "start": 19.47,
+      "end": 25.14,
+      "en": "We're going to allow the user to sort the data in the table by one of those columns.",
+      "zh": "我們會讓使用者依其中某個欄位排序資料。"
+    },
+    {
+      "start": 25.47,
+      "end": 28.77,
+      "en": "So we have here the sequential number column, the description column.",
+      "zh": "這裡有序號欄與描述欄。"
+    },
+    {
+      "start": 29.04,
+      "end": 37.29,
+      "en": "Let's make the table sortable by these two columns, but there is no need to add certain capabilities here for the duration column.",
+      "zh": "讓這兩欄可以排序，長度欄則不需要。"
+    },
+    {
+      "start": 37.65,
+      "end": 41.76,
+      "en": "Making in the angular material that the table sortable is very simple.",
+      "zh": "要讓 Angular Material 資料表格支援排序，非常簡單。"
+    },
+    {
+      "start": 41.79,
+      "end": 43.35,
+      "en": "All we have to do is to apply.",
+      "zh": "只要把"
+    },
+    {
+      "start": 43.35,
+      "end": 52.98,
+      "en": "Here to the table is HTML Element, the Met Cert directive from the Angular Material Library, and now we have here a sortable table.",
+      "zh": "Angular Material 的 matSort 指令加到 table HTML 元素，就有了可排序的表格。"
+    },
+    {
+      "start": 53.19,
+      "end": 58.65,
+      "en": "But we need to specify here what are the columns that we can support on.",
+      "zh": "不過還必須指定哪些欄位能排序。"
+    },
+    {
+      "start": 58.89,
+      "end": 62.23,
+      "en": "So here we have the definition of the multiple columns.",
+      "zh": "這裡是各個欄位的定義。"
+    },
+    {
+      "start": 62.46,
+      "end": 68.49,
+      "en": "So if we want to make this sort of we need to go to the heather of each column and not the cell.",
+      "zh": "要啟用排序，必須到欄位的表頭，而不是資料儲存格。"
+    },
+    {
+      "start": 68.49,
+      "end": 75.9,
+      "en": "So we need the heather and to the heather, we need to add the directive Matt sort heather, and we",
+      "zh": "在表頭加上 mat-sort-header，並且"
+    },
+    {
+      "start": 75.9,
+      "end": 83.78999999999999,
+      "en": "need to add Matt's sort heather to all the heather of all the columns that we want to sort on.",
+      "zh": "替所有希望支援排序的欄位表頭，都加上這個指令。"
+    },
+    {
+      "start": 83.82,
+      "end": 91.11,
+      "en": "So here in our case, we only want to search on the sequential number and also here on the description.",
+      "zh": "這裡只要序號欄和描述欄可以排序。"
+    },
+    {
+      "start": 91.44,
+      "end": 95.94,
+      "en": "And with these, these two, Heather's of our little table are currently sortable.",
+      "zh": "這樣表格的兩個表頭就具備排序功能。"
+    },
+    {
+      "start": 96.06,
+      "end": 99.15,
+      "en": "Let's have a look at these inaction to understand how it works.",
+      "zh": "看看實際效果，了解它的運作方式。"
+    },
+    {
+      "start": 99.42,
+      "end": 107.84,
+      "en": "So we have here our data table, and if we hover over here, our two headers, we're going to see here a small sort icon.",
+      "zh": "在資料表格中，滑鼠移到這兩個表頭上，就會看到小小的排序圖示。"
+    },
+    {
+      "start": 107.85,
+      "end": 113.91,
+      "en": "So if I click on the Heather multiple times, we're going to see this sort or the reverse.",
+      "zh": "多按幾次表頭，就會看到排序方向反轉。"
+    },
+    {
+      "start": 114.09,
+      "end": 118.02000000000001,
+      "en": "And we also have the option of clearing the sort order.",
+      "zh": "另外也能清除排序。"
+    },
+    {
+      "start": 118.02000000000001,
+      "end": 123.66,
+      "en": "So that should display the data in its initial state without any particular sorting.",
+      "zh": "這時應該顯示沒有指定排序的初始資料狀態。"
+    },
+    {
+      "start": 123.84,
+      "end": 130.23,
+      "en": "However, as we can see, the data in the table is not yet they think, according to the third order.",
+      "zh": "不過目前表格資料還沒有依排序順序更新。"
+    },
+    {
+      "start": 130.35,
+      "end": 131.37,
+      "en": "So this is normal.",
+      "zh": "這是正常的。"
+    },
+    {
+      "start": 131.61,
+      "end": 137.91,
+      "en": "These directives that we have added here to the Heather simply add this visual element to the heather.",
+      "zh": "剛加到表頭的指令，只是提供這個視覺元素。"
+    },
+    {
+      "start": 138.18,
+      "end": 141.05,
+      "en": "They also emit events, sort events.",
+      "zh": "它們也會發出排序事件。"
+    },
+    {
+      "start": 141.06,
+      "end": 146.7,
+      "en": "So what we need to do now in our component is to detect the emission of these events.",
+      "zh": "所以接下來要在元件中偵測這些事件，"
+    },
+    {
+      "start": 146.7,
+      "end": 158.22,
+      "en": "And based on that, we need to update the content of the date that they will notice that we also have here active by default, the possibility of disabling the sorting of the data table.",
+      "zh": "並據此更新表格資料；注意目前預設也允許停用表格排序。"
+    },
+    {
+      "start": 158.49,
+      "end": 161.01,
+      "en": "Now this is not something super intuitive.",
+      "zh": "這樣並不太直覺。"
+    },
+    {
+      "start": 161.01,
+      "end": 170.42000000000002,
+      "en": "Probably what we want to do is to have our table set in a default sort order, and we don't really want this ability of disabling the sort order.",
+      "zh": "我們可能希望表格一定有預設排序，不需要停用排序的選項。"
+    },
+    {
+      "start": 170.52,
+      "end": 174.48,
+      "en": "So let's go ahead and let's disable it by switching back here to our component.",
+      "zh": "回到元件，把這項功能關掉。"
+    },
+    {
+      "start": 174.6,
+      "end": 177.66,
+      "en": "And next here to let sort let's apply here.",
+      "zh": "在 matSort 旁邊加上"
+    },
+    {
+      "start": 177.66,
+      "end": 180.66,
+      "en": "The directive must sort disable clear.",
+      "zh": "matSortDisableClear 指令。"
+    },
+    {
+      "start": 180.84,
+      "end": 192.54,
+      "en": "And if we now try these out and we switch back here to our table, we're going to see that whenever we choose a sort order and we keep clicking on the sort heather, we can see that the order toggles",
+      "zh": "再回到表格測試，選取排序後，持續點擊表頭，就會看到順序每次"
+    },
+    {
+      "start": 192.54,
+      "end": 195.66,
+      "en": "from ascending to descending each time.",
+      "zh": "在遞增和遞減之間切換。"
+    },
+    {
+      "start": 195.9,
+      "end": 200.19,
+      "en": "But we no longer have the option of disabling the search for that.",
+      "zh": "但不再有停用排序的選項。"
+    },
+    {
+      "start": 200.4,
+      "end": 207.75,
+      "en": "Another very useful feature of the Material Sort Directive is the ability to define a default sort column.",
+      "zh": "matSort 另一個實用功能，是設定預設排序欄位。"
+    },
+    {
+      "start": 208.07999999999998,
+      "end": 216.54,
+      "en": "So in our case, we want to sort the table by default using the sequential number field, and we want this sorter to be ascending.",
+      "zh": "這裡希望預設依序號欄遞增排序。"
+    },
+    {
+      "start": 216.72,
+      "end": 225.84,
+      "en": "So we can define this in the following way by adding here next to the Mets sort directive the math sort active directive.",
+      "zh": "可以在 matSort 旁邊加入 matSortActive。"
+    },
+    {
+      "start": 226.02,
+      "end": 235.32999999999998,
+      "en": "And here we need to pass in the name of the column that we want to use, but default to sort the data besides the column.",
+      "zh": "傳入預設要用來排序的欄位名稱；除了欄位，"
+    },
+    {
+      "start": 235.35,
+      "end": 244.71,
+      "en": "We also want to specify if we want by default to sort in ascending or descending order, and we can specify that using Mets sort direction.",
+      "zh": "也要指定預設是遞增還是遞減，使用 matSortDirection 設定。"
+    },
+    {
+      "start": 244.92,
+      "end": 252.39,
+      "en": "So let's, in our case, sort by ascending order by default in the sequential number column.",
+      "zh": "這裡預設依序號欄遞增排序。"
+    },
+    {
+      "start": 252.57,
+      "end": 262.35,
+      "en": "If we know priority that they will, we're going to see that by default, the table starts here sorted by the sequential number field in ascending order, as expected.",
+      "zh": "測試後，表格一開始就會以序號欄的遞增排序狀態顯示，符合預期。"
+    },
+    {
+      "start": 262.68,
+      "end": 269.58,
+      "en": "So all that we did right now was to set up here the initial sorting of these visual elements here in",
+      "zh": "目前只是設定表頭中視覺元素的初始"
+    },
+    {
+      "start": 269.58,
+      "end": 278.7,
+      "en": "our header, and we have defined the initial sort event that the material sort that out is going to emit when it's first instantiated.",
+      "zh": "排序狀態，以及 Material 排序指令第一次建立時發出的初始排序事件。"
+    },
+    {
+      "start": 278.7,
+      "end": 284.73,
+      "en": "It's going to emit an event saying that the data should be sorted by the sequential number in ascending",
+      "zh": "它會發出一個事件，表示資料應該依序號欄遞增"
+    },
+    {
+      "start": 284.73,
+      "end": 291.63,
+      "en": "order that we now need to catch that event and combine it with the events emitted here by the paginated",
+      "zh": "排序；接著必須攔截這個事件，並與分頁器發出的事件結合，"
+    },
+    {
+      "start": 291.78,
+      "end": 298.53,
+      "en": "in order to update here the data of the table, according to the order specified by the user.",
+      "zh": "才能依使用者指定的順序，更新表格資料。"
+    },
+    {
+      "start": 298.74,
+      "end": 299.94,
+      "en": "So how can we do that?",
+      "zh": "要怎麼做？"
+    },
+    {
+      "start": 300.08,
+      "end": 306.41,
+      "en": "We are going to go back here to our table and to catch the events here emitted by Matt Sword.",
+      "zh": "回到表格，要攔截 matSort 發出的事件，"
+    },
+    {
+      "start": 306.62,
+      "end": 316.13,
+      "en": "We're going to grab a reference here to the Mat Sword Directive here in our courts component in a very similar way to what we did with the paginated.",
+      "zh": "先在 Course 元件取得 MatSort 指令的參考，方式和分頁器非常相似。"
+    },
+    {
+      "start": 316.37,
+      "end": 322.43,
+      "en": "We're going to grab here a reference to our directive using the view shell decorated.",
+      "zh": "同樣使用 ViewChild 裝飾器取得指令參考。"
+    },
+    {
+      "start": 322.76,
+      "end": 329.42,
+      "en": "So let's go ahead and let's define here as sort member variable, which is going to be of type matt sort.",
+      "zh": "定義 sort 成員變數，型別是 MatSort。"
+    },
+    {
+      "start": 329.78,
+      "end": 331.15,
+      "en": "Let's now apply here.",
+      "zh": "接著套用"
+    },
+    {
+      "start": 331.16,
+      "end": 332.93,
+      "en": "The View child that created.",
+      "zh": "ViewChild 裝飾器。"
+    },
+    {
+      "start": 333.17,
+      "end": 337.43,
+      "en": "And let's look for a directive of type matt sort.",
+      "zh": "搜尋 MatSort 型別的指令。"
+    },
+    {
+      "start": 337.76,
+      "end": 346.52,
+      "en": "So these decorator is going to fill in this member variable with a reference to the materials that you found in our component template.",
+      "zh": "裝飾器會把範本中找到的 Material 排序指令參考，填入這個成員變數。"
+    },
+    {
+      "start": 346.94,
+      "end": 357.8,
+      "en": "This sort member very well because it's being populated with view child is only going to be filled in by angular for sure here in the after view init lifecycle hook.",
+      "zh": "因為 sort 是透過 ViewChild 填入，所以只能確定它在 ngAfterViewInit 裡已經可用。"
+    },
+    {
+      "start": 357.98,
+      "end": 363.65,
+      "en": "So if we scroll down, we're going to find here our current implementation of energy after view init.",
+      "zh": "往下看，就會找到目前的 ngAfterViewInit 實作。"
+    },
+    {
+      "start": 363.89,
+      "end": 370.4,
+      "en": "So here inside this method, we are sure that this view child member variables are filled in.",
+      "zh": "在這個方法裡，可以確定 ViewChild 成員變數已經填好。"
+    },
+    {
+      "start": 370.64,
+      "end": 374.15,
+      "en": "That includes the paginated and the sort member variable.",
+      "zh": "包含 paginator 和 sort。"
+    },
+    {
+      "start": 374.3,
+      "end": 379.79,
+      "en": "So now what we would need to do is to access here the sort member variable.",
+      "zh": "現在存取 sort 成員變數。"
+    },
+    {
+      "start": 379.79,
+      "end": 384.62,
+      "en": "And here we are going to see that we have an observable emitted by it.",
+      "zh": "可以看到它提供了一個 Observable。"
+    },
+    {
+      "start": 384.98,
+      "end": 389.54,
+      "en": "This is going to be the sort change observable as we can see.",
+      "zh": "也就是 sortChange Observable。"
+    },
+    {
+      "start": 389.54,
+      "end": 396.26,
+      "en": "This observable is going to emit events of type sort that are going to include the new sort order and",
+      "zh": "它會發出 Sort 型別的事件，其中包含使用者"
+    },
+    {
+      "start": 396.26,
+      "end": 402.95,
+      "en": "the new sort direction selected by the user using the elements on each sortable Heather.",
+      "zh": "透過可排序表頭選擇的新排序欄位與排序方向。"
+    },
+    {
+      "start": 403.13,
+      "end": 413.84000000000003,
+      "en": "So we would like to take the events emitted here by this sort change observable and we would like to do the same that we are doing here with our paginated.",
+      "zh": "我們希望取得 sortChange 發出的事件，並進行和分頁器相同的處理。"
+    },
+    {
+      "start": 414.2,
+      "end": 420.77,
+      "en": "We would like to update here the value of the data in our data table using lowered lesson speeds.",
+      "zh": "也就是使用 loadLessonsPage 更新表格資料。"
+    },
+    {
+      "start": 421.01,
+      "end": 430.64,
+      "en": "Now, because we would be doing here exactly the same thing, what we can do is we can combine the events emitted by both of these observables.",
+      "zh": "既然處理方式完全相同，就可以將這兩個 Observable 的事件合併。"
+    },
+    {
+      "start": 430.79,
+      "end": 438.8,
+      "en": "And whenever either one emits a new event, then in that case we're going to be loading a new page of lessons.",
+      "zh": "其中任一個發出新事件時，就載入新的一頁單元。"
+    },
+    {
+      "start": 439.22,
+      "end": 443.93,
+      "en": "So how are we going to combine these two observables and create a new observable?",
+      "zh": "如何合併兩個 Observable，產生新的 Observable？"
+    },
+    {
+      "start": 444.17,
+      "end": 453.56,
+      "en": "Well, we want a new observable, a combined observable that emits a value whenever one of the two source observables emits a value.",
+      "zh": "我們需要一個合併後的 Observable，只要任一來源發出值，它就發出值。"
+    },
+    {
+      "start": 453.65,
+      "end": 457.79,
+      "en": "So that is, the arrests merge operation, by definition.",
+      "zh": "這正是 RxJS merge 的定義。"
+    },
+    {
+      "start": 458.06,
+      "end": 463.90999999999997,
+      "en": "So let's go ahead and let's create here emerged observable derived from these two observables.",
+      "zh": "因此利用這兩個 Observable 建立合併的 Observable。"
+    },
+    {
+      "start": 464.12,
+      "end": 474.5,
+      "en": "We're going to adhere to the sort change observable in the paginated observable, and the resulting merged observable is going to be passed on to this observable chain.",
+      "zh": "傳入 sortChange 和分頁器的 Observable，再將合併結果送入這條 Observable 鏈。"
+    },
+    {
+      "start": 474.68,
+      "end": 483.98,
+      "en": "So now, whenever either one of these events occurs, a new page of license is going to get lower death and the data on the table is going to get updated.",
+      "zh": "現在只要發生其中任一事件，就會載入新的一頁單元，更新表格資料。"
+    },
+    {
+      "start": 484.19,
+      "end": 492.41,
+      "en": "No, the data needs to reflect here the state, not only of the paginated, but also of the source options.",
+      "zh": "資料必須同時反映分頁器與排序選項的狀態。"
+    },
+    {
+      "start": 492.65,
+      "end": 504.26,
+      "en": "So let's go here to the lower the license page method and notice that here in the sort order, instead of hard coding it, we need to take this here from the SALT Directive.",
+      "zh": "因此到 loadLessonsPage 裡，不能再把排序順序寫死，而是要從排序指令取得。"
+    },
+    {
+      "start": 504.41,
+      "end": 511.55,
+      "en": "So let's access here the sort member variable, and here we are going to grab the current sort of direction.",
+      "zh": "存取 sort 成員變數，取得目前的排序方向。"
+    },
+    {
+      "start": 511.82,
+      "end": 522.32,
+      "en": "Now, notice that these methods lower license plates can also be called here from N.G. Unlimited, and at this point, the sort member variable is not yet filled in.",
+      "zh": "注意 loadLessonsPage 也可能從 ngOnInit 呼叫，當時 sort 還沒有填入。"
+    },
+    {
+      "start": 522.35,
+      "end": 526.22,
+      "en": "That will only happen at NGF after view in it.",
+      "zh": "它要到 ngAfterViewInit 才會可用。"
+    },
+    {
+      "start": 526.43,
+      "end": 533.21,
+      "en": "So here, in order to prevent any errors, we could test for the presence here of the sort directive.",
+      "zh": "為了避免錯誤，可以檢查排序指令是否存在。"
+    },
+    {
+      "start": 533.36,
+      "end": 542.09,
+      "en": "And if the Cert Directive is not available, let's specify here a default value for the order, as we did here for the paginated.",
+      "zh": "如果還不能使用，就像分頁器一樣，提供預設排序方向。"
+    },
+    {
+      "start": 542.36,
+      "end": 548.67,
+      "en": "Besides the source direction, we also need to pass in here the column that we want to use to do the sorting.",
+      "zh": "除了排序方向，也必須傳入用來排序的欄位。"
+    },
+    {
+      "start": 548.69,
+      "end": 552.37,
+      "en": "So let's bust that here as the final argument to find lessons.",
+      "zh": "把它當成 findLessons 的最後一個引數。"
+    },
+    {
+      "start": 552.51,
+      "end": 558.68,
+      "en": "We're going to access here the SALT Directive and we want to access the active properties.",
+      "zh": "存取排序指令的 active 屬性。"
+    },
+    {
+      "start": 558.68,
+      "end": 564.35,
+      "en": "So this is going to contain the column name that we are using for sorting our data.",
+      "zh": "它包含目前用來排序資料的欄位名稱。"
+    },
+    {
+      "start": 564.5,
+      "end": 566.33,
+      "en": "Let's check for its presence.",
+      "zh": "先檢查它是否存在。"
+    },
+    {
+      "start": 566.57,
+      "end": 573.83,
+      "en": "And if this is not yet available, then in that case, we want to use by default the sequential number column.",
+      "zh": "如果還不能使用，就預設採用序號欄。"
+    },
+    {
+      "start": 574.1,
+      "end": 580.19,
+      "en": "Now, just one last thing in our implementation before we tried this out, we want to make sure that",
+      "zh": "測試前還有最後一件事：要確保"
+    },
+    {
+      "start": 580.19,
+      "end": 586.79,
+      "en": "whenever we change the sort order of our table, meaning that whenever we sought by a different column,",
+      "zh": "只要變更表格的排序，也就是改用其他欄位排序時，"
+    },
+    {
+      "start": 587.06,
+      "end": 592.37,
+      "en": "we want to reset our paginated and make it go back to Page Zero.",
+      "zh": "都會重設分頁器，回到索引為 0 的頁面。"
+    },
+    {
+      "start": 592.4,
+      "end": 596.12,
+      "en": "So it really doesn't make sense to sort our data.",
+      "zh": "例如先依序號排序，"
+    },
+    {
+      "start": 596.12,
+      "end": 599.78,
+      "en": "For example, for sequential number, go to Page three and then.",
+      "zh": "前往第三頁，然後"
+    },
+    {
+      "start": 599.95,
+      "end": 608.56,
+      "en": "We click on the description column and we change the sort order, probably we want to go back to the first page of sorting.",
+      "zh": "點擊描述欄變更排序，這時應該回到新排序的第一頁。"
+    },
+    {
+      "start": 608.77,
+      "end": 610.33,
+      "en": "That's what the user expects.",
+      "zh": "這比較符合使用者預期。"
+    },
+    {
+      "start": 610.57,
+      "end": 616.96,
+      "en": "It would not make sense to go straight to page free of a different sort, or they're in a different colon.",
+      "zh": "直接留在另一個欄位、另一種排序的第三頁，並不合理。"
+    },
+    {
+      "start": 617.26,
+      "end": 624.41,
+      "en": "So in order to reset our paginated whenever we change our thought order, let's go ahead and let's take here.",
+      "zh": "要在變更排序時重設分頁器，就取得"
+    },
+    {
+      "start": 624.43,
+      "end": 630.76,
+      "en": "This sort change observable so we can use it to detect whenever the sort or that it gets changed.",
+      "zh": "sortChange Observable，用來偵測排序變更。"
+    },
+    {
+      "start": 630.97,
+      "end": 637.84,
+      "en": "And then in that case, what we want to do is we want to set the paginated back to Page one, which",
+      "zh": "接著將分頁器設回第一頁，"
+    },
+    {
+      "start": 637.84,
+      "end": 645.22,
+      "en": "has zero index so we can access here the Page Index property and we can set it to zero.",
+      "zh": "其索引為 0，所以把 pageIndex 設成 0。"
+    },
+    {
+      "start": 645.4,
+      "end": 656.05,
+      "en": "So this way, whenever we, for example, reverse the order of our sorting in the same column, we make sure that we always get back to Page Zero of the new sort of it.",
+      "zh": "如此，即使只是反轉同一欄的排序方向，也能確保回到新排序的第 0 頁。"
+    },
+    {
+      "start": 656.29,
+      "end": 660.55,
+      "en": "And with this, we have finished our implementation of our sorting feature.",
+      "zh": "到這裡就完成排序功能。"
+    },
+    {
+      "start": 660.61,
+      "end": 663.79,
+      "en": "Let's go ahead and try everything out from the beginning.",
+      "zh": "現在從頭測試。"
+    },
+    {
+      "start": 663.97,
+      "end": 666.11,
+      "en": "So here we are on this page.",
+      "zh": "這裡是課程畫面。"
+    },
+    {
+      "start": 666.13,
+      "end": 668.8,
+      "en": "Let's look at our first page of data.",
+      "zh": "先查看第一頁資料。"
+    },
+    {
+      "start": 669.04,
+      "end": 670.24,
+      "en": "So here it is.",
+      "zh": "資料已經顯示出來。"
+    },
+    {
+      "start": 670.24,
+      "end": 674.62,
+      "en": "We are by default, sorted by the sequential number field in ascending order.",
+      "zh": "預設依序號欄遞增排序。"
+    },
+    {
+      "start": 674.89,
+      "end": 677.56,
+      "en": "The paginated still works perfectly.",
+      "zh": "分頁器仍然正常運作。"
+    },
+    {
+      "start": 677.56,
+      "end": 681.28,
+      "en": "So we have here Page two and paste free of our course.",
+      "zh": "這裡可以看到課程的第二頁與第三頁。"
+    },
+    {
+      "start": 681.55,
+      "end": 690.61,
+      "en": "Now, if we change here, the start order and we reverse it, we have the license sorted in reverse order by the sequential number.",
+      "zh": "反轉排序後，就會依序號反向排列單元。"
+    },
+    {
+      "start": 690.91,
+      "end": 698.32,
+      "en": "And if we try to sort here by the description field, you can see that we can easily sort the data as well as expected.",
+      "zh": "如果改用描述欄排序，也能看到資料如預期正確排序。"
+    },
+    {
+      "start": 698.59,
+      "end": 701.83,
+      "en": "Let's now continue the implementation of our data table.",
+      "zh": "接著繼續實作資料表格。"
+    },
+    {
+      "start": 701.83,
+      "end": 705.07,
+      "en": "We're going to implement a couple more advanced use cases.",
+      "zh": "我們會介紹幾種更進階的使用情境。"
+    },
+    {
+      "start": 705.07,
+      "end": 710.77,
+      "en": "We're going to talk about multi template rolls where we talk about expendable table rows.",
+      "zh": "包含多範本資料列，以及可展開的表格列。"
+    },
+    {
+      "start": 710.98,
+      "end": 718.83,
+      "en": "We want to talk about sticky columns and headers, and we are going to show you how to do data selection using the angle of material data tables.",
+      "zh": "也會談固定欄和表頭，並示範使用 Angular Material 資料表格選取資料。"
+    }
+  ]
+}

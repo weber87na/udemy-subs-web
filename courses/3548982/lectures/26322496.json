@@ -1,0 +1,715 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322496",
+  "title": "fromEvent",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "95dc6a983a06f2cf72653a887110c2256dd3e32979490fe33b8b8838c4535da7",
+  "cues": [
+    {
+      "start": 2.29,
+      "end": 11.56,
+      "en": "Let's now have a look at the 'fromEvent' creation function. The 'fromEvent' function allows us to create an Observable from various event sources.",
+      "zh": "接著看看 fromEvent 建立函式，它能從各種事件來源建立 Observable。"
+    },
+    {
+      "start": 12.16,
+      "end": 21.94,
+      "en": "It supports multiple event targets, including the DOM event targets, the Node.js event emitter and even jQuery events.",
+      "zh": "支援多種事件目標，包括 DOM、Node.js 的事件發送器，甚至 jQuery 事件。"
+    },
+    {
+      "start": 22.69,
+      "end": 33.25,
+      "en": "This is useful to create an Observable which will emit events each time the user clicks on a button, inputs something into a form field or resizes the window, for example.",
+      "zh": "適合建立在使用者按按鈕、輸入表單欄位或調整視窗大小時發出事件的 Observable。"
+    },
+    {
+      "start": 34.69,
+      "end": 41.2,
+      "en": "Let's now consider that we create an Observable using the 'fromEvent' function, which binds to the click",
+      "zh": "假設透過 fromEvent 建立 Observable，連接按鈕 DOM 元素的 click"
+    },
+    {
+      "start": 41.2,
+      "end": 49.45,
+      "en": "event on a button DOM element. And subscribing to this Observable will work similarly to using the 'add Event",
+      "zh": "事件。訂閱這個 Observable，類似使用 addEvent"
+    },
+    {
+      "start": 49.45,
+      "end": 59.53,
+      "en": "Listener'. And unsubscribing will work like 'removeEventListener'. Actually, underneath, RxJS will use those methods for us.",
+      "zh": "Listener，取消訂閱則類似 removeEventListener。實際上，RxJS 會在底層替我們使用這些方法。"
+    },
+    {
+      "start": 60.53,
+      "end": 63.8,
+      "en": "Now, let's see how that would look like on a marble diagram.",
+      "zh": "看看彈珠圖。"
+    },
+    {
+      "start": 66.75,
+      "end": 74.18,
+      "en": "Our first timeline will represent the events emitted by clicking on a button. This is not yet our Observable,",
+      "zh": "第一條時間軸代表點擊按鈕產生的事件，還不是 Observable，"
+    },
+    {
+      "start": 74.19,
+      "end": 80.69,
+      "en": "this timeline will just represent when we click on the button and when a regular DOM event gets dispatched.",
+      "zh": "只表示按按鈕，以及一般 DOM 事件派送的時間。"
+    },
+    {
+      "start": 81.42,
+      "end": 85.69,
+      "en": "So if we would click on our button, a DOM event would be dispatched.",
+      "zh": "所以，按下按鈕，就會派送 DOM 事件。"
+    },
+    {
+      "start": 85.83,
+      "end": 90.4,
+      "en": "However, nothing will happen as there is nothing listening to these events.",
+      "zh": "但什麼事都不會發生，因為沒有監聽器。"
+    },
+    {
+      "start": 91.59,
+      "end": 97.71000000000001,
+      "en": "Now, if we would subscribe to the Observable created using the 'fromEvent' function, the Observable's",
+      "zh": "若訂閱由 fromEvent 建立的 Observable，它的"
+    },
+    {
+      "start": 97.71000000000001,
+      "end": 104.42,
+      "en": "logic would connect the event source and it will emit a next notification each time it receives the event.",
+      "zh": "邏輯就會連接事件來源，每次收到事件都發出 next。"
+    },
+    {
+      "start": 104.43,
+      "end": 106.55,
+      "en": "So we'll be able to observe those events.",
+      "zh": "因此，我們就能觀察事件。"
+    },
+    {
+      "start": 107.43,
+      "end": 114.96000000000001,
+      "en": "So, let's click on our button once more. This time, as we have made one Subscription, the Observer",
+      "zh": "再按一次按鈕。因為已建立一個訂閱，其 Observer"
+    },
+    {
+      "start": 114.96000000000001,
+      "end": 125.79,
+      "en": "for this Subscription will be notified with the next notification with this event as the value. And this will continue to happen as long as our Subscription is active.",
+      "zh": "會收到 next 通知，值就是這個事件。只要訂閱有效，就會持續如此。"
+    },
+    {
+      "start": 127.18,
+      "end": 136.78,
+      "en": "The Observables made with 'fromEvent' never complete, so we need to unsubscribe from them to stop receiving the events. Let's unsubscribe then.",
+      "zh": "fromEvent 建立的 Observable 不會完成，因此需要取消訂閱，才能停止接收事件。現在取消。"
+    },
+    {
+      "start": 138.42000000000002,
+      "end": 146.19,
+      "en": "Now we have nothing listening to the click event, so if we would click on our button this time, nothing would happen.",
+      "zh": "此時沒有監聽 click 的對象，再按按鈕也不會發生任何事。"
+    },
+    {
+      "start": 147.86,
+      "end": 153.12,
+      "en": "Important thing to note here is that the Observable created using the 'fromEvent' is Hot.",
+      "zh": "要注意，fromEvent 建立的是熱 Observable。"
+    },
+    {
+      "start": 153.92000000000002,
+      "end": 160.6,
+      "en": "This is because the actual source, the actual producer of the data, is placed outside of the Observable itself.",
+      "zh": "因為實際來源，也就是資料產生者，位於 Observable 外部。"
+    },
+    {
+      "start": 161.12,
+      "end": 166.88,
+      "en": "In our case, the actual source is the DOM element and the click events emitted by it.",
+      "zh": "這裡真正的來源是 DOM 元素，以及它發出的 click 事件。"
+    },
+    {
+      "start": 167.39,
+      "end": 176.13,
+      "en": "So, each time we subscribe to our 'fromEvent' Observable, the 'addEventListener' is run underneath, connecting it to a common source.",
+      "zh": "因此，每次訂閱 fromEvent Observable，底層就會執行 addEventListener，連接共同來源。"
+    },
+    {
+      "start": 177.02,
+      "end": 184.91,
+      "en": "So, if we would go back in time and have an additional Subscription, with subscribing and unsubscribing",
+      "zh": "如果回到較早時間，另外建立一個訂閱，並像圖上時間點"
+    },
+    {
+      "start": 184.91,
+      "end": 189.92,
+      "en": "at the points of time as we see it now, it would also get this event 'C' emission.",
+      "zh": "訂閱與取消訂閱，它也會收到事件 C。"
+    },
+    {
+      "start": 191.16,
+      "end": 202.7,
+      "en": "Let's now see how this works in the coding part, where we will use the 'fromEvent' creation function and also implement a similar behaving Observable without using the 'fromEvent' function.",
+      "zh": "接著在實作看看，會使用 fromEvent，也會不使用它，自行實作類似行為的 Observable。"
+    },
+    {
+      "start": 203.32999999999998,
+      "end": 210.8,
+      "en": "This will help us better understand the behavior and what actually happens inside of the Observable created with the 'fromEvent' function.",
+      "zh": "這能更理解行為，以及 fromEvent 建立的 Observable 內部發生什麼事。"
+    },
+    {
+      "start": 214,
+      "end": 225.49,
+      "en": "In this coding section, we'll use the 'fromEvent' creation function to make an Observable which will connect to DOM events. We'll also implement an Observable using the 'new Observable' constructor",
+      "zh": "這個實作會使用 fromEvent，建立連接 DOM 事件的 Observable，也使用 new Observable"
+    },
+    {
+      "start": 225.67000000000002,
+      "end": 231.28,
+      "en": "to recreate the result of the 'fromEvent' function, so we can see the general logic of how it works.",
+      "zh": "建構函式重建相同結果，理解一般邏輯。"
+    },
+    {
+      "start": 232,
+      "end": 238.49,
+      "en": "We've already done something like this when discussing the Hot Observables, but in this example we'll go into more detail.",
+      "zh": "介紹熱 Observable 時已做過類似內容，但這個例子會更詳細。"
+    },
+    {
+      "start": 239.44,
+      "end": 244.81,
+      "en": "Let's start with using the 'fromEvent' function to create an Observable which will emit the click events",
+      "zh": "先用 fromEvent，建立在按下按鈕時發出 click 事件的"
+    },
+    {
+      "start": 244.81,
+      "end": 252.79,
+      "en": "when we click on the button. I have already prepared a 'Trigger' button, which is available as a 'trigger Button' const.",
+      "zh": "Observable。我已準備 Trigger 按鈕，可透過 triggerButton 常數取得。"
+    },
+    {
+      "start": 253.09,
+      "end": 260.62,
+      "en": "So, let's now use the 'fromEvent' function and import it from RxJS. As the first parameter,",
+      "zh": "現在使用 fromEvent，從 RxJS 匯入。第一個參數，"
+    },
+    {
+      "start": 260.83,
+      "end": 265.51,
+      "en": "we provide the event target, which in our case is the 'triggerButton'.",
+      "zh": "提供事件目標，這裡是 triggerButton。"
+    },
+    {
+      "start": 266.32,
+      "end": 271.9,
+      "en": "And, as the second parameter, we provide the event's name, which in our case will be the 'click' event.",
+      "zh": "第二個參數則是事件名稱，這裡是 click。"
+    },
+    {
+      "start": 272.5,
+      "end": 273.22,
+      "en": "And that's it!",
+      "zh": "就這樣！"
+    },
+    {
+      "start": 273.4,
+      "end": 278.59000000000003,
+      "en": "This creates an Observable which will emit the events when we click on our 'Trigger' button.",
+      "zh": "這會建立按下 Trigger 按鈕時發出事件的 Observable。"
+    },
+    {
+      "start": 279.46,
+      "end": 282.25,
+      "en": "Of course, it won't do anything by itself.",
+      "zh": "當然，它本身不會做任何事。"
+    },
+    {
+      "start": 282.4,
+      "end": 287.56,
+      "en": "We need to subscribe to it, so it connects this DOM event to our new Subscription.",
+      "zh": "需要訂閱，才能將 DOM 事件連到新訂閱。"
+    },
+    {
+      "start": 288.4,
+      "end": 294.46,
+      "en": "So, let's subscribe and let's provide the handler for the next notifications.",
+      "zh": "因此訂閱，並提供 next 通知處理函式。"
+    },
+    {
+      "start": 294.61,
+      "end": 298.87,
+      "en": "So for each emitted event, we'll console log it.",
+      "zh": "每個事件都只記錄到主控台。"
+    },
+    {
+      "start": 301.27,
+      "end": 303.93,
+      "en": "Let's now run this to see how this works.",
+      "zh": "執行看看。"
+    },
+    {
+      "start": 304.95,
+      "end": 312.14,
+      "en": "So, if we would click on the button, we can see some 'MouseEvent' printed out to the screen, so it seems to be working.",
+      "zh": "按按鈕時，畫面印出 MouseEvent，看來正常。"
+    },
+    {
+      "start": 313.15,
+      "end": 324.49,
+      "en": "Before continuing with this example, let's improve our code a bit. As we did in the Hot Observables example, instead of console logging the whole event object, let's specify a few values.",
+      "zh": "繼續之前，改善一下程式碼。和熱 Observable 的例子一樣，不記錄整個事件物件，改記錄特定值。"
+    },
+    {
+      "start": 324.88,
+      "end": 332.11,
+      "en": "So, let's present the event type, event X and event Y positions.",
+      "zh": "顯示事件類型，以及 X、Y 位置。"
+    },
+    {
+      "start": 332.89,
+      "end": 342.79,
+      "en": "As we can see, there are some typing issues, and that's because by default the type of emitted values is set to 'Event'.",
+      "zh": "可以看到型別問題，因為發出值的型別預設為 Event。"
+    },
+    {
+      "start": 343.3,
+      "end": 346.92,
+      "en": "We can provide the type ourselves if we want to be more specific.",
+      "zh": "如果想更精確，可以自行指定。"
+    },
+    {
+      "start": 346.93,
+      "end": 352.18,
+      "en": "So let's provide this type to be MouseEvent.",
+      "zh": "這裡指定為 MouseEvent。"
+    },
+    {
+      "start": 353.79,
+      "end": 356.42,
+      "en": "Now the typing issues are gone.",
+      "zh": "型別問題就消失了。"
+    },
+    {
+      "start": 357.40999999999997,
+      "end": 368.84,
+      "en": "OK, so let's save this once again and see how it works. And when we click now, we can see that 'click' is the type of our event and we can see where we've clicked.",
+      "zh": "再儲存看看。點擊時會看到事件類型是 click，也能看到點擊位置。"
+    },
+    {
+      "start": 370.81,
+      "end": 372.85,
+      "en": "As you can see, this was quite easy.",
+      "zh": "如你所見，很容易。"
+    },
+    {
+      "start": 373.57,
+      "end": 382.66,
+      "en": "Let's not try to use the 'new Observable' constructor to create an Observable which would mimic the behavior of the one created using the 'fromEvent' function.",
+      "zh": "接著試用 new Observable，建立模擬 fromEvent 行為的 Observable。"
+    },
+    {
+      "start": 383.5,
+      "end": 392.83,
+      "en": "So, we'll start by adding a const 'triggerClick$' and using the 'new Observable' constructor, which we need to",
+      "zh": "先加入 const triggerClick$，使用 new Observable，需要"
+    },
+    {
+      "start": 392.83,
+      "end": 394.45,
+      "en": "import from 'rxjs'.",
+      "zh": "從 rxjs 匯入。"
+    },
+    {
+      "start": 394.75,
+      "end": 401.04,
+      "en": "And now let's provide the logic of our Observable. Inside",
+      "zh": "接著提供 Observable 邏輯，在裡面"
+    },
+    {
+      "start": 401.05,
+      "end": 409.78,
+      "en": "we'll use the 'triggerButton' and add an event listener to it.",
+      "zh": "使用 triggerButton，加入事件監聽器。"
+    },
+    {
+      "start": 410.44,
+      "end": 413.40999999999997,
+      "en": "And we'd like this to work for the 'click' events.",
+      "zh": "我們要監聽 click。"
+    },
+    {
+      "start": 414.8,
+      "end": 424.04,
+      "en": "And let's provide a callback handling the events. So, for each DOM event, we'll call the subscriber's next",
+      "zh": "提供處理事件的回呼。每個 DOM 事件都透過 subscriber 的 next"
+    },
+    {
+      "start": 424.04,
+      "end": 427.64,
+      "en": "method and pass the DOM event as an argument.",
+      "zh": "方法發出，將事件作為引數。"
+    },
+    {
+      "start": 428.79,
+      "end": 434.61,
+      "en": "This is similar to what we've done in the previous section explaining Hot Observables. So when we",
+      "zh": "這和上一章解釋熱 Observable 時類似。當我們"
+    },
+    {
+      "start": 434.61,
+      "end": 444.9,
+      "en": "subscribe to this Observable, it will connect to the 'click' event emitter of the 'Trigger' button and all events will be emitted as next notifications.",
+      "zh": "訂閱，它會連接 Trigger 按鈕的 click 事件來源，所有事件都以 next 通知發出。"
+    },
+    {
+      "start": 445.84,
+      "end": 448.69,
+      "en": "So let's use our Observable.",
+      "zh": "來使用這個 Observable，"
+    },
+    {
+      "start": 451.54,
+      "end": 453.49,
+      "en": "And subscribe to it.",
+      "zh": "訂閱它。"
+    },
+    {
+      "start": 455.92,
+      "end": 460.27,
+      "en": "And let's copy the reaction from our example above.",
+      "zh": "複製上面例子的回應邏輯。"
+    },
+    {
+      "start": 462.94,
+      "end": 471.88,
+      "en": "And to fix the typing issues, let's provide the 'MouseEvent' as the type of emitted values by our Observable.",
+      "zh": "為了解決型別問題，指定 Observable 發出值的型別為 MouseEvent。"
+    },
+    {
+      "start": 472.48,
+      "end": 478.15999999999997,
+      "en": "I'll also comment out our previous code, so it doesn't confuse us. OK!",
+      "zh": "也註解前面的程式碼，避免混淆。"
+    },
+    {
+      "start": 478.36,
+      "end": 480.55,
+      "en": "I'll save now to run the code.",
+      "zh": "儲存並執行。"
+    },
+    {
+      "start": 481.73,
+      "end": 483.23,
+      "en": "And if we would click now...",
+      "zh": "現在如果點擊……"
+    },
+    {
+      "start": 484.77,
+      "end": 488.25,
+      "en": "...we can see that it works the same as in the case of 'fromEvent'.",
+      "zh": "可以看到，和 fromEvent 一樣運作。"
+    },
+    {
+      "start": 489.23,
+      "end": 495.89,
+      "en": "OK, this is the first half of our success. Very often we have a scenario like this: we open some",
+      "zh": "這只是成功的一半。常見情境是開啟某個"
+    },
+    {
+      "start": 495.89,
+      "end": 503.17,
+      "en": "component, we initialize everything and connect the DOM events, then we handle the events if they happen,",
+      "zh": "元件、初始化並連接 DOM 事件，再在事件發生時處理，"
+    },
+    {
+      "start": 503.66,
+      "end": 514.12,
+      "en": "and finally, we close the component, which means that we should perform a clean up and remove all the event listeners so we wouldn't have any memory leaks or any unexpected behavior.",
+      "zh": "最後關閉元件，這代表應清理並移除所有監聽器，避免記憶體洩漏或非預期行為。"
+    },
+    {
+      "start": 514.97,
+      "end": 520.56,
+      "en": "So far, we've learned how to make our 'click' event driven Observables work by subscribing to it.",
+      "zh": "目前已學會透過訂閱，讓 click 事件驅動的 Observable 運作。"
+    },
+    {
+      "start": 521.27,
+      "end": 529.12,
+      "en": "Now let's see, how can we make them stop and perform a clean up by removing the event listener. First,",
+      "zh": "現在看看如何停止，並移除監聽器以完成清理。首先，"
+    },
+    {
+      "start": 529.13,
+      "end": 533.71,
+      "en": "let's go back to our first case, where we've used the 'fromEvent' function.",
+      "zh": "回到最初使用 fromEvent 的例子。"
+    },
+    {
+      "start": 534.33,
+      "end": 540.11,
+      "en": "I'll comment out the current code and bring back the old one to action.",
+      "zh": "註解目前程式，重新啟用原本那段。"
+    },
+    {
+      "start": 540.86,
+      "end": 545.66,
+      "en": "And let's say we would like to stop handling the 'click' events after five seconds.",
+      "zh": "假設五秒後不想再處理 click。"
+    },
+    {
+      "start": 546.17,
+      "end": 548.69,
+      "en": "To do so, we simply need to unsubscribe.",
+      "zh": "只要取消訂閱。"
+    },
+    {
+      "start": 548.69,
+      "end": 552.35,
+      "en": "So let's keep a reference to this Subscription.",
+      "zh": "因此保留 Subscription 的參考，"
+    },
+    {
+      "start": 554.32,
+      "end": 559,
+      "en": "Like so. And call 'setTimeout'",
+      "zh": "像這樣。呼叫 setTimeout，"
+    },
+    {
+      "start": 561.88,
+      "end": 571.84,
+      "en": "and type, 'subscription.unsubscribe', and let's call this after five seconds.",
+      "zh": "寫下 subscription.unsubscribe，在五秒後呼叫。"
+    },
+    {
+      "start": 572.04,
+      "end": 581.28,
+      "en": "I'll also add a console log over here, so we can see when we unsubscribe, like so.",
+      "zh": "另外加入 console.log，觀察取消訂閱時間。"
+    },
+    {
+      "start": 582.26,
+      "end": 587.57,
+      "en": "OK, let's run the code now and click a few times.",
+      "zh": "執行並點擊幾次。"
+    },
+    {
+      "start": 589.77,
+      "end": 590.43,
+      "en": "And...",
+      "zh": "接著……"
+    },
+    {
+      "start": 591.41,
+      "end": 599.06,
+      "en": "Five seconds have passed now, and when we click now, nothing happens exactly as we wanted.",
+      "zh": "五秒已過，再點擊不會發生任何事，正如預期。"
+    },
+    {
+      "start": 599.78,
+      "end": 605.12,
+      "en": "Now let's try the same with our Observable imitating the one made with 'fromEvent'.",
+      "zh": "對自行模擬 fromEvent 的 Observable 做相同測試。"
+    },
+    {
+      "start": 605.46,
+      "end": 613.03,
+      "en": "I'll comment about the 'fromEvent' part and uncomment our Observable.",
+      "zh": "註解 fromEvent 部分，取消註解自訂 Observable。"
+    },
+    {
+      "start": 614.21,
+      "end": 621.98,
+      "en": "Let's also keep the reference to our Subscription, over here.",
+      "zh": "同樣保留 Subscription 參考，放在這裡。"
+    },
+    {
+      "start": 622.85,
+      "end": 628.04,
+      "en": "And lastly, let's move the unsubscribing over here, so we can see it better.",
+      "zh": "最後，把取消訂閱移到這裡，方便觀察。"
+    },
+    {
+      "start": 629.08,
+      "end": 636.67,
+      "en": "OK, let's run the code now and click a few times quickly. You can see that the 'click' events were handled",
+      "zh": "執行並快速點幾次。可以看到 click 事件由"
+    },
+    {
+      "start": 636.67,
+      "end": 644,
+      "en": "by our next notification callback. And after five seconds, the subscription is no longer active as it got closed.",
+      "zh": "next 通知回呼處理。五秒後，訂閱關閉，不再有效。"
+    },
+    {
+      "start": 644.02,
+      "end": 654.68,
+      "en": "So, if I would click now, we wouldn't receive anything. So it looks like it works the same, but before we move on, let's add",
+      "zh": "現在再點，就不會收到任何內容。看似相同，但繼續之前，先在"
+    },
+    {
+      "start": 654.68,
+      "end": 658.47,
+      "en": "one more console log inside of our event handler over here.",
+      "zh": "事件處理函式內再加一個 console.log。"
+    },
+    {
+      "start": 659.18,
+      "end": 665.37,
+      "en": "So it will say 'Event callback executed', like so.",
+      "zh": "輸出「Event callback executed」，像這樣。"
+    },
+    {
+      "start": 666.05,
+      "end": 673.46,
+      "en": "So, if I would run the code now and click a few times, we can see that the event callback was executed",
+      "zh": "執行並點幾次，就能看到事件回呼先執行，"
+    },
+    {
+      "start": 673.7,
+      "end": 680.3,
+      "en": "and then the event was passed to the next notification handler, which console logged the event details.",
+      "zh": "接著事件傳給 next 處理函式，再記錄事件詳細資料。"
+    },
+    {
+      "start": 680.9,
+      "end": 686.03,
+      "en": "And as five seconds have passed now, let's click on our button a few more times.",
+      "zh": "現在五秒已過，再點幾次按鈕。"
+    },
+    {
+      "start": 688.41,
+      "end": 694.2,
+      "en": "We can see that the event handler, the event callback, is still executed every time we click.",
+      "zh": "可以看到，每次點擊，事件處理回呼仍然執行。"
+    },
+    {
+      "start": 694.53,
+      "end": 702.05,
+      "en": "And that's because our Observable doesn't remove the event listener properly and leaves a memory leak after unsubscribing.",
+      "zh": "因為 Observable 沒有正確移除監聽器，取消訂閱後留下記憶體洩漏。"
+    },
+    {
+      "start": 702.06,
+      "end": 706.05,
+      "en": "So let's modify our Observable to fix this.",
+      "zh": "修改 Observable，修正問題。"
+    },
+    {
+      "start": 707.32,
+      "end": 714.13,
+      "en": "We need to provide the Teardown logic, which will clean up when we unsubscribe. And to add the Teardown",
+      "zh": "需要提供 Teardown，取消訂閱時清理。要加入 Teardown，"
+    },
+    {
+      "start": 714.13,
+      "end": 720.58,
+      "en": "logic, let's return a function over here, which will be run when the Subscription ends.",
+      "zh": "就傳回函式，訂閱結束時會執行。"
+    },
+    {
+      "start": 721.33,
+      "end": 724.12,
+      "en": "So we'll use the 'triggerButton'",
+      "zh": "使用 triggerButton，"
+    },
+    {
+      "start": 725.64,
+      "end": 737.22,
+      "en": "and called the 'removeEventListener' on it. And we'd like the 'click' event listener to",
+      "zh": "對它呼叫 removeEventListener，讓 click 監聽器"
+    },
+    {
+      "start": 737.22,
+      "end": 738.21,
+      "en": "be removed.",
+      "zh": "被移除。"
+    },
+    {
+      "start": 739.82,
+      "end": 745.99,
+      "en": "So, now we need to pass the reference to the function here, so we need to change one more thing.",
+      "zh": "現在需要傳入函式參考，所以還要修改一件事。"
+    },
+    {
+      "start": 746.3,
+      "end": 749.18,
+      "en": "I'll cut the function out of here.",
+      "zh": "把函式從這裡剪下，"
+    },
+    {
+      "start": 750.69,
+      "end": 757.92,
+      "en": "And add a const 'clickHandlerFn', like 'Function', and assign this function to it.",
+      "zh": "新增 const clickHandlerFn，Fn 表示函式，將它指定過去。"
+    },
+    {
+      "start": 758.94,
+      "end": 768.3,
+      "en": "Now we can pass the reference to the same function to the add and removeEventListener methods so it will work properly.",
+      "zh": "現在能把相同函式參考，傳給 addEventListener 與 removeEventListener，讓它正常運作。"
+    },
+    {
+      "start": 769.55,
+      "end": 776.33,
+      "en": "Let's now try our code once more, I'll save to run this. And as previously I'll click a few times",
+      "zh": "再試一次，儲存執行。和先前一樣，點幾次"
+    },
+    {
+      "start": 776.33,
+      "end": 782.75,
+      "en": "on the 'Trigger' button. It works the same as previously. And now five seconds have passed.",
+      "zh": "Trigger 按鈕，行為相同。現在五秒已過。"
+    },
+    {
+      "start": 783.14,
+      "end": 789.62,
+      "en": "Have we managed to fix the memory and properly remove the event listener? Let's find out!",
+      "zh": "是否成功修正記憶體問題，正確移除了監聽器？來看看！"
+    },
+    {
+      "start": 790.41,
+      "end": 792.21,
+      "en": "I'll click a few more times.",
+      "zh": "再點幾次。"
+    },
+    {
+      "start": 793.56,
+      "end": 800.97,
+      "en": "And now we can't see any console logs, which means that we've successfully cleaned up everything in the Teardown logic.",
+      "zh": "現在看不到任何記錄，代表成功在 Teardown 清理所有內容。"
+    },
+    {
+      "start": 802.35,
+      "end": 811.36,
+      "en": "Wrapping the add and removeEventListener methods into an Observable might look like unnecessary overengineering.",
+      "zh": "把 addEventListener 與 removeEventListener 包進 Observable，看來可能像不必要的過度設計。"
+    },
+    {
+      "start": 811.67,
+      "end": 819.29,
+      "en": "However, this is just a building block which enables us to incorporate DOM events into the world of Observables.",
+      "zh": "不過，這是讓 DOM 事件融入 Observable 世界的基礎積木。"
+    },
+    {
+      "start": 819.89,
+      "end": 826.41,
+      "en": "Thanks to RxJS creation functions, we can achieve this easily by simply using the 'fromEvent' function.",
+      "zh": "透過 RxJS 建立函式，只要使用 fromEvent，就能輕鬆完成。"
+    },
+    {
+      "start": 827.21,
+      "end": 829.87,
+      "en": "Let's now see some more Creation Functions.",
+      "zh": "接著看更多建立函式。"
+    }
+  ]
+}

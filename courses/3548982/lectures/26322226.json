@@ -1,0 +1,205 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322226",
+  "title": "Observable, Subscription, Observer - Key Elements",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3009ee9a49c11cac005e0fa4fc7762d8be72dbc0239edc7af6bb1d33bb5eaf0f",
+  "cues": [
+    {
+      "start": 1.55,
+      "end": 3.88,
+      "en": "Let's start with the Observable.",
+      "zh": "從 Observable 開始。"
+    },
+    {
+      "start": 4.9,
+      "end": 16.88,
+      "en": "The idea of an Observable is very simple. It's based around a single callback function with a set of rules and guarantees regarding the interface and behavior.",
+      "zh": "Observable 的概念很簡單，以單一回呼函式為基礎，並對介面與行為提供一組規則和保證。"
+    },
+    {
+      "start": 17.71,
+      "end": 26.29,
+      "en": "In short, once the Observable is executed, it can emit some notifications. And there are three types of notifications:",
+      "zh": "簡單說，Observable 執行後就能發出通知，共有三種："
+    },
+    {
+      "start": 26.59,
+      "end": 34.81,
+      "en": "next, error and complete. For now, we'll focus on the next notifications, which allow us to emit values.",
+      "zh": "next、error 與 complete。目前先聚焦 next 通知，它讓我們能發出值。"
+    },
+    {
+      "start": 35.8,
+      "end": 39.22,
+      "en": "OK, let's have a look at the following code snippet.",
+      "zh": "看看以下程式碼片段。"
+    },
+    {
+      "start": 40.41,
+      "end": 48.78,
+      "en": "A new Observable can be created by using the 'new Observable' constructor to which we pass the logic",
+      "zh": "可以用 new Observable 建構函式建立 Observable，並把它的邏輯"
+    },
+    {
+      "start": 48.78,
+      "end": 56.37,
+      "en": "of the Observable as a callback function. We can see that in this case, the logic is very simple.",
+      "zh": "以回呼函式傳入。這個例子的邏輯非常簡單。"
+    },
+    {
+      "start": 57.15,
+      "end": 63.67,
+      "en": "The Observable will call next on the subscriber twice with values Alice",
+      "zh": "Observable 會對 subscriber 呼叫兩次 next，值分別是 Alice"
+    },
+    {
+      "start": 63.72,
+      "end": 69.53999999999999,
+      "en": "and Ben. The questions right here are: What is this subscriber object?",
+      "zh": "與 Ben。問題是，這個 subscriber 物件是什麼？"
+    },
+    {
+      "start": 70,
+      "end": 77.16,
+      "en": "What does this next method do? And how can we make this Observable execute this callback?",
+      "zh": "next 方法做什麼？又要如何讓 Observable 執行這個回呼？"
+    },
+    {
+      "start": 78.17,
+      "end": 83.12,
+      "en": "To answer these questions, let's have a look at two more types provided by RxJS.",
+      "zh": "為了回答，來看 RxJS 提供的另外兩個型別。"
+    },
+    {
+      "start": 84,
+      "end": 90.87,
+      "en": "First, the Observer object. Let's see an example how an Observer object can look like.",
+      "zh": "首先是 Observer 物件，看看它可能長什麼樣子。"
+    },
+    {
+      "start": 91.77,
+      "end": 95.64,
+      "en": "As you can see, our Observer has a next function defined.",
+      "zh": "如你所見，Observer 定義了 next 函式。"
+    },
+    {
+      "start": 96.63,
+      "end": 104.9,
+      "en": "Notice that 'next' is used in both, our Observer object and the Observable's logic above. And that's not a coincidence.",
+      "zh": "注意，Observer 物件與上方 Observable 的邏輯都使用 next，這不是巧合。"
+    },
+    {
+      "start": 105.33,
+      "end": 111.78,
+      "en": "The next function in the Observer provides the behavior for the next notifications emitted by the Observable.",
+      "zh": "Observer 的 next 函式，定義了如何回應 Observable 發出的 next 通知。"
+    },
+    {
+      "start": 112.96000000000001,
+      "end": 118.27000000000001,
+      "en": "Now, how can we connect our Observer to the Observable we have above?",
+      "zh": "現在，要如何把 Observer 接到上方的 Observable？"
+    },
+    {
+      "start": 119.22999999999999,
+      "end": 130,
+      "en": "Let's summarize what we know so far. The Observable on its own doesn't run any code. It's just a special object which has some callback function stored inside.",
+      "zh": "整理目前所知：Observable 本身不會執行程式碼，只是內含某個回呼函式的特殊物件。"
+    },
+    {
+      "start": 130.94,
+      "end": 142.45,
+      "en": "The Observer just describes the reaction to each emitted value. We need to somehow run the callback inside of this Observable and pass our Observer to it to make it work.",
+      "zh": "Observer 只描述如何回應每個發出的值。必須以某種方式執行 Observable 裡的回呼，並把 Observer 傳給它，才能運作。"
+    },
+    {
+      "start": 143.37,
+      "end": 144.42000000000002,
+      "en": "How can we do this?",
+      "zh": "要怎麼做？"
+    },
+    {
+      "start": 145.71,
+      "end": 149.46,
+      "en": "The Subscription is what executes the Observable.",
+      "zh": "訂閱會讓 Observable 執行。"
+    },
+    {
+      "start": 150.15,
+      "end": 157.17000000000002,
+      "en": "In short, we can say that it runs the callback inside of the Observable and passes our Observer object to it.",
+      "zh": "簡單說，就是執行 Observable 裡的回呼，並將 Observer 物件傳入。"
+    },
+    {
+      "start": 158.45,
+      "end": 162.14,
+      "en": "Let's now have a look at how can we start such Subscription?",
+      "zh": "看看如何開始這樣的訂閱。"
+    },
+    {
+      "start": 163.06,
+      "end": 170.95,
+      "en": "Each Observable exposes the subscribe method, so to start a new Subscription, we simply call the subscribe",
+      "zh": "每個 Observable 都公開 subscribe 方法，因此要建立訂閱，只要對 Observable 呼叫 subscribe"
+    },
+    {
+      "start": 170.95,
+      "end": 175.29,
+      "en": "method on the Observable and we can pass the Observer as an argument.",
+      "zh": "方法，並將 Observer 作為引數傳入。"
+    },
+    {
+      "start": 176.71,
+      "end": 181.91,
+      "en": "Now, let's see what would happen if we would run the code that we have on the screen right now.",
+      "zh": "看看現在執行畫面上的程式碼，會發生什麼事。"
+    },
+    {
+      "start": 182.65,
+      "end": 189.01,
+      "en": "So first, the subscribe method gets called on our Observable that we have created above.",
+      "zh": "首先，對上方建立的 Observable 呼叫 subscribe。"
+    },
+    {
+      "start": 189.88,
+      "end": 200.8,
+      "en": "At this point, a new Subscription is made, which means that the callback in the Observable run with the provided Observer converted into a subscriber object.",
+      "zh": "這時建立新的訂閱，代表 Observable 的回呼會執行，而提供的 Observer 會轉成 subscriber 物件。"
+    },
+    {
+      "start": 201.6,
+      "end": 207.54,
+      "en": "What is important to know at this point is that each time the next method is used on the subscriber",
+      "zh": "目前要記住的重要觀念是，每次對 subscriber 使用 next"
+    },
+    {
+      "start": 208.07999999999998,
+      "end": 215.91,
+      "en": "a next value is emitted and in effect, the next handler of our Observer is called with that emitted value.",
+      "zh": "方法，就發出一個 next 值，接著以該值呼叫 Observer 的 next 處理函式。"
+    },
+    {
+      "start": 217.16,
+      "end": 224.57,
+      "en": "To sum up, each new Subscription runs the Observable with the provided Observer and each emitted value",
+      "zh": "總之，每個新訂閱都會搭配提供的 Observer 執行 Observable，而 Observable"
+    },
+    {
+      "start": 224.57,
+      "end": 231.72,
+      "en": "by the Observable will call the Observer's next handler with the provided value. And our Observer will",
+      "zh": "發出的每個值，都會以該值呼叫 Observer 的 next 處理函式。這裡的 Observer"
+    },
+    {
+      "start": 231.72,
+      "end": 242.24,
+      "en": "just console log each emitted value. We'll soon try it out in the coding section, but before that, let's have a look at the same topic in a graphical representation.",
+      "zh": "只把每個值記錄到主控台。我們很快會在實作中試試，不過先用圖形看看相同概念。"
+    }
+  ]
+}

@@ -1,0 +1,703 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322524",
+  "title": "combineLatest - Reacting to multiple input changes",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b0cd2027b936814eab39d3048202a80ab8d6cd28c6a3661486e5d001884d8b4a",
+  "cues": [
+    {
+      "start": 2.21,
+      "end": 11.24,
+      "en": "The Observable created using the 'combineLatest' creation function follows a similar pattern as the 'forkJoin' function, but emits the values more often.",
+      "zh": "combineLatest 建立的 Observable 與 forkJoin 遵循類似模式，但發出值更頻繁。"
+    },
+    {
+      "start": 11.93,
+      "end": 18.09,
+      "en": "In other words, 'combineLatest' also accepts an array of input Observables, to which it subscribes underneath,",
+      "zh": "換句話說，combineLatest 也接受輸入 Observable 陣列，並在內部訂閱，"
+    },
+    {
+      "start": 18.44,
+      "end": 27.69,
+      "en": "but contrary to 'forkJoin', the combineLatest's logic will emit a new set of values each time any of the input Observables emits something new.",
+      "zh": "但不同於 forkJoin，只要任何輸入發出新值，就會發出新的一組值。"
+    },
+    {
+      "start": 28.52,
+      "end": 30.19,
+      "en": "Let's see this in the diagram.",
+      "zh": "用圖看看。"
+    },
+    {
+      "start": 31.13,
+      "end": 41.87,
+      "en": "Once again, we have some Observables A and B. And of course, there might be more of them if needed, in this example let's keep it simple and use two input Observables. OK.",
+      "zh": "同樣有 A 與 B，當然需要時能更多，這裡保持簡單，只用兩個。"
+    },
+    {
+      "start": 41.93,
+      "end": 49.28,
+      "en": "So, let's now create an Observable using the 'combineLatest' function and provide A and B as the input Observables.",
+      "zh": "用 combineLatest 建立 Observable，將 A 與 B 作為輸入。"
+    },
+    {
+      "start": 50.18,
+      "end": 56.78,
+      "en": "So, now we can subscribe to our 'combineLatest' Observable, which inside subscribes to the Observables A and B.",
+      "zh": "接著訂閱 combineLatest，它會在內部訂閱 A 與 B。"
+    },
+    {
+      "start": 57.93,
+      "end": 69.3,
+      "en": "Let's now see how the combineLatest's logic will react to the notifications emitted by the Observable A and B. So, the first one to emit a value is the Observable A.",
+      "zh": "看看它如何回應 A 與 B 的通知。最先發出值的是 A。"
+    },
+    {
+      "start": 70.34,
+      "end": 76.01,
+      "en": "Important thing to notice here is that the combineLatest's logic won't emit anything at this",
+      "zh": "要注意，combineLatest 此時不會發出任何值，"
+    },
+    {
+      "start": 76.01,
+      "end": 83.78,
+      "en": "point as it still needs a value from the remaining source, which is the Observable B. So, 'combine",
+      "zh": "因為仍需要另一個來源 B 的值。因此，combine"
+    },
+    {
+      "start": 83.78,
+      "end": 88.16,
+      "en": "Latest' needs at least one value from each source to start emitting.",
+      "zh": "Latest 需要每個來源至少有一個值，才開始輸出。"
+    },
+    {
+      "start": 89.2,
+      "end": 97.69,
+      "en": "Let's say that the Observable B emits a value '1'. And, at this point, each of the sources emitted",
+      "zh": "假設 B 發出 1，此時每個來源都已發出"
+    },
+    {
+      "start": 97.69,
+      "end": 105.64,
+      "en": "at least one value, so the combineLatest's logic will now be able to emit an array of the latest known values from every source.",
+      "zh": "至少一個值，combineLatest 就能發出各個來源最近已知值組成的陣列。"
+    },
+    {
+      "start": 106.43,
+      "end": 116.41,
+      "en": "And as the values would keep on getting emitted, the combineLatest's logic will keep on emitting the latest known array of values.",
+      "zh": "隨著值持續發出，combineLatest 也持續輸出最新值陣列。"
+    },
+    {
+      "start": 117.64,
+      "end": 128.11,
+      "en": "Now, if the Observable B would complete, nothing special would happen as the Observable A can still emit a value, causing the emission of the",
+      "zh": "如果 B 完成，不會有特別的事，因為 A 仍能發出值，觸發"
+    },
+    {
+      "start": 128.11,
+      "end": 131.54,
+      "en": "updated array of the latest values.",
+      "zh": "更新後的最新值陣列。"
+    },
+    {
+      "start": 132.34,
+      "end": 139.27,
+      "en": "And if the last input Observable would complete, the combineLatest's logic would also emit a complete",
+      "zh": "如果最後一個輸入也完成，combineLatest 就會發出 complete，"
+    },
+    {
+      "start": 139.27,
+      "end": 146.35,
+      "en": "notification, as it's now not possible to emit any more values as all of the sources have completed.",
+      "zh": "因為所有來源都完成，已不可能發出更多值。"
+    },
+    {
+      "start": 147.07,
+      "end": 158.39,
+      "en": "Summarizing, the most important feature of 'combineLatest' is that it emits an array with the latest values from all input Observables each time any of them emits something new.",
+      "zh": "總結最重要的特性：任何輸入發出新值時，combineLatest 都發出包含所有輸入最新值的陣列。"
+    },
+    {
+      "start": 159.16,
+      "end": 161.95,
+      "en": "Let's try this in action in the coding section.",
+      "zh": "在實作中試試。"
+    },
+    {
+      "start": 165.32999999999998,
+      "end": 172.32,
+      "en": "Let's implement an interactive temperature converter. For this example I have prepared a few elements",
+      "zh": "來實作互動式溫度轉換器。我已準備幾個元素，"
+    },
+    {
+      "start": 172.32,
+      "end": 178.65,
+      "en": "which you can see on the right: an input field, a drop down and a text element.",
+      "zh": "右邊可以看到輸入欄位、下拉選單與文字元素。"
+    },
+    {
+      "start": 179.98,
+      "end": 185.8,
+      "en": "We'll type in the temperature into the input and select the conversion direction from the dropdown.",
+      "zh": "在輸入框填入溫度，再從下拉選單選轉換方向。"
+    },
+    {
+      "start": 186.37,
+      "end": 189.95,
+      "en": "After we do so, we'll make the text below present the result.",
+      "zh": "之後讓下方文字顯示結果。"
+    },
+    {
+      "start": 190.33,
+      "end": 197.35,
+      "en": "So, if we would type in the water's boiling temperature in degrees Celsius, which is 100 degrees, and",
+      "zh": "例如，輸入水的攝氏沸點，也就是 100 度，並"
+    },
+    {
+      "start": 197.35,
+      "end": 206.29,
+      "en": "select the Celsius to Fahrenheit conversion from the dropdown, we'd like the text below to present this temperature in degrees Fahrenheit.",
+      "zh": "從下拉選單選攝氏轉華氏，就希望下方顯示華氏溫度。"
+    },
+    {
+      "start": 206.68,
+      "end": 213.67000000000002,
+      "en": "So in this case, we'd like it to show the value '212', which is the water's boiling temperature in Fahrenheits.",
+      "zh": "這裡應顯示 212，也就是水的華氏沸點。"
+    },
+    {
+      "start": 214.57999999999998,
+      "end": 224.15,
+      "en": "Also, if you would keep changing our mind and typing different temperatures or changing the conversion direction, that text with the result should also keep updating.",
+      "zh": "如果改變主意，持續輸入不同溫度或更改轉換方向，結果文字也應持續更新。"
+    },
+    {
+      "start": 224.96,
+      "end": 226.67000000000002,
+      "en": "Now let's have a look at the code.",
+      "zh": "看看程式碼。"
+    },
+    {
+      "start": 227.06,
+      "end": 231.23,
+      "en": "I've already prepared references to the elements I've mentioned.",
+      "zh": "我已準備好這些元素的參考。"
+    },
+    {
+      "start": 231.24,
+      "end": 236.36,
+      "en": "So we have the temperature input, conversion dropdown and result text.",
+      "zh": "有溫度輸入框、轉換下拉選單，以及結果文字。"
+    },
+    {
+      "start": 237.35,
+      "end": 244.64,
+      "en": "If we would navigate to the 'index.html' file, we can see the temperature input field and the conversion",
+      "zh": "前往 index.html，可以看到溫度輸入欄位，以及"
+    },
+    {
+      "start": 244.64,
+      "end": 253.37,
+      "en": "dropdown with two modes: from Fahrenheit to Celsius and from Celsius to Fahrenheit, over here. We'll use",
+      "zh": "兩種模式的下拉選單：華氏轉攝氏、攝氏轉華氏。會使用"
+    },
+    {
+      "start": 253.37,
+      "end": 259.16,
+      "en": "these values to perform a conversion and update the paragraph over here.",
+      "zh": "這些值轉換，並更新這裡的段落。"
+    },
+    {
+      "start": 261.39,
+      "end": 263.64,
+      "en": "Let's now go back to the TypeScript file.",
+      "zh": "回到 TypeScript 檔。"
+    },
+    {
+      "start": 265.1,
+      "end": 271.03,
+      "en": "The plan is to create an Observable which will react to the temperature input and the conversion",
+      "zh": "計畫是建立 Observable，回應溫度輸入與轉換"
+    },
+    {
+      "start": 271.03,
+      "end": 277.19,
+      "en": "direction changes. To do so, we'll use the 'combineLatest' creation function.",
+      "zh": "方向的變更，使用 combineLatest。"
+    },
+    {
+      "start": 277.22,
+      "end": 280.77,
+      "en": "But first, we need to define our source Observables.",
+      "zh": "但首先定義來源 Observable。"
+    },
+    {
+      "start": 280.79,
+      "end": 285.34000000000003,
+      "en": "So, let's start with defining the first const for the first source.",
+      "zh": "先定義第一個來源的 const。"
+    },
+    {
+      "start": 285.89,
+      "end": 294.09000000000003,
+      "en": "I'll name it 'temperature InputEvent$' and use the 'fromEvent'",
+      "zh": "命名為 temperatureInputEvent$，使用 fromEvent"
+    },
+    {
+      "start": 295.53,
+      "end": 302.43,
+      "en": "creation function, which creates an Observable which will emit each time the temperature input",
+      "zh": "建立函式，產生每當溫度輸入框"
+    },
+    {
+      "start": 304.3,
+      "end": 312.82,
+      "en": "emits an input event, like so. And the second source will be similar. Let's call it 'conversionInput",
+      "zh": "發出 input 事件就輸出的 Observable。第二個來源類似，稱為 conversionInput"
+    },
+    {
+      "start": 312.94,
+      "end": 317.71,
+      "en": "Event$' and it will be an Observable which will emit events",
+      "zh": "Event$，會發出"
+    },
+    {
+      "start": 319.54,
+      "end": 327.4,
+      "en": "dispatched by the conversion dropdown and we'll also be interested in the input events here.",
+      "zh": "轉換下拉選單派送的事件，這裡也監聽 input。"
+    },
+    {
+      "start": 328.49,
+      "end": 330.02,
+      "en": "OK, we have the sources.",
+      "zh": "來源準備好了。"
+    },
+    {
+      "start": 330.5,
+      "end": 340.15999999999997,
+      "en": "Let's now combine them using the 'combineLatest' creation function and pass the array of our input Observables,",
+      "zh": "接著透過 combineLatest 組合，傳入輸入 Observable 的陣列，"
+    },
+    {
+      "start": 340.15999999999997,
+      "end": 348.08,
+      "en": "namely, the 'temperatureInputEvent$' and 'conversionInputEvent$',",
+      "zh": "也就是 temperatureInputEvent$ 與 conversionInputEvent$，"
+    },
+    {
+      "start": 349.01,
+      "end": 352.19,
+      "en": "like so. Let's also subscribe here.",
+      "zh": "像這樣，也在這裡訂閱。"
+    },
+    {
+      "start": 354.25,
+      "end": 362.56,
+      "en": "And, we're interested in the next notifications only, so we'll provide a single arrow function as the argument.",
+      "zh": "只處理 next，因此以單一箭頭函式作為引數。"
+    },
+    {
+      "start": 363.81,
+      "end": 371.94,
+      "en": "The combineLatest's logic will keep on emitting arrays with the latest events from each input Observable.",
+      "zh": "combineLatest 會持續發出各個輸入最新事件組成的陣列。"
+    },
+    {
+      "start": 373.64,
+      "end": 381.48,
+      "en": "So the first value in this array will be the temperature input event",
+      "zh": "陣列第一個值是溫度輸入事件，"
+    },
+    {
+      "start": 382.71,
+      "end": 387.03,
+      "en": "and the second will be the conversion input event.",
+      "zh": "第二個是轉換方向輸入事件。"
+    },
+    {
+      "start": 388.37,
+      "end": 396.81,
+      "en": "As you can see, I've also used the array destructuring, just as we did in the 'forkJoin' example.",
+      "zh": "可以看到，也像 forkJoin 例子一樣，使用陣列解構。"
+    },
+    {
+      "start": 397.77,
+      "end": 398.3,
+      "en": "OK.",
+      "zh": "好了。"
+    },
+    {
+      "start": 399.46,
+      "end": 404.8,
+      "en": "We'll have here the most recent input events from each element available here.",
+      "zh": "這裡可以取得各個元素最近的輸入事件。"
+    },
+    {
+      "start": 405.15999999999997,
+      "end": 409.33,
+      "en": "Let's now console log their values. So, we'll console log",
+      "zh": "接著記錄它們的值，先記錄"
+    },
+    {
+      "start": 411.43,
+      "end": 417.37,
+      "en": "the temperature input event's target's",
+      "zh": "溫度輸入事件的 target"
+    },
+    {
+      "start": 418.56,
+      "end": 425.61,
+      "en": "value and also conversion input event's target's value.",
+      "zh": "的 value，再記錄轉換事件的 target.value。"
+    },
+    {
+      "start": 426.6,
+      "end": 432,
+      "en": "So before we run this code, let's have a look at what can we expect to happen?",
+      "zh": "執行前，想想預期會發生什麼。"
+    },
+    {
+      "start": 432.75,
+      "end": 437.46,
+      "en": "First, we have the 'combineLatest' Observable to which we subscribe.",
+      "zh": "首先，訂閱 combineLatest Observable。"
+    },
+    {
+      "start": 437.85,
+      "end": 445.11,
+      "en": "This underneath creates two new Subscriptions: to the 'temperatureInputEvent$' and 'conversionInput",
+      "zh": "底層會建立兩個新訂閱，分別訂閱 temperatureInputEvent$ 與 conversionInput"
+    },
+    {
+      "start": 445.11,
+      "end": 454.71,
+      "en": "Event$' Observables, which we've created using the 'fromEvent' function, and which emit the input events each time the user provides a new value.",
+      "zh": "Event$，它們由 fromEvent 建立，每當使用者提供新值，就發出 input 事件。"
+    },
+    {
+      "start": 455.4,
+      "end": 463.86,
+      "en": "So each time the user changes something, the code in our Observer will be run with the most recently dispatched input events.",
+      "zh": "因此，每次使用者變更，Observer 邏輯都會以最新派送的事件執行。"
+    },
+    {
+      "start": 464.15999999999997,
+      "end": 474.49,
+      "en": "In our case, we'll have the temperature and conversion direction values logged to the console each time any event gets dispatched.",
+      "zh": "這裡，每次事件派送，就將溫度與轉換方向值記錄到主控台。"
+    },
+    {
+      "start": 475.26,
+      "end": 477.72,
+      "en": "So let's now run this code to test this.",
+      "zh": "現在執行測試。"
+    },
+    {
+      "start": 479.88,
+      "end": 488.88,
+      "en": "First, let's provide some temperature, for example, '100'. And, as you can see, nothing happens, nothing got printed to the console.",
+      "zh": "先提供溫度，例如 100。可以看到，什麼都沒發生，沒有記錄。"
+    },
+    {
+      "start": 488.89,
+      "end": 494.4,
+      "en": "So, if I would keep on changing this, still nothing would happen.",
+      "zh": "即使繼續改這裡，也不會有反應。"
+    },
+    {
+      "start": 494.43,
+      "end": 500.28,
+      "en": "That's because 'combineLatest' needs at least one value from each source before emitting anything.",
+      "zh": "因為 combineLatest 需要每個來源至少有一個值，才發出內容。"
+    },
+    {
+      "start": 500.46,
+      "end": 504.99,
+      "en": "So we need to make each field emit at least one input event.",
+      "zh": "因此，必須讓每個欄位至少發出一次 input。"
+    },
+    {
+      "start": 505.12,
+      "end": 512.74,
+      "en": "So let's select the conversion direction then. And choose the Celsius to Farenheit, for example.",
+      "zh": "接著選轉換方向，例如攝氏轉華氏。"
+    },
+    {
+      "start": 513.36,
+      "end": 517.23,
+      "en": "Now we can see that our selection was printed out to the console.",
+      "zh": "現在可以看到選取結果記錄到主控台。"
+    },
+    {
+      "start": 518.13,
+      "end": 521.82,
+      "en": "And if we would keep on changing the values.",
+      "zh": "如果持續變更值，"
+    },
+    {
+      "start": 523.37,
+      "end": 532.94,
+      "en": "We can see that our Observer's logic is always called with the full set of the most up to date values every time any",
+      "zh": "可以看到，任何來源發出新值時，Observer 都會以完整的最新值"
+    },
+    {
+      "start": 532.94,
+      "end": 534.68,
+      "en": "of the sources emits something you.",
+      "zh": "集合執行。"
+    },
+    {
+      "start": 535.68,
+      "end": 542.22,
+      "en": "So let's now use these values to perform temperature conversion and update the result text element.",
+      "zh": "接著用這些值進行溫度轉換，更新結果文字元素。"
+    },
+    {
+      "start": 542.76,
+      "end": 546.06,
+      "en": "To do so we'll simply change the Observer's logic over here.",
+      "zh": "只需更改這裡的 Observer 邏輯。"
+    },
+    {
+      "start": 546.81,
+      "end": 553.57,
+      "en": "So first, let's put the values into consts, so the code is easier to write and easier to read, of course.",
+      "zh": "先把值放進 const，讓程式容易寫，也容易讀。"
+    },
+    {
+      "start": 554.01,
+      "end": 556.32,
+      "en": "So, the first const 'temperature'.",
+      "zh": "第一個 const 是 temperature。"
+    },
+    {
+      "start": 558.21,
+      "end": 562.03,
+      "en": "We'll use the value from the temperature input.",
+      "zh": "使用溫度輸入框的值。"
+    },
+    {
+      "start": 562.35,
+      "end": 565.02,
+      "en": "I'll use this part from our console log.",
+      "zh": "把 console.log 裡的這部分"
+    },
+    {
+      "start": 566.98,
+      "end": 567.55,
+      "en": "Over here.",
+      "zh": "移到這裡。"
+    },
+    {
+      "start": 567.66,
+      "end": 574.48,
+      "en": "OK, by default, this value is a string, so... we'll need to perform calculations using that number,",
+      "zh": "這個值預設是字串，但需要用數字計算，"
+    },
+    {
+      "start": 574.48,
+      "end": 579.68,
+      "en": "so I'll convert it to a number using the 'Number' constructor, like so.",
+      "zh": "所以透過 Number 建構函式轉成數字，像這樣。"
+    },
+    {
+      "start": 580.15,
+      "end": 587.65,
+      "en": "OK, second const 'conversion' will keep the value describing the conversion direction.",
+      "zh": "第二個 const conversion，保留描述轉換方向的值。"
+    },
+    {
+      "start": 587.66,
+      "end": 593.17,
+      "en": "So I'll also move the code from our console log and put it over here.",
+      "zh": "同樣把 console.log 的程式移過來。"
+    },
+    {
+      "start": 594.01,
+      "end": 596.55,
+      "en": "OK, now let's calculate the result.",
+      "zh": "接著計算結果。"
+    },
+    {
+      "start": 597.01,
+      "end": 605.8,
+      "en": "So let's declare a local variable using the 'let' statement and I'll call it 'result' and it will be of type 'number'.",
+      "zh": "使用 let 宣告本地變數 result，型別為 number。"
+    },
+    {
+      "start": 607.21,
+      "end": 609.97,
+      "en": "We'll use it to store the temperature after conversion.",
+      "zh": "用它儲存轉換後的溫度。"
+    },
+    {
+      "start": 610.66,
+      "end": 615.57,
+      "en": "Now we need to handle two cases, one for each direction of the conversion.",
+      "zh": "需要處理兩種情況，各對應一個轉換方向。"
+    },
+    {
+      "start": 615.58,
+      "end": 625.63,
+      "en": "So if we choose the conversion to be 'f-to-c', which is the value the conversion dropdown",
+      "zh": "如果 conversion 是 f-to-c，也就是選單"
+    },
+    {
+      "start": 625.63,
+      "end": 634.18,
+      "en": "will have for the Fahrenheits to Celsius conversion, as we can see in the 'index.html' file over here.",
+      "zh": "在華氏轉攝氏時的值，index.html 裡可以看到，"
+    },
+    {
+      "start": 635.68,
+      "end": 643.78,
+      "en": "We'll calculate the result in the following way, we'll take the provided temperature and subtract 32",
+      "zh": "就將提供的溫度減去 32，"
+    },
+    {
+      "start": 644.05,
+      "end": 651.42,
+      "en": "and then take it into parentheses and multiply that by five ninths.",
+      "zh": "加上括號，再乘以九分之五。"
+    },
+    {
+      "start": 651.97,
+      "end": 655.72,
+      "en": "This is the formula for converting degrees Fahrenheit to Celsius.",
+      "zh": "這就是華氏轉攝氏的公式。"
+    },
+    {
+      "start": 656.96,
+      "end": 667.94,
+      "en": "Let's now handle the other case by using the else if conversion equals 'c-to-f' statement. And in this",
+      "zh": "接著用 else if conversion 等於 c-to-f，處理另一種情況。"
+    },
+    {
+      "start": 667.94,
+      "end": 676.34,
+      "en": "case we'll make the 'result' to be temperature multiplied by nine fifths plus 32.",
+      "zh": "這時 result 是溫度乘以五分之九，再加 32。"
+    },
+    {
+      "start": 677.37,
+      "end": 688.55,
+      "en": "And lastly, we need to assign this result to our result text. So let's use the result text's 'innerText' property and pass the result to it.",
+      "zh": "最後，把 result 指定給結果文字，使用 innerText 屬性。"
+    },
+    {
+      "start": 689.77,
+      "end": 696.64,
+      "en": "We have a typing issue as the result is of type number, and the 'innerText' is a string.",
+      "zh": "有個型別問題，因為 result 是 number，而 innerText 是 string。"
+    },
+    {
+      "start": 697.75,
+      "end": 709.54,
+      "en": "So let's convert this result to a string by using the 'String' constructor, like so. OK, and that's it. We can remove the console log.",
+      "zh": "因此，用 String 建構函式轉成字串，像這樣。完成，可以移除 console.log。"
+    },
+    {
+      "start": 710.64,
+      "end": 716.91,
+      "en": "And let's now run the code. If I would type in '100'",
+      "zh": "執行，如果輸入 100，"
+    },
+    {
+      "start": 718.04,
+      "end": 728.87,
+      "en": "and choose the Celsius to Fahrenheit conversion, we can see that we received 212, which is the water's boiling temperature in degrees Fahrenheit.",
+      "zh": "並選擇攝氏轉華氏，會收到 212，也就是水的華氏沸點。"
+    },
+    {
+      "start": 729.5,
+      "end": 731.9,
+      "en": "Also, if I would keep changing the values.",
+      "zh": "如果持續變更值，"
+    },
+    {
+      "start": 736.01,
+      "end": 738.43,
+      "en": "The result would be updated accordingly.",
+      "zh": "結果也會隨之更新。"
+    },
+    {
+      "start": 739.34,
+      "end": 745.07,
+      "en": "As you can see, the 'combineLatest' creation function is useful if you need to keep something constantly",
+      "zh": "可見，combineLatest 適合讓某個結果持續"
+    },
+    {
+      "start": 745.07,
+      "end": 753.68,
+      "en": "updated and be a result of the latest values or events from a few sources which can change over time.",
+      "zh": "更新，根據幾個會隨時間變化的來源，使用最新值或事件來產生結果。"
+    },
+    {
+      "start": 753.98,
+      "end": 762.95,
+      "en": "Like in our example, we wanted our text element to present the result based on the provided input temperature and selected conversion mode.",
+      "zh": "例如這裡，希望文字元素根據輸入溫度與選取模式顯示結果。"
+    },
+    {
+      "start": 763.58,
+      "end": 768.68,
+      "en": "And every time any of these values changed, we wanted it to reflect these changes.",
+      "zh": "只要任何一個值改變，就反映變更。"
+    },
+    {
+      "start": 769.16,
+      "end": 773.51,
+      "en": "Thanks to the 'combineLatest' creation function, we've achieved this easily.",
+      "zh": "透過 combineLatest，很容易就做到了。"
+    },
+    {
+      "start": 774.14,
+      "end": 777.67,
+      "en": "Also, we have a clear flow of the data.",
+      "zh": "而且資料流程清楚。"
+    },
+    {
+      "start": 777.98,
+      "end": 786.74,
+      "en": "We can see what triggers the recalculations, what are the sources and also the calculation logic is in one place.",
+      "zh": "能看出什麼觸發重新計算、來源是什麼，計算邏輯也集中在一處。"
+    },
+    {
+      "start": 789.72,
+      "end": 801.48,
+      "en": "To have a full picture of the 'combineLatest' Observable, let's see what would happen if an error would be emitted by one of the input Observables. As previously, as long as the source Observables keep",
+      "zh": "為了完整理解 combineLatest，再看看其中一個輸入發出 error 會如何。和先前一樣，只要來源持續"
+    },
+    {
+      "start": 801.48,
+      "end": 808.35,
+      "en": "emitting values, the combination of the latest ones will be emitted as an array by the 'combineLatest' Observable.",
+      "zh": "發出值，combineLatest 就以陣列輸出最新值的組合。"
+    },
+    {
+      "start": 809.48,
+      "end": 820.7,
+      "en": "Now, let's say that the Observable B emitted an error at this point. An error is a sign of something malfunctioning, so 'combineLatest' passes this error through.",
+      "zh": "假設 B 此時發出 error，代表某處出問題，所以 combineLatest 會傳出這個錯誤。"
+    },
+    {
+      "start": 821.73,
+      "end": 829.34,
+      "en": "At this point, the further notifications emitted by the Observable A would make no difference, as the 'combineLatest' has errored.",
+      "zh": "此時，A 之後發出的通知不再有影響，因為 combineLatest 已以錯誤結束。"
+    },
+    {
+      "start": 830.13,
+      "end": 836.58,
+      "en": "So, the Subscription to the Observable A will be closed by the combineLatest's Teardown logic.",
+      "zh": "所以，combineLatest 的 Teardown 會關閉對 A 的訂閱。"
+    }
+  ]
+}

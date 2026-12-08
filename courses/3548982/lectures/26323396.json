@@ -1,0 +1,127 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323396",
+  "title": "Multicasting",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fd6a06cb0d674585c4a4599c89164fffd3af94c3e612f0058008307a25c4b744",
+  "cues": [
+    {
+      "start": 1.47,
+      "end": 13.44,
+      "en": "In case of a regular Observable, we could have a Cold Observable to which when we subscribed, its code the generated a separate source of data independently for each Subscription.",
+      "zh": "一般 Observable 中，冷 Observable 在每次訂閱時執行程式，為每個訂閱獨立產生資料來源。"
+    },
+    {
+      "start": 14.28,
+      "end": 25.38,
+      "en": "We also had Hot Observables, like the one created using 'fromEvent', where each new Subscription just created a new connection to an already existing source of events.",
+      "zh": "也有熱 Observable，例如 fromEvent，每個新訂閱只為既有事件來源建立新連接。"
+    },
+    {
+      "start": 26.2,
+      "end": 36.66,
+      "en": "The Subject follows the second pattern and can be described as a Hot Observable, because the Subject itself is a shared source of the notifications.",
+      "zh": "Subject 遵循第二種模式，可描述成熱 Observable，因為 Subject 本身就是共享通知來源。"
+    },
+    {
+      "start": 37.38,
+      "end": 44.95,
+      "en": "We can have multiple Subscriptions to the same Subject and once we call 'next' on this Subject,",
+      "zh": "能對同一個 Subject 建立多個訂閱，一旦呼叫 next，"
+    },
+    {
+      "start": 45.24,
+      "end": 49.68,
+      "en": "this next notification will be multicasted to all subscribers.",
+      "zh": "通知就會多播給所有訂閱者。"
+    },
+    {
+      "start": 50.64,
+      "end": 54.24,
+      "en": "Let's now see how the multicasting works in a diagram.",
+      "zh": "用圖看看多播。"
+    },
+    {
+      "start": 55.32,
+      "end": 64.17,
+      "en": "So, there is a match on TV. Let's call it our Subject. That TV might emit many events: a goal may",
+      "zh": "電視正在播比賽，把它稱為 Subject。電視可能出現許多事件，例如"
+    },
+    {
+      "start": 64.17,
+      "end": 67.56,
+      "en": "be scored, some player might get injured and so on.",
+      "zh": "進球、球員受傷等等。"
+    },
+    {
+      "start": 67.77,
+      "end": 78.58,
+      "en": "So our Subject may emit those events as next notifications. As we have no Observers, nobody's watching the TV, there will be no reactions.",
+      "zh": "Subject 可以把事件用 next 發出。沒有 Observer，也就是沒人看電視，就沒有反應。"
+    },
+    {
+      "start": 79.32,
+      "end": 84.2,
+      "en": "Let's now say some Observers came and subscribed to this Subject.",
+      "zh": "假設現在一些 Observer 來訂閱 Subject。"
+    },
+    {
+      "start": 85.92,
+      "end": 93.62,
+      "en": "So, if an event of a goal would be emitted by this Subject, this information will reach all Observers.",
+      "zh": "如果 Subject 發出進球事件，資訊就會到達所有 Observer。"
+    },
+    {
+      "start": 94.08,
+      "end": 105.57,
+      "en": "And this is great because these Observers might be in completely different parts of your app and, by using Subject, you can conveniently multicast the notifications to multiple places.",
+      "zh": "這很棒，因為 Observer 可能位於應用程式完全不同的部分，Subject 能方便地多播到多處。"
+    },
+    {
+      "start": 106.41,
+      "end": 109.31,
+      "en": "OK, so this is what the multicasting is about.",
+      "zh": "這就是多播。"
+    },
+    {
+      "start": 110.00999999999999,
+      "end": 115.03999999999999,
+      "en": "You may wonder what is the source of emissions in a Subject in the actual code?",
+      "zh": "你可能想知道，實際程式裡 Subject 的資料來源是什麼？"
+    },
+    {
+      "start": 115.2,
+      "end": 117.82,
+      "en": "What causes the Subject to emit a notification?",
+      "zh": "什麼讓 Subject 發出通知？"
+    },
+    {
+      "start": 118.71000000000001,
+      "end": 126.86,
+      "en": "Do you remember that I've said that the Subject also exposes the next, error and complete methods, just as the Observer does?",
+      "zh": "記得我說過，它像 Observer 一樣公開 next、error、complete 嗎？"
+    },
+    {
+      "start": 127.47,
+      "end": 135.6,
+      "en": "This means that you can call the 'next' method directly on the Subject and provide some value from any place in your code.",
+      "zh": "代表能從程式任意位置，直接呼叫 Subject 的 next，提供值。"
+    },
+    {
+      "start": 135.75,
+      "end": 141.29,
+      "en": "And the next notification will be multicasted to all active Subscriptions.",
+      "zh": "next 通知會多播給所有有效訂閱。"
+    },
+    {
+      "start": 142.11,
+      "end": 151.35,
+      "en": "So the Subject is like a convenient event emitter, which you can easily incorporate into the RxJS world and mix with other Observables.",
+      "zh": "因此，Subject 像方便的事件發送器，能輕鬆融入 RxJS，與其他 Observable 組合。"
+    }
+  ]
+}

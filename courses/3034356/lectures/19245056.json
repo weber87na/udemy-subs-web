@@ -1,0 +1,403 @@
+{
+  "courseId": "3034356",
+  "lectureId": "19245056",
+  "title": "google logo",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1b67db5fe9312456e41dd34d7be1046f8e93c949c0854f72114f8c982c4b3073",
+  "cues": [
+    {
+      "start": 0.36,
+      "end": 1.32,
+      "en": "Hello everyone.",
+      "zh": "各位好。"
+    },
+    {
+      "start": 1.32,
+      "end": 3.33,
+      "en": "Welcome to this new lesson in the course.",
+      "zh": "歡迎來到新的一堂課。"
+    },
+    {
+      "start": 3.42,
+      "end": 9.24,
+      "en": "In this lesson we are going to create the logo for Google that's represented by this multicolored letter G.",
+      "zh": "這一堂製作以多色字母 G 呈現的 Google 標誌。"
+    },
+    {
+      "start": 9.63,
+      "end": 15.4,
+      "en": "So if you take a look at the logo you can see we can create most of it with very simple steps.",
+      "zh": "看看標誌，大部分都能透過簡單步驟製作。"
+    },
+    {
+      "start": 15.51,
+      "end": 19.76,
+      "en": "The red yellow and green parts are just borders with different colors.",
+      "zh": "紅色、黃色與綠色部分，只是不同顏色的邊框。"
+    },
+    {
+      "start": 19.86,
+      "end": 24.73,
+      "en": "The top border is red and the left one is yellow and the bottom line is green.",
+      "zh": "上邊框紅色、左邊框黃色、下邊框綠色。"
+    },
+    {
+      "start": 24.84,
+      "end": 30.39,
+      "en": "Then we have this blue part that connects the green border and the horizontal blue line.",
+      "zh": "另外有這塊藍色，連接綠色邊框與藍色水平線。"
+    },
+    {
+      "start": 30.39,
+      "end": 32.16,
+      "en": "We'll see how we can create it.",
+      "zh": "稍後會看看如何製作。"
+    },
+    {
+      "start": 32.19,
+      "end": 35.91,
+      "en": "And finally we have that horizontal blue line.",
+      "zh": "最後是這條藍色水平線。"
+    },
+    {
+      "start": 35.91,
+      "end": 36.81,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 36.81,
+      "end": 40.05,
+      "en": "Now let's go to our H you know and start doing that.",
+      "zh": "接著到 HTML 開始。"
+    },
+    {
+      "start": 40.05,
+      "end": 49.21,
+      "en": "I will start here by adding a div and give it a class of wrap then inside it.",
+      "zh": "先加入 div，類別設為 wrap，再在裡面"
+    },
+    {
+      "start": 49.21,
+      "end": 54.11,
+      "en": "I will add another div and give it a class of top.",
+      "zh": "加入另一個 div，類別設為 top。"
+    },
+    {
+      "start": 54.14,
+      "end": 56.83,
+      "en": "This will be the part that has the three borders.",
+      "zh": "它會是包含三條邊框的部分。"
+    },
+    {
+      "start": 57.11,
+      "end": 60.34,
+      "en": "Then below that I will add another div.",
+      "zh": "下面再加入 div，"
+    },
+    {
+      "start": 60.49,
+      "end": 67.87,
+      "en": "Give it a class of half and this will be the blue part that attaches the green border to the horizontal blue line.",
+      "zh": "類別設為 half，這就是連接綠色邊框與藍色水平線的藍色部分。"
+    },
+    {
+      "start": 67.93,
+      "end": 73.62,
+      "en": "Then I will add a third div and give it a class of line.",
+      "zh": "再加入第三個 div，類別設為 line。"
+    },
+    {
+      "start": 73.71000000000001,
+      "end": 77.42,
+      "en": "And of course this will be the blue line of the logo.",
+      "zh": "它當然就是標誌的藍色線條。"
+    },
+    {
+      "start": 77.47,
+      "end": 81.85,
+      "en": "All right now let's go to our CSX to start creating our logo.",
+      "zh": "接著到 CSS 開始製作標誌。"
+    },
+    {
+      "start": 82,
+      "end": 88.52,
+      "en": "First I will target the container div that has the class of rep and inside it.",
+      "zh": "先選取 wrap 這個容器，"
+    },
+    {
+      "start": 88.55,
+      "end": 92.44,
+      "en": "I will add width 150 pixels",
+      "zh": "加入 width: 150px，"
+    },
+    {
+      "start": 96.53,
+      "end": 99.22999999999999,
+      "en": "150 pixels as well.",
+      "zh": "height 也設為 150px。"
+    },
+    {
+      "start": 99.22999999999999,
+      "end": 110.66,
+      "en": "Then position relative then below that I will target the div with the class of top and I will add position",
+      "zh": "再加上 position: relative；下面選取 top，加入 position:"
+    },
+    {
+      "start": 112.00999999999999,
+      "end": 117.08,
+      "en": "absolute with 150 pixels",
+      "zh": "absolute，width: 150px，"
+    },
+    {
+      "start": 120.27,
+      "end": 125.35,
+      "en": "150 pixels as well then we will start adding the borders.",
+      "zh": "height 也是 150px，接著加入邊框。"
+    },
+    {
+      "start": 125.42,
+      "end": 141.97,
+      "en": "I will add Border top 30 pixels solid and this red color then border right 30 pixels solid transparent",
+      "zh": "border-top 設為 30px solid，使用紅色；border-right 設為 30px solid transparent。"
+    },
+    {
+      "start": 144.05,
+      "end": 161.41,
+      "en": "then border bottom 30 pixels solid this green color and finally border left 30 pixels solid and this",
+      "zh": "border-bottom 設為 30px solid，使用綠色；最後 border-left 也是 30px solid，使用這個"
+    },
+    {
+      "start": 161.41,
+      "end": 173.32,
+      "en": "yellow color so you can see now we have these three borders with these different colors but we don't have a right border because we said it's color too transparent.",
+      "zh": "黃色。現在有三條不同顏色的邊框，右邊框因為顏色是透明的，所以看不到。"
+    },
+    {
+      "start": 173.32,
+      "end": 176.42000000000002,
+      "en": "All right let's make these borders circular.",
+      "zh": "接著將這些邊框變成圓形。"
+    },
+    {
+      "start": 176.55,
+      "end": 186.16,
+      "en": "I will go back and add border radius 50 percent and now we've got the first part finished.",
+      "zh": "回去加入 border-radius: 50%，第一部分就完成了。"
+    },
+    {
+      "start": 186.24,
+      "end": 189.68,
+      "en": "Let's work on the second part which has a class of half.",
+      "zh": "接著處理 half 這個第二部分。"
+    },
+    {
+      "start": 189.84,
+      "end": 192.49,
+      "en": "So I will target it.",
+      "zh": "選取它。"
+    },
+    {
+      "start": 192.66,
+      "end": 196.2,
+      "en": "Give it a width and height of 150 pixels",
+      "zh": "寬高都設為 150px。"
+    },
+    {
+      "start": 201.15,
+      "end": 207.85,
+      "en": "then position absolute and we only need a border on the right.",
+      "zh": "再加 position: absolute，這裡只需要右邊框。"
+    },
+    {
+      "start": 207.86,
+      "end": 217.51,
+      "en": "So I will add Border 30 pixels solid transparent.",
+      "zh": "因此先加入 border: 30px solid transparent。"
+    },
+    {
+      "start": 217.55,
+      "end": 219.92000000000002,
+      "en": "Then after that I will add.",
+      "zh": "然後加入"
+    },
+    {
+      "start": 219.92000000000002,
+      "end": 230.36,
+      "en": "Border right then 30 pixels solid and our blue color cool.",
+      "zh": "border-right，設為 30px solid，使用藍色，很好。"
+    },
+    {
+      "start": 230.38,
+      "end": 233.26,
+      "en": "So now we've just got a blue border on the right.",
+      "zh": "現在只有右側有一條藍色邊框。"
+    },
+    {
+      "start": 233.26,
+      "end": 235.37,
+      "en": "Well let's go back here and try something.",
+      "zh": "回去試試看。"
+    },
+    {
+      "start": 235.63,
+      "end": 238.36,
+      "en": "Let's rotated by 45 degrees.",
+      "zh": "將它旋轉 45 度。"
+    },
+    {
+      "start": 238.48,
+      "end": 245.13,
+      "en": "I will add transform rotate 45 degrees.",
+      "zh": "加入 transform: rotate(45deg)。"
+    },
+    {
+      "start": 245.23,
+      "end": 253.3,
+      "en": "So now you can see that because the div rotated its border is now placed in this new position which is the position we wanted to be in.",
+      "zh": "因為 div 已旋轉，邊框就位於這個新位置，也就是想要的位置。"
+    },
+    {
+      "start": 253.3,
+      "end": 256.09,
+      "en": "Let's just go back and make this border circular as well.",
+      "zh": "回去將這條邊框也變成圓形。"
+    },
+    {
+      "start": 256.42,
+      "end": 264.26,
+      "en": "I will add border radius 50 percent and just like that.",
+      "zh": "加入 border-radius: 50%，就這樣，"
+    },
+    {
+      "start": 264.27,
+      "end": 269.6,
+      "en": "The blue border is now rounded like the other borders but there is a problem.",
+      "zh": "藍色邊框也和其他邊框一樣有圓弧，但有個問題。"
+    },
+    {
+      "start": 269.79,
+      "end": 272.49,
+      "en": "Now it's hiding the green border underneath it.",
+      "zh": "它遮住了下面的綠色邊框。"
+    },
+    {
+      "start": 272.49,
+      "end": 273.35,
+      "en": "We can fix that.",
+      "zh": "可以修正。"
+    },
+    {
+      "start": 273.36,
+      "end": 281.65,
+      "en": "No sweat by going back again and adding z index minus one.",
+      "zh": "很簡單，只要回去加入 z-index: -1。"
+    },
+    {
+      "start": 281.73,
+      "end": 282.5,
+      "en": "Amazing.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 282.51,
+      "end": 285.49,
+      "en": "Now the green border is covering the balloon.",
+      "zh": "現在綠色邊框會蓋住藍色部分。"
+    },
+    {
+      "start": 285.72,
+      "end": 289.34000000000003,
+      "en": "Now we only have one part left which is the blue line.",
+      "zh": "只剩最後一部分，也就是藍色線條。"
+    },
+    {
+      "start": 289.38,
+      "end": 305.09,
+      "en": "I will target the div with the class of line and I will add width 80 pixels and height 30 pixels then",
+      "zh": "選取 line，加入 width: 80px 和 height: 30px，接著"
+    },
+    {
+      "start": 305.09,
+      "end": 312.07,
+      "en": "background color our blue color then we need to position it properly.",
+      "zh": "背景使用藍色，再正確定位。"
+    },
+    {
+      "start": 312.07,
+      "end": 318.41,
+      "en": "So I will add position absolute we want it to be on the right side.",
+      "zh": "加入 position: absolute；希望它在右邊，"
+    },
+    {
+      "start": 318.46,
+      "end": 327.15,
+      "en": "So we will add right zero then we want it to be centered vertically so we will add two lines of code",
+      "zh": "所以加入 right: 0，再用兩行程式碼讓它垂直置中。"
+    },
+    {
+      "start": 327.59,
+      "end": 339.04,
+      "en": "in the first one we will set its top property to 50 percent then we will add transform translate Y minus",
+      "zh": "第一行將 top 設為 50%，再加入 transform: translateY(-"
+    },
+    {
+      "start": 339.04,
+      "end": 344.23,
+      "en": "50 percent to pull it back by 50 percent of its height.",
+      "zh": "50%)，讓它往回移動自身高度的一半。"
+    },
+    {
+      "start": 344.3,
+      "end": 345.2,
+      "en": "Great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 345.2,
+      "end": 352.44,
+      "en": "So here is the line sitting on the right and centered vertically like we wanted and the logo is almost finished.",
+      "zh": "現在這條線在右邊，並如預期垂直置中，標誌幾乎完成了。"
+    },
+    {
+      "start": 352.52,
+      "end": 361.04,
+      "en": "I say that because if you take a closer look at the bottom right corner of the line here you can see it's going out of the boundaries of the logo.",
+      "zh": "說幾乎，是因為仔細看線條右下角，它稍微超出了標誌邊界。"
+    },
+    {
+      "start": 361.16,
+      "end": 367.23,
+      "en": "And this is because it has no curves on this corner while the part attached to it is curved.",
+      "zh": "這是因為這個角沒有圓弧，但接在它旁邊的部分是圓的。"
+    },
+    {
+      "start": 367.31,
+      "end": 371.45,
+      "en": "We can easily solve that by adding some curves on this corner.",
+      "zh": "只要替這個角加上圓弧，就能輕鬆解決。"
+    },
+    {
+      "start": 371.45,
+      "end": 381.74,
+      "en": "So I will go back here and add Border bottom right radius to target the bottom right corner of the border and I will add 15 pixels",
+      "zh": "回去用 border-bottom-right-radius 選取右下角，設成 15px。"
+    },
+    {
+      "start": 385.46,
+      "end": 386.54,
+      "en": "and just like that.",
+      "zh": "就這樣，"
+    },
+    {
+      "start": 386.57,
+      "end": 396.35,
+      "en": "The line is now curved and the logo looks very smooth and amazing and that everyone is how you create the Google logo using HDMI out and see SS.",
+      "zh": "線條有了圓角，標誌看起來很順暢漂亮；各位，這就是只用 HTML 和 CSS 製作 Google 標誌的方法。"
+    }
+  ]
+}

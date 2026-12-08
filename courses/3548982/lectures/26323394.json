@@ -1,0 +1,73 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26323394",
+  "title": "Module Introduction",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "75a8bda9485773551474cf7d75da9d2bb7c45df46cf50412b42eb93852420c99",
+  "cues": [
+    {
+      "start": 1.46,
+      "end": 10.64,
+      "en": "In this chapter, we'll talk about another useful RxJS concept, namely, the Subjects. A Subject allows",
+      "zh": "本章討論另一個實用的 RxJS 概念，也就是 Subject。它讓"
+    },
+    {
+      "start": 10.64,
+      "end": 14.44,
+      "en": "us to multicast the values to multiple Observers.",
+      "zh": "我們把值多播給多個 Observer。"
+    },
+    {
+      "start": 14.87,
+      "end": 25.22,
+      "en": "It is similar to an event emitter, where you can add and remove listeners and emit events which are sent/ /multicasted to all listeners.",
+      "zh": "類似事件發送器，可以加入或移除監聽器，發出事件並多播給所有監聽器。"
+    },
+    {
+      "start": 26.15,
+      "end": 32.66,
+      "en": "The great thing about Subject is that it uses the RxJS concepts which we've covered so far.",
+      "zh": "Subject 很棒的是，使用了到目前為止介紹過的 RxJS 概念。"
+    },
+    {
+      "start": 33.41,
+      "end": 39.29,
+      "en": "So the Subject is a combination of an Observable and an Observer.",
+      "zh": "它結合 Observable 與 Observer。"
+    },
+    {
+      "start": 40.01,
+      "end": 47.09,
+      "en": "This means that you can subscribe to the Subject the way you did to regular Observables and you can",
+      "zh": "代表能像一般 Observable 一樣訂閱，也能"
+    },
+    {
+      "start": 47.09,
+      "end": 56.72,
+      "en": "call next, error and complete methods on the Subject to emit/multicast these notifications to all active subscribers.",
+      "zh": "直接呼叫 next、error、complete，向所有有效訂閱者發出或多播通知。"
+    },
+    {
+      "start": 57.58,
+      "end": 62.39,
+      "en": "We'll have a look at both of these aspects in diagrams and coding sections.",
+      "zh": "會用圖與實作，介紹這兩個面向。"
+    },
+    {
+      "start": 63.1,
+      "end": 70.43,
+      "en": "We'll also cover the BehaviorSubject variant, which is a Subject with memory and an initial value.",
+      "zh": "也會介紹 BehaviorSubject，這是帶有記憶能力與初始值的 Subject。"
+    },
+    {
+      "start": 71.32,
+      "end": 74.59,
+      "en": "Let's start with explaining the idea of multicasting.",
+      "zh": "先解釋多播概念。"
+    }
+  ]
+}

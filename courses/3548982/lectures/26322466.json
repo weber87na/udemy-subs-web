@@ -1,0 +1,205 @@
+{
+  "courseId": "3548982",
+  "lectureId": "26322466",
+  "title": "Hot vs Cold - Comparison",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "28d8874be1046f41618d4186bd9347884a63dc4e2bcc97aecf175e5fae48488a",
+  "cues": [
+    {
+      "start": 1.47,
+      "end": 7.47,
+      "en": "Now that we have seen how the Cold and Hot Observables look like, let's summarize the differences between them.",
+      "zh": "看過冷與熱 Observable 的樣貌，整理它們的差異。"
+    },
+    {
+      "start": 8.1,
+      "end": 17.29,
+      "en": "We can say that the Observable is Cold, when the data is produced inside of the Observable, so each new Subscription generates the data,",
+      "zh": "當資料在 Observable 內產生，每個新訂閱都會獨立產生資料、"
+    },
+    {
+      "start": 17.34,
+      "end": 20.55,
+      "en": "the emissions independently from other Subscriptions.",
+      "zh": "獨立發出值，就稱為冷 Observable。"
+    },
+    {
+      "start": 21.36,
+      "end": 26.66,
+      "en": "The Observable is described as Hot, when the data comes from some common source,",
+      "zh": "資料來自某個共同來源時，則稱為熱 Observable，"
+    },
+    {
+      "start": 27,
+      "end": 33.75,
+      "en": "so the Observable multicast the data to all of the active Subscriptions. It is important to know",
+      "zh": "Observable 會將資料多播給所有有效訂閱。知道"
+    },
+    {
+      "start": 33.78,
+      "end": 40.22,
+      "en": "what is the type of the Observable we're using, so we know what behavior to expect when subscribing.",
+      "zh": "正在使用哪種類型很重要，才能預期訂閱時的行為。"
+    },
+    {
+      "start": 40.8,
+      "end": 44.42,
+      "en": "For example, a Cold Observable will generate the data inside.",
+      "zh": "例如，冷 Observable 在內部產生資料，"
+    },
+    {
+      "start": 44.43,
+      "end": 48.06,
+      "en": "It might even cause some HTTP call to happen every time we subscribe.",
+      "zh": "甚至可能每次訂閱都觸發 HTTP 呼叫。"
+    },
+    {
+      "start": 48.57,
+      "end": 54.01,
+      "en": "And subscribing to a Hot Observable very often doesn't cause any major logic to run.",
+      "zh": "訂閱熱 Observable 則通常不會觸發主要邏輯，"
+    },
+    {
+      "start": 54.03,
+      "end": 58.47,
+      "en": "It just adds another Observer to watch the already existing source.",
+      "zh": "只是增加另一個 Observer，觀察既有來源。"
+    },
+    {
+      "start": 59.54,
+      "end": 62.33,
+      "en": "Now, let's see some examples of each type.",
+      "zh": "看看各種類型的例子。"
+    },
+    {
+      "start": 64.95,
+      "end": 74.13,
+      "en": "First, let's have a look at a few examples of the Cold Observables. A Cold Observable might be an Observable which returns a set of values.",
+      "zh": "先看冷 Observable，可能是傳回一組固定值的 Observable。"
+    },
+    {
+      "start": 74.52,
+      "end": 79.05,
+      "en": "So each time we would subscribe, we would receive the same set of notifications.",
+      "zh": "每次訂閱都收到相同的通知集合。"
+    },
+    {
+      "start": 79.77,
+      "end": 89.49,
+      "en": "Another example of a Cold Observable is the one we've covered a short while ago - an observable making an HTTP request for each new Subscription.",
+      "zh": "另一個就是不久前介紹的，每次新訂閱都發出 HTTP 請求的 Observable。"
+    },
+    {
+      "start": 90.49,
+      "end": 102.18,
+      "en": "We also saw Cold Observables, which used 'setTimeout' or 'setInterval' inside to generate a time delay when emitting the values. As timeouts and intervals were generated inside of the Observable,",
+      "zh": "也看過在內部使用 setTimeout 或 setInterval，延遲發出值。因為計時器是在 Observable 裡建立，"
+    },
+    {
+      "start": 102.37,
+      "end": 108.37,
+      "en": "it means that this was done separately for each Subscription, which is the way the Cold Observables work.",
+      "zh": "表示每個訂閱各自建立，這就是冷 Observable 的方式。"
+    },
+    {
+      "start": 109.66,
+      "end": 115.88,
+      "en": "Now, let's have a look at a few Hot examples. We've already covered the first one. Namely, the DOM",
+      "zh": "再看幾個熱的例子。第一個已經介紹，就是 DOM"
+    },
+    {
+      "start": 115.93,
+      "end": 125.62,
+      "en": "events. If the Observable would just add a listener to an existing event source, like a button's click event, we would describe this Observable as Hot.",
+      "zh": "事件。如果 Observable 只對既有事件來源新增監聽器，例如按鈕的 click，就稱為熱 Observable。"
+    },
+    {
+      "start": 126.74,
+      "end": 133.34,
+      "en": "Another example might be an Observable with the state of the app when using redux style libraries",
+      "zh": "另一個例子可能是，使用 Redux 風格函式庫並結合響應式方式時，"
+    },
+    {
+      "start": 133.34,
+      "end": 139.01,
+      "en": "combined with the reactive approach, like the popular NgRx used in the Angular world.",
+      "zh": "代表應用程式狀態的 Observable，例如 Angular 世界常見的 NgRx。"
+    },
+    {
+      "start": 140.45,
+      "end": 147.62,
+      "en": "And, we can forget about the Subjects, which are a part of the RxJS library. They can be used to multicast",
+      "zh": "另外也別忘了 RxJS 的 Subject，可以用來多播"
+    },
+    {
+      "start": 147.63,
+      "end": 154.73,
+      "en": "notifications. A Subject is an Observable and Observer at the same time. We can subscribe to it",
+      "zh": "通知。Subject 同時是 Observable 與 Observer，可以在"
+    },
+    {
+      "start": 154.73,
+      "end": 164.81,
+      "en": "multiple times in various parts of our app, and then, call the 'next' method on it from any place to multicast some value to all the active Subscriptions.",
+      "zh": "應用程式不同地方多次訂閱，再從某處呼叫 next，將值多播給所有有效訂閱。"
+    },
+    {
+      "start": 165.47,
+      "end": 169.52,
+      "en": "This is a very useful RxJS tool which we'll cover later in this course.",
+      "zh": "這是很實用的 RxJS 工具，課程後面會介紹。"
+    },
+    {
+      "start": 170.62,
+      "end": 177.7,
+      "en": "There might also be some more complex Observables which behave as Hot and Cold at the same time. For",
+      "zh": "也可能有更複雜的 Observable，同時表現冷與熱的行為。例如，"
+    },
+    {
+      "start": 177.7,
+      "end": 188.5,
+      "en": "example, such Observable might emit some values specific to each new Subscription, which is Cold behavior, and then go on with multicasting, some other source, which is Hot behavior.",
+      "zh": "它可能先發出每個新訂閱專屬的值，這是冷的行為，再繼續多播另一個來源，這是熱的行為。"
+    },
+    {
+      "start": 189.01,
+      "end": 194.59,
+      "en": "There might also be an Observable, which at first is Cold and then becomes Hot.",
+      "zh": "也可能一開始是冷，之後變熱。"
+    },
+    {
+      "start": 195.28,
+      "end": 199.45,
+      "en": "An example might be an Observable, which counts the active Subscriptions.",
+      "zh": "例如，某個 Observable 會計算有效訂閱數量。"
+    },
+    {
+      "start": 199.72,
+      "end": 211.66,
+      "en": "So for the first Subscription, it might initialize a connection to the database, which is Cold behavior, and the following Subscriptions will reuse the same connection, which is Hot behavior.",
+      "zh": "第一個訂閱時可能初始化資料庫連線，這是冷的行為；後續訂閱重用相同連線，這是熱的行為。"
+    },
+    {
+      "start": 212.78,
+      "end": 218.96,
+      "en": "These are examples of more advanced Observables, which we won't cover at this point. Coming back to",
+      "zh": "這些是較進階的 Observable，目前先不介紹。回到"
+    },
+    {
+      "start": 218.96,
+      "end": 225.65,
+      "en": "our list of Cold and Hot examples, these are just a small part of what's available in the RxJS world,",
+      "zh": "冷與熱的例子，它們只是 RxJS 世界中的一小部分，"
+    },
+    {
+      "start": 225.98,
+      "end": 231.8,
+      "en": "however, it should give you a good hint of what is the difference between a Hot and Cold observable.",
+      "zh": "但應該足以讓你理解兩者的差異。"
+    }
+  ]
+}

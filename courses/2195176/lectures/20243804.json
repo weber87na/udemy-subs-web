@@ -1,0 +1,205 @@
+{
+  "courseId": "2195176",
+  "lectureId": "20243804",
+  "title": "How To Get The Most Out Of This Course",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9c6d6b6f31d257d71815fec779bfab033b5f0a378d9a72b320db572112f61136",
+  "cues": [
+    {
+      "start": 1.79,
+      "end": 4.07,
+      "en": "Before we start, I have some tips for you.",
+      "zh": "開始之前，先給你幾個建議。"
+    },
+    {
+      "start": 4.19,
+      "end": 6.53,
+      "en": "How can you get the most out of this course?",
+      "zh": "如何從這門課得到最多收穫？"
+    },
+    {
+      "start": 6.95,
+      "end": 12.74,
+      "en": "The first thing, of course, is to watch the videos, but not just a watch, but watch them at your own pace.",
+      "zh": "第一，當然是看影片，但不只是看，而是依自己的步調觀看。"
+    },
+    {
+      "start": 12.95,
+      "end": 15.2,
+      "en": "The learning curve for each person is different.",
+      "zh": "每個人的學習曲線都不一樣，"
+    },
+    {
+      "start": 15.38,
+      "end": 16.8,
+      "en": "So that's why I don't feel bad.",
+      "zh": "因此，不要覺得不好意思，"
+    },
+    {
+      "start": 16.85,
+      "end": 27.38,
+      "en": "If you need to rework the video or you watch it once or twice, if you need and even use the video controls under the video, which allows you to speed me up if I'm going to slow or slow me down, if I'm going",
+      "zh": "如果需要重看一兩次，或重新做一次，都沒關係。也可以利用影片下方的播放控制，如果我講太慢，就加速；講太，"
+    },
+    {
+      "start": 27.38,
+      "end": 28.07,
+      "en": "too fast.",
+      "zh": "快，就放慢，"
+    },
+    {
+      "start": 28.34,
+      "end": 30.38,
+      "en": "So you can get the right fit for you.",
+      "zh": "調整成最適合你的速度。"
+    },
+    {
+      "start": 30.56,
+      "end": 35.3,
+      "en": "Also, feel free to pause and take notes if you find something is important for you.",
+      "zh": "覺得某個部分重要，也可以暫停、做筆記。"
+    },
+    {
+      "start": 35.51,
+      "end": 44.12,
+      "en": "And while the watching videos coding along is the best practice, when you install the idea installed libraries when you get dirty with the code.",
+      "zh": "看影片時，最好跟著寫程式。當你安裝 IDE、程式庫，親手動程式碼，"
+    },
+    {
+      "start": 44.27,
+      "end": 45.77,
+      "en": "That's when you start learning.",
+      "zh": "才是真正開始學習的時候。"
+    },
+    {
+      "start": 45.83,
+      "end": 47.12,
+      "en": "So follow me as I go.",
+      "zh": "所以，跟著我一步步做。"
+    },
+    {
+      "start": 47.24,
+      "end": 50.45,
+      "en": "And in case you have any trouble, you can just download the whole source code.",
+      "zh": "遇到問題時，也可以下載完整原始碼。"
+    },
+    {
+      "start": 50.54,
+      "end": 55.52,
+      "en": "If you get stuck as we go along, it's probable that you and me run into the errors.",
+      "zh": "過程中卡住，你我都可能遇到錯誤，"
+    },
+    {
+      "start": 55.61,
+      "end": 58.88,
+      "en": "So it's important that you try to fix it yourself first.",
+      "zh": "重要的是，先試著自己解決，"
+    },
+    {
+      "start": 58.97,
+      "end": 64.1,
+      "en": "So you force your brain to think about the problem and then to try searching for the solution.",
+      "zh": "讓大腦思考問題，再搜尋解法，"
+    },
+    {
+      "start": 64.16,
+      "end": 66.23,
+      "en": "So get into the solving mindset.",
+      "zh": "養成解決問題的思維。"
+    },
+    {
+      "start": 66.32,
+      "end": 69.92,
+      "en": "And don't forget that Google is our friend for almost any problem.",
+      "zh": "別忘了，幾乎所有問題都能先用 Google 尋找線索。"
+    },
+    {
+      "start": 70.01,
+      "end": 75.22,
+      "en": "And in case you are not able to find a solution in there, then there is always the official documentation.",
+      "zh": "如果找不到解法，還有官方文件，"
+    },
+    {
+      "start": 75.43,
+      "end": 76.78999999999999,
+      "en": "You should dive in.",
+      "zh": "應該深入閱讀。"
+    },
+    {
+      "start": 76.88,
+      "end": 82.76,
+      "en": "So when you encounter an error and you try to fix it yourself at first, that's where you are gaining a lot of knowledge.",
+      "zh": "遇到錯誤，先嘗試自己修復，就是能學到很多知識的時候。"
+    },
+    {
+      "start": 82.91,
+      "end": 83.9,
+      "en": "But don't be worried.",
+      "zh": "不過，別擔心，"
+    },
+    {
+      "start": 83.96000000000001,
+      "end": 85.78999999999999,
+      "en": "This course also offers Q&A.",
+      "zh": "這門課也有問答區。"
+    },
+    {
+      "start": 85.94,
+      "end": 89.39,
+      "en": "So in case you exhaust all of these options, feel free to ask.",
+      "zh": "試過這些方式後，還是有問題，就儘管問，"
+    },
+    {
+      "start": 89.48,
+      "end": 90.77,
+      "en": "And don't be afraid to ask.",
+      "zh": "不要害怕發問。"
+    },
+    {
+      "start": 90.86,
+      "end": 92.99000000000001,
+      "en": "Me and other students are happy to help.",
+      "zh": "我和其他學員，都很樂意幫忙。"
+    },
+    {
+      "start": 93.05,
+      "end": 96.22999999999999,
+      "en": "And if you want to take it step further than just ask.",
+      "zh": "如果想再進一步，就不只是提問，"
+    },
+    {
+      "start": 96.25999999999999,
+      "end": 101.75,
+      "en": "But try to answer and help your fellow students, because that puts you into the mindset of a mentor.",
+      "zh": "也試著回答、協助其他學員，因為這會讓你站在導師的角度思考，"
+    },
+    {
+      "start": 101.84,
+      "end": 105.62,
+      "en": "And this allows you to think about the problem and the solution more deeply.",
+      "zh": "更深入理解問題與解法。"
+    },
+    {
+      "start": 105.75,
+      "end": 109.28,
+      "en": "At the same time, you are helping someone else while you are learning.",
+      "zh": "你幫助別人的同時，也在學習。"
+    },
+    {
+      "start": 109.34,
+      "end": 114.08,
+      "en": "So when you take all these points into the account, you'll get so much more out of this course.",
+      "zh": "把這些建議都考慮進來，你會從課程得到更多收穫。"
+    },
+    {
+      "start": 114.14,
+      "end": 115.58,
+      "en": "So let's get started.",
+      "zh": "那麼，開始吧。"
+    }
+  ]
+}

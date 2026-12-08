@@ -1,0 +1,421 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29306102",
+  "title": "Angular Material Data Table - Sticky Header and Sticky Columns",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "97b89b8c6f3796d0645a2565247c48c61a20333d33dc376fc9f2892df05a6d10",
+  "cues": [
+    {
+      "start": 3.75,
+      "end": 14.94,
+      "en": "Hello, everyone, and welcome back in this new and last listen of our angular material data table section, we are going to add Typekit columns and Heathers to our data table.",
+      "zh": "各位好，歡迎回來；這是資料表格部分的最後一堂，我們要加入固定欄與固定表頭。"
+    },
+    {
+      "start": 15.15,
+      "end": 16.77,
+      "en": "So what is this feature about?",
+      "zh": "這是什麼功能？"
+    },
+    {
+      "start": 16.89,
+      "end": 25.58,
+      "en": "Let's see here the data table in action so sticky Heathers can be applied to a table whenever we have some scrolling involved.",
+      "zh": "看看資料表格，當表格需要捲動時，就可以使用固定表頭。"
+    },
+    {
+      "start": 25.59,
+      "end": 29.16,
+      "en": "So imagine here a table with a lot of elements.",
+      "zh": "想像表格裡有很多項目。"
+    },
+    {
+      "start": 29.31,
+      "end": 40.37,
+      "en": "And when the user is scrolling, we would like the heather containing here the name of the columns to remain visible at all times in the concrete case of our table.",
+      "zh": "使用者捲動時，希望包含欄位名稱的表頭一直可見；不過我們目前的表格，"
+    },
+    {
+      "start": 40.41,
+      "end": 42.99,
+      "en": "There is currently no scrolling involved.",
+      "zh": "還不需要捲動。"
+    },
+    {
+      "start": 43.2,
+      "end": 52.86,
+      "en": "So let's artificially add here some scrolling so that we see the problem of not having a sticky head that we're going to switch back here to our template.",
+      "zh": "所以先刻意加入捲動，看看沒有固定表頭的問題；回到範本。"
+    },
+    {
+      "start": 53.1,
+      "end": 60.03,
+      "en": "And let's take here our data table, and let's add it inside the container that we're going to have",
+      "zh": "將資料表格放進容器裡，"
+    },
+    {
+      "start": 60.03,
+      "end": 66.78,
+      "en": "here just for the explicit purpose of demonstrating what could happen in a scrolling scenario.",
+      "zh": "這個容器純粹是為了示範需要捲動時的情境。"
+    },
+    {
+      "start": 66.99,
+      "end": 77.22,
+      "en": "So I'm going to add here and you see this class that I'm going to call scrolling container and I'm going to move all the code of our data table inside of it.",
+      "zh": "新增名為 scrolling-container 的 CSS 類別，再把資料表格的全部程式碼移進去。"
+    },
+    {
+      "start": 77.46000000000001,
+      "end": 78.66,
+      "en": "Now let's go, Heather.",
+      "zh": "接著"
+    },
+    {
+      "start": 78.66,
+      "end": 84.9,
+      "en": "Let's limit the height of this scrolling container here using our component thesis.",
+      "zh": "使用元件的 CSS 限制捲動容器高度。"
+    },
+    {
+      "start": 85.14,
+      "end": 88.53,
+      "en": "This is going to cause our table to be scrollable.",
+      "zh": "這樣就會讓表格出現捲動。"
+    },
+    {
+      "start": 88.65,
+      "end": 94.92,
+      "en": "So let's have here our scrolling container CIUSSS glass that is just for demonstration purposes.",
+      "zh": "加入 scrolling-container CSS 類別，它只供示範使用。"
+    },
+    {
+      "start": 94.92,
+      "end": 97.41,
+      "en": "We're going to remove it at the end of this lesson.",
+      "zh": "這一堂結束時會移除。"
+    },
+    {
+      "start": 97.71000000000001,
+      "end": 103.25999999999999,
+      "en": "And let's sit here Emacs height of, let's say, 250 pixels.",
+      "zh": "例如將 max-height 設成 250px。"
+    },
+    {
+      "start": 103.44,
+      "end": 110.46000000000001,
+      "en": "Let's also make sure that we actually cause some scrolling to occur by setting here the overflow property to auto.",
+      "zh": "再將 overflow 設成 auto，確保真的可以捲動。"
+    },
+    {
+      "start": 110.61,
+      "end": 113.85,
+      "en": "Let's now have a look at what our data table looks like.",
+      "zh": "現在看看資料表格"
+    },
+    {
+      "start": 113.85,
+      "end": 116.24000000000001,
+      "en": "Wrap in our scrolling container.",
+      "zh": "包在捲動容器裡的樣子。"
+    },
+    {
+      "start": 116.25,
+      "end": 123.48,
+      "en": "So if we stick here on this larger sort of window, we're going to see that now the content of the table is scrollable.",
+      "zh": "切換到較大的視窗，就會看到表格內容可以捲動。"
+    },
+    {
+      "start": 123.66,
+      "end": 125.31,
+      "en": "It looks a little bit weird.",
+      "zh": "看起來有點奇怪。"
+    },
+    {
+      "start": 125.58,
+      "end": 131.4,
+      "en": "Again, this is just for demonstration purposes just to show how sticky headers could be useful.",
+      "zh": "再次提醒，這純粹是為了示範固定表頭的用途。"
+    },
+    {
+      "start": 131.61,
+      "end": 142.86,
+      "en": "I'm going to live here then items and I'm going to scroll for the table, as we can see as we scroll our table heather containing the table columns, this appears.",
+      "zh": "載入十筆資料並捲動表格，可以看到包含欄位名稱的表頭消失了。"
+    },
+    {
+      "start": 143.12,
+      "end": 149.37,
+      "en": "Now what we would like to do is to make sure that the heather is always visible to the user as we scroll.",
+      "zh": "我們希望捲動時，使用者仍然一直看得到表頭。"
+    },
+    {
+      "start": 149.43,
+      "end": 153.96,
+      "en": "We can do this in a very simple way just by setting a property in our head.",
+      "zh": "只要設定表頭的一個屬性，就能輕鬆做到。"
+    },
+    {
+      "start": 154.35,
+      "end": 160.53,
+      "en": "So let's open here our table and let's find our table heather template.",
+      "zh": "打開表格，找到表頭範本。"
+    },
+    {
+      "start": 160.65,
+      "end": 164.52,
+      "en": "So we're going to scroll below all the column definitions.",
+      "zh": "捲過所有欄位定義。"
+    },
+    {
+      "start": 164.52,
+      "end": 170.34,
+      "en": "And here we're going to find a table row containing here our heather template.",
+      "zh": "這裡有一個表格列，包含表頭範本。"
+    },
+    {
+      "start": 170.61,
+      "end": 175.14,
+      "en": "We can easily identify it using here the Matt Heather Road directive.",
+      "zh": "透過 mat-header-row 指令很容易辨識。"
+    },
+    {
+      "start": 175.23,
+      "end": 184.23,
+      "en": "So here after the this plate Goldens and inside here, the Matt Heather Rural Death Directive, we're going to have here an extra property.",
+      "zh": "在 matHeaderRowDef 裡，displayedColumns 後面加上一個屬性。"
+    },
+    {
+      "start": 184.23,
+      "end": 190.98,
+      "en": "So let's adhere a semicolon and here we're going to be setting here this tiki property to true.",
+      "zh": "先加分號，再將 sticky 設成 true。"
+    },
+    {
+      "start": 191.16,
+      "end": 192.72,
+      "en": "Let's now try this out.",
+      "zh": "來測試。"
+    },
+    {
+      "start": 192.81,
+      "end": 194.87,
+      "en": "We are going to switch here the leisure window.",
+      "zh": "切換到較大的視窗。"
+    },
+    {
+      "start": 194.88,
+      "end": 197.01,
+      "en": "Let's lower again then elements.",
+      "zh": "再載入十筆資料。"
+    },
+    {
+      "start": 197.01,
+      "end": 206.04,
+      "en": "And now if we scroll notice here that the heather will remain fixed and we can always see here the names of the table columns.",
+      "zh": "現在捲動時，表頭會固定，欄位名稱始終可見。"
+    },
+    {
+      "start": 206.22,
+      "end": 210.23,
+      "en": "So this is a very nice feature if you have a lot of data to scroll through.",
+      "zh": "如果有很多資料需要捲動，這會很實用。"
+    },
+    {
+      "start": 210.51,
+      "end": 216.24,
+      "en": "Besides a sticky heather, the material data table also supports sticky columns.",
+      "zh": "除了固定表頭，Material 資料表格也支援固定欄。"
+    },
+    {
+      "start": 216.45,
+      "end": 220.07999999999998,
+      "en": "Let's create here a scenario where this would be necessary.",
+      "zh": "先建立需要這項功能的情境。"
+    },
+    {
+      "start": 220.26,
+      "end": 229.29,
+      "en": "This will only happen if we will need to scroll here besides to the top and to the bottom, also to the left and to the right of the table.",
+      "zh": "當表格不只上下捲動，也需要左右捲動時，就可能用到。"
+    },
+    {
+      "start": 229.32,
+      "end": 234.66,
+      "en": "We would like to make sure that, for example, these two initial columns are always feasible.",
+      "zh": "例如希望最前面的兩欄一直可見。"
+    },
+    {
+      "start": 234.81,
+      "end": 238.89,
+      "en": "Let's create this scenario by switching back here to our workspace.",
+      "zh": "回到工作區，建立這種情境。"
+    },
+    {
+      "start": 238.92000000000002,
+      "end": 241.47,
+      "en": "We are going to select here the scrolling container.",
+      "zh": "找到剛剛為了觸發捲動而加入的 scrolling-container"
+    },
+    {
+      "start": 241.48,
+      "end": 244.85,
+      "en": "See assess that we have added to trigger these scenarios.",
+      "zh": "CSS。"
+    },
+    {
+      "start": 244.86,
+      "end": 249.06,
+      "en": "And let's have here also a max with two hour container.",
+      "zh": "再替容器設定 max-width。"
+    },
+    {
+      "start": 249.07,
+      "end": 253.65,
+      "en": "So let's say that this can only have two hundred pixels of width.",
+      "zh": "例如限制成 200px 寬。"
+    },
+    {
+      "start": 253.83,
+      "end": 262.84,
+      "en": "Let's have a look at what happens to our data table in this case, so we can see here that there is not a lot of space to display our data.",
+      "zh": "看看表格會變成什麼樣子，可以發現顯示資料的空間很小。"
+    },
+    {
+      "start": 262.86,
+      "end": 267.22,
+      "en": "Again, this is a scenario that we are just creating for demonstration purposes.",
+      "zh": "再次提醒，這只是刻意建立的示範情境。"
+    },
+    {
+      "start": 267.24,
+      "end": 272.35,
+      "en": "So besides scrolling to the top to the bottom, we scroll to the left and to the right.",
+      "zh": "除了上下捲動，還能左右捲動。"
+    },
+    {
+      "start": 272.37,
+      "end": 276.75,
+      "en": "We can see that these columns here are disappearing from the view of the user.",
+      "zh": "這時可以看到某些欄位會離開使用者視野。"
+    },
+    {
+      "start": 276.99,
+      "end": 281.31,
+      "en": "So how can we avoid this going back here to our template?",
+      "zh": "要如何避免？回到範本。"
+    },
+    {
+      "start": 281.52,
+      "end": 288.78,
+      "en": "We need to find the columns that we want to make sticky in this case, the select column and the sequential number column.",
+      "zh": "找到希望固定的欄位，這裡是 select 和序號欄。"
+    },
+    {
+      "start": 288.9,
+      "end": 294.65999999999997,
+      "en": "And we need to adhere to the energy container of each of these columns.",
+      "zh": "在這兩個欄位各自的 ng-container，加入"
+    },
+    {
+      "start": 294.72,
+      "end": 296.49,
+      "en": "The sticky directive.",
+      "zh": "sticky 指令。"
+    },
+    {
+      "start": 296.61,
+      "end": 297.93,
+      "en": "So let's apply here.",
+      "zh": "先替"
+    },
+    {
+      "start": 297.93,
+      "end": 299.85,
+      "en": "The sticky property to the.",
+      "zh": "這個欄位加上 sticky 屬性，"
+    },
+    {
+      "start": 299.92,
+      "end": 303.73,
+      "en": "Select column and also here to the sequential number column.",
+      "zh": "也就是 select 欄，序號欄也一樣。"
+    },
+    {
+      "start": 304,
+      "end": 311.27,
+      "en": "Let's not try this out if we switch again here to our leisure window and we start scrolling to the left and to the right.",
+      "zh": "再測試，切換到較大視窗並左右捲動。"
+    },
+    {
+      "start": 311.29,
+      "end": 314.26,
+      "en": "We can see that these two columns are now sticky.",
+      "zh": "可以看到這兩個欄位現在會固定。"
+    },
+    {
+      "start": 314.38,
+      "end": 319.88,
+      "en": "So as a constraint here, the space so much that we are getting here some serious glitches.",
+      "zh": "因為這裡把空間限制得太小，會出現明顯的顯示異常。"
+    },
+    {
+      "start": 319.9,
+      "end": 329.18,
+      "en": "It's because this example is a little bit contrived, but it allows you to understand how the sticky colon property is going to be used.",
+      "zh": "這個範例有些刻意，但能幫助你了解固定欄屬性的用法。"
+    },
+    {
+      "start": 329.47,
+      "end": 333.61,
+      "en": "So as you can see, we now know how sticky columns and headers work.",
+      "zh": "到這裡，我們已經了解固定欄與表頭如何運作。"
+    },
+    {
+      "start": 333.79,
+      "end": 338.53,
+      "en": "So before continuing with the course, let's quickly fix here our table.",
+      "zh": "繼續課程之前，先快速恢復表格。"
+    },
+    {
+      "start": 338.62,
+      "end": 350.35,
+      "en": "We're going to do so simply by commenting out here this year says, let's not go back to our data table and confirm that indeed, everything is again working correctly as expected.",
+      "zh": "只要把這些 CSS 註解掉，再回到資料表格確認，一切又如預期正常顯示。"
+    },
+    {
+      "start": 350.56,
+      "end": 356.29,
+      "en": "So we have now finished our complete example for an angular material data table.",
+      "zh": "這樣就完成 Angular Material 資料表格的完整範例。"
+    },
+    {
+      "start": 356.53,
+      "end": 361.48,
+      "en": "Next up, we're going to talk about another very important element of angular material.",
+      "zh": "接下來介紹 Angular Material 另一個非常重要的元素。"
+    },
+    {
+      "start": 361.61,
+      "end": 363.55,
+      "en": "We're going to talk about dialogs.",
+      "zh": "也就是對話框。"
+    },
+    {
+      "start": 363.58,
+      "end": 373.39,
+      "en": "We are going to talk about best practices for using modal dialogues in your application, when to use them, when not to use them and how to use them properly.",
+      "zh": "我們會談應用程式中使用模態對話框的最佳做法，何時該用、何時不該用，以及正確使用方式。"
+    },
+    {
+      "start": 373.51,
+      "end": 376.21,
+      "en": "This is coming right up in our next section.",
+      "zh": "下一個部分就會開始。"
+    }
+  ]
+}

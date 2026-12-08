@@ -1,0 +1,187 @@
+{
+  "courseId": "1726420",
+  "lectureId": "10885880",
+  "title": "The startWith RxJs Operator - Simplifying the Course Component",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3ff41db7a1c73f4f9903addfdd7b70fda9fee729d803a222ee903fdb98a1cf1c",
+  "cues": [
+    {
+      "start": 4.27,
+      "end": 6.46,
+      "en": "Hello, everyone, and welcome back.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 6.46,
+      "end": 10.51,
+      "en": "In this lesson, we are going to further simplify our course component.",
+      "zh": "這堂課會進一步簡化 Course 元件。"
+    },
+    {
+      "start": 10.51,
+      "end": 15.58,
+      "en": "We are going to refactor it so that it uses the start with operator.",
+      "zh": "我們要重構它，改用 startWith 運算子。"
+    },
+    {
+      "start": 15.58,
+      "end": 18.22,
+      "en": "So let's then introduce this new operator.",
+      "zh": "先來介紹這個新運算子。"
+    },
+    {
+      "start": 18.25,
+      "end": 24.49,
+      "en": "The goal of the operator is to initialize a stream with a given initial value.",
+      "zh": "它的目的是讓串流以指定的初始值開始。"
+    },
+    {
+      "start": 24.49,
+      "end": 27.19,
+      "en": "So this stream here lessons.",
+      "zh": "這裡的 lessons 串流，"
+    },
+    {
+      "start": 27.19,
+      "end": 35.92,
+      "en": "We build it here by concatenating the initial lessons with the search lessons, the logic that we wrote",
+      "zh": "是串接初始課堂與搜尋課堂而成。先前用 concat 寫的邏輯"
+    },
+    {
+      "start": 35.92,
+      "end": 41.23,
+      "en": "here using Concat works great, but let's see how can we do this with a bit less code?",
+      "zh": "運作良好，但看看能否少寫一點程式碼。"
+    },
+    {
+      "start": 41.23,
+      "end": 44.62,
+      "en": "So instead of using Concat, here is what we're going to do.",
+      "zh": "我們不使用 concat，改成以下做法。"
+    },
+    {
+      "start": 44.65,
+      "end": 51.46,
+      "en": "We are going to assign to the lessons observable the output of our Typeahead logic.",
+      "zh": "把即時搜尋邏輯的輸出指定給 lessons Observable。"
+    },
+    {
+      "start": 51.49,
+      "end": 58.21,
+      "en": "This assignment will be true in most cases, except on the initial case where we would like to assign",
+      "zh": "大多數情況下都使用這個指定結果，只有初始情況例外，我們希望指定給"
+    },
+    {
+      "start": 58.21,
+      "end": 64.01,
+      "en": "here two lessons The output of an empty search using the empty string.",
+      "zh": "lessons 的是以空字串搜尋得到的輸出。"
+    },
+    {
+      "start": 64.01,
+      "end": 69.2,
+      "en": "So what we were actually doing with that logic was to trigger an initial search.",
+      "zh": "因此，先前的邏輯實際上就是觸發一次初始搜尋。"
+    },
+    {
+      "start": 69.2,
+      "end": 73.31,
+      "en": "So this can also be done here at the level of this stream.",
+      "zh": "這也能直接在這個串流層級完成。"
+    },
+    {
+      "start": 73.31,
+      "end": 80.33,
+      "en": "Using the start with operator, we are going to take this observable here that I have highlighted,",
+      "zh": "我們會用 startWith 運算子，取得目前反白的 Observable，"
+    },
+    {
+      "start": 80.33,
+      "end": 87.98,
+      "en": "which is an observable of search strings and we are going to apply it the start with operator.",
+      "zh": "也就是搜尋字串 Observable，再套用 startWith。"
+    },
+    {
+      "start": 87.98,
+      "end": 99.41,
+      "en": "So start with expects here an initial value for this stream and our initial value for this search string here is going to be the empty string.",
+      "zh": "startWith 接受這個串流的初始值，而搜尋字串的初始值就是空字串。"
+    },
+    {
+      "start": 99.41,
+      "end": 105.86,
+      "en": "This is going to trigger here a request to the backend that is going to fetch us the initial list of lessons.",
+      "zh": "這會觸發後端請求，取得初始課堂清單。"
+    },
+    {
+      "start": 105.89,
+      "end": 114.77000000000001,
+      "en": "Before trying out this refactored logic, please make sure to go to your get course's root file and comment out here.",
+      "zh": "測試重構邏輯之前，請先到 getCourses 路由檔，註解掉"
+    },
+    {
+      "start": 114.77000000000001,
+      "end": 117.53,
+      "en": "The logic that was generating random errors.",
+      "zh": "產生隨機錯誤的邏輯。"
+    },
+    {
+      "start": 117.53,
+      "end": 125.69,
+      "en": "So for the remainder of the course, we want this request to always return the list of courses and not any errors.",
+      "zh": "課程後面的部分，我們希望請求總是傳回課程清單，不要發生錯誤。"
+    },
+    {
+      "start": 125.69,
+      "end": 129.71,
+      "en": "That was only for the error handling section that we have finished.",
+      "zh": "隨機錯誤只用在已完成的錯誤處理章節。"
+    },
+    {
+      "start": 129.74,
+      "end": 136.07,
+      "en": "Now let's switch over here to our course component and see here this new logic in action.",
+      "zh": "現在切到 Course 元件，看看新邏輯的實際運作。"
+    },
+    {
+      "start": 136.07,
+      "end": 142.46,
+      "en": "So as you can see, after refreshing the application, we get here, our initial results and if we now",
+      "zh": "如你所見，重新整理後會取得初始結果。如果現在"
+    },
+    {
+      "start": 142.49,
+      "end": 148.19,
+      "en": "type here, let's say, for example, welcome, we are going to see that our search results are still",
+      "zh": "輸入例如 welcome，就會看到搜尋結果仍然"
+    },
+    {
+      "start": 148.19,
+      "end": 156.59,
+      "en": "getting displayed as expected, but we now have implemented the logic with a lot less code using the start with operator.",
+      "zh": "如預期顯示，但透過 startWith 運算子，我們用更少的程式碼完成相同邏輯。"
+    },
+    {
+      "start": 156.59,
+      "end": 160.64,
+      "en": "And with this we have completed the implementation of our course component.",
+      "zh": "至此，Course 元件的實作就完成了。"
+    },
+    {
+      "start": 160.64,
+      "end": 167,
+      "en": "What we are going to do next is we are going to learn how to build our own custom rxjs operator.",
+      "zh": "接下來要學習如何建立自訂 RxJS 運算子。"
+    },
+    {
+      "start": 167,
+      "end": 170.6,
+      "en": "We are going to build a debugging auxiliary operator.",
+      "zh": "我們會建立輔助偵錯的運算子。"
+    }
+  ]
+}

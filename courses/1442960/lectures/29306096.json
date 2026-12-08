@@ -1,0 +1,937 @@
+{
+  "courseId": "1442960",
+  "lectureId": "29306096",
+  "title": "Angular Material Data Table Data Selection",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "50fc5d94de5e664144e8a18bf03fe1687036f758a322ac309ac396f1a7a1a6d9",
+  "cues": [
+    {
+      "start": 3.6,
+      "end": 13.2,
+      "en": "Hello, everyone, and welcome back in this new lesson, we're going to continue the implementation of our data table and we're going to add the data selection feature.",
+      "zh": "各位好，歡迎回來；這一堂繼續實作資料表格，加入資料選取功能。"
+    },
+    {
+      "start": 13.35,
+      "end": 17.52,
+      "en": "So let's quickly display here these materials that they will on the screen.",
+      "zh": "先把這個 Material 資料表格顯示到畫面上。"
+    },
+    {
+      "start": 17.7,
+      "end": 27.51,
+      "en": "What we're going to do is take the current version of the data table and we're going to add here a colon to the left, which is going to be the selection colon.",
+      "zh": "我們會在目前的表格左側加入一個選取欄。"
+    },
+    {
+      "start": 27.75,
+      "end": 34.32,
+      "en": "This election, colon is going to allow the user to select multiple data rows from the table, for example,",
+      "zh": "這個欄位讓使用者選取多筆資料，例如"
+    },
+    {
+      "start": 34.32,
+      "end": 40.14,
+      "en": "for deleting them, for doing some operation to them, such as, for example, exporting them to an",
+      "zh": "刪除它們，或進行其他操作，例如匯出成"
+    },
+    {
+      "start": 40.14,
+      "end": 48.06,
+      "en": "Excel file, etc. There will also be a select all checkbox in the header of the selection column that",
+      "zh": "Excel 檔案等等；選取欄的表頭也會有全選核取方塊，"
+    },
+    {
+      "start": 48.06,
+      "end": 57.03,
+      "en": "is going to allow us to select all the rules in the data table now that we understand how the data selection feature is going to work in our data table.",
+      "zh": "用來選取資料表格中的所有列。了解功能之後，"
+    },
+    {
+      "start": 57.21,
+      "end": 62.43,
+      "en": "Let's start its implementation by talking about the data model of our solution.",
+      "zh": "先從解決方案的資料模型開始實作。"
+    },
+    {
+      "start": 62.61,
+      "end": 71.4,
+      "en": "So here at the level of our component that contains our data table, we're going to be adding a new member variable called selection.",
+      "zh": "在包含資料表格的元件裡，新增 selection 成員變數。"
+    },
+    {
+      "start": 71.67,
+      "end": 82.77,
+      "en": "The selection member variable is going to represent the list of rows that the user has selected from the data table by clicking on each of those rows checkboxes.",
+      "zh": "它代表使用者透過各列核取方塊選取的資料列清單。"
+    },
+    {
+      "start": 83.07,
+      "end": 91.59,
+      "en": "In order to make it easy for us to model the selection of the user angular material provides us with a selection model class.",
+      "zh": "為了方便表示使用者的選取狀態，Angular Material 提供 SelectionModel 類別。"
+    },
+    {
+      "start": 91.77,
+      "end": 98.7,
+      "en": "So this takes one parametric value, which is going to be the type of the data rows that the user is selecting.",
+      "zh": "它接受一個型別參數，也就是使用者所選資料列的型別。"
+    },
+    {
+      "start": 98.91,
+      "end": 109.41,
+      "en": "So in our case, this is a list of lessons, so each data row represents a lesson we can pass in here to selection model a couple of parameters.",
+      "zh": "這裡是單元清單，每列代表一個 Lesson；另外也能傳入幾個建構參數。"
+    },
+    {
+      "start": 109.65,
+      "end": 120.96,
+      "en": "So the first parameter is a Boolean flag, saying if we allow for the selection of multiple entries or not, in our case, we want to implement the selection of multiple rows.",
+      "zh": "第一個參數是布林旗標，表示是否允許多選；這裡希望能選取多列。"
+    },
+    {
+      "start": 120.96,
+      "end": 122.64,
+      "en": "So let's set this to true.",
+      "zh": "因此設成 true。"
+    },
+    {
+      "start": 122.94,
+      "end": 127.74,
+      "en": "If we don't want multiple selection, then we will need to set this to false.",
+      "zh": "如果不允許多選，就設成 false。"
+    },
+    {
+      "start": 128.04,
+      "end": 133.38,
+      "en": "The second parameter that we need to parse in here is going to be the initial selection of the user.",
+      "zh": "第二個參數是使用者的初始選取內容。"
+    },
+    {
+      "start": 133.53,
+      "end": 137.28,
+      "en": "In our case, we are going to start with low rows selected.",
+      "zh": "這裡一開始不選任何資料列。"
+    },
+    {
+      "start": 137.28,
+      "end": 144.63,
+      "en": "So we are going to initialize these to the empty array now that we have a data model to nicely represent the user selection.",
+      "zh": "所以初始化為空陣列；既然已經有資料模型來表示使用者的選取，"
+    },
+    {
+      "start": 144.81,
+      "end": 149.88,
+      "en": "Let's populated by implementing here in our template the select column.",
+      "zh": "接下來在範本實作 select 欄，填入這個模型。"
+    },
+    {
+      "start": 150.21,
+      "end": 159.57,
+      "en": "So for implementing our column, we are going to need here a new energy container like we did for all the other free columns of our model.",
+      "zh": "和原本三個欄位一樣，需要新增 ng-container。"
+    },
+    {
+      "start": 159.87,
+      "end": 161.46,
+      "en": "Let's start off by defining here.",
+      "zh": "先定義"
+    },
+    {
+      "start": 161.67000000000002,
+      "end": 165.81,
+      "en": "The directive might matt the death with the column numbered.",
+      "zh": "matColumnDef 指令，並指定欄位名稱。"
+    },
+    {
+      "start": 165.93,
+      "end": 168.32999999999998,
+      "en": "We're going to call our column select.",
+      "zh": "這個欄位叫 select。"
+    },
+    {
+      "start": 168.51,
+      "end": 175.89,
+      "en": "And by the way, we also need to add these new column here to our list of displayed columns.",
+      "zh": "另外，也必須將新欄位加到要顯示的欄位清單。"
+    },
+    {
+      "start": 176.1,
+      "end": 184.06,
+      "en": "So this is a member variable containing here the columns that we want to display on the screen in their display order.",
+      "zh": "這個成員變數包含要顯示的欄位，並依顯示順序排列。"
+    },
+    {
+      "start": 184.11,
+      "end": 186.2,
+      "en": "So the order of this array is important.",
+      "zh": "所以陣列的順序很重要。"
+    },
+    {
+      "start": 186.24,
+      "end": 192.99,
+      "en": "So let's go ahead and let's have here the new select column to the beginning of our array.",
+      "zh": "將新的 select 欄加到陣列最前面。"
+    },
+    {
+      "start": 193.14,
+      "end": 197.13,
+      "en": "This way, the selection column is going to be the first column of the table.",
+      "zh": "這樣選取欄就會是表格的第一欄。"
+    },
+    {
+      "start": 197.22,
+      "end": 199.29,
+      "en": "Let's then implement the selection column.",
+      "zh": "接著實作選取欄。"
+    },
+    {
+      "start": 199.44,
+      "end": 207.73,
+      "en": "We are going to start by implementing the hether let's as usual at here at Table Heather HTML Element.",
+      "zh": "從表頭開始，一樣加入 HTML 表頭元素。"
+    },
+    {
+      "start": 207.75,
+      "end": 213.09,
+      "en": "And now we need to add to it, as usual, the exact same angular material directives.",
+      "zh": "再套用和其他表頭相同的 Angular Material 指令。"
+    },
+    {
+      "start": 213.32999999999998,
+      "end": 220.4,
+      "en": "As with any other table, Heather, now the table Heather is going to contain the select all checkbox.",
+      "zh": "表頭會放置全選核取方塊。"
+    },
+    {
+      "start": 220.41,
+      "end": 223.89,
+      "en": "We are going to implement this at the end right now.",
+      "zh": "這部分最後再實作；目前"
+    },
+    {
+      "start": 223.89,
+      "end": 234.94,
+      "en": "In this part of the lesson we're going to be focusing on the individual checkbox is that allow us to select a single row as usual to these data cells.",
+      "zh": "先專注在能選取單一資料列的個別核取方塊。和往常一樣，資料儲存格"
+    },
+    {
+      "start": 234.97,
+      "end": 242.93,
+      "en": "We need to add these directives here, including Marcil, so we need to add both Marcel and Marcel def.",
+      "zh": "需要這些指令，包含 mat-cell 和 matCellDef。"
+    },
+    {
+      "start": 243.06,
+      "end": 249.63,
+      "en": "Otherwise, these will not be considered as a cell template inside our selection cell.",
+      "zh": "否則不會被視為儲存格範本；在選取儲存格裡，"
+    },
+    {
+      "start": 249.66,
+      "end": 253.74,
+      "en": "All we need to do is to have an angular material checkbox.",
+      "zh": "只需要放一個 Angular Material 核取方塊。"
+    },
+    {
+      "start": 254.04,
+      "end": 263.55,
+      "en": "These material chequebooks is going to detect the change event that is going to get triggered whenever the user clicks on the checkbox.",
+      "zh": "它會偵測使用者點擊核取方塊時觸發的 change 事件。"
+    },
+    {
+      "start": 263.76,
+      "end": 270.6,
+      "en": "So whenever this change event gets emitted, we are going to update our data model here in our component.",
+      "zh": "每當 change 事件發出，就更新元件中的資料模型。"
+    },
+    {
+      "start": 270.78,
+      "end": 275.43,
+      "en": "So I'm talking about the selection data model that we need to update.",
+      "zh": "也就是更新 selection 資料模型。"
+    },
+    {
+      "start": 275.79,
+      "end": 284.81,
+      "en": "So whenever the change event gets triggered, we are going to be calling here a new method that we're going to be calling on less than selected and we're going to pass it.",
+      "zh": "change 事件觸發時，呼叫新方法，先叫 onLessonSelected，並傳入"
+    },
+    {
+      "start": 284.82,
+      "end": 293.13,
+      "en": "The lesson that was just selected or unselected, actually, we should call it instead on lesson toggled",
+      "zh": "剛被選取或取消選取的單元；其實應該改叫 onLessonToggled，"
+    },
+    {
+      "start": 293.46,
+      "end": 299.7,
+      "en": "because this is going to be triggered whenever the lesson is selected, but also when the lesson is and selected.",
+      "zh": "因為選取單元時會觸發，取消選取時也會觸發。"
+    },
+    {
+      "start": 299.99,
+      "end": 304.64,
+      "en": "In both events that we can trigger with a material checkbooks.",
+      "zh": "這兩種操作都能透過 Material 核取方塊觸發。"
+    },
+    {
+      "start": 304.82,
+      "end": 309.11,
+      "en": "Let's go ahead and let's implement this method here in our component.",
+      "zh": "接著在元件實作這個方法。"
+    },
+    {
+      "start": 309.23,
+      "end": 312.68,
+      "en": "Let's implement it here at the beginning of the component.",
+      "zh": "把它放在元件前面。"
+    },
+    {
+      "start": 312.77,
+      "end": 317.75,
+      "en": "This is going to be called on less than Dugald, and we're going to be passing in here.",
+      "zh": "名稱是 onLessonToggled，並且傳入"
+    },
+    {
+      "start": 317.78,
+      "end": 324.23,
+      "en": "The lesson parameter inside this method, all we have to do is to update our selection model.",
+      "zh": "lesson 參數；方法裡只要更新選取模型。"
+    },
+    {
+      "start": 324.5,
+      "end": 328.7,
+      "en": "Let's have a quick look at the API of the selection member variable.",
+      "zh": "快速看看 selection 成員變數的 API。"
+    },
+    {
+      "start": 328.85,
+      "end": 336.95,
+      "en": "So as we can see, we have here multiple utility methods that allow us to check if a given lesson is selected or not.",
+      "zh": "可以看到，它有許多工具方法，能檢查某個單元是否已選取。"
+    },
+    {
+      "start": 337.15999999999997,
+      "end": 340.49,
+      "en": "And among them, we have the toggle method.",
+      "zh": "其中一個是 toggle。"
+    },
+    {
+      "start": 340.7,
+      "end": 345.85,
+      "en": "This is going to allow us to toggle the selection of a given entry on the selection list.",
+      "zh": "它能切換某個項目在選取清單中的狀態。"
+    },
+    {
+      "start": 345.86,
+      "end": 349.15999999999997,
+      "en": "In our case, we want to toggle a particular lesson.",
+      "zh": "這裡要切換的是某個單元。"
+    },
+    {
+      "start": 349.43,
+      "end": 354.86,
+      "en": "Let's now have a quick look at the list of lessons that have been selected by the user so far.",
+      "zh": "再快速看看使用者目前已選取的單元清單。"
+    },
+    {
+      "start": 354.98,
+      "end": 362,
+      "en": "We can do so by using here the selection member variable and by accessing here the selected properties.",
+      "zh": "可以存取 selection 成員變數的 selected 屬性。"
+    },
+    {
+      "start": 362.03,
+      "end": 368.96,
+      "en": "As we can see it returns this an array which contains the list of lessons that have been selected by the user.",
+      "zh": "它會回傳陣列，包含使用者已選取的單元。"
+    },
+    {
+      "start": 368.99,
+      "end": 372.44,
+      "en": "Let's now try out this implementation of UN lesson toggled.",
+      "zh": "現在測試 onLessonToggled 的實作。"
+    },
+    {
+      "start": 372.65,
+      "end": 375.86,
+      "en": "So we already have here our new selection column.",
+      "zh": "畫面上已經有新的選取欄。"
+    },
+    {
+      "start": 376.1,
+      "end": 382.19,
+      "en": "If we click here in one of the check boxes, we're going to see that the row shows up as selected.",
+      "zh": "點擊其中一個核取方塊，就會看到該列變成已選取。"
+    },
+    {
+      "start": 382.19,
+      "end": 389.56,
+      "en": "But we can also see that our selection functionality is interfering with our collapsible data table functionality.",
+      "zh": "但也能發現，選取功能干擾了原本可收合表格的功能。"
+    },
+    {
+      "start": 389.57,
+      "end": 399.23,
+      "en": "So whenever we click here on the checkbox, we are collapsing or expanding here the data row panel, and that's not what we want.",
+      "zh": "點擊核取方塊時，也會收合或展開資料列面板，這並不是我們想要的。"
+    },
+    {
+      "start": 399.23,
+      "end": 405.92,
+      "en": "So in order to avoid this, we want to go back here to our templates and we are going to detect here",
+      "zh": "為了避免這個問題，回到範本，偵測"
+    },
+    {
+      "start": 405.92,
+      "end": 415.62,
+      "en": "at the click event here at the level of the selection data cell, and we are going to avoid its propagation to the outside of the cell.",
+      "zh": "選取儲存格上的 click 事件，並阻止事件傳播到儲存格外。"
+    },
+    {
+      "start": 415.67,
+      "end": 422.51,
+      "en": "So let's grab here the event variable and let's stop the propagation of the event.",
+      "zh": "取得事件變數，呼叫 stopPropagation。"
+    },
+    {
+      "start": 422.81,
+      "end": 428.81,
+      "en": "Also, we are updating here the data model selection whenever a lesson gets toggled.",
+      "zh": "此外，目前是在單元切換選取時更新 selection 資料模型。"
+    },
+    {
+      "start": 429.08,
+      "end": 434.24,
+      "en": "But there are other parts in the component that might affect in the future.",
+      "zh": "但元件的其他部分，未來也可能影響"
+    },
+    {
+      "start": 434.42,
+      "end": 442.07,
+      "en": "The selection data model So if that is the case, then we want that to be reflected here in our checkbox.",
+      "zh": "這個模型；如果發生這種情況，核取方塊也必須反映最新狀態。"
+    },
+    {
+      "start": 442.16,
+      "end": 450.68,
+      "en": "We want to make sure that this checkbox is properly checked if the corresponding lesson in this data row is selective.",
+      "zh": "要確保這列對應的單元被選取時，核取方塊會正確勾選。"
+    },
+    {
+      "start": 450.8,
+      "end": 460.25,
+      "en": "So we are going to sit here that check property of the checkbox and we are going to access here the selection data model.",
+      "zh": "因此設定核取方塊的 checked 屬性，並存取 selection 資料模型。"
+    },
+    {
+      "start": 460.46,
+      "end": 465.40999999999997,
+      "en": "Using the selection data model we have here, a method called is selective.",
+      "zh": "它提供一個 isSelected 方法。"
+    },
+    {
+      "start": 465.53,
+      "end": 473.12,
+      "en": "If we pass it the lesson of our data row, we're going to get back a Boolean here that is going to be true.",
+      "zh": "傳入這一列的 lesson，就會取得布林值；如果"
+    },
+    {
+      "start": 473.36,
+      "end": 480.47,
+      "en": "If the lesson is currently selected and if that is the case, then we will automatically mark the checkbox",
+      "zh": "單元目前已選取，就會是 true，並自動將核取方塊"
+    },
+    {
+      "start": 480.47,
+      "end": 487.07,
+      "en": "as selected so that the data table reflects always the contents of the selection member variable.",
+      "zh": "標示為已選取，確保資料表格一直反映 selection 成員變數的內容。"
+    },
+    {
+      "start": 487.28,
+      "end": 489.86,
+      "en": "Let's try out again our selection feature.",
+      "zh": "再測試選取功能。"
+    },
+    {
+      "start": 490.04,
+      "end": 497.24,
+      "en": "So this time around, if we select in one line, we can see that no longer we are expanding here our data row.",
+      "zh": "這次勾選某一列，不會再展開資料列。"
+    },
+    {
+      "start": 497.45,
+      "end": 504.59,
+      "en": "However, if you click anywhere else on the line, the data rule will still expand and collapse as expected.",
+      "zh": "但點擊該列的其他位置，仍然會如預期展開或收合。"
+    },
+    {
+      "start": 504.77,
+      "end": 507.92,
+      "en": "Notice that whenever we expand here, the data rules.",
+      "zh": "注意展開資料列時，"
+    },
+    {
+      "start": 508.16,
+      "end": 510.95,
+      "en": "This is only occupying three cells.",
+      "zh": "詳細內容目前只占三欄。"
+    },
+    {
+      "start": 511.01,
+      "end": 512.16,
+      "en": "We want to fix this.",
+      "zh": "我們要修正這一點。"
+    },
+    {
+      "start": 512.18,
+      "end": 514.4,
+      "en": "Let's go back here to our template.",
+      "zh": "回到範本。"
+    },
+    {
+      "start": 514.64,
+      "end": 524.99,
+      "en": "And here in our expanded detail, instead of making this spin free columns, let's not make this expand the full four columns.",
+      "zh": "將 expandedDetail 原本跨三欄的設定，改成占滿全部四欄。"
+    },
+    {
+      "start": 525.26,
+      "end": 530.69,
+      "en": "And with this, we have finished the implementation of individual rows of our data table.",
+      "zh": "這樣就完成個別資料列的選取功能。"
+    },
+    {
+      "start": 530.96,
+      "end": 534.11,
+      "en": "But what about the selection table, Heather?",
+      "zh": "那選取欄的表頭呢？"
+    },
+    {
+      "start": 534.29,
+      "end": 540.17,
+      "en": "We want to add here another checkbox, which is going to be the select all checkbox.",
+      "zh": "我們要再加一個核取方塊，也就是全選。"
+    },
+    {
+      "start": 540.35,
+      "end": 541.28,
+      "en": "Let's implement it.",
+      "zh": "現在來實作。"
+    },
+    {
+      "start": 541.31,
+      "end": 543.2,
+      "en": "And let's see how this will work.",
+      "zh": "看看它如何運作。"
+    },
+    {
+      "start": 543.47,
+      "end": 552.01,
+      "en": "Let's start by simply adding here the material checkbox component, and let's start by synchronizing its state with our data model.",
+      "zh": "先加入 Material 核取方塊元件，再將狀態與資料模型同步。"
+    },
+    {
+      "start": 552.02,
+      "end": 558.74,
+      "en": "So we're going to be implementing here to check the property, and we're going to access our selection data model.",
+      "zh": "先設定 checked 屬性，並存取 selection 資料模型。"
+    },
+    {
+      "start": 558.92,
+      "end": 566.84,
+      "en": "From here, we're going to access the list of selected values, which is an array, and we're going to test for its length.",
+      "zh": "取得已選取值的陣列，檢查其長度。"
+    },
+    {
+      "start": 567.02,
+      "end": 573.26,
+      "en": "We are going to see if the length is equal to the total number of rows in our data table.",
+      "zh": "判斷長度是否等於表格的總列數。"
+    },
+    {
+      "start": 573.35,
+      "end": 581.78,
+      "en": "So the data table data is accessible here via the lessons member variable, which is also an array.",
+      "zh": "表格資料可以透過 lessons 成員變數取得，它也是陣列。"
+    },
+    {
+      "start": 582.05,
+      "end": 590.24,
+      "en": "So let's go ahead and let's grab its length, and let's compare it to the length of the number of selected items by the user.",
+      "zh": "取得它的長度，與使用者已選項目的數量比較。"
+    },
+    {
+      "start": 590.36,
+      "end": 596.57,
+      "en": "So only if the user selects all the rows in the data table will the checkbox show is checked.",
+      "zh": "只有使用者選取全部資料列，全選核取方塊才會顯示為勾選。"
+    },
+    {
+      "start": 596.9,
+      "end": 599.51,
+      "en": "Let's try out this new feature we're going to.",
+      "zh": "來測試這個新功能。"
+    },
+    {
+      "start": 599.67,
+      "end": 602.64,
+      "en": "See that the selection box is here present.",
+      "zh": "可以看到選取框已經出現。"
+    },
+    {
+      "start": 602.85,
+      "end": 606.39,
+      "en": "Let's start by selecting here multiple entries under the table.",
+      "zh": "先在表格選取多個項目。"
+    },
+    {
+      "start": 606.39,
+      "end": 613.2,
+      "en": "So so far the box is not yet selected, but once we click here, then we're going to see that the select",
+      "zh": "目前全選框還沒有勾選，但再點這一項之後，就會看到全選"
+    },
+    {
+      "start": 613.2,
+      "end": 619.5,
+      "en": "all checkbox gets automatically updated as expected if we select one of these values.",
+      "zh": "核取方塊自動更新，符合預期；取消選取其中一項，"
+    },
+    {
+      "start": 619.8,
+      "end": 621.48,
+      "en": "This is no longer checked.",
+      "zh": "全選框就不再勾選。"
+    },
+    {
+      "start": 621.93,
+      "end": 625.17,
+      "en": "So as you can see, these functionalities work as expected.",
+      "zh": "可以看到功能符合預期。"
+    },
+    {
+      "start": 625.41,
+      "end": 631.65,
+      "en": "But if we check our component, we can see that there is a lot of logic here on the template, and we",
+      "zh": "但看看元件，範本裡有很多邏輯，"
+    },
+    {
+      "start": 631.65,
+      "end": 637.71,
+      "en": "might need these comparison operation elsewhere in our template as we're going to see in a moment.",
+      "zh": "而且等一下可能還需要在其他地方使用這個比較。"
+    },
+    {
+      "start": 637.89,
+      "end": 639.42,
+      "en": "So let's refactor this.",
+      "zh": "所以先重構。"
+    },
+    {
+      "start": 639.51,
+      "end": 646.12,
+      "en": "Let's remove this, and let's move this to a method that we're going to be calling is all selective.",
+      "zh": "把這段移到名為 isAllSelected 的方法。"
+    },
+    {
+      "start": 646.38,
+      "end": 657.09,
+      "en": "Let's implement this method in our component so we can add the method automatically to the component using the Alt Enter shortcut here in our web store Ivy.",
+      "zh": "在元件實作這個方法；WebStorm IDE 可以用 Alt+Enter 快速建立。"
+    },
+    {
+      "start": 657.24,
+      "end": 666.15,
+      "en": "And let's implement this by returning these results so we can see that we are missing here, that these qualify it and also here.",
+      "zh": "回傳這個比較結果；這裡少了 this 限定詞，這邊也一樣，補上。"
+    },
+    {
+      "start": 666.42,
+      "end": 670.23,
+      "en": "So with this, we have nice implemented here that is all selective.",
+      "zh": "這樣就完成 isAllSelected"
+    },
+    {
+      "start": 670.23,
+      "end": 670.83,
+      "en": "May 5th.",
+      "zh": "方法。"
+    },
+    {
+      "start": 671.03,
+      "end": 677.13,
+      "en": "Now all we have to do is to see what the checkbox should do whenever we click on it.",
+      "zh": "接下來只要決定點擊全選核取方塊時要做什麼。"
+    },
+    {
+      "start": 677.31,
+      "end": 682.37,
+      "en": "So if that is the case, we are going to be calling a new method called toggle all.",
+      "zh": "這時呼叫新的 toggleAll 方法。"
+    },
+    {
+      "start": 682.59,
+      "end": 687.45,
+      "en": "Let's start by detecting here like we did before the change event.",
+      "zh": "和之前一樣，先偵測 change 事件。"
+    },
+    {
+      "start": 687.46,
+      "end": 692.88,
+      "en": "Whenever this event gets clicked here on this checkbox, we are going to be calling toggle all.",
+      "zh": "核取方塊觸發這個事件時，就呼叫 toggleAll。"
+    },
+    {
+      "start": 692.9,
+      "end": 698.43,
+      "en": "Let's now implement this method here in our component, next two is all selective.",
+      "zh": "接著在元件的 isAllSelected 旁邊實作。"
+    },
+    {
+      "start": 698.67,
+      "end": 701.24,
+      "en": "So this is going to work in the following way.",
+      "zh": "它的運作方式如下。"
+    },
+    {
+      "start": 701.4,
+      "end": 709.68,
+      "en": "We going to start by shaking here if all the entries have been selected, if everything is selective",
+      "zh": "先檢查是否所有項目都已選取；如果全部已選取，"
+    },
+    {
+      "start": 709.95,
+      "end": 715.38,
+      "en": "and we can check this using is all selected, then we want to clear the selection.",
+      "zh": "可以透過 isAllSelected 判斷，這時應清除選取。"
+    },
+    {
+      "start": 715.47,
+      "end": 720.45,
+      "en": "We can do so by accessing here the selection member variable and by calling clear.",
+      "zh": "存取 selection 成員變數並呼叫 clear 即可。"
+    },
+    {
+      "start": 720.87,
+      "end": 728.91,
+      "en": "On the other hand, if we have clicked here on the checkbox and we are not clearing the full selection, then we are selecting everything.",
+      "zh": "另一方面，如果點擊時不是要清除全部選取，就要全選。"
+    },
+    {
+      "start": 729.03,
+      "end": 733.26,
+      "en": "So in order to select all the entries, we are going to access our data model.",
+      "zh": "要選取所有項目，先存取資料模型。"
+    },
+    {
+      "start": 733.5,
+      "end": 738.84,
+      "en": "We are going to call here the select method and we are going to pass it to selected values.",
+      "zh": "呼叫 select 方法，傳入要選取的值。"
+    },
+    {
+      "start": 739.02,
+      "end": 743.64,
+      "en": "In this case, it's the full content of the license array.",
+      "zh": "這裡就是 lessons 陣列的全部內容。"
+    },
+    {
+      "start": 743.88,
+      "end": 751.17,
+      "en": "We will need to expand here the array using the array spread operator in order to fix this small compilation issue.",
+      "zh": "使用陣列展開運算子展開陣列，修正這個小小的編譯問題。"
+    },
+    {
+      "start": 751.47,
+      "end": 753.36,
+      "en": "Let's not quickly try these out.",
+      "zh": "快速測試。"
+    },
+    {
+      "start": 753.42,
+      "end": 764.48,
+      "en": "So we are going to select here a couple of values, and we're going to see that the selection is correctly displayed and that the checkbox toggle functionality is working as expected.",
+      "zh": "選取幾個值，可以看到選取狀態正確顯示，核取方塊的切換功能也正常。"
+    },
+    {
+      "start": 764.76,
+      "end": 768.15,
+      "en": "But you will notice that there is here a small glitch.",
+      "zh": "但你會發現一個小問題。"
+    },
+    {
+      "start": 768.3,
+      "end": 778.32,
+      "en": "For example, if we go back here to the course this screen and we go back here to the core screen where the date that they will is paying close attention to the value of the select old checkbox.",
+      "zh": "例如離開再回到資料表格的課程畫面，仔細看全選核取方塊的初始值。"
+    },
+    {
+      "start": 778.53,
+      "end": 781.32,
+      "en": "You see, there is a small visual glitch here.",
+      "zh": "這裡出現小小的視覺異常。"
+    },
+    {
+      "start": 781.44,
+      "end": 785.76,
+      "en": "The checkbox shows initially as populated, which we don't want.",
+      "zh": "核取方塊一開始就顯示勾選，這不是我們要的。"
+    },
+    {
+      "start": 785.94,
+      "end": 793.53,
+      "en": "And this is because going back here to our code, the Czech property here of the checkbox is going to be selected.",
+      "zh": "回到程式碼，因為 checked 屬性在"
+    },
+    {
+      "start": 793.56,
+      "end": 796.17,
+      "en": "If is all selected, the returns true.",
+      "zh": "isAllSelected 回傳 true 時就會勾選。"
+    },
+    {
+      "start": 796.26,
+      "end": 798.66,
+      "en": "And this method is going to return true.",
+      "zh": "而這個方法也會在"
+    },
+    {
+      "start": 798.9,
+      "end": 806.34,
+      "en": "Also in the initial case, when the lessons array is still empty and we haven't fetched yet the data from the back end.",
+      "zh": "lessons 陣列仍是空的、還沒從後端取得資料時回傳 true。"
+    },
+    {
+      "start": 806.52,
+      "end": 816.81,
+      "en": "So in order to avoid this, we want to make sure that we only show this checkbox is true if the user has selected at least some value.",
+      "zh": "為了避免這種情況，只有使用者至少選取了一個值時，才讓核取方塊顯示為 true。"
+    },
+    {
+      "start": 816.84,
+      "end": 823.29,
+      "en": "If the user has not yet selected any values, then we don't want to show any state to the user it is.",
+      "zh": "如果尚未選任何值，就不要顯示勾選狀態。"
+    },
+    {
+      "start": 823.35,
+      "end": 829.14,
+      "en": "Since we get here, let's add here another nice feature here to the select all checkbox.",
+      "zh": "既然做到這裡，再替全選核取方塊加上一個好用的功能。"
+    },
+    {
+      "start": 829.35,
+      "end": 839.28,
+      "en": "We are going to be using the material checkbox Indeterminate State, which is a chequebooks state that is somewhere between selective and and selective.",
+      "zh": "使用 Material 核取方塊的不確定狀態，也就是介於已選取與未選取之間的狀態。"
+    },
+    {
+      "start": 839.46,
+      "end": 842.87,
+      "en": "This is not available in normal browser checkboxes.",
+      "zh": "講師指出，一般瀏覽器核取方塊沒有提供這個狀態。"
+    },
+    {
+      "start": 843.06,
+      "end": 853.35,
+      "en": "This state, we're going to set it to true in order to indicate that the user has selected at least some of the rows of the data table, but not all of them.",
+      "zh": "使用者至少選取了部分資料列、但尚未全選時，就將這個狀態設成 true。"
+    },
+    {
+      "start": 853.62,
+      "end": 864.51,
+      "en": "So we want to make sure again that the user has selected at least some value, but we want to make sure also that the user has not yet selected all the values on the table.",
+      "zh": "所以要確認使用者至少選了一個值，而且尚未選取表格中的全部值。"
+    },
+    {
+      "start": 864.75,
+      "end": 873.63,
+      "en": "We can check that by indicating here is all selective, and with these we have implemented all the data selection features that we needed.",
+      "zh": "透過否定 isAllSelected 的結果檢查；這樣就完成需要的所有資料選取功能。"
+    },
+    {
+      "start": 873.96,
+      "end": 875.05,
+      "en": "Let's try this out.",
+      "zh": "來測試一下。"
+    },
+    {
+      "start": 875.07,
+      "end": 876.75,
+      "en": "We're going to switch to a larger window.",
+      "zh": "切換到較大的視窗。"
+    },
+    {
+      "start": 876.99,
+      "end": 881.97,
+      "en": "Let's click on our data table and keep a close eye to the select all checkbox.",
+      "zh": "點擊資料表格，仔細看全選核取方塊。"
+    },
+    {
+      "start": 882.15,
+      "end": 884.4,
+      "en": "So the visual glitch has been solved.",
+      "zh": "視覺異常已經修正。"
+    },
+    {
+      "start": 884.58,
+      "end": 895.8,
+      "en": "If we now start selecting here some rows, we're going to see here that the selection model is getting correctly filled in and we can see here the indeterminate state of the select all checkbox.",
+      "zh": "開始選取部分資料列，就能看到選取模型正確更新，全選框也呈現不確定狀態。"
+    },
+    {
+      "start": 895.92,
+      "end": 899.37,
+      "en": "If you select everything, the select old checkbox gets.",
+      "zh": "如果全部選取，全選框就會"
+    },
+    {
+      "start": 899.49,
+      "end": 902.1,
+      "en": "Check if we can check everything.",
+      "zh": "顯示勾選；如果全部取消勾選，"
+    },
+    {
+      "start": 902.37,
+      "end": 909.96,
+      "en": "The select all chequebooks gets and checked, and we can toggle here the full selection using the select all checkbox.",
+      "zh": "全選框也會取消勾選，並且可以使用全選框切換整份選取內容。"
+    },
+    {
+      "start": 910.11,
+      "end": 913.98,
+      "en": "So as we can see, everything is working correctly as expected.",
+      "zh": "可以看到，一切都如預期正常運作。"
+    },
+    {
+      "start": 914.16,
+      "end": 916.32,
+      "en": "Let us know in our next lesson.",
+      "zh": "下一堂我們要"
+    },
+    {
+      "start": 916.38,
+      "end": 919.26,
+      "en": "Finish the implementation of our data table.",
+      "zh": "完成資料表格的實作。"
+    },
+    {
+      "start": 919.26,
+      "end": 922.31,
+      "en": "We're going to add it one less advanced feature.",
+      "zh": "再加入最後一個進階功能。"
+    },
+    {
+      "start": 922.32,
+      "end": 925.34,
+      "en": "We're going to talk about sticky columns and Heather's.",
+      "zh": "也就是固定欄與表頭。"
+    }
+  ]
+}
